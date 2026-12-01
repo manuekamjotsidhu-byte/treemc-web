@@ -33,7 +33,7 @@
       "storage": "50 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 285.87,
       "expectedSellingPrice": 359
@@ -68,7 +68,7 @@
       "storage": "80 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 381.16,
       "expectedSellingPrice": 479
@@ -103,7 +103,7 @@
       "storage": "100 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 571.74,
       "expectedSellingPrice": 719
@@ -138,7 +138,7 @@
       "storage": "150 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 762.32,
       "expectedSellingPrice": 959
@@ -173,7 +173,7 @@
       "storage": "200 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 1143.48,
       "expectedSellingPrice": 1429,
@@ -209,7 +209,7 @@
       "storage": "300 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 1524.64,
       "expectedSellingPrice": 1909
@@ -244,7 +244,7 @@
       "storage": "350 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 2286.96,
       "expectedSellingPrice": 2699
@@ -279,7 +279,7 @@
       "storage": "400 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 3049.28,
       "expectedSellingPrice": 3509
@@ -306,7 +306,7 @@
       "storage": "50 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 381.16,
       "expectedSellingPrice": 479
@@ -333,7 +333,7 @@
       "storage": "80 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 571.74,
       "expectedSellingPrice": 719
@@ -360,7 +360,7 @@
       "storage": "100 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 952.9,
       "expectedSellingPrice": 1199
@@ -387,7 +387,7 @@
       "storage": "150 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 1143.48,
       "expectedSellingPrice": 1429
@@ -414,7 +414,7 @@
       "storage": "200 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 1524.64,
       "expectedSellingPrice": 1909,
@@ -442,7 +442,7 @@
       "storage": "300 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 1905.8,
       "expectedSellingPrice": 2389
@@ -469,7 +469,7 @@
       "storage": "350 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 2858.7,
       "expectedSellingPrice": 3379
@@ -496,7 +496,7 @@
       "storage": "400 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 3811.6,
       "expectedSellingPrice": 4389
@@ -525,7 +525,7 @@
       "storage": "50 GB",
       "storageType": "Gen4 NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "up to 100 Gbps / OVH VAC up to 17 Tbps",
       "costPrice": 621.01,
       "expectedSellingPrice": 779
@@ -554,7 +554,7 @@
       "storage": "80 GB",
       "storageType": "Gen4 NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "up to 100 Gbps / OVH VAC up to 17 Tbps",
       "costPrice": 1064.04,
       "expectedSellingPrice": 1339
@@ -583,7 +583,7 @@
       "storage": "150 GB",
       "storageType": "Gen4 NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "up to 100 Gbps / OVH VAC up to 17 Tbps",
       "costPrice": 1837.88,
       "expectedSellingPrice": 2299
@@ -612,7 +612,7 @@
       "storage": "180 GB",
       "storageType": "Gen4 NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "up to 100 Gbps / OVH VAC up to 17 Tbps",
       "costPrice": 2515,
       "expectedSellingPrice": 3149,
@@ -642,7 +642,7 @@
       "storage": "200 GB",
       "storageType": "Gen4 NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "up to 100 Gbps / OVH VAC up to 17 Tbps",
       "costPrice": 3675.77,
       "expectedSellingPrice": 4599
@@ -671,7 +671,7 @@
       "storage": "250 GB",
       "storageType": "Gen4 NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "up to 100 Gbps / OVH VAC up to 17 Tbps",
       "costPrice": 4836.54,
       "expectedSellingPrice": 5709
@@ -694,7 +694,7 @@
       "storage": "40 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Fortified",
       "costPrice": 381.16,
       "expectedSellingPrice": 479
@@ -717,7 +717,7 @@
       "storage": "50 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Fortified",
       "costPrice": 571.74,
       "expectedSellingPrice": 719
@@ -740,7 +740,7 @@
       "storage": "100 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Fortified",
       "costPrice": 762.32,
       "expectedSellingPrice": 959
@@ -763,7 +763,7 @@
       "storage": "150 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Fortified",
       "costPrice": 952.9,
       "expectedSellingPrice": 1199
@@ -786,7 +786,7 @@
       "storage": "200 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Fortified",
       "costPrice": 1429.35,
       "expectedSellingPrice": 1789,
@@ -810,7 +810,7 @@
       "storage": "250 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Fortified",
       "costPrice": 1905.8,
       "expectedSellingPrice": 2389
@@ -833,7 +833,7 @@
       "storage": "300 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Fortified",
       "costPrice": 2668.12,
       "expectedSellingPrice": 3149
@@ -856,7 +856,7 @@
       "storage": "350 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Fortified",
       "costPrice": 3621.02,
       "expectedSellingPrice": 4169
@@ -879,7 +879,7 @@
       "storage": "50 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "17+ Tbit/s OVH VAC",
       "costPrice": 762.32,
       "expectedSellingPrice": 959
@@ -902,7 +902,7 @@
       "storage": "50 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "17+ Tbit/s OVH VAC",
       "costPrice": 952.9,
       "expectedSellingPrice": 1199
@@ -925,7 +925,7 @@
       "storage": "75 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "17+ Tbit/s OVH VAC",
       "costPrice": 1429.35,
       "expectedSellingPrice": 1789
@@ -948,7 +948,7 @@
       "storage": "120 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "17+ Tbit/s OVH VAC",
       "costPrice": 1905.8,
       "expectedSellingPrice": 2389,
@@ -972,7 +972,7 @@
       "storage": "160 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "17+ Tbit/s OVH VAC",
       "costPrice": 2572.83,
       "expectedSellingPrice": 3219
@@ -995,7 +995,7 @@
       "storage": "200 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "17+ Tbit/s OVH VAC",
       "costPrice": 3049.28,
       "expectedSellingPrice": 3819
@@ -1018,7 +1018,7 @@
       "storage": "100 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 667.03,
       "expectedSellingPrice": 839
@@ -1041,7 +1041,7 @@
       "storage": "200 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 1238.77,
       "expectedSellingPrice": 1549
@@ -1064,7 +1064,7 @@
       "storage": "300 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 1905.8,
       "expectedSellingPrice": 2389,
@@ -1088,7 +1088,7 @@
       "storage": "400 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 3335.15,
       "expectedSellingPrice": 3939
@@ -1111,7 +1111,7 @@
       "storage": "500 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 4097.47,
       "expectedSellingPrice": 4719
@@ -1134,7 +1134,7 @@
       "storage": "100 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 952.9,
       "expectedSellingPrice": 1199
@@ -1157,7 +1157,7 @@
       "storage": "200 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 1715.22,
       "expectedSellingPrice": 2149
@@ -1180,7 +1180,7 @@
       "storage": "300 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 2858.7,
       "expectedSellingPrice": 3579,
@@ -1204,7 +1204,7 @@
       "storage": "400 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 4764.5,
       "expectedSellingPrice": 5629
@@ -1227,7 +1227,7 @@
       "storage": "500 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 7146.75,
       "expectedSellingPrice": 8219
@@ -1250,7 +1250,7 @@
       "storage": "100 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 857.61,
       "expectedSellingPrice": 1079
@@ -1273,7 +1273,7 @@
       "storage": "200 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 1429.35,
       "expectedSellingPrice": 1789
@@ -1296,7 +1296,7 @@
       "storage": "300 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 2286.96,
       "expectedSellingPrice": 2859,
@@ -1320,7 +1320,7 @@
       "storage": "400 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 3811.6,
       "expectedSellingPrice": 4499
@@ -1343,7 +1343,7 @@
       "storage": "500 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 5717.4,
       "expectedSellingPrice": 6579
@@ -1366,7 +1366,7 @@
       "storage": "100 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 773.76,
       "expectedSellingPrice": 969
@@ -1389,7 +1389,7 @@
       "storage": "200 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 1451.6,
       "expectedSellingPrice": 1819
@@ -1412,7 +1412,7 @@
       "storage": "300 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 2127.83,
       "expectedSellingPrice": 2659,
@@ -1436,7 +1436,7 @@
       "storage": "400 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 3481.9,
       "expectedSellingPrice": 4109
@@ -1459,7 +1459,7 @@
       "storage": "500 GB",
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
-      "bandwidth": "10 Gbps Port",
+      "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 4835.97,
       "expectedSellingPrice": 6049
