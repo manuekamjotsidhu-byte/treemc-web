@@ -12,9 +12,9 @@ export default function WebHostingPage() {
   return (
     <div>
       <ServiceHeroBanner
-        badge="cPanel · Free AutoSSL"
+        badge="Dubai AMD · Pterodactyl Panel"
         title={<>Fast <span className="serif-it font-normal">Web Hosting</span></>}
-        subtitle="Reliable NVMe cPanel hosting with 1-click WordPress & Softaculous installer and free SSL certificates."
+        subtitle="Fast NVMe web hosting on Dubai AMD EPYC powered by Pterodactyl Panel for PHP-FPM, Nginx, Node.js & Next.js."
         image="/images/features-6.png"
       />
       <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6">

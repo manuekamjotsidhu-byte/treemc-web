@@ -55,7 +55,7 @@ export function ServicePreview({ kind }: { kind: "minecraft" | "vps" | "rdp" | "
           <Lock className="h-3 w-3 text-emerald-600" /> https://treemchost.pro
         </div>
         <div className="flex items-center justify-between text-[11px] font-bold text-slate-700 dark:text-slate-200">
-          <span className="inline-flex items-center gap-1.5"><Globe className="h-4 w-4 text-blue-600" /> cPanel + Softaculous</span>
+          <span className="inline-flex items-center gap-1.5"><Globe className="h-4 w-4 text-blue-600" /> Pterodactyl Panel</span>
           <span className="rounded-md bg-emerald-500/15 px-2 py-0.5 text-[10px] text-emerald-700 dark:text-emerald-300">AutoSSL</span>
         </div>
       </div>

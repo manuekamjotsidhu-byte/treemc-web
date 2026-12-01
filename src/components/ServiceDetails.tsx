@@ -17,7 +17,7 @@ const GRID_DATA: Record<ServiceVariant, { icon: any; title: string; desc: string
     { icon: HardDrive, title: "Gen4 NVMe RAID-10", desc: "Enterprise NVMe SSD arrays deliver ultra-low I/O latency for databases, game worlds, and web apps." },
     { icon: Network, title: "Up to 1 Gbps Uplinks", desc: "Redundant multi-homed bandwidth across India, Germany, Singapore, USA, Canada, and Dubai." },
     { icon: ShieldCheck, title: "Always-On DDoS Shield", desc: "Inline L3/L4/L7 mitigation filters volumetric floods and amplification attacks automatically." },
-    { icon: Terminal, title: "Full Root & Panel Control", desc: "Manage VPS/VDS over SSH, Windows over RDP, websites via cPanel, and game servers via Pterodactyl." },
+    { icon: Terminal, title: "Full Root & Panel Control", desc: "Manage VPS/VDS over SSH, Windows over RDP, and websites & game servers via Pterodactyl." },
     { icon: Zap, title: "99.99% Uptime Architecture", desc: "Redundant power feeds, dual-port NICs, and proactive monitoring keep workloads online 24/7." },
   ],
   vps: [
@@ -53,12 +53,12 @@ const GRID_DATA: Record<ServiceVariant, { icon: any; title: string; desc: string
     { icon: Cpu, title: "Upgradeable Any Time", desc: "Start at BOT 1 and scale to multi-shard BOT 3 without migrating your files." },
   ],
   web: [
-    { icon: Globe, title: "cPanel + Softaculous", desc: "Industry-standard cPanel with 1-click WordPress, Laravel, and 400+ web app installers." },
+    { icon: Globe, title: "Pterodactyl Panel", desc: "Manage PHP-FPM, Nginx, Node.js & Next.js web apps directly in Pterodactyl with SFTP & console access." },
     { icon: ShieldCheck, title: "Free AutoSSL Certificates", desc: "Automatic HTTPS SSL provisioning and renewal for every domain and subdomain." },
     { icon: HardDrive, title: "NVMe SSD Web Storage", desc: "Fast PHP execution and MySQL queries for blogs, portfolios, and agency sites." },
     { icon: Network, title: "Custom Email & DNS", desc: "Create professional domain email accounts, forwarders, and DNS records in seconds." },
     { icon: Lock, title: "Daily Malware & Backups", desc: "Isolated CloudLinux accounts keep your websites secure and recoverable." },
-    { icon: Zap, title: "Instant Activation", desc: "Receive cPanel credentials immediately after ordering so you can publish right away." },
+    { icon: Zap, title: "Instant Activation", desc: "Your Pterodactyl web container deploys automatically after ordering so you can publish right away." },
   ],
   vds: [
     { icon: Cpu, title: "100% Dedicated CPU Cores", desc: "Zero CPU contention — every core assigned to your India VDS belongs exclusively to your workload." },

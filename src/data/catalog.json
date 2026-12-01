@@ -1752,7 +1752,7 @@
       "storage": "10 GB NVMe",
       "domains": "1 Website",
       "ssl": "Free AutoSSL",
-      "panel": "cPanel + Softaculous"
+      "panel": "Pterodactyl Panel"
     },
     {
       "id": "web-pro",
@@ -1761,7 +1761,7 @@
       "storage": "35 GB NVMe",
       "domains": "Unlimited Websites",
       "ssl": "Free AutoSSL",
-      "panel": "cPanel + Softaculous",
+      "panel": "Pterodactyl Panel",
       "popular": true
     }
   ],
