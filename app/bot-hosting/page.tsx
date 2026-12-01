@@ -1,5 +1,7 @@
 "use client";
 
+import { ServicePageExtras } from "../../src/components/ServicePageExtras";
+
 import React from "react";
 import { Bot, Cpu, HardDrive } from "lucide-react";
 import catalog from "../../src/data/catalog.json";
@@ -43,6 +45,7 @@ export default function BotHostingPage() {
             </div>
           ))}
         </div>
+        <ServicePageExtras variant="bot" />
         <InfrastructureGrid variant="bot" />
         <CtaBanner />
       </div>

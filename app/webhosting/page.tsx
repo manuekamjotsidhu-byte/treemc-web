@@ -1,5 +1,7 @@
 "use client";
 
+import { ServicePageExtras } from "../../src/components/ServicePageExtras";
+
 import React from "react";
 import { Check, Globe, HardDrive, ShieldCheck } from "lucide-react";
 import catalog from "../../src/data/catalog.json";
@@ -60,6 +62,7 @@ export default function WebHostingPage() {
             ))}
           </div>
         </div>
+        <ServicePageExtras variant="web" />
         <InfrastructureGrid variant="web" />
         <CtaBanner />
       </div>

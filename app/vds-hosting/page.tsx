@@ -1,5 +1,7 @@
 "use client";
 
+import { ServicePageExtras } from "../../src/components/ServicePageExtras";
+
 import React, { useState } from "react";
 import { Check, Cpu, HardDrive, Network } from "lucide-react";
 import catalog from "../../src/data/catalog.json";
@@ -100,7 +102,8 @@ export default function VdsHostingPage() {
         ))}
       </div>
 
-      <InfrastructureGrid variant="vds" />
+      <ServicePageExtras variant="vds" />
+        <InfrastructureGrid variant="vds" />
       <ComparisonMatrix />
       <CtaBanner />
     </div>

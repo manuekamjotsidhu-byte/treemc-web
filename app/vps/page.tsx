@@ -1,3 +1,4 @@
+import { ServicePageExtras } from "../../src/components/ServicePageExtras";
 import React from "react";
 import VpsExplorer from "../../src/components/VpsExplorer";
 import { ComparisonMatrix, CtaBanner, FaqSection, InfrastructureGrid, OsAndPanelShowcase } from "../../src/components/ServiceDetails";
@@ -27,7 +28,8 @@ export default function VpsPage() {
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
         <VpsExplorer />
       </div>
-      <InfrastructureGrid variant="vps" />
+      <ServicePageExtras variant="vps" />
+        <InfrastructureGrid variant="vps" />
       <OsAndPanelShowcase />
       <ComparisonMatrix />
       <FaqSection items={VPS_FAQ} title="Cloud VPS FAQ" />

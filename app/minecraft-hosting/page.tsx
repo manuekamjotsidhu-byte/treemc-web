@@ -1,5 +1,6 @@
-import { MinecraftExtras } from "../../src/components/MinecraftExtras";
 "use client";
+
+import { MinecraftExtras } from "../../src/components/MinecraftExtras";
 
 import React, { useState } from "react";
 import { Check, Cpu, HardDrive, ShieldCheck } from "lucide-react";

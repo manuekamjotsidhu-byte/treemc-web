@@ -1,5 +1,7 @@
 "use client";
 
+import { ServicePageExtras } from "../../src/components/ServicePageExtras";
+
 import React from "react";
 import { Check, Cpu, HardDrive, Network } from "lucide-react";
 import catalog from "../../src/data/catalog.json";
@@ -74,6 +76,7 @@ export default function RdpPage() {
             </div>
           </div>
         </div>
+        <ServicePageExtras variant="rdp" />
         <InfrastructureGrid variant="rdp" />
         <ComparisonMatrix />
         <CtaBanner />
