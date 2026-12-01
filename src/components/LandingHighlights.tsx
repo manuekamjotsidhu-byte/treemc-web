@@ -1,9 +1,100 @@
 import React from "react";
 import Link from "next/link";
-import { ArrowUpRight, Check, Cpu, CreditCard, MessageSquare, ShieldCheck, Zap } from "lucide-react";
+import { ArrowUpRight, Check, Cpu, Landmark, MessageSquare, ShieldCheck, Zap } from "lucide-react";
 import catalog from "../data/catalog.json";
 
+function PaymentBrandBadge({ id }: { id: string }) {
+  switch (id) {
+    case "upi":
+      return (
+        <svg viewBox="0 0 24 24" className="h-4 w-4 shrink-0" aria-hidden="true">
+          <path d="M5 4l6 8-6 8h3.5l6-8-6-8H5z" fill="#097939" />
+          <path d="M10.5 4l6 8-6 8H14l6-8-6-8h-3.5z" fill="#ED752E" />
+        </svg>
+      );
+    case "gpay":
+      return (
+        <svg viewBox="0 0 24 24" className="h-4 w-4 shrink-0" aria-hidden="true">
+          <path d="M12.2 10.2v3.8h5.3c-.2 1.2-.9 2.3-2 3l3.2 2.5c1.9-1.7 3-4.3 3-7.3 0-.7-.1-1.4-.2-2h-9.3z" fill="#4285F4" />
+          <path d="M6.4 14.3l-.7.5-2.6 2C4.7 19.9 8.1 22 12.2 22c2.9 0 5.4-1 7.2-2.6l-3.2-2.5c-.9.6-2.1 1-3.9 1-3 0-5.5-2-6.4-4.7l-.5.1z" fill="#34A853" />
+          <path d="M3.1 7.2C2.4 8.6 2 10.3 2 12s.4 3.4 1.1 4.8l3.3-2.5c-.2-.7-.4-1.5-.4-2.3s.1-1.6.4-2.3L3.1 7.2z" fill="#FBBC05" />
+          <path d="M12.2 6.1c1.6 0 3 .6 4.1 1.6l3.1-3.1C17.5 2.9 15 2 12.2 2 8.1 2 4.7 4.1 3.1 7.2l3.3 2.5c.9-2.7 3.4-4.6 5.8-4.6z" fill="#EA4335" />
+        </svg>
+      );
+    case "phonepe":
+      return (
+        <span className="flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-[#5F259F] text-[9px] font-extrabold text-white">
+          पे
+        </span>
+      );
+    case "paytm":
+      return (
+        <span className="flex h-4 px-1 shrink-0 items-center justify-center rounded bg-[#00BAF2] text-[8px] font-extrabold tracking-tight text-white">
+          Pay
+        </span>
+      );
+    case "bhim":
+      return (
+        <svg viewBox="0 0 24 24" className="h-4 w-4 shrink-0" aria-hidden="true">
+          <path d="M6 3l8 9-8 9h4l8-9-8-9H6z" fill="#F37021" />
+          <path d="M10 3l8 9-8 9h3.5l8-9-8-9H10z" fill="#00893D" />
+        </svg>
+      );
+    case "rupay":
+      return (
+        <svg viewBox="0 0 24 24" className="h-4 w-4 shrink-0" aria-hidden="true">
+          <path d="M4 5h8.5c2.2 0 3.5 1.3 3.5 3.3 0 1.7-1 2.9-2.6 3.2L16.5 19h-3.2l-2.7-7H7v7H4V5zm3 2.4v2.8h5.1c.9 0 1.5-.5 1.5-1.4s-.6-1.4-1.5-1.4H7z" fill="#1A4789" />
+          <path d="M17 5l4 7-4 7h2.5l4-7-4-7H17z" fill="#F37021" />
+        </svg>
+      );
+    case "visa":
+      return (
+        <span className="flex h-4 px-1 shrink-0 items-center justify-center rounded bg-[#1A1F71] text-[8px] font-black italic tracking-tight text-white">
+          VISA
+        </span>
+      );
+    case "paypal":
+      return (
+        <svg viewBox="0 0 24 24" className="h-4 w-4 shrink-0" aria-hidden="true">
+          <path d="M7.5 19H4.8l1.9-12h5.2c2.5 0 4 1.3 3.6 3.7-.4 2.6-2.4 3.9-5 3.9H8.3L7.5 19z" fill="#003087" />
+          <path d="M10.2 21H7.7l1.6-10h4.5c2.1 0 3.4 1.1 3.1 3.1-.3 2.2-2 3.3-4.2 3.3h-1.8L10.2 21z" fill="#0079C1" />
+        </svg>
+      );
+    case "netbanking":
+      return <Landmark className="h-4 w-4 shrink-0 text-slate-600 dark:text-slate-300" />;
+    case "usdt":
+      return (
+        <span className="flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-[#26A17B] text-[9px] font-extrabold text-white">
+          ₮
+        </span>
+      );
+    case "eth":
+      return (
+        <svg viewBox="0 0 24 24" className="h-4 w-4 shrink-0" aria-hidden="true">
+          <path d="M12 2L5.5 12.2 12 16l6.5-3.8L12 2z" fill="#627EEA" />
+          <path d="M12 17.3L5.5 13.5 12 22l6.5-8.5-6.5 3.8z" fill="#454A75" />
+        </svg>
+      );
+    default:
+      return null;
+  }
+}
+
 export function LandingHighlights() {
+  const paymentMethods = [
+    { id: "upi", label: "UPI" },
+    { id: "gpay", label: "Google Pay" },
+    { id: "phonepe", label: "PhonePe" },
+    { id: "paytm", label: "Paytm" },
+    { id: "bhim", label: "BHIM" },
+    { id: "rupay", label: "RuPay" },
+    { id: "visa", label: "Visa" },
+    { id: "paypal", label: "PayPal" },
+    { id: "netbanking", label: "Net Banking" },
+    { id: "usdt", label: "USDT" },
+    { id: "eth", label: "Ethereum" },
+  ];
+
   return (
     <div className="space-y-20 py-12">
       {/* 1. Metrics Strip with Left Lime Bar */}
@@ -181,28 +272,16 @@ export function LandingHighlights() {
                 Instant INR <span className="serif-it font-normal">&amp; global payments</span>
               </h2>
               <p className="mt-2 text-xs text-[var(--muted)]">
-                Pay seamlessly in INR via UPI/FamPay or use international payment methods via Discord Manual.
+                Pay seamlessly in INR via UPI / FamPay Instant, or use international payment methods via Discord Manual.
               </p>
 
               <div className="mt-6 flex flex-wrap gap-2.5">
-                {[
-                  "UPI Instant",
-                  "Google Pay",
-                  "PhonePe",
-                  "Paytm",
-                  "BHIM",
-                  "RuPay",
-                  "Visa",
-                  "PayPal",
-                  "Net Banking",
-                  "USDT",
-                  "Ethereum",
-                ].map((pm) => (
+                {paymentMethods.map((pm) => (
                   <span
-                    key={pm}
-                    className="inline-flex items-center gap-1.5 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3.5 py-2 text-xs font-semibold shadow-sm"
+                    key={pm.id}
+                    className="inline-flex items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3.5 py-2 text-xs font-semibold shadow-sm"
                   >
-                    <CreditCard className="h-3.5 w-3.5 text-blue-500" /> {pm}
+                    <PaymentBrandBadge id={pm.id} /> {pm.label}
                   </span>
                 ))}
               </div>
