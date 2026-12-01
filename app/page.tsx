@@ -95,7 +95,7 @@ export default function HomePage() {
               { val: "99.99%", lbl: "Uptime Target" },
               { val: "6 Regions", lbl: "Global Locations" },
               { val: "Gen4 NVMe", lbl: "RAID-10 Storage" },
-              { val: "10 Gbps", lbl: "Redundant Uplinks" },
+              { val: "1 Gbps", lbl: "Redundant Uplinks" },
             ].map((m) => (
               <div key={m.lbl} className="card-clean rounded-2xl px-4 py-3 text-center">
                 <div className="text-lg font-extrabold text-slate-900 dark:text-white sm:text-xl">{m.val}</div>

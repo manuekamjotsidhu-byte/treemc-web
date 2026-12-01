@@ -15,7 +15,7 @@ const GRID_DATA: Record<ServiceVariant, { icon: any; title: string; desc: string
   general: [
     { icon: Cpu, title: "Enterprise Compute", desc: "Intel Xeon Gold/Platinum, AMD EPYC Milan, and AMD Ryzen 9 processors for steady single-thread and multi-core performance." },
     { icon: HardDrive, title: "Gen4 NVMe RAID-10", desc: "Enterprise NVMe SSD arrays deliver ultra-low I/O latency for databases, game worlds, and web apps." },
-    { icon: Network, title: "Up to 10 Gbps Uplinks", desc: "Redundant multi-homed bandwidth across India, Germany, Singapore, USA, Canada, and Dubai." },
+    { icon: Network, title: "Up to 1 Gbps Uplinks", desc: "Redundant multi-homed bandwidth across India, Germany, Singapore, USA, Canada, and Dubai." },
     { icon: ShieldCheck, title: "Always-On DDoS Shield", desc: "Inline L3/L4/L7 mitigation filters volumetric floods and amplification attacks automatically." },
     { icon: Terminal, title: "Full Root & Panel Control", desc: "Manage VPS/VDS over SSH, Windows over RDP, websites via cPanel, and game servers via Pterodactyl." },
     { icon: Zap, title: "99.99% Uptime Architecture", desc: "Redundant power feeds, dual-port NICs, and proactive monitoring keep workloads online 24/7." },
@@ -23,7 +23,7 @@ const GRID_DATA: Record<ServiceVariant, { icon: any; title: string; desc: string
   vps: [
     { icon: Cpu, title: "Xeon, EPYC & Ryzen 9", desc: "Choose Intel Xeon Standard/Gold, AMD EPYC Milan, or Ryzen 9 5900X/9950X depending on your region." },
     { icon: HardDrive, title: "Pure Gen4 NVMe SSD", desc: "High-IOPS enterprise NVMe storage built for Docker containers, databases, and CI/CD runners." },
-    { icon: Network, title: "10 Gbps Ports", desc: "Fast network ports across India, Germany, Singapore, USA, and Canada with IPv4 included." },
+    { icon: Network, title: "1 Gbps Ports", desc: "Fast network ports across India, Germany, Singapore, USA, and Canada with IPv4 included." },
     { icon: ShieldCheck, title: "Always-On DDoS Mitigation", desc: "Automatic L4/L7 traffic scrubbing keeps APIs, proxies, and backend nodes reachable." },
     { icon: Terminal, title: "True KVM + Root SSH", desc: "Isolated KVM virtualization with dedicated RAM, VNC console, and 1-click Ubuntu/Debian/AlmaLinux." },
     { icon: Zap, title: "Instant Vertical Scaling", desc: "Upgrade RAM, vCores, and storage seamlessly as your production traffic grows." },

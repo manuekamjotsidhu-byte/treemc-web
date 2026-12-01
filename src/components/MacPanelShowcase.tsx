@@ -108,7 +108,7 @@ export default function MacPanelShowcase() {
             {[
               { label: "Tick / Health", val: "20.0 TPS", w: "w-[98%]", color: "bg-emerald-500" },
               { label: "NVMe Read", val: "6.4 GB/s", w: "w-[84%]", color: "bg-lime-400" },
-              { label: "Uplink", val: "10 Gbps", w: "w-[90%]", color: "bg-teal-500" },
+              { label: "Uplink", val: "1 Gbps", w: "w-[90%]", color: "bg-teal-500" },
             ].map((b) => (
               <div key={b.label}>
                 <div className="flex justify-between">
