@@ -1749,20 +1749,24 @@
       "id": "web-starter",
       "name": "Starter Web",
       "price": 59,
-      "storage": "10 GB NVMe",
-      "domains": "1 Website",
-      "ssl": "Free AutoSSL",
+      "ram": "1 GB RAM",
+      "cpu": "100% vCPU",
+      "storage": "10 GB NVMe SSD",
+      "databases": "2 Databases",
+      "backups": "2 Backups",
       "panel": "Pterodactyl Panel"
     },
     {
       "id": "web-pro",
       "name": "Pro Web",
       "price": 119,
-      "storage": "35 GB NVMe",
-      "domains": "Unlimited Websites",
-      "ssl": "Free AutoSSL",
-      "panel": "Pterodactyl Panel",
-      "popular": true
+      "popular": true,
+      "ram": "2 GB RAM",
+      "cpu": "100% vCPU",
+      "storage": "35 GB NVMe SSD",
+      "databases": "2 Databases",
+      "backups": "2 Backups",
+      "panel": "Pterodactyl Panel"
     }
   ],
   "vdsPlans": [

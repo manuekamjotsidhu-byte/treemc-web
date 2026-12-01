@@ -14,9 +14,9 @@ export default function WebHostingPage() {
   return (
     <div>
       <ServiceHeroBanner
-        badge="Dubai AMD · Pterodactyl Panel"
+        badge="Pterodactyl Panel · NVMe"
         title={<>Fast <span className="serif-it font-normal">Web Hosting</span></>}
-        subtitle="Fast NVMe web hosting on Dubai AMD EPYC powered by Pterodactyl Panel for PHP-FPM, Nginx, Node.js & Next.js."
+        subtitle="Fast NVMe web hosting powered by Pterodactyl Panel for PHP-FPM, Nginx, Node.js & Next.js."
         image="/images/features-6.png"
       />
       <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6">
@@ -33,10 +33,11 @@ export default function WebHostingPage() {
                 </div>
                 <hr className="my-4 border-[var(--border)]" />
                 <ul className="space-y-2.5 text-xs text-[var(--muted)]">
+                  <li className="flex items-center gap-2"><Check className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" /> {p.cpu}</li>
+                  <li className="flex items-center gap-2"><Check className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" /> {p.ram}</li>
                   <li className="flex items-center gap-2"><HardDrive className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" /> {p.storage}</li>
-                  <li className="flex items-center gap-2"><Globe className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" /> {p.domains}</li>
-                  <li className="flex items-center gap-2"><ShieldCheck className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" /> {p.ssl}</li>
-                  <li className="flex items-center gap-2"><Check className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" /> {p.panel}</li>
+                  <li className="flex items-center gap-2"><Globe className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" /> {p.databases} · {p.backups}</li>
+                  <li className="flex items-center gap-2"><ShieldCheck className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" /> {p.panel}</li>
                 </ul>
               </div>
               <a href={catalog.billingUrl} target="_blank" rel="noopener noreferrer" className="btn-lime mt-6 block rounded-xl py-2.5 text-center text-xs font-bold">
@@ -46,7 +47,7 @@ export default function WebHostingPage() {
           ))}
         </div>
         <div className="mt-12 card-clean rounded-2xl p-6">
-          <h2 className="text-lg font-bold tracking-tight">Supported Web Stacks on Dubai AMD EPYC</h2>
+          <h2 className="text-lg font-bold tracking-tight">Supported Web Stacks</h2>
           <p className="mt-1 text-xs text-[var(--muted)]">Pick your preferred web runtime at checkout — deployed directly on Pterodactyl Panel with SFTP &amp; AutoSSL.</p>
           <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {[

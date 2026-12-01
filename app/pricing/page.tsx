@@ -189,15 +189,15 @@ const COMMON_PLANS: {
     id: "common-web",
     name: "Starter Web",
     badge: "Web Hosting",
-    subtitle: "Dubai AMD · NVMe",
+    subtitle: "Pterodactyl Panel · NVMe",
     price: 59,
     pageHref: "/webhosting",
     specs: [
+      { icon: "cpu", text: "100% vCPU" },
+      { icon: "ram", text: "1 GB RAM" },
       { icon: "storage", text: "10 GB NVMe SSD" },
-      { icon: "globe", text: "1 Website" },
-      { icon: "shield", text: "Free AutoSSL" },
-      { icon: "runtime", text: "PHP-FPM / Nginx / Next.js" },
-      { icon: "network", text: "Unmetered Bandwidth" },
+      { icon: "shield", text: "2 Databases · 2 Backups" },
+      { icon: "runtime", text: "Pterodactyl Panel" },
     ],
   },
   {
@@ -385,15 +385,15 @@ export default function PricingPage() {
             <PricingPlanCard
               key={p.id}
               name={p.name}
-              badge="Dubai AMD"
-              subtitle="High-Speed NVMe Web Hosting"
+              badge="Web Hosting"
+              subtitle="Pterodactyl Panel · NVMe"
               price={p.price}
               specs={[
+                { icon: "cpu", text: p.cpu },
+                { icon: "ram", text: p.ram },
                 { icon: "storage", text: p.storage },
-                { icon: "globe", text: p.domains },
-                { icon: "shield", text: p.ssl },
+                { icon: "shield", text:  },
                 { icon: "runtime", text: p.panel },
-                { icon: "network", text: "Unmetered Bandwidth" },
               ]}
             />
           ))}

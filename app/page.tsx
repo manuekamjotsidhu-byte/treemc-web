@@ -38,7 +38,7 @@ export default function HomePage() {
     { title: "Cloud VPS", desc: "Root KVM VPS across India, Germany, Singapore, USA, and Canada.", price: 359, href: "/vps", icon: Cloud, tag: "Cloud VPS", kind: "vps" },
     { title: "Windows RDP", desc: "Enterprise Windows Server remote desktop in India with NVMe SSD.", price: 685, href: "/rdp-hosting", icon: Monitor, tag: "Windows RDP", kind: "rdp" },
     { title: "Bot Hosting", desc: "Always-on 24/7 runtimes for Node.js, Python, Java & Lavalink.", price: 49, href: "/bot-hosting", icon: Bot, tag: "Bot Hosting", kind: "bot" },
-    { title: "Web Hosting", desc: "Fast NVMe Dubai AMD hosting for PHP-FPM, Nginx & Next.js apps.", price: 59, href: "/webhosting", icon: Globe, tag: "Web Hosting", kind: "web" },
+    { title: "Web Hosting", desc: "Fast NVMe hosting for PHP-FPM, Nginx & Next.js apps on Pterodactyl Panel.", price: 59, href: "/webhosting", icon: Globe, tag: "Web Hosting", kind: "web" },
     { title: "India VDS", desc: "Dedicated Intel® Xeon® & AMD EPYC™ CPU cores with ECC memory in India.", price: 1699, href: "/vds-hosting", icon: Cpu, tag: "India VDS", kind: "vds" },
   ];
 
@@ -122,7 +122,7 @@ export default function HomePage() {
               Minecraft from {formatPrice(89)}/mo · Rust &amp; FPS Games from {formatPrice(249)}/mo
             </h2>
             <p className="mt-1 text-sm text-[#3c4c20]">
-              Plus India RDP 2XL (16 vCores · 64 GB ECC · 400 GB NVMe) and Dubai AMD Web Hosting.
+              Plus India RDP 2XL (16 vCores · 64 GB ECC · 400 GB NVMe) and NVMe Web Hosting.
             </p>
           </div>
           <Link

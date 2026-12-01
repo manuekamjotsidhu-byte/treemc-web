@@ -34,9 +34,9 @@ const META: Record<string, { label: string; step2: string; step3: string; ctaTit
   web: {
     label: "Web Hosting",
     step2: "Pick PHP-FPM + Nginx, Node.js / Next.js, Nginx Static, or LumenWeb.",
-    step3: "Deploy on Dubai AMD EPYC via Pterodactyl Panel with SFTP & AutoSSL.",
+    step3: "Deploy on Pterodactyl Panel with SFTP & full console control.",
     ctaTitle: "Ready to launch your website?",
-    ctaDesc: "Dubai AMD NVMe web hosting starts at ₹59/month on Pterodactyl Panel.",
+    ctaDesc: "NVMe web hosting starts at ₹59/month on Pterodactyl Panel.",
   },
 };
 
