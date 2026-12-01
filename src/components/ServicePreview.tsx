@@ -1,5 +1,5 @@
 import React from "react";
-import { Bot, Cpu, Globe, Lock, Monitor, Server, Terminal } from "lucide-react";
+import { Bot, Cpu, Gamepad2, Globe, Lock, Monitor, Server, Terminal } from "lucide-react";
 
 export function ServicePreview({ kind }: { kind: "minecraft" | "rust" | "fps" | "vps" | "rdp" | "bot" | "web" | "vds" }) {
   if (kind === "minecraft") {
