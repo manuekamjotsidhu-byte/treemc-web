@@ -7,6 +7,9 @@ export default function AnimationController() {
   const pathname = usePathname();
 
   useEffect(() => {
+    if (typeof window !== "undefined" && !window.location.hash) {
+      window.scrollTo({ top: 0, left: 0, behavior: "instant" as ScrollBehavior });
+    }
     const obs = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
