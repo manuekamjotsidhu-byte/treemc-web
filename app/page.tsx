@@ -31,7 +31,7 @@ export default function HomePage() {
   const { formatPrice } = useCurrency();
 
   const SERVICES: { title: string; desc: string; price: number; href: string; icon: any; tag: string; kind: "minecraft" | "vps" | "rdp" | "bot" | "web" | "vds" }[] = [
-    { title: "Minecraft Hosting", desc: "Java & Bedrock servers in India & Dubai from Sprout (2 GB) to Titan.", price: 99, href: "/minecraft-hosting", icon: Gamepad2, tag: "Minecraft", kind: "minecraft" },
+    { title: "Minecraft Hosting", desc: "Java & Bedrock servers in India & Dubai from Sprout (2 GB) to Titan.", price: 79, href: "/minecraft-hosting", icon: Gamepad2, tag: "Minecraft", kind: "minecraft" },
     { title: "Cloud VPS", desc: "Root KVM VPS across India, Germany, Singapore, USA, and Canada.", price: 359, href: "/vps", icon: Cloud, tag: "Cloud VPS", kind: "vps" },
     { title: "Windows RDP", desc: "Enterprise Windows Server remote desktop in India with NVMe SSD.", price: 685, href: "/rdp-hosting", icon: Monitor, tag: "Windows RDP", kind: "rdp" },
     { title: "Bot Hosting", desc: "Always-on 24/7 runtimes for Node.js, Python, Java & Lavalink.", price: 49, href: "/bot-hosting", icon: Bot, tag: "Bot Hosting", kind: "bot" },
@@ -45,7 +45,7 @@ export default function HomePage() {
       <section className="relative overflow-hidden pt-16 pb-20 sm:pt-24 sm:pb-28" style={{background: "var(--bg)"}}>
         <div className="mx-auto max-w-4xl px-4 text-center sm:px-6">
           <div className="mx-auto inline-flex items-center gap-2 rounded-full border border-slate-900/10 bg-white/90 px-4 py-1.5 text-xs font-semibold text-slate-900 shadow-sm dark:border-white/15 dark:bg-white/10 dark:text-white">
-            Minecraft plans from {formatPrice(99)}/month
+            Minecraft plans from {formatPrice(79)}/month
           </div>
 
           <h1 className="mt-6 text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-6xl leading-[1.08]">
@@ -56,7 +56,7 @@ export default function HomePage() {
           </h1>
 
           <p className="mx-auto mt-5 max-w-2xl text-base text-slate-600 dark:text-slate-300 sm:text-lg">
-            Start a Minecraft Java &amp; Bedrock world from {formatPrice(99)}/month, run a Cloud VPS across 5 countries from{" "}
+            Start a Minecraft Java &amp; Bedrock world from {formatPrice(79)}/month, run a Cloud VPS across 5 countries from{" "}
             {formatPrice(359)}/month, or deploy Windows RDP from {formatPrice(685)}/month.
           </p>
 

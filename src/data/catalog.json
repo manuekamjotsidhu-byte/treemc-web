@@ -1897,5 +1897,45 @@
       "popular": false
     }
   ],
-  "billingUrl": "https://billing.treemchost.pro"
+  "billingUrl": "https://billing.treemchost.pro",
+  "rustPlans": [
+    {
+      "id": "rust-starter",
+      "name": "Rust Starter",
+      "price": 399,
+      "ram": "8 GB RAM",
+      "cpu": "200% CPU",
+      "storage": "40 GB NVMe",
+      "protection": "DDoS Protected"
+    },
+    {
+      "id": "rust-pro",
+      "name": "Rust Pro",
+      "price": 749,
+      "ram": "16 GB RAM",
+      "cpu": "400% CPU",
+      "storage": "80 GB NVMe",
+      "protection": "DDoS Protected"
+    }
+  ],
+  "fpsPlans": [
+    {
+      "id": "source-starter",
+      "name": "Source Starter",
+      "price": 249,
+      "ram": "4 GB RAM",
+      "cpu": "150% CPU",
+      "storage": "30 GB NVMe",
+      "games": "CS:GO, Garry's Mod, TF2, ARK, Insurgency"
+    },
+    {
+      "id": "source-pro",
+      "name": "Source Pro",
+      "price": 499,
+      "ram": "8 GB RAM",
+      "cpu": "300% CPU",
+      "storage": "60 GB NVMe",
+      "games": "CS:GO, Garry's Mod, TF2, ARK, Insurgency"
+    }
+  ]
 }
