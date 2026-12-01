@@ -14,23 +14,21 @@ export function ServicePreview({ kind }: { kind: "minecraft" | "rust" | "fps" | 
   }
   if (kind === "rust") {
     return (
-      <div className="mt-4 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-3 text-xs">
-        <div className="flex items-center justify-between font-medium">
-          <span className="inline-flex items-center gap-1.5"><Gamepad2 className="h-4 w-4 text-orange-500" /> Oxide / uMod Ready</span>
-          <span className="text-emerald-600 dark:text-emerald-400 font-semibold">Wipe Ready</span>
-        </div>
-        <div className="mt-2 text-[11px] text-[var(--muted)]">Dedicated AE-Star NVMe · Always-on DDoS Mitigation</div>
+      <div className="relative h-36 w-full overflow-hidden rounded-2xl bg-slate-900">
+        <img src="/images/rust-banner.jpg" alt="Rust Hosting" className="h-full w-full object-cover opacity-90" />
+        <span className="absolute bottom-2.5 left-2.5 rounded-full bg-black/70 px-2.5 py-1 text-[10px] font-bold text-white backdrop-blur-sm">
+          Oxide / uMod · Wipe Ready
+        </span>
       </div>
     );
   }
   if (kind === "fps") {
     return (
-      <div className="mt-4 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-3 text-xs">
-        <div className="flex items-center justify-between font-medium">
-          <span className="inline-flex items-center gap-1.5"><Gamepad2 className="h-4 w-4 text-sky-500" /> Multi-Game Egg Selector</span>
-          <span className="text-sky-600 dark:text-sky-400 font-semibold">128 Tick</span>
-        </div>
-        <div className="mt-2 text-[11px] text-[var(--muted)]">CS:GO · Garry&apos;s Mod · TF2 · ARK · Insurgency</div>
+      <div className="relative h-36 w-full overflow-hidden rounded-2xl bg-slate-900">
+        <img src="/images/fps-banner.jpg" alt="FPS & Source Games" className="h-full w-full object-cover opacity-90" />
+        <span className="absolute bottom-2.5 left-2.5 rounded-full bg-black/70 px-2.5 py-1 text-[10px] font-bold text-white backdrop-blur-sm">
+          CS:GO · GMod · TF2 · ARK
+        </span>
       </div>
     );
   }
