@@ -1,3 +1,4 @@
+import { MinecraftExtras } from "../../src/components/MinecraftExtras";
 "use client";
 
 import React, { useState } from "react";
@@ -103,7 +104,8 @@ export default function MinecraftPage() {
 
       <MinecraftPlanFinder region={region} />
 
-      <InfrastructureGrid variant="minecraft" />
+      <MinecraftExtras />
+        <InfrastructureGrid variant="minecraft" />
       <FaqSection items={MC_FAQ} title="Minecraft Hosting FAQ" />
       <CtaBanner />
     </div>
