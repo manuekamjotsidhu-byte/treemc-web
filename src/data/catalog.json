@@ -1469,7 +1469,7 @@
     {
       "id": "mc-sprout",
       "name": "Sprout",
-      "price": 99,
+      "price": 89,
       "ram": "2 GB",
       "cpu": "100% vCPU",
       "nvme": "10 GB NVMe",
@@ -1478,7 +1478,7 @@
     {
       "id": "mc-acorn",
       "name": "Acorn",
-      "price": 149,
+      "price": 129,
       "ram": "3 GB",
       "cpu": "100% vCPU",
       "nvme": "15 GB NVMe",
@@ -1487,7 +1487,7 @@
     {
       "id": "mc-sapling",
       "name": "Sapling",
-      "price": 249,
+      "price": 219,
       "ram": "4 GB",
       "cpu": "150% vCPU",
       "nvme": "20 GB NVMe",
@@ -1496,7 +1496,7 @@
     {
       "id": "mc-shrub",
       "name": "Shrub",
-      "price": 299,
+      "price": 259,
       "ram": "5 GB",
       "cpu": "150% vCPU",
       "nvme": "25 GB NVMe",
@@ -1505,7 +1505,7 @@
     {
       "id": "mc-birch",
       "name": "Birch",
-      "price": 349,
+      "price": 299,
       "ram": "6 GB",
       "cpu": "200% vCPU",
       "nvme": "30 GB NVMe",
@@ -1514,7 +1514,7 @@
     {
       "id": "mc-grove",
       "name": "Grove",
-      "price": 449,
+      "price": 389,
       "ram": "8 GB",
       "cpu": "250% vCPU",
       "nvme": "40 GB NVMe",
@@ -1524,7 +1524,7 @@
     {
       "id": "mc-forest",
       "name": "Forest",
-      "price": 649,
+      "price": 559,
       "ram": "12 GB",
       "cpu": "350% vCPU",
       "nvme": "60 GB NVMe",
@@ -1533,7 +1533,7 @@
     {
       "id": "mc-canopy",
       "name": "Canopy",
-      "price": 849,
+      "price": 729,
       "ram": "16 GB",
       "cpu": "400% vCPU",
       "nvme": "75 GB NVMe",
@@ -1542,7 +1542,7 @@
     {
       "id": "mc-redwood",
       "name": "Redwood",
-      "price": 1249,
+      "price": 1069,
       "ram": "24 GB",
       "cpu": "600% vCPU",
       "nvme": "115 GB NVMe",
@@ -1551,7 +1551,7 @@
     {
       "id": "mc-titan-oak",
       "name": "Titan Oak",
-      "price": 1649,
+      "price": 1409,
       "ram": "32 GB",
       "cpu": "800% vCPU",
       "nvme": "140 GB NVMe",
@@ -1562,7 +1562,7 @@
     {
       "id": "mc-ember",
       "name": "Ember",
-      "price": 139,
+      "price": 119,
       "ram": "2 GB",
       "cpu": "100% vCPU",
       "nvme": "15 GB NVMe",
@@ -1571,7 +1571,7 @@
     {
       "id": "mc-flare",
       "name": "Flare",
-      "price": 199,
+      "price": 169,
       "ram": "3 GB",
       "cpu": "100% vCPU",
       "nvme": "20 GB NVMe",
@@ -1580,7 +1580,7 @@
     {
       "id": "mc-spark",
       "name": "Spark",
-      "price": 299,
+      "price": 259,
       "ram": "4 GB",
       "cpu": "150% vCPU",
       "nvme": "25 GB NVMe",
@@ -1589,7 +1589,7 @@
     {
       "id": "mc-pulse",
       "name": "Pulse",
-      "price": 429,
+      "price": 369,
       "ram": "6 GB",
       "cpu": "200% vCPU",
       "nvme": "35 GB NVMe",
@@ -1598,7 +1598,7 @@
     {
       "id": "mc-surge",
       "name": "Surge",
-      "price": 579,
+      "price": 499,
       "ram": "8 GB",
       "cpu": "250% vCPU",
       "nvme": "45 GB NVMe",
@@ -1608,7 +1608,7 @@
     {
       "id": "mc-storm",
       "name": "Storm",
-      "price": 869,
+      "price": 739,
       "ram": "12 GB",
       "cpu": "350% vCPU",
       "nvme": "65 GB NVMe",
@@ -1617,7 +1617,7 @@
     {
       "id": "mc-blaze",
       "name": "Blaze",
-      "price": 1149,
+      "price": 979,
       "ram": "16 GB",
       "cpu": "400% vCPU",
       "nvme": "85 GB NVMe",
@@ -1626,7 +1626,7 @@
     {
       "id": "mc-supernova",
       "name": "Supernova",
-      "price": 1699,
+      "price": 1449,
       "ram": "24 GB",
       "cpu": "600% vCPU",
       "nvme": "125 GB NVMe",
@@ -1635,7 +1635,7 @@
     {
       "id": "mc-titan",
       "name": "Titan",
-      "price": 2299,
+      "price": 1959,
       "ram": "32 GB",
       "cpu": "800% vCPU",
       "nvme": "160 GB NVMe",
@@ -1649,7 +1649,7 @@
       "price": 685,
       "vCores": 4,
       "ram": "8 GB ECC RAM",
-      "storage": "60 GB NVMe",
+      "storage": "80 GB NVMe",
       "bandwidth": "Unmetered 1 Gbps",
       "location": "India (Noida)"
     },
@@ -1657,7 +1657,7 @@
       "id": "rdp-s",
       "name": "India - RDP S",
       "price": 959,
-      "vCores": 6,
+      "vCores": 4,
       "ram": "12 GB ECC RAM",
       "storage": "100 GB NVMe",
       "bandwidth": "Unmetered 1 Gbps",
@@ -1667,7 +1667,7 @@
       "id": "rdp-m",
       "name": "India - RDP M",
       "price": 1370,
-      "vCores": 8,
+      "vCores": 6,
       "ram": "16 GB ECC RAM",
       "storage": "150 GB NVMe",
       "bandwidth": "Unmetered 1 Gbps",
@@ -1677,9 +1677,9 @@
       "id": "rdp-l",
       "name": "India - RDP L",
       "price": 1918,
-      "vCores": 10,
+      "vCores": 8,
       "ram": "24 GB ECC RAM",
-      "storage": "220 GB NVMe",
+      "storage": "200 GB NVMe",
       "bandwidth": "Unmetered 1 Gbps",
       "location": "India (Noida)"
     },
@@ -1687,7 +1687,7 @@
       "id": "rdp-xl",
       "name": "India - RDP XL",
       "price": 2467,
-      "vCores": 12,
+      "vCores": 10,
       "ram": "32 GB ECC RAM",
       "storage": "300 GB NVMe",
       "bandwidth": "Unmetered 1 Gbps",
@@ -1697,8 +1697,18 @@
       "id": "rdp-xxl",
       "name": "India - RDP XXL",
       "price": 3014,
-      "vCores": 16,
+      "vCores": 12,
       "ram": "48 GB ECC RAM",
+      "storage": "350 GB NVMe",
+      "bandwidth": "Unmetered 1 Gbps",
+      "location": "India (Noida)"
+    },
+    {
+      "id": "rdp-2xl",
+      "name": "India - RDP 2XL",
+      "price": 4499,
+      "vCores": 16,
+      "ram": "64 GB ECC RAM",
       "storage": "400 GB NVMe",
       "bandwidth": "Unmetered 1 Gbps",
       "location": "India (Noida)"
