@@ -54,6 +54,26 @@ export default function RdpPage() {
             </div>
           ))}
         </div>
+        <div className="mt-12 grid gap-4 md:grid-cols-2">
+          <div className="card-clean rounded-2xl p-6">
+            <h2 className="text-lg font-bold tracking-tight">Available Operating Systems</h2>
+            <p className="mt-1 text-xs text-[var(--muted)]">Choose from Windows OS templates pre-installed with full Administrator access.</p>
+            <div className="mt-4 flex flex-wrap gap-2">
+              {["Windows Server 2025", "Windows Server 2022", "Windows Server 2019", "Windows 11", "Windows 10"].map((os) => (
+                <span key={os} className="rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-1.5 text-xs font-medium">{os}</span>
+              ))}
+            </div>
+          </div>
+          <div className="card-clean rounded-2xl p-6">
+            <h2 className="text-lg font-bold tracking-tight">Included with Every RDP</h2>
+            <p className="mt-1 text-xs text-[var(--muted)]">Dedicated Noida resources with no overselling.</p>
+            <div className="mt-4 grid grid-cols-2 gap-2 text-xs text-[var(--muted)]">
+              {["Dedicated India IPv4", "Full Admin Access", "MetaTrader 4/5 Ready", "Unmetered 1 Gbps", "Advance DDoS Mitigation", "Upgrade Anytime"].map((feat) => (
+                <div key={feat} className="flex items-center gap-1.5"><Check className="h-3.5 w-3.5 text-emerald-500" /> {feat}</div>
+              ))}
+            </div>
+          </div>
+        </div>
         <InfrastructureGrid variant="rdp" />
         <ComparisonMatrix />
         <CtaBanner />

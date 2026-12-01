@@ -43,6 +43,23 @@ export default function WebHostingPage() {
             </div>
           ))}
         </div>
+        <div className="mt-12 card-clean rounded-2xl p-6">
+          <h2 className="text-lg font-bold tracking-tight">Supported Web Stacks on Dubai AMD EPYC</h2>
+          <p className="mt-1 text-xs text-[var(--muted)]">Pick your preferred web runtime at checkout — deployed directly on Pterodactyl Panel with SFTP &amp; AutoSSL.</p>
+          <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {[
+              { name: "PHP-FPM + Nginx", desc: "WordPress, Laravel, custom PHP apps" },
+              { name: "Node.js / Next.js", desc: "Full-stack React, SSR & APIs" },
+              { name: "Nginx Static", desc: "Ultra-fast HTML, Vite & React SPAs" },
+              { name: "LumenWeb", desc: "Lightweight managed web runtime" },
+            ].map((st) => (
+              <div key={st.name} className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">
+                <div className="text-sm font-bold">{st.name}</div>
+                <div className="mt-1 text-xs text-[var(--muted)]">{st.desc}</div>
+              </div>
+            ))}
+          </div>
+        </div>
         <InfrastructureGrid variant="web" />
         <CtaBanner />
       </div>
