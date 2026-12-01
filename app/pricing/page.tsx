@@ -392,7 +392,7 @@ export default function PricingPage() {
                 { icon: "cpu", text: p.cpu },
                 { icon: "ram", text: p.ram },
                 { icon: "storage", text: p.storage },
-                { icon: "shield", text:  },
+                { icon: "shield", text: p.databases + " · " + p.backups },
                 { icon: "runtime", text: p.panel },
               ]}
             />
