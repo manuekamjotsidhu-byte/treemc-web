@@ -87,10 +87,10 @@ export function ServicePreview({ kind }: { kind: "minecraft" | "rust" | "fps" | 
         <span className="inline-flex items-center gap-1.5 rounded-lg bg-slate-900 px-2.5 py-1 text-[10px] font-bold text-white dark:bg-white dark:text-slate-950">
           <Server className="h-3 w-3" /> Dedicated Slices
         </span>
-        <img src="/cpu/intel.png" alt="Intel Xeon" className="h-7 w-7 rounded object-contain" />
+        <div className="flex items-center gap-1.5"><img src="/cpu/intel.png" alt="Intel Xeon" className="h-6 w-6 rounded object-contain" /><img src="/cpu/amd.png" alt="AMD EPYC" className="h-6 w-6 rounded object-contain" /></div>
       </div>
       <div className="flex items-center gap-2 rounded-xl border border-[var(--border)] bg-white/90 p-2.5 text-[10px] font-semibold text-slate-800 dark:bg-slate-950/80 dark:text-slate-200">
-        <Cpu className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" /> 100% Dedicated Xeon Cores · Noida
+        <Cpu className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" /> 100% Dedicated Xeon & EPYC Cores · Noida
       </div>
     </div>
   );
