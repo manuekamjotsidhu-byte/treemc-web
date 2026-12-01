@@ -127,7 +127,7 @@ const COMMON_PLANS: {
     name: "Sprout",
     badge: "Minecraft",
     subtitle: "India (Noida) · Java & Bedrock",
-    price: 99,
+    price: 89,
     featured: true,
     topTag: "Entry plan",
     pageHref: "/minecraft-hosting",
@@ -149,9 +149,9 @@ const COMMON_PLANS: {
     pageHref: "/vps",
     specs: [
       { icon: "cpu", text: "2 vCores" },
-      { icon: "ram", text: "4 GB ECC RAM" },
-      { icon: "storage", text: "40 GB NVMe SSD" },
-      { icon: "network", text: "1000 GB Bandwidth" },
+      { icon: "ram", text: "6 GB ECC RAM" },
+      { icon: "storage", text: "50 GB NVMe SSD" },
+      { icon: "network", text: "1 Gbps Port" },
       { icon: "shield", text: "DDoS Protection" },
     ],
   },
@@ -165,7 +165,7 @@ const COMMON_PLANS: {
     specs: [
       { icon: "cpu", text: "4 vCores (Intel® Xeon®)" },
       { icon: "ram", text: "8 GB ECC RAM" },
-      { icon: "storage", text: "60 GB NVMe SSD" },
+      { icon: "storage", text: "80 GB NVMe SSD" },
       { icon: "network", text: "Unmetered 1 Gbps" },
       { icon: "shield", text: "Full Admin + DDoS Protection" },
     ],
@@ -189,14 +189,14 @@ const COMMON_PLANS: {
     id: "common-web",
     name: "Starter Web",
     badge: "Web Hosting",
-    subtitle: "cPanel + Softaculous NVMe",
+    subtitle: "Dubai AMD · NVMe",
     price: 59,
     pageHref: "/webhosting",
     specs: [
       { icon: "storage", text: "10 GB NVMe SSD" },
       { icon: "globe", text: "1 Website" },
       { icon: "shield", text: "Free AutoSSL" },
-      { icon: "runtime", text: "cPanel + Softaculous" },
+      { icon: "runtime", text: "PHP-FPM / Nginx / Next.js" },
       { icon: "network", text: "Unmetered Bandwidth" },
     ],
   },
@@ -385,7 +385,7 @@ export default function PricingPage() {
             <PricingPlanCard
               key={p.id}
               name={p.name}
-              badge="cPanel"
+              badge="Dubai AMD"
               subtitle="High-Speed NVMe Web Hosting"
               price={p.price}
               specs={[
