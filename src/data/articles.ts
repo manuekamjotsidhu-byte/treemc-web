@@ -38,7 +38,7 @@ export const ARTICLES: Article[] = [
     kind: "blog",
     category: "Minecraft",
     title: "How Much RAM & CPU Does Your Minecraft Server Need?",
-    summary: "Size your Java or Bedrock server from 2 GB Sprout (₹79/mo) up to 32 GB Titan without overpaying or hitting TPS drops.",
+    summary: "Size your Java or Bedrock server from 2 GB Sprout (₹89/mo) up to 32 GB Titan without overpaying or hitting TPS drops.",
     readTime: "4 min read",
     sections: [
       { heading: "Vanilla & Light SMP (2 GB – 4 GB)", body: "A 2 GB Sprout or 4 GB Sapling plan handles 5–15 friends on PaperMC or Purpur cleanly with pre-generated chunks." },
