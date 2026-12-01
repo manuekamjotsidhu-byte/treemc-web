@@ -35,7 +35,7 @@ export default function HomePage() {
     { title: "Cloud VPS", desc: "Root KVM VPS across India, Germany, Singapore, USA, and Canada.", price: 359, href: "/vps", icon: Cloud, tag: "Cloud VPS", kind: "vps" },
     { title: "Windows RDP", desc: "Enterprise Windows Server remote desktop in India with NVMe SSD.", price: 685, href: "/rdp-hosting", icon: Monitor, tag: "Windows RDP", kind: "rdp" },
     { title: "Bot Hosting", desc: "Always-on 24/7 runtimes for Node.js, Python, Java & Lavalink.", price: 49, href: "/bot-hosting", icon: Bot, tag: "Bot Hosting", kind: "bot" },
-    { title: "Web Hosting", desc: "Fast NVMe cPanel hosting with free AutoSSL & Softaculous.", price: 59, href: "/webhosting", icon: Globe, tag: "Web Hosting", kind: "web" },
+    { title: "Web Hosting", desc: "Fast NVMe Dubai AMD hosting for PHP-FPM, Nginx & Next.js apps.", price: 59, href: "/webhosting", icon: Globe, tag: "Web Hosting", kind: "web" },
     { title: "India VDS", desc: "Dedicated CPU slices with ECC memory in Noida & Delhi.", price: 1699, href: "/vds-hosting", icon: Cpu, tag: "India VDS", kind: "vds" },
   ];
 
@@ -107,6 +107,30 @@ export default function HomePage() {
 
         <MacPanelShowcase />
       </section>
+
+      {/* High-Contrast Offer Banner (Hexacraft-style) */}
+      <div className="mx-auto max-w-6xl px-4 sm:px-6 -mt-6 mb-10 relative z-10">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-5 rounded-2xl border border-[#c2df42] border-l-[6px] border-l-[#6a8a12] bg-[#d9f75b] p-6 sm:px-8 sm:py-7 text-[#142009] shadow-lg">
+          <div>
+            <span className="inline-block rounded-md bg-[#20300f] px-2.5 py-1 text-[11px] font-bold tracking-wider text-[#e3ff85] uppercase mb-2">
+              Today&apos;s Special · India &amp; Dubai
+            </span>
+            <h2 className="text-xl sm:text-2xl font-extrabold tracking-tight text-[#142009]">
+              Minecraft from {formatPrice(79)}/mo · Rust &amp; FPS Games from {formatPrice(249)}/mo
+            </h2>
+            <p className="mt-1 text-sm text-[#3c4c20]">
+              Plus India RDP 2XL (16 vCores · 64 GB ECC · 400 GB NVMe) and Dubai AMD Web Hosting.
+            </p>
+          </div>
+          <Link
+            href="/pricing"
+            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-[#17240c] px-5 py-3 text-sm font-bold text-[#efffc5] transition hover:bg-[#304616] hover:text-white"
+          >
+            Explore all plans <ArrowUpRight className="h-4 w-4" />
+          </Link>
+        </div>
+      </div>
+
 
       {/* Entry Plans / Services Grid */}
       <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
