@@ -91,7 +91,7 @@ export default function MacPanelShowcase() {
   const deployments = [
     { key: "mc" as NodeTab, name: "Birch SMP", sub: "Minecraft · Noida", icon: Gamepad2, bg: "bg-emerald-600" },
     { key: "vps" as NodeTab, name: "Frankfurt KVM", sub: "EPYC VPS · DE", icon: Cloud, bg: "bg-slate-800" },
-    { key: "vds" as NodeTab, name: "Noida VDS", sub: "Dedicated · IN", icon: Server, bg: "bg-teal-600" },
+    { key: "vds" as NodeTab, name: "Noida VDS", sub: "Intel Xeon & AMD EPYC · IN", icon: Server, bg: "bg-teal-600" },
     { key: "mc" as NodeTab, name: "TreeMC Bot", sub: "Discord · SG", icon: Bot, bg: "bg-emerald-700" },
   ];
 
@@ -214,7 +214,7 @@ export default function MacPanelShowcase() {
               return (
                 <div key={ev.title} className="flex items-center justify-between gap-2">
                   <div className="flex min-w-0 items-center gap-2">
-                    <div className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-emerald-500/15 text-emerald-600 dark:text-emerald-400">
+                    <div className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-emerald-500/15 text-emerald-600 dark:text-sky-400">
                       <Icon className="h-3.5 w-3.5" />
                     </div>
                     <div className="min-w-0">
@@ -222,7 +222,7 @@ export default function MacPanelShowcase() {
                       <div className="truncate text-[10px] text-[var(--muted)]">{ev.sub}</div>
                     </div>
                   </div>
-                  <span className="shrink-0 text-[10px] font-medium text-emerald-600 dark:text-emerald-400">{ev.time}</span>
+                  <span className="shrink-0 text-[10px] font-medium text-emerald-600 dark:text-sky-400">{ev.time}</span>
                 </div>
               );
             })}
@@ -253,14 +253,14 @@ function ConsoleBody({
   return (
     <>
       {/* TreeMC Obsidian + Emerald Console Header */}
-      <div className="bg-[radial-gradient(ellipse_at_top_right,_rgba(16,185,129,0.22),_transparent_60%),linear-gradient(135deg,#090f1a_0%,#0f1c2e_100%)] p-5 text-left text-white sm:p-6">
+      <div className="bg-[#0d1117] p-5 text-left text-white sm:p-6">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-emerald-400/25 bg-emerald-500/15 text-emerald-300">
+            <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-sky-400">
               <Terminal className="h-5 w-5" />
             </div>
             <div>
-              <div className="text-[11px] font-medium text-emerald-300/90">{node.region}</div>
+              <div className="text-[11px] font-medium text-sky-400">{node.region}</div>
               <div className="flex items-center gap-2 text-sm font-bold">
                 <span>{node.title}</span>
                 <span className="inline-flex items-center gap-1 rounded-full bg-white/10 px-2 py-0.5 text-[10px] font-semibold">
@@ -330,12 +330,12 @@ function ConsoleBody({
                 <div key={bar.label} className="rounded-xl border border-white/10 bg-white/5 p-2.5">
                   <div className="flex items-center justify-between font-semibold">
                     <span className="inline-flex items-center gap-1.5 text-slate-200">
-                      <Icon className="h-3.5 w-3.5 text-emerald-400" /> {bar.label}
+                      <Icon className="h-3.5 w-3.5 text-sky-400" /> {bar.label}
                     </span>
                     <span>{bar.val}</span>
                   </div>
                   <div className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full bg-white/15">
-                    <div className={`h-full ${bar.w} rounded-full bg-gradient-to-r from-emerald-400 to-lime-300`} />
+                    <div className={`h-full ${bar.w} rounded-full bg-sky-400`} />
                   </div>
                 </div>
               );
@@ -344,7 +344,7 @@ function ConsoleBody({
         </div>
 
         {/* Live Console Strip */}
-        <div className="mt-4 truncate rounded-xl border border-emerald-400/15 bg-black/40 px-3 py-2 font-mono text-[11px] text-emerald-300">
+        <div className="mt-4 truncate rounded-xl border border-white/10 bg-black/40 px-3 py-2 font-mono text-[11px] text-slate-300">
           {node.cmd}
         </div>
       </div>
