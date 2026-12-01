@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowUpRight, Check, Cpu, CreditCard, MessageSquare, ShieldCheck, Zap } from "lucide-react";
 import catalog from "../data/catalog.json";
 
-export function HexaCraftSections() {
+export function LandingHighlights() {
   return (
     <div className="space-y-20 py-12">
       {/* 1. Metrics Strip with Left Lime Bar */}

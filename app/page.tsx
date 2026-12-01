@@ -10,7 +10,7 @@ import { ServicePreview } from "../src/components/ServicePreview";
 import Reveal from "../src/components/Reveal";
 import LocationsMapSection from "../src/components/LocationsMapSection";
 import MacPanelShowcase from "../src/components/MacPanelShowcase";
-import { HexaCraftSections } from "../src/components/HexaCraftSections";
+import { LandingHighlights } from "../src/components/LandingHighlights";
 
 const HOME_FAQ = [
   { q: "Where are TreeMC servers located?", a: "We operate Cloud VPS in India, Germany, Singapore, USA, and Canada; Minecraft & Game servers in India (Noida / Delhi) and Dubai (UAE); and Windows RDP / VDS in India." },
@@ -111,7 +111,7 @@ export default function HomePage() {
         <MacPanelShowcase />
       </section>
 
-      {/* High-Contrast Offer Banner (Hexacraft-style) */}
+      {/* High-Contrast Offer Banner */}
       <div className="mx-auto max-w-6xl px-4 sm:px-6 -mt-6 mb-10 relative z-10">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-5 rounded-2xl border border-[#c2df42] border-l-[6px] border-l-[#6a8a12] bg-[#d9f75b] p-6 sm:px-8 sm:py-7 text-[#142009] shadow-lg">
           <div>
@@ -185,7 +185,7 @@ export default function HomePage() {
       <InfrastructureGrid />
       <OsAndPanelShowcase />
       <ComparisonMatrix />
-      <HexaCraftSections />
+      <LandingHighlights />
         <FaqSection items={HOME_FAQ} />
       <CtaBanner />
     </div>
