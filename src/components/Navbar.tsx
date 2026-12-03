@@ -182,7 +182,7 @@ export default function Navbar() {
           </button>
 
           <a
-            href="https://panel.treemchost.pro"
+            href="https://billing.treemchost.pro"
             target="_blank"
             rel="noopener noreferrer"
             className="hidden sm:inline-flex rounded-full px-3 py-1.5 text-xs font-semibold text-[var(--muted)] hover:text-[var(--ink)]"
@@ -278,7 +278,7 @@ export default function Navbar() {
             </div>
 
             <div className="flex gap-2 pt-1">
-              <a href="https://panel.treemchost.pro" target="_blank" rel="noopener noreferrer" className="flex-1 rounded-full border border-[var(--border)] py-2.5 text-center text-xs font-semibold">Log in</a>
+              <a href="https://billing.treemchost.pro" target="_blank" rel="noopener noreferrer" className="flex-1 rounded-full border border-[var(--border)] py-2.5 text-center text-xs font-semibold">Log in</a>
               <a href="https://discord.gg/wbH8ZVAsYg" target="_blank" rel="noopener noreferrer" className="btn-lime flex-1 rounded-full py-2.5 text-center text-xs font-bold">Join Discord</a>
             </div>
           </div>
