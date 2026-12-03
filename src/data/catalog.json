@@ -510,12 +510,12 @@
       "cpuModels": [
         {
           "id": "ryzen-9950x",
-          "name": "Ryzen 9 9950X",
+          "name": "Ryzen 9 9950X (Delhi)",
           "ddos": "up to 100 Gbps DDoS"
         },
         {
           "id": "ryzen-5900x",
-          "name": "Ryzen 9 5900X",
+          "name": "Ryzen 9 5900X (Mumbai)",
           "ddos": "OVH VAC up to 17 Tbps"
         }
       ],
@@ -539,12 +539,12 @@
       "cpuModels": [
         {
           "id": "ryzen-9950x",
-          "name": "Ryzen 9 9950X",
+          "name": "Ryzen 9 9950X (Delhi)",
           "ddos": "up to 100 Gbps DDoS"
         },
         {
           "id": "ryzen-5900x",
-          "name": "Ryzen 9 5900X",
+          "name": "Ryzen 9 5900X (Mumbai)",
           "ddos": "OVH VAC up to 17 Tbps"
         }
       ],
@@ -568,12 +568,12 @@
       "cpuModels": [
         {
           "id": "ryzen-9950x",
-          "name": "Ryzen 9 9950X",
+          "name": "Ryzen 9 9950X (Delhi)",
           "ddos": "up to 100 Gbps DDoS"
         },
         {
           "id": "ryzen-5900x",
-          "name": "Ryzen 9 5900X",
+          "name": "Ryzen 9 5900X (Mumbai)",
           "ddos": "OVH VAC up to 17 Tbps"
         }
       ],
@@ -597,12 +597,12 @@
       "cpuModels": [
         {
           "id": "ryzen-9950x",
-          "name": "Ryzen 9 9950X",
+          "name": "Ryzen 9 9950X (Delhi)",
           "ddos": "up to 100 Gbps DDoS"
         },
         {
           "id": "ryzen-5900x",
-          "name": "Ryzen 9 5900X",
+          "name": "Ryzen 9 5900X (Mumbai)",
           "ddos": "OVH VAC up to 17 Tbps"
         }
       ],
@@ -627,12 +627,12 @@
       "cpuModels": [
         {
           "id": "ryzen-9950x",
-          "name": "Ryzen 9 9950X",
+          "name": "Ryzen 9 9950X (Delhi)",
           "ddos": "up to 100 Gbps DDoS"
         },
         {
           "id": "ryzen-5900x",
-          "name": "Ryzen 9 5900X",
+          "name": "Ryzen 9 5900X (Mumbai)",
           "ddos": "OVH VAC up to 17 Tbps"
         }
       ],
@@ -656,12 +656,12 @@
       "cpuModels": [
         {
           "id": "ryzen-9950x",
-          "name": "Ryzen 9 9950X",
+          "name": "Ryzen 9 9950X (Delhi)",
           "ddos": "up to 100 Gbps DDoS"
         },
         {
           "id": "ryzen-5900x",
-          "name": "Ryzen 9 5900X",
+          "name": "Ryzen 9 5900X (Mumbai)",
           "ddos": "OVH VAC up to 17 Tbps"
         }
       ],

@@ -17,7 +17,7 @@ interface RegionInfo {
 }
 
 const REGIONS: RegionInfo[] = [
-  { id: "india", name: "India", city: "Noida / Delhi / Mumbai", flag: "/flags/india.png", services: "Cloud VPS · India VDS · Windows RDP · Minecraft", cpus: "Intel Xeon · AMD EPYC · Ryzen 9", href: "/vps", x: "70.5%", y: "44%" },
+  { id: "india", name: "India", city: "Noida / Delhi / Mumbai", flag: "/flags/india.png", services: "Cloud VPS · India VDS · Windows RDP · Minecraft", cpus: "Intel Xeon · AMD EPYC · Ryzen 9 9950X (Delhi) · 5900X (Mumbai)", href: "/vps", x: "70.5%", y: "44%" },
   { id: "dubai", name: "Dubai", city: "UAE", flag: "/flags/dubai.png", services: "Minecraft (Java & Bedrock) · Game Servers", cpus: "Intel Xeon · AMD EPYC", href: "/minecraft-hosting", x: "62.5%", y: "44%" },
   { id: "germany", name: "Germany", city: "Frankfurt", flag: "/flags/germany.png", services: "Cloud VPS Hosting", cpus: "Xeon Gold · Ryzen 9 5900X · EPYC Milan", href: "/vps", x: "51.5%", y: "28%" },
   { id: "singapore", name: "Singapore", city: "Southeast Asia", flag: "/flags/singapore.png", services: "Cloud VPS Hosting", cpus: "AMD EPYC Milan", href: "/vps", x: "77.5%", y: "58%" },
