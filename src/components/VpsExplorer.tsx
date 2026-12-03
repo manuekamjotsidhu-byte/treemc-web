@@ -149,7 +149,7 @@ export function VpsConfigurator() {
             </div>
           )}
 
-          <a href={catalog.billingUrl} target="_blank" rel="noopener noreferrer" className="btn-lime mt-6 block w-full rounded-xl py-3 text-center text-sm font-bold">
+          <a href={(calcMatch as any)?.billingUrl || catalog.billingUrl} target="_blank" rel="noopener noreferrer" className="btn-lime mt-6 block w-full rounded-xl py-3 text-center text-sm font-bold">
             Order Now ↗
           </a>
         </div>
@@ -270,7 +270,7 @@ export default function VpsExplorer() {
               </div>
 
               <a
-                href={catalog.billingUrl}
+                href={(plan as any).billingUrl || catalog.billingUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-lime mt-5 block w-full rounded-xl py-2.5 text-center text-xs font-bold transition"

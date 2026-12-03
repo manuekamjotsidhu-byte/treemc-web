@@ -309,7 +309,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 381.16,
-      "expectedSellingPrice": 479
+      "expectedSellingPrice": 479,
+      "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-epyc-xs"
     },
     {
       "id": "in-epyc-s",
@@ -336,7 +337,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 571.74,
-      "expectedSellingPrice": 719
+      "expectedSellingPrice": 719,
+      "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-epyc-s"
     },
     {
       "id": "in-epyc-m",
@@ -363,7 +365,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 952.9,
-      "expectedSellingPrice": 1199
+      "expectedSellingPrice": 1199,
+      "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-epyc-m"
     },
     {
       "id": "in-epyc-l",
@@ -390,7 +393,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 1143.48,
-      "expectedSellingPrice": 1429
+      "expectedSellingPrice": 1429,
+      "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-epyc-l"
     },
     {
       "id": "in-epyc-xl",
@@ -418,7 +422,8 @@
       "protection": "DDoS Always-On",
       "costPrice": 1524.64,
       "expectedSellingPrice": 1909,
-      "badge": "Recommended"
+      "badge": "Recommended",
+      "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-epyc-xl"
     },
     {
       "id": "in-epyc-xxl",
@@ -445,7 +450,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 1905.8,
-      "expectedSellingPrice": 2389
+      "expectedSellingPrice": 2389,
+      "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-epyc-xxl"
     },
     {
       "id": "in-epyc-2xl",
@@ -472,7 +478,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 2858.7,
-      "expectedSellingPrice": 3379
+      "expectedSellingPrice": 3379,
+      "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-epyc-2xl"
     },
     {
       "id": "in-epyc-3xl",
@@ -499,7 +506,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 3811.6,
-      "expectedSellingPrice": 4389
+      "expectedSellingPrice": 4389,
+      "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-epyc-3xl"
     },
     {
       "id": "in-ryzen-xs",
@@ -528,7 +536,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "up to 100 Gbps / OVH VAC up to 17 Tbps",
       "costPrice": 621.01,
-      "expectedSellingPrice": 779
+      "expectedSellingPrice": 779,
+      "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-ryzen-xs"
     },
     {
       "id": "in-ryzen-s",
@@ -557,7 +566,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "up to 100 Gbps / OVH VAC up to 17 Tbps",
       "costPrice": 1064.04,
-      "expectedSellingPrice": 1339
+      "expectedSellingPrice": 1339,
+      "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-ryzen-s"
     },
     {
       "id": "in-ryzen-l",
@@ -586,7 +596,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "up to 100 Gbps / OVH VAC up to 17 Tbps",
       "costPrice": 1837.88,
-      "expectedSellingPrice": 2299
+      "expectedSellingPrice": 2299,
+      "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-ryzen-l"
     },
     {
       "id": "in-ryzen-xl",
@@ -616,7 +627,8 @@
       "protection": "up to 100 Gbps / OVH VAC up to 17 Tbps",
       "costPrice": 2515,
       "expectedSellingPrice": 3149,
-      "badge": "Recommended"
+      "badge": "Recommended",
+      "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-ryzen-xl"
     },
     {
       "id": "in-ryzen-xxl",
@@ -645,7 +657,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "up to 100 Gbps / OVH VAC up to 17 Tbps",
       "costPrice": 3675.77,
-      "expectedSellingPrice": 4599
+      "expectedSellingPrice": 4599,
+      "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-ryzen-xxl"
     },
     {
       "id": "in-ryzen-3xl",
@@ -674,7 +687,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "up to 100 Gbps / OVH VAC up to 17 Tbps",
       "costPrice": 4836.54,
-      "expectedSellingPrice": 5709
+      "expectedSellingPrice": 5709,
+      "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-ryzen-3xl"
     },
     {
       "id": "de-gold-xs",
@@ -697,7 +711,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Fortified",
       "costPrice": 381.16,
-      "expectedSellingPrice": 479
+      "expectedSellingPrice": 479,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-germany-xeon/vps-de-gold-xs"
     },
     {
       "id": "de-gold-s",
@@ -720,7 +735,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Fortified",
       "costPrice": 571.74,
-      "expectedSellingPrice": 719
+      "expectedSellingPrice": 719,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-germany-xeon/vps-de-gold-s"
     },
     {
       "id": "de-gold-m",
@@ -743,7 +759,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Fortified",
       "costPrice": 762.32,
-      "expectedSellingPrice": 959
+      "expectedSellingPrice": 959,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-germany-xeon/vps-de-gold-m"
     },
     {
       "id": "de-gold-l",
@@ -766,7 +783,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Fortified",
       "costPrice": 952.9,
-      "expectedSellingPrice": 1199
+      "expectedSellingPrice": 1199,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-germany-xeon/vps-de-gold-l"
     },
     {
       "id": "de-gold-xl",
@@ -790,7 +808,8 @@
       "protection": "DDoS Fortified",
       "costPrice": 1429.35,
       "expectedSellingPrice": 1789,
-      "badge": "Recommended"
+      "badge": "Recommended",
+      "billingUrl": "https://billing.treemchost.pro/products/vps-germany-xeon/vps-de-gold-xl"
     },
     {
       "id": "de-gold-xxl",
@@ -813,7 +832,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Fortified",
       "costPrice": 1905.8,
-      "expectedSellingPrice": 2389
+      "expectedSellingPrice": 2389,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-germany-xeon/vps-de-gold-xxl"
     },
     {
       "id": "de-gold-2xl",
@@ -836,7 +856,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Fortified",
       "costPrice": 2668.12,
-      "expectedSellingPrice": 3149
+      "expectedSellingPrice": 3149,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-germany-xeon/vps-de-gold-2xl"
     },
     {
       "id": "de-gold-3xl",
@@ -859,7 +880,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Fortified",
       "costPrice": 3621.02,
-      "expectedSellingPrice": 4169
+      "expectedSellingPrice": 4169,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-germany-xeon/vps-de-gold-3xl"
     },
     {
       "id": "de-ryzen-xs",
@@ -882,7 +904,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "17+ Tbit/s OVH VAC",
       "costPrice": 762.32,
-      "expectedSellingPrice": 959
+      "expectedSellingPrice": 959,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-germany-ryzen/vps-de-ryzen-xs"
     },
     {
       "id": "de-ryzen-s",
@@ -905,7 +928,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "17+ Tbit/s OVH VAC",
       "costPrice": 952.9,
-      "expectedSellingPrice": 1199
+      "expectedSellingPrice": 1199,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-germany-ryzen/vps-de-ryzen-s"
     },
     {
       "id": "de-ryzen-m",
@@ -928,7 +952,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "17+ Tbit/s OVH VAC",
       "costPrice": 1429.35,
-      "expectedSellingPrice": 1789
+      "expectedSellingPrice": 1789,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-germany-ryzen/vps-de-ryzen-m"
     },
     {
       "id": "de-ryzen-l",
@@ -952,7 +977,8 @@
       "protection": "17+ Tbit/s OVH VAC",
       "costPrice": 1905.8,
       "expectedSellingPrice": 2389,
-      "badge": "Recommended"
+      "badge": "Recommended",
+      "billingUrl": "https://billing.treemchost.pro/products/vps-germany-ryzen/vps-de-ryzen-l"
     },
     {
       "id": "de-ryzen-xl",
@@ -975,7 +1001,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "17+ Tbit/s OVH VAC",
       "costPrice": 2572.83,
-      "expectedSellingPrice": 3219
+      "expectedSellingPrice": 3219,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-germany-ryzen/vps-de-ryzen-xl"
     },
     {
       "id": "de-ryzen-xxl",
@@ -998,7 +1025,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "17+ Tbit/s OVH VAC",
       "costPrice": 3049.28,
-      "expectedSellingPrice": 3819
+      "expectedSellingPrice": 3819,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-germany-ryzen/vps-de-ryzen-xxl"
     },
     {
       "id": "de-milan-s",
@@ -1021,7 +1049,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 667.03,
-      "expectedSellingPrice": 839
+      "expectedSellingPrice": 839,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-germany-epyc/vps-de-milan-s"
     },
     {
       "id": "de-milan-m",
@@ -1044,7 +1073,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 1238.77,
-      "expectedSellingPrice": 1549
+      "expectedSellingPrice": 1549,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-germany-epyc/vps-de-milan-m"
     },
     {
       "id": "de-milan-l",
@@ -1068,7 +1098,8 @@
       "protection": "DDoS Always-On",
       "costPrice": 1905.8,
       "expectedSellingPrice": 2389,
-      "badge": "Recommended"
+      "badge": "Recommended",
+      "billingUrl": "https://billing.treemchost.pro/products/vps-germany-epyc/vps-de-milan-l"
     },
     {
       "id": "de-milan-xl",
@@ -1091,7 +1122,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 3335.15,
-      "expectedSellingPrice": 3939
+      "expectedSellingPrice": 3939,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-germany-epyc/vps-de-milan-xl"
     },
     {
       "id": "de-milan-xxl",
@@ -1114,7 +1146,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 4097.47,
-      "expectedSellingPrice": 4719
+      "expectedSellingPrice": 4719,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-germany-epyc/vps-de-milan-xxl"
     },
     {
       "id": "sg-epyc-s",
@@ -1137,7 +1170,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 952.9,
-      "expectedSellingPrice": 1199
+      "expectedSellingPrice": 1199,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-singapore-epyc/vps-sg-epyc-s"
     },
     {
       "id": "sg-epyc-m",
@@ -1160,7 +1194,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 1715.22,
-      "expectedSellingPrice": 2149
+      "expectedSellingPrice": 2149,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-singapore-epyc/vps-sg-epyc-m"
     },
     {
       "id": "sg-epyc-l",
@@ -1184,7 +1219,8 @@
       "protection": "DDoS Always-On",
       "costPrice": 2858.7,
       "expectedSellingPrice": 3579,
-      "badge": "Recommended"
+      "badge": "Recommended",
+      "billingUrl": "https://billing.treemchost.pro/products/vps-singapore-epyc/vps-sg-epyc-l"
     },
     {
       "id": "sg-epyc-xl",
@@ -1207,7 +1243,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 4764.5,
-      "expectedSellingPrice": 5629
+      "expectedSellingPrice": 5629,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-singapore-epyc/vps-sg-epyc-xl"
     },
     {
       "id": "sg-epyc-xxl",
@@ -1230,7 +1267,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 7146.75,
-      "expectedSellingPrice": 8219
+      "expectedSellingPrice": 8219,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-singapore-epyc/vps-sg-epyc-xxl"
     },
     {
       "id": "us-epyc-s",
@@ -1253,7 +1291,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 857.61,
-      "expectedSellingPrice": 1079
+      "expectedSellingPrice": 1079,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-usa-epyc/vps-us-epyc-s"
     },
     {
       "id": "us-epyc-m",
@@ -1276,7 +1315,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 1429.35,
-      "expectedSellingPrice": 1789
+      "expectedSellingPrice": 1789,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-usa-epyc/vps-us-epyc-m"
     },
     {
       "id": "us-epyc-l",
@@ -1300,7 +1340,8 @@
       "protection": "DDoS Always-On",
       "costPrice": 2286.96,
       "expectedSellingPrice": 2859,
-      "badge": "Recommended"
+      "badge": "Recommended",
+      "billingUrl": "https://billing.treemchost.pro/products/vps-usa-epyc/vps-us-epyc-l"
     },
     {
       "id": "us-epyc-xl",
@@ -1323,7 +1364,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 3811.6,
-      "expectedSellingPrice": 4499
+      "expectedSellingPrice": 4499,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-usa-epyc/vps-us-epyc-xl"
     },
     {
       "id": "us-epyc-xxl",
@@ -1346,7 +1388,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 5717.4,
-      "expectedSellingPrice": 6579
+      "expectedSellingPrice": 6579,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-usa-epyc/vps-us-epyc-xxl"
     },
     {
       "id": "ca-epyc-s",
@@ -1369,7 +1412,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 773.76,
-      "expectedSellingPrice": 969
+      "expectedSellingPrice": 969,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-canada-epyc/vps-ca-epyc-s"
     },
     {
       "id": "ca-epyc-m",
@@ -1392,7 +1436,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 1451.6,
-      "expectedSellingPrice": 1819
+      "expectedSellingPrice": 1819,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-canada-epyc/vps-ca-epyc-m"
     },
     {
       "id": "ca-epyc-l",
@@ -1416,7 +1461,8 @@
       "protection": "DDoS Always-On",
       "costPrice": 2127.83,
       "expectedSellingPrice": 2659,
-      "badge": "Recommended"
+      "badge": "Recommended",
+      "billingUrl": "https://billing.treemchost.pro/products/vps-canada-epyc/vps-ca-epyc-l"
     },
     {
       "id": "ca-epyc-xl",
@@ -1439,7 +1485,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 3481.9,
-      "expectedSellingPrice": 4109
+      "expectedSellingPrice": 4109,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-canada-epyc/vps-ca-epyc-xl"
     },
     {
       "id": "ca-epyc-xxl",
@@ -1462,7 +1509,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 4835.97,
-      "expectedSellingPrice": 6049
+      "expectedSellingPrice": 6049,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-canada-epyc/vps-ca-epyc-xxl"
     }
   ],
   "mcBudget": [
@@ -1473,7 +1521,8 @@
       "ram": "2 GB",
       "cpu": "100% vCPU",
       "nvme": "10 GB NVMe",
-      "backups": 1
+      "backups": 1,
+      "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-intel/mc-dubai-intel-mc-sprout"
     },
     {
       "id": "mc-acorn",
@@ -1482,7 +1531,8 @@
       "ram": "3 GB",
       "cpu": "100% vCPU",
       "nvme": "15 GB NVMe",
-      "backups": 1
+      "backups": 1,
+      "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-intel/mc-dubai-intel-mc-acorn"
     },
     {
       "id": "mc-sapling",
@@ -1491,7 +1541,8 @@
       "ram": "4 GB",
       "cpu": "150% vCPU",
       "nvme": "20 GB NVMe",
-      "backups": 1
+      "backups": 1,
+      "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-intel/mc-dubai-intel-mc-sapling"
     },
     {
       "id": "mc-shrub",
@@ -1500,7 +1551,8 @@
       "ram": "5 GB",
       "cpu": "150% vCPU",
       "nvme": "25 GB NVMe",
-      "backups": 2
+      "backups": 2,
+      "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-intel/mc-dubai-intel-mc-shrub"
     },
     {
       "id": "mc-birch",
@@ -1509,7 +1561,8 @@
       "ram": "6 GB",
       "cpu": "200% vCPU",
       "nvme": "30 GB NVMe",
-      "backups": 2
+      "backups": 2,
+      "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-intel/mc-dubai-intel-mc-birch"
     },
     {
       "id": "mc-grove",
@@ -1519,7 +1572,8 @@
       "cpu": "250% vCPU",
       "nvme": "40 GB NVMe",
       "backups": 2,
-      "popular": true
+      "popular": true,
+      "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-intel/mc-dubai-intel-mc-grove"
     },
     {
       "id": "mc-forest",
@@ -1528,7 +1582,8 @@
       "ram": "12 GB",
       "cpu": "350% vCPU",
       "nvme": "60 GB NVMe",
-      "backups": 3
+      "backups": 3,
+      "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-intel/mc-dubai-intel-mc-forest"
     },
     {
       "id": "mc-canopy",
@@ -1537,7 +1592,8 @@
       "ram": "16 GB",
       "cpu": "400% vCPU",
       "nvme": "75 GB NVMe",
-      "backups": 4
+      "backups": 4,
+      "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-intel/mc-dubai-intel-mc-canopy"
     },
     {
       "id": "mc-redwood",
@@ -1546,7 +1602,8 @@
       "ram": "24 GB",
       "cpu": "600% vCPU",
       "nvme": "115 GB NVMe",
-      "backups": 5
+      "backups": 5,
+      "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-intel/mc-dubai-intel-mc-redwood"
     },
     {
       "id": "mc-titan-oak",
@@ -1555,7 +1612,8 @@
       "ram": "32 GB",
       "cpu": "800% vCPU",
       "nvme": "140 GB NVMe",
-      "backups": 6
+      "backups": 6,
+      "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-intel/mc-dubai-intel-mc-titan-oak"
     }
   ],
   "mcPerf": [
@@ -1566,7 +1624,8 @@
       "ram": "2 GB",
       "cpu": "100% vCPU",
       "nvme": "15 GB NVMe",
-      "backups": 2
+      "backups": 2,
+      "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-epyc/mc-dubai-epyc-mc-ember"
     },
     {
       "id": "mc-flare",
@@ -1575,7 +1634,8 @@
       "ram": "3 GB",
       "cpu": "100% vCPU",
       "nvme": "20 GB NVMe",
-      "backups": 2
+      "backups": 2,
+      "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-epyc/mc-dubai-epyc-mc-flare"
     },
     {
       "id": "mc-spark",
@@ -1584,7 +1644,8 @@
       "ram": "4 GB",
       "cpu": "150% vCPU",
       "nvme": "25 GB NVMe",
-      "backups": 2
+      "backups": 2,
+      "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-epyc/mc-dubai-epyc-mc-spark"
     },
     {
       "id": "mc-pulse",
@@ -1593,7 +1654,8 @@
       "ram": "6 GB",
       "cpu": "200% vCPU",
       "nvme": "35 GB NVMe",
-      "backups": 3
+      "backups": 3,
+      "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-epyc/mc-dubai-epyc-mc-pulse"
     },
     {
       "id": "mc-surge",
@@ -1603,7 +1665,8 @@
       "cpu": "250% vCPU",
       "nvme": "45 GB NVMe",
       "backups": 3,
-      "popular": true
+      "popular": true,
+      "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-epyc/mc-dubai-epyc-mc-surge"
     },
     {
       "id": "mc-storm",
@@ -1612,7 +1675,8 @@
       "ram": "12 GB",
       "cpu": "350% vCPU",
       "nvme": "65 GB NVMe",
-      "backups": 4
+      "backups": 4,
+      "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-epyc/mc-dubai-epyc-mc-storm"
     },
     {
       "id": "mc-blaze",
@@ -1621,7 +1685,8 @@
       "ram": "16 GB",
       "cpu": "400% vCPU",
       "nvme": "85 GB NVMe",
-      "backups": 5
+      "backups": 5,
+      "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-epyc/mc-dubai-epyc-mc-blaze"
     },
     {
       "id": "mc-supernova",
@@ -1630,7 +1695,8 @@
       "ram": "24 GB",
       "cpu": "600% vCPU",
       "nvme": "125 GB NVMe",
-      "backups": 6
+      "backups": 6,
+      "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-epyc/mc-dubai-epyc-mc-supernova"
     },
     {
       "id": "mc-titan",
@@ -1639,7 +1705,8 @@
       "ram": "32 GB",
       "cpu": "800% vCPU",
       "nvme": "160 GB NVMe",
-      "backups": 8
+      "backups": 8,
+      "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-epyc/mc-dubai-epyc-mc-titan"
     }
   ],
   "rdpPlans": [
@@ -1651,7 +1718,8 @@
       "ram": "8 GB ECC RAM",
       "storage": "80 GB NVMe",
       "bandwidth": "Unmetered 1 Gbps",
-      "location": "India (Noida)"
+      "location": "India (Noida)",
+      "billingUrl": "https://billing.treemchost.pro/products/windows-rdp/rdp-rdp-xs"
     },
     {
       "id": "rdp-s",
@@ -1661,7 +1729,8 @@
       "ram": "12 GB ECC RAM",
       "storage": "100 GB NVMe",
       "bandwidth": "Unmetered 1 Gbps",
-      "location": "India (Noida)"
+      "location": "India (Noida)",
+      "billingUrl": "https://billing.treemchost.pro/products/windows-rdp/rdp-rdp-s"
     },
     {
       "id": "rdp-m",
@@ -1671,7 +1740,8 @@
       "ram": "16 GB ECC RAM",
       "storage": "150 GB NVMe",
       "bandwidth": "Unmetered 1 Gbps",
-      "location": "India (Noida)"
+      "location": "India (Noida)",
+      "billingUrl": "https://billing.treemchost.pro/products/windows-rdp/rdp-rdp-m"
     },
     {
       "id": "rdp-l",
@@ -1681,7 +1751,8 @@
       "ram": "24 GB ECC RAM",
       "storage": "200 GB NVMe",
       "bandwidth": "Unmetered 1 Gbps",
-      "location": "India (Noida)"
+      "location": "India (Noida)",
+      "billingUrl": "https://billing.treemchost.pro/products/windows-rdp/rdp-rdp-l"
     },
     {
       "id": "rdp-xl",
@@ -1691,7 +1762,8 @@
       "ram": "32 GB ECC RAM",
       "storage": "300 GB NVMe",
       "bandwidth": "Unmetered 1 Gbps",
-      "location": "India (Noida)"
+      "location": "India (Noida)",
+      "billingUrl": "https://billing.treemchost.pro/products/windows-rdp/rdp-rdp-xl"
     },
     {
       "id": "rdp-xxl",
@@ -1701,7 +1773,8 @@
       "ram": "48 GB ECC RAM",
       "storage": "350 GB NVMe",
       "bandwidth": "Unmetered 1 Gbps",
-      "location": "India (Noida)"
+      "location": "India (Noida)",
+      "billingUrl": "https://billing.treemchost.pro/products/windows-rdp/rdp-rdp-xxl"
     },
     {
       "id": "rdp-2xl",
@@ -1711,7 +1784,8 @@
       "ram": "64 GB ECC RAM",
       "storage": "400 GB NVMe",
       "bandwidth": "Unmetered 1 Gbps",
-      "location": "India (Noida)"
+      "location": "India (Noida)",
+      "billingUrl": "https://billing.treemchost.pro/products/windows-rdp/india-rdp-2xl"
     }
   ],
   "botPlans": [
@@ -1722,7 +1796,8 @@
       "cpu": "50% vCPU",
       "ram": "1 GB RAM",
       "storage": "5 GB NVMe",
-      "runtime": "Node.js / Python / Go"
+      "runtime": "Node.js / Python / Go",
+      "billingUrl": "https://billing.treemchost.pro/products/bot-hosting/bot-bot-1"
     },
     {
       "id": "bot-2",
@@ -1732,7 +1807,8 @@
       "ram": "2 GB RAM",
       "storage": "15 GB NVMe",
       "runtime": "Node.js / Python / Java / Lavalink",
-      "popular": true
+      "popular": true,
+      "billingUrl": "https://billing.treemchost.pro/products/bot-hosting/bot-bot-2"
     },
     {
       "id": "bot-3",
@@ -1741,7 +1817,8 @@
       "cpu": "200% vCPU",
       "ram": "4 GB RAM",
       "storage": "30 GB NVMe",
-      "runtime": "Multi-Shard / Lavalink"
+      "runtime": "Multi-Shard / Lavalink",
+      "billingUrl": "https://billing.treemchost.pro/products/bot-hosting/bot-bot-3"
     }
   ],
   "webPlans": [
@@ -1754,7 +1831,8 @@
       "storage": "10 GB NVMe SSD",
       "databases": "2 Databases",
       "backups": "2 Backups",
-      "panel": "Pterodactyl Panel"
+      "panel": "Pterodactyl Panel",
+      "billingUrl": "https://billing.treemchost.pro/products/web-hosting/web-web-starter"
     },
     {
       "id": "web-pro",
@@ -1766,7 +1844,8 @@
       "storage": "35 GB NVMe SSD",
       "databases": "2 Databases",
       "backups": "2 Backups",
-      "panel": "Pterodactyl Panel"
+      "panel": "Pterodactyl Panel",
+      "billingUrl": "https://billing.treemchost.pro/products/web-hosting/web-web-pro"
     }
   ],
   "vdsPlans": [
@@ -1781,7 +1860,8 @@
       "storage": "150 GB",
       "bandwidth": "1 Gbps Premium",
       "location": "India (Noida / Delhi)",
-      "popular": false
+      "popular": false,
+      "billingUrl": "https://billing.treemchost.pro/products/vds-india-xeon/vds-vds-xeon-l"
     },
     {
       "id": "vds-xeon-xl",
@@ -1794,7 +1874,8 @@
       "storage": "200 GB",
       "bandwidth": "1 Gbps Premium",
       "location": "India (Noida / Delhi)",
-      "popular": false
+      "popular": false,
+      "billingUrl": "https://billing.treemchost.pro/products/vds-india-xeon/vds-vds-xeon-xl"
     },
     {
       "id": "vds-xeon-xxl",
@@ -1807,7 +1888,8 @@
       "storage": "300 GB",
       "bandwidth": "1 Gbps Premium",
       "location": "India (Noida / Delhi)",
-      "popular": false
+      "popular": false,
+      "billingUrl": "https://billing.treemchost.pro/products/vds-india-xeon/vds-vds-xeon-xxl"
     },
     {
       "id": "vds-xeon-2xl",
@@ -1820,7 +1902,8 @@
       "storage": "350 GB",
       "bandwidth": "1 Gbps Premium",
       "location": "India (Noida / Delhi)",
-      "popular": false
+      "popular": false,
+      "billingUrl": "https://billing.treemchost.pro/products/vds-india-xeon/vds-vds-xeon-2xl"
     },
     {
       "id": "vds-xeon-3xl",
@@ -1833,7 +1916,8 @@
       "storage": "400 GB",
       "bandwidth": "1 Gbps Premium",
       "location": "India (Noida / Delhi)",
-      "popular": false
+      "popular": false,
+      "billingUrl": "https://billing.treemchost.pro/products/vds-india-xeon/vds-vds-xeon-3xl"
     },
     {
       "id": "vds-epyc-l",
@@ -1846,7 +1930,8 @@
       "storage": "150 GB",
       "bandwidth": "1 Gbps Premium",
       "location": "India (Noida / Delhi)",
-      "popular": false
+      "popular": false,
+      "billingUrl": "https://billing.treemchost.pro/products/vds-india-epyc/vds-vds-epyc-l"
     },
     {
       "id": "vds-epyc-xl",
@@ -1859,7 +1944,8 @@
       "storage": "200 GB",
       "bandwidth": "1 Gbps Premium",
       "location": "India (Noida / Delhi)",
-      "popular": false
+      "popular": false,
+      "billingUrl": "https://billing.treemchost.pro/products/vds-india-epyc/vds-vds-epyc-xl"
     },
     {
       "id": "vds-epyc-xxl",
@@ -1872,7 +1958,8 @@
       "storage": "300 GB",
       "bandwidth": "1 Gbps Premium",
       "location": "India (Noida / Delhi)",
-      "popular": false
+      "popular": false,
+      "billingUrl": "https://billing.treemchost.pro/products/vds-india-epyc/vds-vds-epyc-xxl"
     },
     {
       "id": "vds-epyc-2xl",
@@ -1885,7 +1972,8 @@
       "storage": "350 GB",
       "bandwidth": "1 Gbps Premium",
       "location": "India (Noida / Delhi)",
-      "popular": false
+      "popular": false,
+      "billingUrl": "https://billing.treemchost.pro/products/vds-india-epyc/vds-vds-epyc-2xl"
     },
     {
       "id": "vds-epyc-3xl",
@@ -1898,7 +1986,8 @@
       "storage": "400 GB",
       "bandwidth": "1 Gbps Premium",
       "location": "India (Noida / Delhi)",
-      "popular": false
+      "popular": false,
+      "billingUrl": "https://billing.treemchost.pro/products/vds-india-epyc/vds-vds-epyc-3xl"
     }
   ],
   "billingUrl": "https://billing.treemchost.pro",
@@ -1910,7 +1999,8 @@
       "ram": "8 GB RAM",
       "cpu": "200% CPU",
       "storage": "40 GB NVMe",
-      "protection": "DDoS Protected"
+      "protection": "DDoS Protected",
+      "billingUrl": "https://billing.treemchost.pro/products/rust-hosting/rust-starter"
     },
     {
       "id": "rust-pro",
@@ -1919,7 +2009,8 @@
       "ram": "16 GB RAM",
       "cpu": "400% CPU",
       "storage": "80 GB NVMe",
-      "protection": "DDoS Protected"
+      "protection": "DDoS Protected",
+      "billingUrl": "https://billing.treemchost.pro/products/rust-hosting/rust-pro"
     }
   ],
   "fpsPlans": [
@@ -1930,7 +2021,8 @@
       "ram": "4 GB RAM",
       "cpu": "150% CPU",
       "storage": "30 GB NVMe",
-      "games": "CS:GO, Garry's Mod, TF2, ARK, Insurgency"
+      "games": "CS:GO, Garry's Mod, TF2, ARK, Insurgency",
+      "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/source-starter"
     },
     {
       "id": "source-pro",
@@ -1939,7 +2031,8 @@
       "ram": "8 GB RAM",
       "cpu": "300% CPU",
       "storage": "60 GB NVMe",
-      "games": "CS:GO, Garry's Mod, TF2, ARK, Insurgency"
+      "games": "CS:GO, Garry's Mod, TF2, ARK, Insurgency",
+      "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/source-pro"
     }
   ]
 }
