@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
+import { PANEL_SHOTS } from "../data/panel-shots";
 import { Archive, ArrowRight, CalendarClock, Check, FolderOpen, Puzzle, RefreshCw, Terminal } from "lucide-react";
 
 const FEATURES = [
@@ -41,13 +42,23 @@ export default function PanelFeatures() {
             </ul>
             <Link href={`/guides/${f.guide}`} className="mt-5 inline-flex items-center gap-1 text-sm font-bold hover:underline">Read the guide <ArrowRight className="h-4 w-4" /></Link>
           </div>
+          {PANEL_SHOTS[f.id] ? (
+            <img src={PANEL_SHOTS[f.id]} alt={`TreeMC panel: ${f.label}`} loading="lazy" className="w-full self-center rounded-2xl border border-[var(--border)]" />
+          ) : (
           <div className="overflow-hidden rounded-2xl border border-slate-800 bg-slate-950">
             <div className="flex gap-1.5 border-b border-slate-800 px-4 py-3"><span className="h-2.5 w-2.5 rounded-full bg-red-400" /><span className="h-2.5 w-2.5 rounded-full bg-amber-400" /><span className="h-2.5 w-2.5 rounded-full bg-emerald-400" /></div>
             <pre className="min-h-40 overflow-x-auto p-4 font-mono text-xs leading-7 text-emerald-300">{f.lines.join("\n")}</pre>
             <p className="px-4 pb-3 text-[10px] text-slate-500">Illustration</p>
           </div>
+          )}
         </div>
       </div>
+      <figure className="card-clean mt-6 overflow-hidden rounded-3xl p-3">
+        <a href="https://panel.treemchost.pro" target="_blank" rel="noopener noreferrer">
+          <img src="/panel/login.webp" alt="TreeMC panel sign-in page" width={1280} height={800} loading="lazy" className="h-auto w-full rounded-2xl" />
+        </a>
+        <figcaption className="px-2 pt-3 text-center text-sm font-semibold">Your panel at panel.treemchost.pro</figcaption>
+      </figure>
     </section>
   );
 }
