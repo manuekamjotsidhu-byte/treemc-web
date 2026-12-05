@@ -4,5 +4,6 @@ export const PANEL_SHOTS: Record<string, string> = {
   files: "/panel/files.webp",
   version: "/panel/version.webp",
   plugins: "/panel/plugins.webp",
+  backups: "/panel/backups.webp",
   schedules: "/panel/schedules.webp",
 };
