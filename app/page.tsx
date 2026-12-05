@@ -9,7 +9,7 @@ import { ComparisonMatrix, CtaBanner, FaqSection, InfrastructureGrid, OsAndPanel
 import { ServicePreview } from "../src/components/ServicePreview";
 import Reveal from "../src/components/Reveal";
 import LocationsMapSection from "../src/components/LocationsMapSection";
-import MacPanelShowcase from "../src/components/MacPanelShowcase";
+import PanelHero from "../src/components/PanelHero";
 import { LandingHighlights } from "../src/components/LandingHighlights";
 import CreatorsSection from "../src/components/CreatorsSection";
 import PanelFeatures from "../src/components/PanelFeatures";
@@ -114,7 +114,7 @@ export default function HomePage() {
           </div>
         </div>
 
-        <MacPanelShowcase />
+        <PanelHero />
       </section>
 
       {/* High-Contrast Offer Banner */}

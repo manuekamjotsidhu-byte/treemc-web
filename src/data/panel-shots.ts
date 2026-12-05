@@ -1,6 +1,8 @@
-/**
- * Real panel screenshots. Put the file in public/panel/ and add its path here;
- * the matching tab then shows it instead of the illustration.
- * Keys: console, files, version, plugins, backups, schedules.
- */
-export const PANEL_SHOTS: Record<string, string> = {};
+/** Screenshots of the real panel, in public/panel/. Keys match the feature tabs. */
+export const PANEL_SHOTS: Record<string, string> = {
+  console: "/panel/console.webp",
+  files: "/panel/files.webp",
+  version: "/panel/version.webp",
+  plugins: "/panel/plugins.webp",
+  schedules: "/panel/schedules.webp",
+};

@@ -31,7 +31,7 @@ export default function PanelFeatures() {
             </button>
           ))}
         </div>
-        <div className="card-clean grid gap-6 rounded-3xl p-6 md:grid-cols-2">
+        <div className={`card-clean grid min-w-0 gap-6 rounded-3xl p-5 sm:p-6 ${PANEL_SHOTS[f.id] ? "" : "md:grid-cols-2"}`}>
           <div className="flex flex-col">
             <h3 className="text-xl font-extrabold">{f.label}</h3>
             <p className="mt-2 text-sm text-[var(--muted)]">{f.text}</p>
@@ -43,7 +43,9 @@ export default function PanelFeatures() {
             <Link href={`/guides/${f.guide}`} className="mt-5 inline-flex items-center gap-1 text-sm font-bold hover:underline">Read the guide <ArrowRight className="h-4 w-4" /></Link>
           </div>
           {PANEL_SHOTS[f.id] ? (
-            <img src={PANEL_SHOTS[f.id]} alt={`TreeMC panel: ${f.label}`} loading="lazy" className="w-full self-center rounded-2xl border border-[var(--border)]" />
+            <a href={PANEL_SHOTS[f.id]} target="_blank" rel="noopener noreferrer" title="Open full size">
+              <img src={PANEL_SHOTS[f.id]} alt={`TreeMC panel: ${f.label}`} width={1440} height={900} loading="lazy" className="h-auto w-full rounded-2xl border border-slate-800" />
+            </a>
           ) : (
           <div className="overflow-hidden rounded-2xl border border-slate-800 bg-slate-950">
             <div className="flex gap-1.5 border-b border-slate-800 px-4 py-3"><span className="h-2.5 w-2.5 rounded-full bg-red-400" /><span className="h-2.5 w-2.5 rounded-full bg-amber-400" /><span className="h-2.5 w-2.5 rounded-full bg-emerald-400" /></div>
@@ -53,12 +55,6 @@ export default function PanelFeatures() {
           )}
         </div>
       </div>
-      <figure className="card-clean mt-6 overflow-hidden rounded-3xl p-3">
-        <a href="https://panel.treemchost.pro" target="_blank" rel="noopener noreferrer">
-          <img src="/panel/login.webp" alt="TreeMC panel sign-in page" width={1280} height={800} loading="lazy" className="h-auto w-full rounded-2xl" />
-        </a>
-        <figcaption className="px-2 pt-3 text-center text-sm font-semibold">Your panel at panel.treemchost.pro</figcaption>
-      </figure>
     </section>
   );
 }
