@@ -34,7 +34,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 285.87,
       "expectedSellingPrice": 359,
       "billingUrl": "https://billing.treemchost.pro/products/vps-india-xeon-standard/vps-in-xeon-xs"
@@ -70,7 +70,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 381.16,
       "expectedSellingPrice": 479,
       "billingUrl": "https://billing.treemchost.pro/products/vps-india-xeon-standard/vps-in-xeon-s"
@@ -106,7 +106,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 571.74,
       "expectedSellingPrice": 719,
       "billingUrl": "https://billing.treemchost.pro/products/vps-india-xeon-standard/vps-in-xeon-m"
@@ -142,7 +142,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 762.32,
       "expectedSellingPrice": 959,
       "billingUrl": "https://billing.treemchost.pro/products/vps-india-xeon-standard/vps-in-xeon-l"
@@ -178,7 +178,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 1143.48,
       "expectedSellingPrice": 1429,
       "billingUrl": "https://billing.treemchost.pro/products/vps-india-xeon-standard/vps-in-xeon-xl",
@@ -215,7 +215,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 1524.64,
       "expectedSellingPrice": 1909,
       "billingUrl": "https://billing.treemchost.pro/products/vps-india-xeon-standard/vps-in-xeon-xxl"
@@ -251,7 +251,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 2286.96,
       "expectedSellingPrice": 2699,
       "billingUrl": "https://billing.treemchost.pro/products/vps-india-xeon-standard/vps-in-xeon-2xl"
@@ -287,7 +287,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 3049.28,
       "expectedSellingPrice": 3509,
       "billingUrl": "https://billing.treemchost.pro/products/vps-india-xeon-standard/vps-in-xeon-3xl"
@@ -315,7 +315,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 381.16,
       "expectedSellingPrice": 479,
       "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-epyc-xs"
@@ -343,7 +343,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 571.74,
       "expectedSellingPrice": 719,
       "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-epyc-s"
@@ -371,7 +371,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 952.9,
       "expectedSellingPrice": 1199,
       "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-epyc-m"
@@ -399,7 +399,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 1143.48,
       "expectedSellingPrice": 1429,
       "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-epyc-l"
@@ -427,7 +427,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 1524.64,
       "expectedSellingPrice": 1909,
       "badge": "Recommended",
@@ -456,7 +456,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 1905.8,
       "expectedSellingPrice": 2389,
       "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-epyc-xxl"
@@ -484,7 +484,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 2858.7,
       "expectedSellingPrice": 3379,
       "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-epyc-2xl"
@@ -512,7 +512,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 3811.6,
       "expectedSellingPrice": 4389,
       "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-epyc-3xl"
@@ -527,7 +527,7 @@
         {
           "id": "ryzen-9950x",
           "name": "Ryzen 9 9950X (Delhi)",
-          "ddos": "up to 100 Gbps DDoS"
+          "ddos": "up to 100 Gbps DDoS Protection"
         },
         {
           "id": "ryzen-5900x",
@@ -557,7 +557,7 @@
         {
           "id": "ryzen-9950x",
           "name": "Ryzen 9 9950X (Delhi)",
-          "ddos": "up to 100 Gbps DDoS"
+          "ddos": "up to 100 Gbps DDoS Protection"
         },
         {
           "id": "ryzen-5900x",
@@ -587,7 +587,7 @@
         {
           "id": "ryzen-9950x",
           "name": "Ryzen 9 9950X (Delhi)",
-          "ddos": "up to 100 Gbps DDoS"
+          "ddos": "up to 100 Gbps DDoS Protection"
         },
         {
           "id": "ryzen-5900x",
@@ -617,7 +617,7 @@
         {
           "id": "ryzen-9950x",
           "name": "Ryzen 9 9950X (Delhi)",
-          "ddos": "up to 100 Gbps DDoS"
+          "ddos": "up to 100 Gbps DDoS Protection"
         },
         {
           "id": "ryzen-5900x",
@@ -648,7 +648,7 @@
         {
           "id": "ryzen-9950x",
           "name": "Ryzen 9 9950X (Delhi)",
-          "ddos": "up to 100 Gbps DDoS"
+          "ddos": "up to 100 Gbps DDoS Protection"
         },
         {
           "id": "ryzen-5900x",
@@ -678,7 +678,7 @@
         {
           "id": "ryzen-9950x",
           "name": "Ryzen 9 9950X (Delhi)",
-          "ddos": "up to 100 Gbps DDoS"
+          "ddos": "up to 100 Gbps DDoS Protection"
         },
         {
           "id": "ryzen-5900x",
@@ -717,7 +717,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Fortified",
+      "protection": "DDoS Protection",
       "costPrice": 381.16,
       "expectedSellingPrice": 479,
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-xeon/vps-de-gold-xs"
@@ -741,7 +741,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Fortified",
+      "protection": "DDoS Protection",
       "costPrice": 571.74,
       "expectedSellingPrice": 719,
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-xeon/vps-de-gold-s"
@@ -765,7 +765,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Fortified",
+      "protection": "DDoS Protection",
       "costPrice": 762.32,
       "expectedSellingPrice": 959,
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-xeon/vps-de-gold-m"
@@ -789,7 +789,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Fortified",
+      "protection": "DDoS Protection",
       "costPrice": 952.9,
       "expectedSellingPrice": 1199,
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-xeon/vps-de-gold-l"
@@ -813,7 +813,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Fortified",
+      "protection": "DDoS Protection",
       "costPrice": 1429.35,
       "expectedSellingPrice": 1789,
       "badge": "Recommended",
@@ -838,7 +838,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Fortified",
+      "protection": "DDoS Protection",
       "costPrice": 1905.8,
       "expectedSellingPrice": 2389,
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-xeon/vps-de-gold-xxl"
@@ -862,7 +862,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Fortified",
+      "protection": "DDoS Protection",
       "costPrice": 2668.12,
       "expectedSellingPrice": 3149,
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-xeon/vps-de-gold-2xl"
@@ -886,7 +886,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Fortified",
+      "protection": "DDoS Protection",
       "costPrice": 3621.02,
       "expectedSellingPrice": 4169,
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-xeon/vps-de-gold-3xl"
@@ -1055,7 +1055,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 667.03,
       "expectedSellingPrice": 839,
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-epyc/vps-de-milan-s"
@@ -1079,7 +1079,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 1238.77,
       "expectedSellingPrice": 1549,
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-epyc/vps-de-milan-m"
@@ -1103,7 +1103,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 1905.8,
       "expectedSellingPrice": 2389,
       "badge": "Recommended",
@@ -1128,7 +1128,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 3335.15,
       "expectedSellingPrice": 3939,
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-epyc/vps-de-milan-xl"
@@ -1152,7 +1152,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 4097.47,
       "expectedSellingPrice": 4719,
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-epyc/vps-de-milan-xxl"
@@ -1176,7 +1176,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 952.9,
       "expectedSellingPrice": 1199,
       "billingUrl": "https://billing.treemchost.pro/products/vps-singapore-epyc/vps-sg-epyc-s"
@@ -1200,7 +1200,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 1715.22,
       "expectedSellingPrice": 2149,
       "billingUrl": "https://billing.treemchost.pro/products/vps-singapore-epyc/vps-sg-epyc-m"
@@ -1224,7 +1224,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 2858.7,
       "expectedSellingPrice": 3579,
       "badge": "Recommended",
@@ -1249,7 +1249,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 4764.5,
       "expectedSellingPrice": 5629,
       "billingUrl": "https://billing.treemchost.pro/products/vps-singapore-epyc/vps-sg-epyc-xl"
@@ -1273,7 +1273,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 7146.75,
       "expectedSellingPrice": 8219,
       "billingUrl": "https://billing.treemchost.pro/products/vps-singapore-epyc/vps-sg-epyc-xxl"
@@ -1297,7 +1297,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 857.61,
       "expectedSellingPrice": 1079,
       "billingUrl": "https://billing.treemchost.pro/products/vps-usa-epyc/vps-us-epyc-s"
@@ -1321,7 +1321,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 1429.35,
       "expectedSellingPrice": 1789,
       "billingUrl": "https://billing.treemchost.pro/products/vps-usa-epyc/vps-us-epyc-m"
@@ -1345,7 +1345,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 2286.96,
       "expectedSellingPrice": 2859,
       "badge": "Recommended",
@@ -1370,7 +1370,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 3811.6,
       "expectedSellingPrice": 4499,
       "billingUrl": "https://billing.treemchost.pro/products/vps-usa-epyc/vps-us-epyc-xl"
@@ -1394,7 +1394,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 5717.4,
       "expectedSellingPrice": 6579,
       "billingUrl": "https://billing.treemchost.pro/products/vps-usa-epyc/vps-us-epyc-xxl"
@@ -1418,7 +1418,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 773.76,
       "expectedSellingPrice": 969,
       "billingUrl": "https://billing.treemchost.pro/products/vps-canada-epyc/vps-ca-epyc-s"
@@ -1442,7 +1442,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 1451.6,
       "expectedSellingPrice": 1819,
       "billingUrl": "https://billing.treemchost.pro/products/vps-canada-epyc/vps-ca-epyc-m"
@@ -1466,7 +1466,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 2127.83,
       "expectedSellingPrice": 2659,
       "badge": "Recommended",
@@ -1491,7 +1491,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 3481.9,
       "expectedSellingPrice": 4109,
       "billingUrl": "https://billing.treemchost.pro/products/vps-canada-epyc/vps-ca-epyc-xl"
@@ -1515,7 +1515,7 @@
       "storageType": "Enterprise NVMe SSD",
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
-      "protection": "DDoS Always-On",
+      "protection": "DDoS Protection",
       "costPrice": 4835.97,
       "expectedSellingPrice": 6049,
       "billingUrl": "https://billing.treemchost.pro/products/vps-canada-epyc/vps-ca-epyc-xxl"
@@ -2007,7 +2007,7 @@
       "ram": "8 GB RAM",
       "cpu": "200% CPU",
       "storage": "40 GB NVMe",
-      "protection": "DDoS Protected",
+      "protection": "DDoS Protection",
       "billingUrl": "https://billing.treemchost.pro/products/rust-hosting/rust-starter"
     },
     {
@@ -2017,7 +2017,7 @@
       "ram": "16 GB RAM",
       "cpu": "400% CPU",
       "storage": "80 GB NVMe",
-      "protection": "DDoS Protected",
+      "protection": "DDoS Protection",
       "billingUrl": "https://billing.treemchost.pro/products/rust-hosting/rust-pro"
     }
   ],

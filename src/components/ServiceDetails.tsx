@@ -49,7 +49,7 @@ const GRID_DATA: Record<ServiceVariant, { icon: any; title: string; desc: string
     { icon: Zap, title: "Auto-Restart & 24/7 Uptime", desc: "Process watchdog automatically restarts your Discord bot if an unhandled exception occurs." },
     { icon: Terminal, title: "Live Console & Git Pull", desc: "View real-time logs, edit environment variables, and upload code via SFTP or panel." },
     { icon: HardDrive, title: "NVMe Database & Cache", desc: "Fast local storage for SQLite, JSON stores, and Lavalink audio caching." },
-    { icon: ShieldCheck, title: "DDoS Protected Endpoints", desc: "Keep bot webhooks, REST APIs, and Lavalink nodes online under heavy traffic." },
+    { icon: ShieldCheck, title: "DDoS Protection", desc: "Keep bot webhooks, REST APIs, and Lavalink nodes online under heavy traffic." },
     { icon: Cpu, title: "Upgradeable Any Time", desc: "Start at BOT 1 and scale to multi-shard BOT 3 without migrating your files." },
   ],
   web: [
@@ -64,7 +64,7 @@ const GRID_DATA: Record<ServiceVariant, { icon: any; title: string; desc: string
     { icon: Cpu, title: "100% Dedicated CPU Cores", desc: "Zero CPU contention — every core assigned to your India VDS belongs exclusively to your workload." },
     { icon: HardDrive, title: "ECC RAM + NVMe", desc: "Error-correcting memory paired with enterprise NVMe for mission-critical databases and game nodes." },
     { icon: Network, title: "Noida / Delhi Peering", desc: "Low-latency Indian routing built for high-concurrency regional applications." },
-    { icon: ShieldCheck, title: "Always-On DDoS Defense", desc: "Multi-layer L3/L4/L7 mitigation protects public services without manual intervention." },
+    { icon: ShieldCheck, title: "Always-On DDoS Protection", desc: "Multi-layer L3/L4/L7 mitigation protects public services without manual intervention." },
     { icon: Terminal, title: "Full KVM Root Access", desc: "Install any Linux distribution, Docker, Kubernetes, or custom firewall rules." },
     { icon: Zap, title: "Consistent Sustained Clock", desc: "Sustained CPU performance under 100% load with zero noisy-neighbor throttling." },
   ],

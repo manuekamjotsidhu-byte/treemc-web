@@ -197,7 +197,7 @@ export default function MinecraftPlanFinder({ region = "India" }: { region?: "In
                   <span className="text-xs text-[var(--muted)]">/month</span>
                 </div>
 
-                <PlanSpecs specs={[["ram", "Memory", opt.plan.ram], ["cpu", "CPU", opt.plan.cpu], ["storage", "Storage", opt.plan.nvme], ["backup", "Backups", `${opt.plan.backups} automated`], ["shield", "Protection", "DDoS"]]} />
+                <PlanSpecs specs={[["ram", "Memory", opt.plan.ram], ["cpu", "CPU", opt.plan.cpu], ["storage", "Storage", opt.plan.nvme], ["backup", "Backups", `${opt.plan.backups} automated`], ["shield", "Protection", "DDoS Protection"]]} />
               </div>
 
               <a

@@ -133,7 +133,7 @@ export function LandingHighlights() {
             <div className="mt-6 space-y-5">
               {[
                 { icon: Zap, title: "Fast and low latency", desc: "Choose a region near your players: India, Dubai, Singapore, Germany, USA, or Canada." },
-                { icon: ShieldCheck, title: "DDoS Protected", desc: "Always-on L3/L4/L7 mitigation across all game, VPS, VDS, and RDP nodes." },
+                { icon: ShieldCheck, title: "DDoS Protection", desc: "Always-on L3/L4/L7 mitigation across all game, VPS, VDS, and RDP nodes." },
                 { icon: MessageSquare, title: "24/7 Discord support", desc: "Reach our team on Discord anytime for migrations, upgrades, or custom setups." },
               ].map((item) => {
                 const Icon = item.icon;
