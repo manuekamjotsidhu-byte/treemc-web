@@ -13,7 +13,7 @@ import MacPanelShowcase from "../src/components/MacPanelShowcase";
 import { LandingHighlights } from "../src/components/LandingHighlights";
 import CreatorsSection from "../src/components/CreatorsSection";
 import PanelFeatures from "../src/components/PanelFeatures";
-import { HelpAndCommunity, LatestPosts, PaymentStrip, WhyTreeMC } from "../src/components/HomeExtras";
+import { HelpAndCommunity, LatestPosts } from "../src/components/HomeExtras";
 import SoftwareLibrary from "../src/components/SoftwareLibrary";
 import PopularPlans from "../src/components/PopularPlans";
 import MinecraftPlanFinder from "../src/components/MinecraftPlanFinder";
@@ -117,30 +117,6 @@ export default function HomePage() {
         <MacPanelShowcase />
       </section>
 
-      {/* High-Contrast Offer Banner */}
-      <div className="mx-auto max-w-6xl px-4 sm:px-6 -mt-6 mb-10 relative z-10">
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-5 rounded-2xl border border-[#c2df42] border-l-[6px] border-l-[#6a8a12] bg-[#d9f75b] p-6 sm:px-8 sm:py-7 text-[#142009] shadow-lg">
-          <div>
-            <span className="inline-block rounded-md bg-[#20300f] px-2.5 py-1 text-[11px] font-bold tracking-wider text-[#e3ff85] uppercase mb-2">
-              Today&apos;s Special · India &amp; Dubai
-            </span>
-            <h2 className="text-xl sm:text-2xl font-extrabold tracking-tight text-[#142009]">
-              Minecraft from {formatPrice(89)}/mo · Rust &amp; FPS Games from {formatPrice(249)}/mo
-            </h2>
-            <p className="mt-1 text-sm text-[#3c4c20]">
-              Plus India RDP 2XL (16 vCores · 64 GB ECC · 400 GB NVMe) and NVMe Web Hosting.
-            </p>
-          </div>
-          <Link
-            href="/pricing"
-            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-[#17240c] px-5 py-3 text-sm font-bold text-[#efffc5] transition hover:bg-[#304616] hover:text-white"
-          >
-            Explore all plans <ArrowUpRight className="h-4 w-4" />
-          </Link>
-        </div>
-      </div>
-
-
       {/* Entry Plans / Services Grid */}
       <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
         <div className="mb-10 text-center">
@@ -192,8 +168,6 @@ export default function HomePage() {
 
       <CreatorsSection />
 
-      <WhyTreeMC />
-
       <PanelFeatures />
 
       <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6"><MinecraftPlanFinder /></div>
@@ -206,7 +180,6 @@ export default function HomePage() {
       <LandingHighlights />
       <HelpAndCommunity />
       <LatestPosts />
-      <PaymentStrip />
         <FaqSection items={HOME_FAQ} />
       <CtaBanner />
     </div>

@@ -1,6 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import { ArrowUpRight, Check, Cpu, Landmark, MessageSquare, ShieldCheck, Zap } from "lucide-react";
+import { ArrowUpRight, Check, Landmark, MessageSquare, ShieldCheck, Zap } from "lucide-react";
 import catalog from "../data/catalog.json";
 
 function PaymentBrandBadge({ id }: { id: string }) {
@@ -97,130 +97,26 @@ export function LandingHighlights() {
 
   return (
     <div className="space-y-20 py-12">
-      {/* 1. Metrics Strip with Left Lime Bar */}
       <section className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="card-clean rounded-3xl p-6 sm:p-8">
-          <div className="grid grid-cols-2 gap-6 sm:grid-cols-4">
-            {[
-              { val: "6+", lbl: "server regions worldwide" },
-              { val: "99.99%", lbl: "uptime target" },
-              { val: "~19 ms", lbl: "average ping in India" },
-              { val: "24/7", lbl: "support on Discord" },
-            ].map((m) => (
-              <div key={m.lbl} className="border-l-2 border-[#c3e840] pl-4">
-                <div className="text-2xl sm:text-3xl font-extrabold tracking-tight text-[var(--ink)]">{m.val}</div>
-                <div className="mt-1 text-xs sm:text-sm text-[var(--muted)]">{m.lbl}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 2. [ How to order ] Online in three steps */}
-      <section className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="mb-8">
-          <span className="serif-it text-sm text-[var(--muted)]">[ How to order ]</span>
+        <div className="mb-8 text-center">
+          <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">How to order</span>
           <h2 className="mt-1 text-3xl sm:text-4xl font-extrabold tracking-tight">
             Online in <span className="serif-it font-normal">three steps</span>
           </h2>
-          <p className="mt-2 max-w-xl text-sm text-[var(--muted)]">
-            Choose your resources, pick your server egg or OS, and deploy automatically via billing or Discord.
-          </p>
         </div>
-
-        <div className="grid gap-6 md:grid-cols-3">
-          {/* Step 01 */}
-          <div className="card-clean rounded-3xl p-5 flex flex-col justify-between">
-            <div className="rounded-2xl border-2 border-blue-500/70 bg-[var(--surface)] p-4 shadow-sm">
-              <div className="flex items-center justify-between text-xs font-bold mb-3">
-                <span>TreeMC Discord</span>
-                <span className="rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-[11px] text-emerald-600 dark:text-emerald-400">
-                  ● 24/7 Online
-                </span>
-              </div>
-              <div className="space-y-2 text-xs">
-                <div className="flex items-center justify-between rounded-lg border border-[var(--border)] px-3 py-2">
-                  <span className="text-[var(--muted)]"># welcome</span>
-                  <span className="text-emerald-600 dark:text-emerald-400 font-semibold">✓ Joined</span>
-                </div>
-                <div className="flex items-center justify-between rounded-lg border border-[var(--border)] px-3 py-2">
-                  <span className="text-[var(--muted)]"># create-ticket</span>
-                  <span className="font-semibold">Open</span>
-                </div>
-                <div className="flex items-center justify-between rounded-lg border border-[var(--border)] px-3 py-2">
-                  <span className="text-[var(--muted)]"># giveaways</span>
-                  <span className="text-[var(--muted)]">Plan help</span>
-                </div>
-              </div>
-            </div>
-            <div className="mt-5">
-              <div className="flex items-baseline gap-2">
-                <span className="serif-it text-lg text-[var(--muted)]">01.</span>
-                <h3 className="text-base font-bold">Pick a plan or join Discord</h3>
-              </div>
-              <p className="mt-1 text-xs text-[var(--muted)]">
-                Browse Minecraft, Rust, FPS games, Cloud VPS, Windows RDP, Bot, or Web Hosting.
-              </p>
-            </div>
-          </div>
-
-          {/* Step 02 */}
-          <div className="card-clean rounded-3xl p-5 flex flex-col justify-between">
-            <div className="rounded-2xl border-2 border-blue-500/70 bg-[var(--surface)] p-4 shadow-sm space-y-2 text-xs">
-              {[
-                { k: "Service", v: "Minecraft · Paper" },
-                { k: "Plan", v: "Sprout (2 GB)" },
-                { k: "Location", v: "Noida / Dubai" },
-                { k: "Price", v: "₹89 / month" },
-              ].map((row) => (
-                <div key={row.k} className="flex items-center justify-between rounded-lg border border-[var(--border)] px-3 py-2">
-                  <span className="text-[var(--muted)]">{row.k}</span>
-                  <span className="font-semibold">{row.v}</span>
-                </div>
-              ))}
-            </div>
-            <div className="mt-5">
-              <div className="flex items-baseline gap-2">
-                <span className="serif-it text-lg text-[var(--muted)]">02.</span>
-                <h3 className="text-base font-bold">Choose your egg &amp; location</h3>
-              </div>
-              <p className="mt-1 text-xs text-[var(--muted)]">
-                Select Paper, Purpur, Rust, CS:GO, Node.js, PHP-FPM, or Windows OS at checkout.
-              </p>
-            </div>
-          </div>
-
-          {/* Step 03 */}
-          <div className="card-clean rounded-3xl p-5 flex flex-col justify-between">
-            <div className="rounded-2xl border-2 border-blue-500/70 bg-[var(--surface)] p-4 shadow-sm text-xs">
-              <div className="flex items-center justify-between mb-3">
-                <span className="font-mono font-semibold text-[11px]">order-4821</span>
-                <span className="rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-600 dark:text-emerald-400">
-                  ● Server ready
-                </span>
-              </div>
-              <div className="space-y-2">
-                <div className="rounded-lg bg-[var(--card)] p-2.5">
-                  <div className="text-[10px] font-bold text-[var(--muted)]">Checkout</div>
-                  <div className="mt-0.5">Paid via UPI Instant (INR)</div>
-                </div>
-                <div className="rounded-lg bg-[#d4f45a]/25 p-2.5">
-                  <div className="text-[10px] font-bold text-emerald-700 dark:text-lime-300">TreeMC Panel</div>
-                  <div className="mt-0.5 font-medium">Deployed! Google Drive Cloud Backups active.</div>
-                </div>
-              </div>
-            </div>
-            <div className="mt-5">
-              <div className="flex items-baseline gap-2">
-                <span className="serif-it text-lg text-[var(--muted)]">03.</span>
-                <h3 className="text-base font-bold">Instant deployment</h3>
-              </div>
-              <p className="mt-1 text-xs text-[var(--muted)]">
-                Pay via UPI (INR) or international methods and manage everything in Pterodactyl.
-              </p>
-            </div>
-          </div>
-        </div>
+        <ol className="grid gap-5 md:grid-cols-3">
+          {[
+            { title: "Pick a plan", text: "Choose the service, region and size. Ask on Discord if you are unsure." },
+            { title: "Choose your software", text: "Select your server software or operating system at checkout." },
+            { title: "Pay and manage", text: "Pay your invoice by UPI or FamPay, then manage the service from your account and panel." },
+          ].map((step, i) => (
+            <li key={step.title} className="card-clean rounded-3xl p-6">
+              <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#d4f45a] text-sm font-extrabold text-[#17240c]">{i + 1}</span>
+              <h3 className="mt-4 text-base font-bold">{step.title}</h3>
+              <p className="mt-1 text-sm text-[var(--muted)]">{step.text}</p>
+            </li>
+          ))}
+        </ol>
       </section>
 
       {/* 3. Why TreeMC + Payment Methods */}
@@ -228,7 +124,7 @@ export function LandingHighlights() {
         <div className="grid gap-8 lg:grid-cols-2">
           {/* Why TreeMC */}
           <div className="card-clean rounded-3xl p-6 sm:p-8">
-            <span className="serif-it text-sm text-[var(--muted)]">[ Why TreeMC ]</span>
+            <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">Why TreeMC</span>
             <h2 className="mt-1 text-3xl font-extrabold tracking-tight">
               Fast, protected <span className="serif-it font-normal">and always there</span>
             </h2>
@@ -267,7 +163,7 @@ export function LandingHighlights() {
           {/* We Accept Payment Methods */}
           <div className="card-clean rounded-3xl p-6 sm:p-8 flex flex-col justify-between">
             <div>
-              <span className="serif-it text-sm text-[var(--muted)]">We accept</span>
+              <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">We accept</span>
               <h2 className="mt-1 text-3xl font-extrabold tracking-tight">
                 Instant INR <span className="serif-it font-normal">&amp; global payments</span>
               </h2>
@@ -300,36 +196,6 @@ export function LandingHighlights() {
                 Ask on Discord <ArrowUpRight className="h-3.5 w-3.5" />
               </a>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 4. [ Infrastructure ] Built on hardware you can trust */}
-      <section className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="card-clean rounded-3xl p-6 sm:p-8">
-          <span className="serif-it text-sm text-[var(--muted)]">[ Infrastructure ]</span>
-          <h2 className="mt-1 text-3xl font-extrabold tracking-tight">
-            Built on hardware <span className="serif-it font-normal">you can trust</span>
-          </h2>
-          <div className="mt-2 h-0.5 w-24 bg-[#c3e840]" />
-
-          <div className="mt-6 grid gap-6 md:grid-cols-3">
-            {[
-              { icon: Cpu, title: "Modern hardware", desc: "AMD Ryzen 9 9950X, AMD EPYC, and Intel Xeon nodes with enterprise NVMe SSDs & 1 Gbps ports." },
-              { icon: ShieldCheck, title: "DDoS protection", desc: "Always-on network mitigation keeping your Minecraft, Rust, FPS, and VPS services online." },
-              { icon: Zap, title: "99.99% Uptime terms", desc: "Redundant infrastructure backed by automated Google Drive cloud backups and fast support." },
-            ].map((hw) => {
-              const Icon = hw.icon;
-              return (
-                <div key={hw.title} className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5">
-                  <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[var(--card)] border border-[var(--border)] mb-3">
-                    <Icon className="h-4 w-4 text-blue-500" />
-                  </div>
-                  <div className="text-sm font-bold">{hw.title}</div>
-                  <p className="mt-1 text-xs text-[var(--muted)]">{hw.desc}</p>
-                </div>
-              );
-            })}
           </div>
         </div>
       </section>
