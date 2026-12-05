@@ -1,6 +1,5 @@
 import React from "react";
-import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import ArticleBrowser from "../../src/components/ArticleBrowser";
 import { ARTICLES } from "../../src/data/articles";
 
 export const metadata = {
@@ -19,23 +18,7 @@ export default function BlogIndexPage() {
         </h1>
       </div>
 
-      <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        {posts.map((p) => (
-          <Link key={p.slug} href={`/blog/${p.slug}`} className="rv card-clean group flex flex-col justify-between rounded-3xl p-6 transition hover:-translate-y-0.5">
-            <div>
-              <div className="flex items-center justify-between text-xs text-[var(--muted)]">
-                <span className="rounded-full border border-[var(--border)] bg-[var(--bg)] px-2.5 py-0.5 font-semibold">{p.category}</span>
-                <span>{p.readTime}</span>
-              </div>
-              <h2 className="mt-4 text-lg font-bold group-hover:underline">{p.title}</h2>
-              <p className="mt-2 text-sm text-[var(--muted)]">{p.summary}</p>
-            </div>
-            <div className="mt-5 inline-flex items-center gap-1 text-xs font-bold">
-              Read article <ArrowRight className="h-3.5 w-3.5" />
-            </div>
-          </Link>
-        ))}
-      </div>
+      <ArticleBrowser articles={posts} base="/blog" action="Read article" />
     </div>
   );
 }

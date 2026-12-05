@@ -7,6 +7,12 @@ export function generateStaticParams() {
   return ARTICLES.filter((a) => a.kind === "blog").map((a) => ({ slug: a.slug }));
 }
 
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const item = ARTICLES.find((a) => a.kind === "blog" && a.slug === slug);
+  return item ? { title: `${item.title} | TreeMC`, description: item.summary } : {};
+}
+
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const article = ARTICLES.find((a) => a.kind === "blog" && a.slug === slug);
@@ -26,7 +32,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         {article.sections.map((s) => (
           <section key={s.heading}>
             <h2 className="text-xl font-bold">{s.heading}</h2>
-            <p className="mt-2 text-sm leading-relaxed text-[var(--muted)]">{s.body}</p>
+            <p className="mt-2 whitespace-pre-line break-words text-sm leading-relaxed text-[var(--muted)]">{s.body}</p>
           </section>
         ))}
       </div>
