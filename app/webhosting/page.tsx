@@ -4,6 +4,8 @@ import { ServicePageExtras } from "../../src/components/ServicePageExtras";
 
 import React from "react";
 import { Check, Globe, HardDrive, ShieldCheck } from "lucide-react";
+import PlanSpecs from "../../src/components/PlanSpecs";
+import { orderUrl } from "../../src/lib/order";
 import catalog from "../../src/data/catalog.json";
 import { useCurrency } from "../../src/context/CurrencyContext";
 import { CtaBanner, InfrastructureGrid } from "../../src/components/ServiceDetails";
@@ -31,16 +33,9 @@ export default function WebHostingPage() {
                 <div className="mt-4 text-3xl font-extrabold">
                   {formatPrice(p.price)}<span className="text-xs font-normal text-[var(--muted)]">/month</span>
                 </div>
-                <hr className="my-4 border-[var(--border)]" />
-                <ul className="space-y-2.5 text-xs text-[var(--muted)]">
-                  <li className="flex items-center gap-2"><Check className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" /> {p.cpu}</li>
-                  <li className="flex items-center gap-2"><Check className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" /> {p.ram}</li>
-                  <li className="flex items-center gap-2"><HardDrive className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" /> {p.storage}</li>
-                  <li className="flex items-center gap-2"><Globe className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" /> {p.databases} · {p.backups}</li>
-                  <li className="flex items-center gap-2"><ShieldCheck className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" /> {p.panel}</li>
-                </ul>
+                <PlanSpecs specs={[["cpu", "CPU", p.cpu], ["ram", "Memory", p.ram], ["storage", "Storage", p.storage], ["database", "Databases", p.databases], ["backup", "Backups", p.backups], ["runtime", "Panel", p.panel]]} />
               </div>
-              <a href={catalog.billingUrl} target="_blank" rel="noopener noreferrer" className="btn-lime mt-6 block rounded-xl py-2.5 text-center text-xs font-bold">
+              <a href={orderUrl(p)} target="_blank" rel="noopener noreferrer" className="btn-lime mt-6 block rounded-xl py-2.5 text-center text-xs font-bold">
                 Order Now ↗
               </a>
             </div>

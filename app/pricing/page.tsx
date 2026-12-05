@@ -2,7 +2,9 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import { Check, Cpu, Globe, HardDrive, Network, ShieldCheck, Terminal } from "lucide-react";
+import { Check } from "lucide-react";
+import PlanSpecs from "../../src/components/PlanSpecs";
+import { orderUrl } from "../../src/lib/order";
 import catalog from "../../src/data/catalog.json";
 import { useCurrency } from "../../src/context/CurrencyContext";
 import VpsExplorer, { VpsConfigurator } from "../../src/components/VpsExplorer";
@@ -15,24 +17,9 @@ interface SpecItem {
   text: string;
 }
 
-function SpecIcon({ type }: { type: SpecItem["icon"] }) {
-  const cls = "h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400 shrink-0";
-  switch (type) {
-    case "cpu":
-      return <Cpu className={cls} />;
-    case "storage":
-      return <HardDrive className={cls} />;
-    case "network":
-      return <Network className={cls} />;
-    case "shield":
-      return <ShieldCheck className={cls} />;
-    case "globe":
-      return <Globe className={cls} />;
-    case "runtime":
-      return <Terminal className={cls} />;
-    default:
-      return <Check className={cls} />;
-  }
+function specLabel({ icon, text }: SpecItem) {
+  if (/backup/i.test(text) && icon !== "shield") return "Backups";
+  return { cpu: "CPU", ram: "Memory", storage: "Storage", network: "Network", shield: "Included", globe: "Location", runtime: "Runtime" }[icon];
 }
 
 function PricingPlanCard({
@@ -83,16 +70,7 @@ function PricingPlanCard({
           <span className="text-xs text-[var(--muted)]">/month</span>
         </div>
 
-        <hr className="my-4 border-[var(--border)]" />
-
-        <ul className="space-y-2 text-xs text-[var(--muted)]">
-          {specs.map((spec, idx) => (
-            <li key={idx} className="flex items-center gap-2">
-              <SpecIcon type={spec.icon} />
-              <span>{spec.text}</span>
-            </li>
-          ))}
-        </ul>
+        <PlanSpecs specs={specs.map((spec) => [spec.icon === "globe" ? "network" : spec.icon, specLabel(spec), spec.text])} />
       </div>
 
       <a
@@ -121,9 +99,11 @@ const COMMON_PLANS: {
   topTag?: string;
   specs: SpecItem[];
   pageHref: string;
+  orderHref: string;
 }[] = [
   {
     id: "common-mc",
+    orderHref: orderUrl(catalog.mcBudget.find((p) => p.id === "mc-sprout"), "India"),
     name: "Sprout",
     badge: "Minecraft",
     subtitle: "India (Noida) · Java & Bedrock",
@@ -142,6 +122,7 @@ const COMMON_PLANS: {
   },
   {
     id: "common-vps",
+    orderHref: orderUrl(catalog.vpsPlans.find((p) => p.id === "in-xeon-xs")),
     name: "India Standard XS",
     badge: "Cloud VPS",
     subtitle: "India · Intel® Xeon® Standard",
@@ -157,6 +138,7 @@ const COMMON_PLANS: {
   },
   {
     id: "common-rdp",
+    orderHref: orderUrl(catalog.rdpPlans.find((p) => p.id === "rdp-xs")),
     name: "India - RDP XS",
     badge: "Windows RDP",
     subtitle: "India (Noida) · Windows Server",
@@ -172,6 +154,7 @@ const COMMON_PLANS: {
   },
   {
     id: "common-bot",
+    orderHref: orderUrl(catalog.botPlans.find((p) => p.id === "bot-1")),
     name: "BOT 1",
     badge: "Bot Hosting",
     subtitle: "24/7 Pterodactyl Bot Runtime",
@@ -187,6 +170,7 @@ const COMMON_PLANS: {
   },
   {
     id: "common-web",
+    orderHref: orderUrl(catalog.webPlans.find((p) => p.id === "web-starter")),
     name: "Starter Web",
     badge: "Web Hosting",
     subtitle: "Pterodactyl Panel · NVMe",
@@ -202,6 +186,7 @@ const COMMON_PLANS: {
   },
   {
     id: "common-vds",
+    orderHref: orderUrl(catalog.vdsPlans.find((p) => p.id === "vds-xeon-l")),
     name: "Intel® Xeon® VDS — L",
     badge: "India VDS",
     subtitle: "India (Noida / Delhi) · Dedicated",
@@ -237,11 +222,13 @@ export default function PricingPage() {
       ...p,
       badge: "Intel® Xeon®",
       subtitle: "India (Noida) · Java & Bedrock",
+      href: orderUrl(p, "India"),
     })),
     ...catalog.mcPerf.map((p) => ({
       ...p,
       badge: "AMD EPYC™",
-      subtitle: "India & Dubai · High-Clock",
+      subtitle: "India (Noida / Delhi) · High-Clock",
+      href: orderUrl(p, "India"),
     })),
   ];
 
@@ -301,6 +288,7 @@ export default function PricingPage() {
                 featured={p.featured}
                 topTag={p.topTag}
                 specs={p.specs}
+                href={p.orderHref}
               />
             ))}
           </div>
@@ -324,6 +312,7 @@ export default function PricingPage() {
               name={p.name}
               badge={p.badge}
               subtitle={p.subtitle}
+              href={p.href}
               price={p.price}
               specs={[
                 { icon: "cpu", text: p.cpu },
@@ -345,6 +334,7 @@ export default function PricingPage() {
               name={p.name}
               badge={p.location}
               subtitle="Intel® Xeon® Windows Server RDP"
+              href={orderUrl(p)}
               price={p.price}
               specs={[
                 { icon: "cpu", text: `${p.vCores} vCores` },
@@ -366,6 +356,7 @@ export default function PricingPage() {
               name={p.name}
               badge="24/7 Uptime"
               subtitle="Pterodactyl Bot Runtime"
+              href={orderUrl(p)}
               price={p.price}
               specs={[
                 { icon: "cpu", text: p.cpu },
@@ -387,6 +378,7 @@ export default function PricingPage() {
               name={p.name}
               badge="Web Hosting"
               subtitle="Pterodactyl Panel · NVMe"
+              href={orderUrl(p)}
               price={p.price}
               specs={[
                 { icon: "cpu", text: p.cpu },
@@ -436,7 +428,8 @@ export default function PricingPage() {
                   name={p.name}
                   badge={p.location}
                   subtitle={p.familyLabel}
-                  price={p.price}
+                  href={orderUrl(p)}
+              price={p.price}
                   specs={[
                     { icon: "cpu", text: p.vCores },
                     { icon: "ram", text: `${p.ram} ECC RAM` },

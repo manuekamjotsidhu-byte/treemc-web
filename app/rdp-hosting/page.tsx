@@ -4,6 +4,8 @@ import { ServicePageExtras } from "../../src/components/ServicePageExtras";
 
 import React from "react";
 import { Check, Cpu, HardDrive, Network } from "lucide-react";
+import PlanSpecs from "../../src/components/PlanSpecs";
+import { orderUrl } from "../../src/lib/order";
 import catalog from "../../src/data/catalog.json";
 import { useCurrency } from "../../src/context/CurrencyContext";
 import { ComparisonMatrix, CtaBanner, InfrastructureGrid } from "../../src/components/ServiceDetails";
@@ -42,15 +44,9 @@ export default function RdpPage() {
                 <div className="mt-4 text-3xl font-extrabold">
                   {formatPrice(p.price)}<span className="text-xs font-normal text-[var(--muted)]">/month</span>
                 </div>
-                <hr className="my-4 border-[var(--border)]" />
-                <ul className="space-y-2 text-xs text-[var(--muted)]">
-                  <li className="flex items-center gap-2"><Cpu className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" /> {p.vCores} Intel Xeon vCores</li>
-                  <li className="flex items-center gap-2"><Check className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" /> {p.ram}</li>
-                  <li className="flex items-center gap-2"><HardDrive className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" /> {p.storage}</li>
-                  <li className="flex items-center gap-2"><Network className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" /> {p.bandwidth}</li>
-                </ul>
+                <PlanSpecs specs={[["cpu", "CPU", `${p.vCores} Intel Xeon vCores`], ["ram", "Memory", p.ram], ["storage", "Storage", p.storage], ["network", "Network", p.bandwidth]]} />
               </div>
-              <a href={catalog.billingUrl} target="_blank" rel="noopener noreferrer" className="btn-lime mt-6 block rounded-xl py-2.5 text-center text-xs font-bold">
+              <a href={orderUrl(p)} target="_blank" rel="noopener noreferrer" className="btn-lime mt-6 block rounded-xl py-2.5 text-center text-xs font-bold">
                 Order Now ↗
               </a>
             </div>

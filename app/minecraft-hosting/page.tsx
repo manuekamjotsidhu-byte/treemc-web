@@ -4,6 +4,8 @@ import { MinecraftExtras } from "../../src/components/MinecraftExtras";
 
 import React, { useState } from "react";
 import { Check, Cpu, HardDrive, ShieldCheck } from "lucide-react";
+import PlanSpecs from "../../src/components/PlanSpecs";
+import { orderUrl } from "../../src/lib/order";
 import catalog from "../../src/data/catalog.json";
 import { useCurrency } from "../../src/context/CurrencyContext";
 import { CtaBanner, FaqSection, InfrastructureGrid } from "../../src/components/ServiceDetails";
@@ -88,15 +90,9 @@ export default function MinecraftPage() {
                 <span className="text-3xl font-extrabold">{formatPrice(p.price)}</span>
                 <span className="text-xs text-[var(--muted)]">/month</span>
               </div>
-              <hr className="my-4 border-[var(--border)]" />
-              <ul className="space-y-2 text-xs text-[var(--muted)]">
-                <li className="flex items-center gap-2"><Check className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" /> {p.ram} RAM</li>
-                <li className="flex items-center gap-2"><Cpu className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" /> {p.cpu} ({cpuFamily === "xeon" ? "Intel Xeon" : "AMD EPYC"})</li>
-                <li className="flex items-center gap-2"><HardDrive className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" /> {p.nvme}</li>
-                <li className="flex items-center gap-2"><ShieldCheck className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" /> {p.backups} Automated Backups</li>
-              </ul>
+              <PlanSpecs specs={[["ram", "Memory", p.ram], ["cpu", "CPU", `${p.cpu} ${cpuFamily === "xeon" ? "Intel Xeon" : "AMD EPYC"}`], ["storage", "Storage", p.nvme], ["backup", "Backups", `${p.backups} automated`]]} />
             </div>
-            <a href={catalog.billingUrl} target="_blank" rel="noopener noreferrer" className="btn-lime mt-5 block w-full rounded-xl py-2.5 text-center text-xs font-bold">
+            <a href={orderUrl(p, region)} target="_blank" rel="noopener noreferrer" className="btn-lime mt-5 block w-full rounded-xl py-2.5 text-center text-xs font-bold">
               Order Now ↗
             </a>
           </div>

@@ -36,7 +36,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 285.87,
-      "expectedSellingPrice": 359
+      "expectedSellingPrice": 359,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-india-xeon-standard/vps-in-xeon-xs"
     },
     {
       "id": "in-xeon-s",
@@ -71,7 +72,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 381.16,
-      "expectedSellingPrice": 479
+      "expectedSellingPrice": 479,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-india-xeon-standard/vps-in-xeon-s"
     },
     {
       "id": "in-xeon-m",
@@ -106,7 +108,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 571.74,
-      "expectedSellingPrice": 719
+      "expectedSellingPrice": 719,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-india-xeon-standard/vps-in-xeon-m"
     },
     {
       "id": "in-xeon-l",
@@ -141,7 +144,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 762.32,
-      "expectedSellingPrice": 959
+      "expectedSellingPrice": 959,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-india-xeon-standard/vps-in-xeon-l"
     },
     {
       "id": "in-xeon-xl",
@@ -177,6 +181,7 @@
       "protection": "DDoS Always-On",
       "costPrice": 1143.48,
       "expectedSellingPrice": 1429,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-india-xeon-standard/vps-in-xeon-xl",
       "badge": "Recommended"
     },
     {
@@ -212,7 +217,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 1524.64,
-      "expectedSellingPrice": 1909
+      "expectedSellingPrice": 1909,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-india-xeon-standard/vps-in-xeon-xxl"
     },
     {
       "id": "in-xeon-2xl",
@@ -247,7 +253,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 2286.96,
-      "expectedSellingPrice": 2699
+      "expectedSellingPrice": 2699,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-india-xeon-standard/vps-in-xeon-2xl"
     },
     {
       "id": "in-xeon-3xl",
@@ -282,7 +289,8 @@
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Always-On",
       "costPrice": 3049.28,
-      "expectedSellingPrice": 3509
+      "expectedSellingPrice": 3509,
+      "billingUrl": "https://billing.treemchost.pro/products/vps-india-xeon-standard/vps-in-xeon-3xl"
     },
     {
       "id": "in-epyc-xs",

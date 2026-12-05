@@ -3,6 +3,8 @@
 import React, { useMemo, useState } from "react";
 import Link from "next/link";
 import { Check, Cpu, HardDrive, Network, ShieldCheck } from "lucide-react";
+import PlanSpecs from "./PlanSpecs";
+import { orderUrl } from "../lib/order";
 import catalog from "../data/catalog.json";
 import { useCurrency } from "../context/CurrencyContext";
 
@@ -149,7 +151,7 @@ export function VpsConfigurator() {
             </div>
           )}
 
-          <a href={(calcMatch as any)?.billingUrl || catalog.billingUrl} target="_blank" rel="noopener noreferrer" className="btn-lime mt-6 block w-full rounded-xl py-3 text-center text-sm font-bold">
+          <a href={orderUrl(calcMatch as any)} target="_blank" rel="noopener noreferrer" className="btn-lime mt-6 block w-full rounded-xl py-3 text-center text-sm font-bold">
             Order Now ↗
           </a>
         </div>
@@ -258,19 +260,11 @@ export default function VpsExplorer() {
                   <span className="text-xs text-[var(--muted)]">/month</span>
                 </div>
 
-                <hr className="my-4 border-[var(--border)]" />
-
-                <ul className="space-y-2 text-xs text-[var(--muted)]">
-                  <li className="flex items-center gap-2"><Cpu className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400 shrink-0" /><span>{plan.vCores} vCores</span></li>
-                  <li className="flex items-center gap-2"><Check className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400 shrink-0" /><span>{plan.ram} {plan.memoryType}</span></li>
-                  <li className="flex items-center gap-2"><HardDrive className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400 shrink-0" /><span>{plan.storage} {plan.storageType}</span></li>
-                  <li className="flex items-center gap-2"><Network className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400 shrink-0" /><span>{plan.bandwidth}</span></li>
-                  <li className="flex items-center gap-2"><ShieldCheck className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400 shrink-0" /><span>{plan.protection}</span></li>
-                </ul>
+                <PlanSpecs specs={[["cpu", "CPU", `${plan.vCores} vCores`], ["ram", "Memory", `${plan.ram} ${plan.memoryType}`], ["storage", "Storage", `${plan.storage} ${plan.storageType}`], ["network", "Network", plan.bandwidth], ["shield", "Protection", plan.protection]]} />
               </div>
 
               <a
-                href={(plan as any).billingUrl || catalog.billingUrl}
+                href={orderUrl(plan as any)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-lime mt-5 block w-full rounded-xl py-2.5 text-center text-xs font-bold transition"

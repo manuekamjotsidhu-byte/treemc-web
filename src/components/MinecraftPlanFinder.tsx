@@ -2,6 +2,8 @@
 
 import React, { useMemo, useState } from "react";
 import { Check, Cpu, HardDrive, ShieldCheck, Sliders, Users } from "lucide-react";
+import PlanSpecs from "./PlanSpecs";
+import { orderUrl } from "../lib/order";
 import catalog from "../data/catalog.json";
 import { useCurrency } from "../context/CurrencyContext";
 
@@ -195,30 +197,11 @@ export default function MinecraftPlanFinder({ region = "India" }: { region?: "In
                   <span className="text-xs text-[var(--muted)]">/month</span>
                 </div>
 
-                <hr className="my-4 border-[var(--border)]" />
-
-                <ul className="space-y-2 text-xs text-[var(--muted)]">
-                  <li className="flex items-center gap-2">
-                    <Check className="h-3.5 w-3.5 shrink-0 text-emerald-600 dark:text-emerald-400" />
-                    <span>{opt.plan.ram} RAM</span>
-                  </li>
-                  <li className="flex items-center gap-2">
-                    <Cpu className="h-3.5 w-3.5 shrink-0 text-emerald-600 dark:text-emerald-400" />
-                    <span>{opt.plan.cpu}</span>
-                  </li>
-                  <li className="flex items-center gap-2">
-                    <HardDrive className="h-3.5 w-3.5 shrink-0 text-emerald-600 dark:text-emerald-400" />
-                    <span>{opt.plan.nvme}</span>
-                  </li>
-                  <li className="flex items-center gap-2">
-                    <ShieldCheck className="h-3.5 w-3.5 shrink-0 text-emerald-600 dark:text-emerald-400" />
-                    <span>{opt.plan.backups} Automated Backups + DDoS</span>
-                  </li>
-                </ul>
+                <PlanSpecs specs={[["ram", "Memory", opt.plan.ram], ["cpu", "CPU", opt.plan.cpu], ["storage", "Storage", opt.plan.nvme], ["backup", "Backups", `${opt.plan.backups} automated`], ["shield", "Protection", "DDoS"]]} />
               </div>
 
               <a
-                href={(opt.plan as any).billingUrl || catalog.billingUrl}
+                href={orderUrl(opt.plan, selectedRegion)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-lime mt-5 block w-full rounded-xl py-2.5 text-center text-xs font-bold transition"
