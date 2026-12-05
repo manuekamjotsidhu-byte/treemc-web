@@ -11,7 +11,7 @@ import { orderUrl } from "../../src/lib/order";
 export default function GameHostingPage() {
   const { formatPrice } = useCurrency();
   const groups = [
-    { id: "rust", title: "Rust plans", plans: catalog.rustPlans, extra: (p: any) => ["shield", "Protection", p.protection] },
+    { id: "rust", title: "Rust plans", plans: catalog.rustPlans, extra: () => null },
     { id: "fps", title: "FPS & Source game plans", plans: catalog.fpsPlans, extra: (p: any) => ["runtime", "Games", p.games] },
   ];
   return (
@@ -25,7 +25,7 @@ export default function GameHostingPage() {
               <div key={p.id} className="card-clean flex flex-col rounded-3xl p-6">
                 <h3 className="text-lg font-bold">{p.name}</h3>
                 <p className="mt-3 text-3xl font-extrabold">{formatPrice(p.price)}<span className="text-xs font-normal text-[var(--muted)]">/month</span></p>
-                <PlanSpecs specs={[["ram", "Memory", p.ram], ["cpu", "CPU", p.cpu], ["storage", "Storage", p.storage], g.extra(p) as any]} />
+                <PlanSpecs specs={[["ram", "Memory", p.ram], ["cpu", "CPU", p.cpu], ["storage", "Storage", p.storage], ...(g.extra(p) ? [g.extra(p) as any] : []), ["shield", "Protection", "DDoS Protection"]]} />
                 <a href={orderUrl(p)} target="_blank" rel="noopener noreferrer" className="btn-lime mt-5 block rounded-xl py-2.5 text-center text-xs font-bold">Order Now ↗</a>
               </div>
             ))}

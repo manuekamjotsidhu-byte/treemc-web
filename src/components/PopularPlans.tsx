@@ -10,7 +10,7 @@ import PlanSpecs, { type Spec } from "./PlanSpecs";
 type Card = { name: string; note: string; price: number; url: string; specs: Spec[] };
 const find = <T extends { id: string }>(list: T[], id: string) => list.find((p) => p.id === id) as T;
 
-const mc = (id: string): Card => { const p = find(catalog.mcBudget, id); return { name: p.name, note: "Minecraft · India · Intel Xeon", price: p.price, url: orderUrl(p, "India"), specs: [["ram", "Memory", p.ram], ["cpu", "CPU", p.cpu], ["storage", "Storage", p.nvme]] }; };
+const mc = (id: string): Card => { const p = find(catalog.mcBudget, id); return { name: p.name, note: "Minecraft · India · Intel Xeon", price: p.price, url: orderUrl(p, "India"), specs: [["ram", "Memory", p.ram], ["cpu", "CPU", p.cpu], ["storage", "Storage", p.nvme], ["shield", "Protection", "DDoS Protection"]] }; };
 const bot = (id: string): Card => { const p = find(catalog.botPlans, id); return { name: p.name, note: "Bot hosting", price: p.price, url: orderUrl(p), specs: [["ram", "Memory", p.ram], ["cpu", "CPU", p.cpu], ["storage", "Storage", p.storage]] }; };
 const rdp = (id: string): Card => { const p = find(catalog.rdpPlans, id); return { name: p.name, note: p.location, price: p.price, url: orderUrl(p), specs: [["ram", "Memory", p.ram], ["cpu", "CPU", `${p.vCores} vCores`], ["storage", "Storage", p.storage]] }; };
 
