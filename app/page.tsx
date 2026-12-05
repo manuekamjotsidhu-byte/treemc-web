@@ -11,6 +11,9 @@ import Reveal from "../src/components/Reveal";
 import LocationsMapSection from "../src/components/LocationsMapSection";
 import MacPanelShowcase from "../src/components/MacPanelShowcase";
 import { LandingHighlights } from "../src/components/LandingHighlights";
+import CreatorsSection from "../src/components/CreatorsSection";
+import PanelFeatures from "../src/components/PanelFeatures";
+import { HelpAndCommunity, WhyTreeMC } from "../src/components/HomeExtras";
 
 const HOME_FAQ = [
   { q: "Where are TreeMC servers located?", a: "We operate Cloud VPS in India, Germany, Singapore, USA, and Canada; Minecraft & Game servers in India (Noida / Delhi) and Dubai (UAE); and Windows RDP / VDS in India." },
@@ -180,12 +183,19 @@ export default function HomePage() {
         </div>
       </section>
 
+      <CreatorsSection />
+
+      <WhyTreeMC />
+
+      <PanelFeatures />
+
       <LocationsMapSection />
 
       <InfrastructureGrid />
       <OsAndPanelShowcase />
       <ComparisonMatrix />
       <LandingHighlights />
+      <HelpAndCommunity />
         <FaqSection items={HOME_FAQ} />
       <CtaBanner />
     </div>
