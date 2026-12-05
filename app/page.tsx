@@ -13,7 +13,10 @@ import MacPanelShowcase from "../src/components/MacPanelShowcase";
 import { LandingHighlights } from "../src/components/LandingHighlights";
 import CreatorsSection from "../src/components/CreatorsSection";
 import PanelFeatures from "../src/components/PanelFeatures";
-import { HelpAndCommunity, WhyTreeMC } from "../src/components/HomeExtras";
+import { HelpAndCommunity, LatestPosts, PaymentStrip, WhyTreeMC } from "../src/components/HomeExtras";
+import SoftwareLibrary from "../src/components/SoftwareLibrary";
+import PopularPlans from "../src/components/PopularPlans";
+import MinecraftPlanFinder from "../src/components/MinecraftPlanFinder";
 
 const HOME_FAQ = [
   { q: "Where are TreeMC servers located?", a: "We operate Cloud VPS in India, Germany, Singapore, USA, and Canada; Minecraft & Game servers in India (Noida / Delhi) and Dubai (UAE); and Windows RDP / VDS in India." },
@@ -36,8 +39,8 @@ export default function HomePage() {
 
   const SERVICES: { title: string; desc: string; price: number; href: string; icon: any; tag: string; kind: "minecraft" | "rust" | "fps" | "vps" | "rdp" | "bot" | "web" | "vds" }[] = [
     { title: "Minecraft Hosting", desc: "Java & Bedrock servers in India & Dubai from Sprout (2 GB) to Titan.", price: 89, href: "/minecraft-hosting", icon: Gamepad2, tag: "Minecraft", kind: "minecraft" },
-    { title: "Rust Hosting", desc: "Dedicated high-clock Rust game servers on AE-Star with DDoS protection.", price: 399, href: "/pricing#rust", icon: Gamepad2, tag: "Rust", kind: "rust" },
-    { title: "FPS & Source Games", desc: "CS:GO, Garry's Mod, Team Fortress 2, ARK & Insurgency with egg selector.", price: 249, href: "/pricing#fps", icon: Gamepad2, tag: "Source Games", kind: "fps" },
+    { title: "Rust Hosting", desc: "Dedicated high-clock Rust game servers on AE-Star with DDoS protection.", price: 399, href: "/game-hosting#rust", icon: Gamepad2, tag: "Rust", kind: "rust" },
+    { title: "FPS & Source Games", desc: "CS:GO, Garry's Mod, Team Fortress 2, ARK & Insurgency with egg selector.", price: 249, href: "/game-hosting#fps", icon: Gamepad2, tag: "Source Games", kind: "fps" },
     { title: "Cloud VPS", desc: "Root KVM VPS across India, Germany, Singapore, USA, and Canada.", price: 359, href: "/vps", icon: Cloud, tag: "Cloud VPS", kind: "vps" },
     { title: "Windows RDP", desc: "Enterprise Windows Server remote desktop in India with NVMe SSD.", price: 685, href: "/rdp-hosting", icon: Monitor, tag: "Windows RDP", kind: "rdp" },
     { title: "Bot Hosting", desc: "Always-on 24/7 runtimes for Node.js, Python, Java & Lavalink.", price: 49, href: "/bot-hosting", icon: Bot, tag: "Bot Hosting", kind: "bot" },
@@ -183,11 +186,17 @@ export default function HomePage() {
         </div>
       </section>
 
+      <PopularPlans />
+
+      <SoftwareLibrary />
+
       <CreatorsSection />
 
       <WhyTreeMC />
 
       <PanelFeatures />
+
+      <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6"><MinecraftPlanFinder /></div>
 
       <LocationsMapSection />
 
@@ -196,6 +205,8 @@ export default function HomePage() {
       <ComparisonMatrix />
       <LandingHighlights />
       <HelpAndCommunity />
+      <LatestPosts />
+      <PaymentStrip />
         <FaqSection items={HOME_FAQ} />
       <CtaBanner />
     </div>

@@ -55,3 +55,38 @@ export function HelpAndCommunity() {
     </section>
   );
 }
+
+export function LatestPosts() {
+  const posts = ARTICLES.filter((a) => a.kind === "blog").slice(-3);
+  return (
+    <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+      <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
+        <h2 className="text-3xl font-extrabold">From the <span className="serif-it font-normal">blog</span></h2>
+        <Link href="/blog" className="inline-flex items-center gap-1 text-sm font-bold hover:underline">All posts <ArrowRight className="h-4 w-4" /></Link>
+      </div>
+      <div className="grid gap-4 md:grid-cols-3">
+        {posts.map((p) => (
+          <Link key={p.slug} href={`/blog/${p.slug}`} className="card-clean rounded-3xl p-6 transition hover:-translate-y-0.5">
+            <span className="text-xs font-semibold text-[var(--muted)]">{p.category} · {p.readTime}</span>
+            <h3 className="mt-2 text-base font-bold">{p.title}</h3>
+            <p className="mt-1 text-sm text-[var(--muted)]">{p.summary}</p>
+          </Link>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+export function PaymentStrip() {
+  return (
+    <section className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
+      <div className="card-clean flex flex-col items-center gap-4 rounded-3xl p-6 text-center md:flex-row md:justify-between md:text-left">
+        <div><h2 className="text-lg font-extrabold">Easy payments</h2><p className="text-sm text-[var(--muted)]">Pay invoices from your client area.</p></div>
+        <div className="flex flex-wrap justify-center gap-2 text-sm font-bold">
+          {["UPI", "FamPay", "Other methods via Discord"].map((m) => <span key={m} className="rounded-xl border border-[var(--border)] bg-[var(--bg)] px-4 py-2">{m}</span>)}
+        </div>
+        <a href={catalog.billingUrl} target="_blank" rel="noopener noreferrer" className="btn-lime rounded-xl px-5 py-3 text-sm font-bold">Open client area ↗</a>
+      </div>
+    </section>
+  );
+}

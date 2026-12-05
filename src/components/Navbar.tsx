@@ -13,6 +13,10 @@ const SERVICE_ITEMS = [
   { href: "/bot-hosting", label: "Bot Hosting", desc: "24/7 Discord bot runtimes & Lavalink.", icon: Bot },
   { href: "/webhosting", label: "Web Hosting", desc: "Fast NVMe web hosting on Pterodactyl Panel.", icon: Globe },
   { href: "/vds-hosting", label: "VDS Hosting", desc: "Dedicated CPU cores in Noida & Delhi.", icon: Cpu },
+  { href: "/game-hosting", label: "Rust & Source Games", desc: "Rust, GMod, TF2, ARK and more.", icon: Gamepad2 },
+  { href: "/games", label: "Games & Software", desc: "Everything you can host.", icon: Gamepad2 },
+  { href: "/locations", label: "Locations", desc: "Where our servers are.", icon: Globe },
+  { href: "/support", label: "Support", desc: "Help center, tickets and Discord.", icon: Shield },
 ];
 
 const POLICY_ITEMS = [
@@ -69,7 +73,7 @@ export default function Navbar() {
           </span>
         </Link>
 
-        <nav className="hidden lg:flex items-center gap-0.5">
+        <nav className="hidden xl:flex items-center gap-0.5">
           <Link href="/" className={navLinkCls("/")}>Home</Link>
 
           <div
@@ -203,7 +207,7 @@ export default function Navbar() {
             type="button"
             aria-label="Toggle menu"
             onClick={() => setOpen((v) => !v)}
-            className="inline-flex lg:hidden h-8 w-8 items-center justify-center rounded-full border border-[var(--border)]"
+            className="inline-flex xl:hidden h-8 w-8 items-center justify-center rounded-full border border-[var(--border)]"
           >
             {open ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
           </button>
@@ -211,7 +215,7 @@ export default function Navbar() {
       </header>
 
       {open && (
-        <div className="mx-auto mt-2 max-h-[80vh] max-w-6xl overflow-y-auto rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-2xl lg:hidden animate-[fadeDown_0.16s_ease-out]">
+        <div className="mx-auto mt-2 max-h-[80vh] max-w-6xl overflow-y-auto rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-2xl xl:hidden animate-[fadeDown_0.16s_ease-out]">
           <div className="space-y-2">
             {/* Collapsible Services */}
             <div className="rounded-2xl border border-[var(--border)] bg-[var(--bg)] p-2">

@@ -70,6 +70,10 @@ export default function Footer() {
         <div>
           <h3 className="text-xs font-bold uppercase tracking-wider text-[var(--ink)]">Legal &amp; Company</h3>
           <ul className="mt-3 space-y-2 text-xs">
+            <li><Link href="/about" className="hover:text-[var(--ink)]">About us</Link></li>
+            <li><Link href="/support" className="hover:text-[var(--ink)]">Support</Link></li>
+            <li><Link href="/games" className="hover:text-[var(--ink)]">Games &amp; software</Link></li>
+            <li><Link href="/locations" className="hover:text-[var(--ink)]">Locations</Link></li>
             <li><Link href="/blog" className="hover:text-[var(--ink)]">Blog</Link></li>
             <li><Link href="/terms" className="hover:text-[var(--ink)]">Terms of Service</Link></li>
             <li><Link href="/privacy" className="hover:text-[var(--ink)]">Privacy Policy</Link></li>
