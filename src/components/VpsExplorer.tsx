@@ -26,6 +26,9 @@ interface VpsPlan {
   expectedSellingPrice: number;
 }
 
+// Plans can carry a city, e.g. "India (Noida)"; match them to the country entry
+const inLocation = (planLocation: string, id: string) => planLocation === id || planLocation.startsWith(id + " (");
+
 const LOCATIONS = [
   { id: "India", label: "India (Noida / Delhi)", flag: "/flags/india.png" },
   { id: "Germany", label: "Germany (Frankfurt)", flag: "/flags/germany.png" },
@@ -42,7 +45,7 @@ export function VpsConfigurator() {
   const [calcRam, setCalcRam] = useState(6);
   const [calcCores, setCalcCores] = useState(2);
   const calcAvailableCpus = useMemo(() => {
-    const fams = Array.from(new Set(plans.filter((p) => p.location === calcLoc).map((p) => p.processorFamily)));
+    const fams = Array.from(new Set(plans.filter((p) => inLocation(p.location, calcLoc)).map((p) => p.processorFamily)));
     return ["All CPUs", ...fams];
   }, [plans, calcLoc]);
   const [calcCpu, setCalcCpu] = useState("All CPUs");
@@ -52,7 +55,7 @@ export function VpsConfigurator() {
     return plans
       .filter(
         (p) =>
-          p.location === calcLoc &&
+          inLocation(p.location, calcLoc) &&
           (activeCalcCpu === "All CPUs" || p.processorFamily === activeCalcCpu) &&
           p.ramGB >= calcRam &&
           p.vCores >= calcCores
@@ -166,14 +169,14 @@ export default function VpsExplorer() {
 
   const [location, setLocation] = useState("India");
   const availableFamilies = useMemo(() => {
-    return Array.from(new Set(plans.filter((p) => p.location === location).map((p) => p.processorFamily)));
+    return Array.from(new Set(plans.filter((p) => inLocation(p.location, location)).map((p) => p.processorFamily)));
   }, [plans, location]);
 
   const [selectedFamily, setSelectedFamily] = useState("Intel® Xeon® Standard");
   const activeFamily = availableFamilies.includes(selectedFamily) ? selectedFamily : availableFamilies[0];
 
   const visiblePlans = useMemo(
-    () => plans.filter((p) => p.location === location && p.processorFamily === activeFamily),
+    () => plans.filter((p) => inLocation(p.location, location) && p.processorFamily === activeFamily),
     [plans, location, activeFamily]
   );
 
