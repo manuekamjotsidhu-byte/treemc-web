@@ -40,7 +40,7 @@
       },
       {
         "title": "9. Refund Policy",
-        "content": "Refund requests must be made within 24 hours of first payment. VPS services are strictly non-refundable. No refunds for dedicated IPs, domains, setup fees, add-ons, or abuse-related suspensions. Refunds are issued to the original payment method only."
+        "content": "Refund requests for a new service must be made within 24 hours of the first payment. VPS and VDS services are not refundable once delivered, and dedicated IPs, domains, setup fees, add-ons and abuse-related suspensions are not refundable. See the Refund Policy for the full conditions."
       },
       {
         "title": "10. Resource Usage & Fair Use",
@@ -64,7 +64,7 @@
       },
       {
         "title": "15. Service-Level Agreement (SLA)",
-        "content": "Paid plans target 99.9% monthly uptime. SLA credits must be requested within 7 days. Credits apply only to future invoices. Exclusions include scheduled maintenance, third-party outages, user misconfiguration, and force majeure events. Free plans are excluded from SLA."
+        "content": "Paid plans carry a 95% uptime guarantee. Qualifying outages of 5 hours or more earn a service extension, claimed by support ticket within 72 hours. See the Uptime SLA for the full conditions."
       },
       {
         "title": "16. Dedicated IP Policy",
@@ -188,132 +188,119 @@
   },
   "slaPolicy": {
     "title": "Service Level Agreement (SLA)",
-    "lastUpdated": "October 2026",
+    "lastUpdated": "December 2026",
     "companyName": "TreeMC Host",
     "websiteUrl": "https://treemchost.pro",
     "contactEmail": "support@treemchost.pro",
-    "intro": "We guarantee a 95% uptime SLA across our services. A minimum of 2 hours of continuous downtime is required before SLA credits can be issued.",
+    "intro": "We guarantee 95% uptime across our paid services. If a qualifying outage lasts 5 hours or more without interruption, you can claim a service extension as shown below.",
     "downtimeTable": [
       {
         "period": "5 Hours of Downtime",
-        "credit": "1 Days Service Extension"
+        "credit": "12 Hours Service Extension"
       },
       {
         "period": "6 Hours of Downtime",
-        "credit": "2 Days Service Extension"
+        "credit": "1 Day Service Extension"
       },
       {
         "period": "7 Hours of Downtime",
-        "credit": "4 Days Service Extension"
+        "credit": "2 Days Service Extension"
       },
       {
         "period": "8 Hours of Downtime",
-        "credit": "5 Days Service Extension"
+        "credit": "3 Days Service Extension"
       },
       {
         "period": "9 Hours of Downtime",
-        "credit": "6 Days Service Extension"
+        "credit": "4 Days Service Extension"
       },
       {
         "period": "10+ Hours of Downtime",
-        "credit": "2 Weeks Service Extension"
+        "credit": "7 Days Service Extension"
       }
     ],
-    "qualifyingIncidents": [
-      "Network outages",
-      "Power outages",
-      "Datacenter failures",
-      "Host node failures or issues",
-      "Infrastructure-level service disruptions"
-    ],
-    "notEligible": [
-      "Network packet loss",
-      "Network throughput limitations",
-      "Issues caused by customer configuration or actions",
-      "Failures affecting only an individual VPS",
-      "Performance-related issues",
-      "Scheduled maintenance",
-      "VPS cancellation or suspension",
-      "DDoS attacks"
-    ],
-    "eligibilityRequirements": [
-      "The account must be active and in good standing.",
-      "No chargeback or payment dispute must have been filed.",
-      "A support ticket must be created within 24 hours of the qualifying incident.",
-      "The affected service must still be active and not cancelled or suspended.",
-      "SLA credits can only be claimed once per incident."
-    ],
-    "incidentHandling": {
-      "overview": "Multiple outages may be considered a single incident if they share the same root cause.",
-      "example": "If a host node experiences an SSD failure, temporarily recovers, and then goes offline again due to the same hardware issue, it will be treated as one SLA incident and only one SLA claim will be eligible.",
-      "disclaimer": "We reserve the right to review each SLA claim and deny compensation where the incident does not qualify under this policy."
-    },
     "sections": [
       {
         "title": "1. Uptime Guarantee",
-        "content": "95% Uptime Guarantee\n\nWe guarantee a 95% uptime SLA across our services. A minimum of 2 hours of continuous downtime is required before SLA credits can be issued.\n\nEligible Downtime Credits:\n\u2022 5 Hours of Downtime: 1 Days Service Extension\n\u2022 6 Hours of Downtime: 2 Days Service Extension\n\u2022 7 Hours of Downtime: 4 Days Service Extension\n\u2022 8 Hours of Downtime: 5 Days Service Extension\n\u2022 9 Hours of Downtime: 6 Days Service Extension\n\u2022 10+ Hours of Downtime: 2 Weeks Service Extension"
+        "content": "We guarantee 95% uptime across our paid services. Credits start at 5 hours of continuous downtime; shorter outages do not earn a credit. The extension for each outage is shown in the table above, with a maximum of 7 days per incident."
       },
       {
-        "title": "2. SLA Credit Requests",
-        "content": "SLA credits are provided upon request through a support ticket. Customers must submit an SLA claim ticket within 72 hours of a qualifying incident to be eligible for compensation.\n\nQualifying Incidents:\n\u2022 Network outages\n\u2022 Power outages\n\u2022 Datacenter failures\n\u2022 Host node failures or issues\n\u2022 Infrastructure-level service disruptions\n\nNot Eligible:\n\u2022 Network packet loss\n\u2022 Network throughput limitations\n\u2022 Issues caused by customer configuration or actions\n\u2022 Failures affecting only an individual VPS\n\u2022 Performance-related issues\n\u2022 Scheduled maintenance\n\u2022 VPS cancellation or suspension\n\u2022 DDoS attacks"
+        "title": "2. How to Claim",
+        "content": "Open a support ticket within 72 hours of the incident and include the affected service and the approximate start and end time. Approved credits are added to the renewal date of the affected service."
       },
       {
-        "title": "3. Eligibility Requirements",
-        "content": "To claim SLA credits, customers must meet all of the following requirements:\n\n\u2022 The account must be active and in good standing.\n\u2022 No chargeback or payment dispute must have been filed.\n\u2022 A support ticket must be created within 24 hours of the qualifying incident.\n\u2022 The affected service must still be active and not cancelled or suspended.\n\u2022 SLA credits can only be claimed once per incident."
+        "title": "3. Qualifying Incidents",
+        "content": "• Network outages\n• Power outages\n• Datacenter failures\n• Host node failures or issues\n• Infrastructure-level service disruptions"
       },
       {
-        "title": "4. Incident Handling",
-        "content": "Multiple outages may be considered a single incident if they share the same root cause.\n\nExample Incident:\nIf a host node experiences an SSD failure, temporarily recovers, and then goes offline again due to the same hardware issue, it will be treated as one SLA incident and only one SLA claim will be eligible.\n\nWe reserve the right to review each SLA claim and deny compensation where the incident does not qualify under this policy."
+        "title": "4. Not Eligible",
+        "content": "• Network packet loss\n• Network throughput limitations\n• Issues caused by customer configuration or actions\n• Failures affecting only an individual VPS\n• Performance-related issues\n• Scheduled maintenance\n• VPS cancellation or suspension\n• DDoS attacks\n• Free plans"
       },
       {
-        "title": "5. Policy Changes",
-        "content": "We may update this SLA policy from time to time. Customers are responsible for reviewing the latest version of this policy.\n\nFor significant changes, we may provide notification through official communication channels."
+        "title": "5. Eligibility Requirements",
+        "content": "• The account must be active and in good standing.\n• No chargeback or payment dispute has been filed.\n• The claim ticket is opened within 72 hours of the incident.\n• The affected service is still active, not cancelled or suspended.\n• Each incident can be claimed once."
+      },
+      {
+        "title": "6. Incident Handling",
+        "content": "Several outages with the same root cause count as one incident. For example, if a host node goes offline, recovers and then fails again because of the same hardware fault, only one claim applies. We review every claim and may decline those that do not qualify."
+      },
+      {
+        "title": "7. Limits",
+        "content": "Service extensions are the only compensation under this policy. They cannot be exchanged for cash or transferred to another account."
+      },
+      {
+        "title": "8. Policy Changes",
+        "content": "We may update this policy. Important changes are announced through our official channels."
       }
     ]
   },
   "refundPolicy": {
     "title": "Refund Policy",
-    "lastUpdated": "October 2026",
+    "lastUpdated": "December 2026",
     "companyName": "TreeMC Host",
     "websiteUrl": "https://treemchost.pro",
     "contactEmail": "support@treemchost.pro",
-    "intro": "This Refund Policy outlines the conditions under which refunds may or may not be issued for services purchased from TreeMC Host (\"Company\", \"we\", \"our\", \"us\"). By purchasing any service, you agree to this policy.",
+    "intro": "This policy explains when TreeMC Host refunds a payment, what cannot be refunded and how to ask. By buying a service you agree to it.",
     "sections": [
       {
-        "title": "1. General Refund Eligibility",
-        "content": "Refunds are only provided if there is a verified technical or service-related issue caused by our hosting infrastructure that prevents the service from functioning as intended and cannot be resolved by our technical team within a reasonable timeframe. Refunds will not be issued for customer misconfiguration, software compatibility issues, lack of technical knowledge, change of mind, or any issue outside our control. All refund requests are subject to review by our support team. The final decision regarding eligibility rests with our billing department after investigating the reported issue."
+        "title": "1. Refund Window",
+        "content": "Refund requests for a new service must be made within 24 hours of the first payment. Renewal payments are not refundable once the new billing period has started, except as listed in section 2."
       },
       {
-        "title": "2. Non-Refundable Services",
-        "content": "The following services are strictly non-refundable: Dedicated IP addresses, domain registrations and renewals, setup fees, custom configurations, add-ons or extra resources, abuse-related suspensions, and services terminated for Terms violations. Due to the nature of instant provisioning and infrastructure allocation, VPS services cannot be refunded under any circumstances."
+        "title": "2. When You Can Get a Refund",
+        "content": "• A fault in our infrastructure stops the service from working as described, and our team cannot fix it within a reasonable time.\n• We cannot deliver the service you paid for.\n• You were charged twice, or paid the same invoice twice. The extra payment is refunded."
       },
       {
-        "title": "3. Refund Conditions",
-        "content": "Refunds may be denied if: The service has been used for abusive or illegal activity; Resource abuse has been detected; A chargeback has been filed; The request is made after 24 hours; The account has been suspended for violation of policies; The refund request lacks a valid and verifiable reason. Simply deciding you no longer wish to use the service after having already used it \u2014 for example, after 2 or more days of active use \u2014 does not constitute a valid reason for a refund. We reserve the right to investigate usage before approving any refund."
+        "title": "3. What Is Not Refundable",
+        "content": "• VPS and VDS services once they have been delivered.\n• Dedicated IP addresses, domain registrations and renewals, setup fees, custom configurations, add-ons and extra resources.\n• Services suspended or terminated for abuse or a breach of our Terms.\n• Change of mind, or no longer wanting a service you have already been using.\n• Problems caused by your own configuration, plugins, mods or software compatibility."
       },
       {
-        "title": "4. Chargebacks & Payment Disputes",
-        "content": "Filing a chargeback or payment dispute without contacting support first will result in: Immediate suspension of services, termination of the account, and permanent ban from future purchases. We reserve the right to dispute fraudulent chargebacks with supporting evidence."
+        "title": "4. When a Request May Be Declined",
+        "content": "• The service was used for abusive or illegal activity, or resource abuse was detected.\n• A chargeback or payment dispute has been filed.\n• The request is made after the refund window.\n• The reason cannot be verified."
       },
       {
-        "title": "5. Refund Method",
-        "content": "Approved refunds will: Be issued to the original payment method, be processed within a reasonable timeframe, and exclude transaction fees where applicable. We are not responsible for delays caused by banks or payment processors."
+        "title": "5. How to Request a Refund",
+        "content": "Open a support ticket from the billing area with your invoice number, the affected service and a description of the problem. Our billing team reviews usage and the reported issue, then replies with a decision."
       },
       {
-        "title": "6. Service Cancellation",
-        "content": "Services must be canceled through the client area before the renewal date. Failure to cancel does not automatically qualify you for a refund. Cancellation does not reverse previous charges."
+        "title": "6. Refund Method",
+        "content": "Approved refunds go back to the original payment method, minus any transaction fees where applicable. Banks and payment providers may add their own processing time."
       },
       {
-        "title": "7. SLA Credits vs Refunds",
-        "content": "If uptime falls below the guaranteed threshold (for eligible paid plans): Compensation will be issued as service credit only. SLA credits cannot be withdrawn as cash. SLA credits must be requested within 7 days of the outage. Free plans are not eligible for SLA compensation."
+        "title": "7. Cancellations",
+        "content": "Cancel from the client area before the renewal date. Cancelling stops future renewals but does not refund earlier payments."
       },
       {
-        "title": "8. Fraud Prevention",
-        "content": "We reserve the right to request identity verification, delay service activation, cancel suspicious orders, and deny refunds for high-risk transactions. Fraudulent activity will result in permanent account termination."
+        "title": "8. Outages and SLA Credits",
+        "content": "Downtime is compensated with a service extension under our Uptime SLA, not with cash. Claims must be made within 72 hours of the incident. Free plans are not eligible."
       },
       {
-        "title": "9. Modifications to This Policy",
-        "content": "We reserve the right to update this Refund Policy at any time. Updated versions will be published on our website."
+        "title": "9. Chargebacks and Disputes",
+        "content": "Please contact support first. Filing a chargeback or payment dispute without doing so leads to immediate suspension, account termination and a ban on future purchases. We may contest fraudulent chargebacks with supporting evidence."
+      },
+      {
+        "title": "10. Fraud Prevention and Changes",
+        "content": "We may request identity verification, delay activation or cancel suspicious orders. We may update this policy; the current version is always on this page."
       }
     ]
   },

@@ -62,7 +62,7 @@ export default function LegalDocument({ data }: { data: PolicyData }) {
           {data.sections.map((sec, idx) => (
             <section key={sec.id || idx} className="space-y-3">
               <h2 className="text-lg font-bold">{sec.title}</h2>
-              {sec.content && <p className="text-sm leading-relaxed text-[var(--muted)]">{sec.content}</p>}
+              {sec.content && <p className="whitespace-pre-line text-sm leading-relaxed text-[var(--muted)]">{sec.content}</p>}
               {sec.paragraphs?.map((p, i) => (
                 <p key={i} className="text-sm leading-relaxed text-[var(--muted)]">{p}</p>
               ))}
