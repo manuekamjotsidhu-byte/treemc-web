@@ -21,7 +21,7 @@ const REGIONS: RegionInfo[] = [
   { id: "dubai", name: "Dubai", city: "UAE", flag: "/flags/dubai.png", services: "Minecraft (Java & Bedrock) · Game Servers", cpus: "Intel Xeon · AMD EPYC", href: "/minecraft-hosting", x: "62.5%", y: "44%" },
   { id: "germany", name: "Germany", city: "Frankfurt", flag: "/flags/germany.png", services: "Cloud VPS Hosting", cpus: "Xeon Gold · Ryzen 9 5900X · EPYC Milan", href: "/vps", x: "51.5%", y: "28%" },
   { id: "singapore", name: "Singapore", city: "Southeast Asia", flag: "/flags/singapore.png", services: "Cloud VPS Hosting", cpus: "AMD EPYC Milan", href: "/vps", x: "77.5%", y: "58%" },
-  { id: "usa", name: "USA", city: "North America", flag: "/flags/usa.png", services: "Cloud VPS Hosting", cpus: "AMD EPYC Milan", href: "/vps", x: "23%", y: "36%" },
+  { id: "usa", name: "USA", city: "North America", flag: "/flags/usa.webp", services: "Cloud VPS Hosting", cpus: "AMD EPYC Milan", href: "/vps", x: "23%", y: "36%" },
   { id: "canada", name: "Canada", city: "North America", flag: "/flags/canada.png", services: "Cloud VPS Hosting", cpus: "AMD EPYC Premium", href: "/vps", x: "25%", y: "24%" },
 ];
 
@@ -60,7 +60,7 @@ export default function LocationsMapSection() {
                         : "border-[var(--border)] bg-[var(--bg)] text-[var(--ink)] hover:border-slate-400/50"
                     }`}
                   >
-                    <img src={r.flag} alt={r.name} className="h-4 w-6 rounded object-cover shrink-0" />
+                    <img loading="lazy" decoding="async" src={r.flag} alt={r.name} className="h-4 w-6 rounded object-cover shrink-0" />
                     <div className="min-w-0">
                       <div className="truncate text-xs font-bold">{r.name}</div>
                       <div className={`truncate text-[10px] ${isSelected ? "opacity-80" : "text-[var(--muted)]"}`}>{r.city}</div>
@@ -72,7 +72,7 @@ export default function LocationsMapSection() {
 
             <div className="rounded-2xl border border-[var(--border)] bg-[var(--bg)] p-5">
               <div className="flex items-center gap-3">
-                <img src={active.flag} alt={active.name} className="h-6 w-9 rounded object-cover" />
+                <img loading="lazy" decoding="async" src={active.flag} alt={active.name} className="h-6 w-9 rounded object-cover" />
                 <div>
                   <h3 className="text-lg font-extrabold">{active.name}</h3>
                   <p className="text-xs text-[var(--muted)]">{active.city}</p>

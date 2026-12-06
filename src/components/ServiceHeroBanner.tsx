@@ -14,6 +14,8 @@ export default function ServiceHeroBanner({ badge, title, subtitle, image }: Ser
         src={image}
         alt=""
         aria-hidden="true"
+        fetchPriority="high"
+        decoding="async"
         className="absolute inset-0 h-full w-full scale-105 object-cover opacity-45 dark:opacity-40"
       />
       <div className="absolute inset-0 bg-gradient-to-b from-white/65 via-white/75 to-[var(--bg)] dark:from-[#080c14]/55 dark:via-[#080c14]/70 dark:to-[var(--bg)]" />

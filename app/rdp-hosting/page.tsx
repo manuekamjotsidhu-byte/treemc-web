@@ -19,7 +19,7 @@ export default function RdpPage() {
         badge="Windows Server · Full Admin Access"
         title={<>Windows <span className="serif-it font-normal">RDP Hosting</span></>}
         subtitle="24/7 Windows Remote Desktop servers in India with ECC memory, NVMe SSD storage, and 1 Gbps unmetered bandwidth."
-        image="/images/rdp-service.jpg"
+        image="/images/rdp-service.webp"
       />
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
         <div className="rv card-clean mx-auto mb-8 max-w-3xl rounded-2xl p-4 text-center">

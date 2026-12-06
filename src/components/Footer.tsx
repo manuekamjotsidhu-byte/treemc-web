@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="mx-auto grid max-w-6xl gap-8 px-4 pt-14 pb-8 sm:grid-cols-2 lg:grid-cols-5 sm:px-6">
         <div className="lg:col-span-1">
           <div className="flex items-center gap-2 text-[var(--ink)]">
-            <img src="/treemc-icon.png" alt="TreeMC" className="h-7 w-7 rounded-lg" />
+            <img loading="lazy" decoding="async" src="/treemc-icon.png" alt="TreeMC" className="h-7 w-7 rounded-lg" />
             <span className="text-base font-extrabold tracking-tight">
               <span>Tree</span><span className="text-blue-600 dark:text-blue-400">MC</span>
             </span>
@@ -53,6 +53,9 @@ export default function Footer() {
             <li><Link href="/vps" className="hover:text-[var(--ink)]">Cloud VPS (5 Countries)</Link></li>
             <li><Link href="/rdp-hosting" className="hover:text-[var(--ink)]">Windows VPS (RDP)</Link></li>
             <li><Link href="/vds-hosting" className="hover:text-[var(--ink)]">India VDS Hosting</Link></li>
+            <li><Link href="/vps/amd-epyc" className="hover:text-[var(--ink)]">AMD EPYC VPS</Link></li>
+            <li><Link href="/vps/intel-xeon" className="hover:text-[var(--ink)]">Intel Xeon VPS</Link></li>
+            <li><Link href="/rust-hosting" className="hover:text-[var(--ink)]">Rust Hosting</Link></li>
           </ul>
         </div>
 
@@ -72,6 +75,7 @@ export default function Footer() {
           <ul className="mt-3 space-y-2 text-xs">
             <li><Link href="/about" className="hover:text-[var(--ink)]">About us</Link></li>
             <li><Link href="/support" className="hover:text-[var(--ink)]">Support</Link></li>
+            <li><Link href="/contact" className="hover:text-[var(--ink)]">Contact</Link></li>
             <li><Link href="/games" className="hover:text-[var(--ink)]">Games &amp; software</Link></li>
             <li><Link href="/locations" className="hover:text-[var(--ink)]">Locations</Link></li>
             <li><Link href="/blog" className="hover:text-[var(--ink)]">Blog</Link></li>

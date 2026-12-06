@@ -15,7 +15,7 @@ export const SOFTWARE: Software[] = [
   s("Minecraft", "Velocity", "velocity.png", "Modern proxy for server networks.", mc, "velocity-proxy-network"),
   s("Minecraft", "BungeeCord", "bungeecord.png", "Established network proxy.", mc, "velocity-proxy-network"),
   s("Minecraft", "Bedrock", "bedrock.png", "For phone, console and Windows players.", mc, "bedrock-dedicated-server"),
-  s("Games", "Rust", "rust.jpg", "Survival servers with plugins and wipes.", games, "rust-server-setup"),
+  s("Games", "Rust", "rust.webp", "Survival servers with plugins and wipes.", games, "rust-server-setup"),
   s("Games", "Counter-Strike: Global Offensive", "cs.jpg", "Source engine shooter server.", games, "source-game-servers"),
   s("Games", "Garry's Mod", "gmod.jpg", "Sandbox and roleplay servers.", games, "source-game-servers"),
   s("Games", "Team Fortress 2", "tf2.jpg", "Class-based team shooter.", games, "source-game-servers"),

@@ -19,7 +19,7 @@ export default function BotHostingPage() {
         badge="24/7 Always-On Bot Runtimes"
         title={<>Discord <span className="serif-it font-normal">Bot Hosting</span></>}
         subtitle="Run Node.js, Python, Java, Go, and Lavalink bots 24/7 with instant Pterodactyl panel access."
-        image="/images/treemc-banner.png"
+        image="/images/treemc-banner.webp"
       />
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
         <div className="grid gap-6 sm:grid-cols-3">

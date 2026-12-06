@@ -2,15 +2,20 @@ import React from "react";
 import ArticleBrowser from "../../src/components/ArticleBrowser";
 import { ARTICLES } from "../../src/data/articles";
 
-export const metadata = {
-  title: "Guides — Setup Tutorials for Minecraft, VPS, RDP & Discord Bots | TreeMC",
-  description: "Step-by-step setup guides for GeyserMC crossplay, PaperMC optimization, MetaTrader 5 on Windows RDP, Discord bots, and Linux VPS security.",
-};
+import { pageMeta, breadcrumbLd } from "../../src/lib/seo";
+import JsonLd from "../../src/components/JsonLd";
+
+export const metadata = pageMeta({
+  title: "Hosting Guides – Minecraft, VPS, RDP & Discord Bot Setup",
+  description: "Step-by-step setup guides for Minecraft plugins and crossplay, Linux VPS, Windows RDP, Discord bots, game servers and web hosting on TreeMC Host.",
+  path: "/guides",
+});
 
 export default function GuidesIndexPage() {
   const guides = ARTICLES.filter((a) => a.kind === "guide");
   return (
     <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+      <JsonLd data={breadcrumbLd([{ name: "Guides", path: "/guides" }])} />
       <div className="mb-10 text-center">
         <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">Documentation</span>
         <h1 className="mt-2 text-3xl font-extrabold sm:text-5xl">

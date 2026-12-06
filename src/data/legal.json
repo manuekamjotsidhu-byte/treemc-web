@@ -3,7 +3,7 @@
     "title": "Terms of Service",
     "lastUpdated": "October 2026",
     "companyName": "TreeMC Host",
-    "websiteUrl": "https://treemchost.pro",
+    "websiteUrl": "https://www.treemchost.pro",
     "contactEmail": "support@treemchost.pro",
     "sections": [
       {
@@ -112,7 +112,7 @@
     "title": "Acceptable Use Policy",
     "lastUpdated": "October 2026",
     "companyName": "TreeMC Host",
-    "websiteUrl": "https://treemchost.pro",
+    "websiteUrl": "https://www.treemchost.pro",
     "contactEmail": "support@treemchost.pro",
     "intro": "This Acceptable Use Policy (\"AUP\") governs the use of all services provided by TreeMC Host (\"Company\", \"we\", \"our\", \"us\"). This policy applies to all customers using web hosting, game hosting, VPS, VDS, dedicated servers, dedicated IPs, network services, and colocation services. Violation of this policy may result in immediate suspension or permanent termination without refund.",
     "sections": [
@@ -190,7 +190,7 @@
     "title": "Service Level Agreement (SLA)",
     "lastUpdated": "December 2026",
     "companyName": "TreeMC Host",
-    "websiteUrl": "https://treemchost.pro",
+    "websiteUrl": "https://www.treemchost.pro",
     "contactEmail": "support@treemchost.pro",
     "intro": "We guarantee 95% uptime across our paid services. If a qualifying outage lasts 5 hours or more without interruption, you can claim a service extension as shown below.",
     "downtimeTable": [
@@ -258,7 +258,7 @@
     "title": "Refund Policy",
     "lastUpdated": "December 2026",
     "companyName": "TreeMC Host",
-    "websiteUrl": "https://treemchost.pro",
+    "websiteUrl": "https://www.treemchost.pro",
     "contactEmail": "support@treemchost.pro",
     "intro": "This policy explains when TreeMC Host refunds a payment, what cannot be refunded and how to ask. By buying a service you agree to it.",
     "sections": [
@@ -308,9 +308,9 @@
     "title": "Privacy Policy",
     "lastUpdated": "October 2026",
     "companyName": "TreeMC Host",
-    "websiteUrl": "https://treemchost.pro",
+    "websiteUrl": "https://www.treemchost.pro",
     "contactEmail": "support@treemchost.pro",
-    "intro": "TreeMC Host (\"Company\", \"we\", \"our\", \"us\") is committed to protecting your privacy and handling your personal data in a transparent and secure manner. This Privacy Policy explains how we collect, use, store, disclose, and safeguard your information when you access our website (https://treemchost.pro), client portal, control panels, servers, APIs, and related services. By registering an account or using our services, you agree to the practices described in this Privacy Policy.",
+    "intro": "TreeMC Host (\"Company\", \"we\", \"our\", \"us\") is committed to protecting your privacy and handling your personal data in a transparent and secure manner. This Privacy Policy explains how we collect, use, store, disclose, and safeguard your information when you access our website (https://www.treemchost.pro), client portal, control panels, servers, APIs, and related services. By registering an account or using our services, you agree to the practices described in this Privacy Policy.",
     "sections": [
       {
         "title": "1. Scope of This Policy",

@@ -5,15 +5,21 @@ import { CurrencyProvider } from "../src/context/CurrencyContext";
 import Navbar from "../src/components/Navbar";
 import Footer from "../src/components/Footer";
 import AnimationController from "../src/components/AnimationController";
+import JsonLd from "../src/components/JsonLd";
+import { SITE_URL, SITE_NAME, OG_IMAGE, organizationLd, websiteLd } from "../src/lib/seo";
 
 const sans = Inter({ subsets: ["latin"], variable: "--font-sans" });
 const serif = Instrument_Serif({ subsets: ["latin"], weight: "400", style: ["normal", "italic"], variable: "--font-serif" });
 const pixel = Pixelify_Sans({ subsets: ["latin"], weight: ["400", "600", "700"], variable: "--font-pixel" });
 
 export const metadata: Metadata = {
-  title: "TreeMC — Global Cloud VPS, Minecraft & Server Hosting",
+  metadataBase: new URL(SITE_URL),
+  title: "TreeMC Host – Minecraft, Game Server & VPS Hosting in India",
   description:
-    "Cloud VPS across India, Germany, Singapore, USA, and Canada, plus Minecraft (Java & Bedrock), Windows RDP, Bot Hosting, Web Hosting, and India VDS.",
+    "TreeMC Host: Minecraft and game server hosting, cloud VPS, Windows RDP, Discord bot and web hosting. Servers in India, Dubai, Germany, Singapore, USA and Canada.",
+  applicationName: SITE_NAME,
+  openGraph: { type: "website", siteName: SITE_NAME, locale: "en_IN", images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: SITE_NAME }] },
+  twitter: { card: "summary_large_image", images: [OG_IMAGE] },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -27,6 +33,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
       </head>
       <body className="min-h-screen flex flex-col antialiased">
+        <JsonLd data={[organizationLd(), websiteLd()]} />
         <CurrencyProvider>
           <AnimationController />
           <Navbar />

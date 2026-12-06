@@ -1,4 +1,6 @@
 import { MORE_ARTICLES } from "./articles-more";
+import { DEEP } from "./articles-deep";
+import { DEEP2 } from "./articles-deep2";
 
 export interface Article {
   slug: string;
@@ -10,7 +12,7 @@ export interface Article {
   sections: { heading: string; body: string }[];
 }
 
-export const ARTICLES: Article[] = [
+const BASE_ARTICLES: Article[] = [
   {
     slug: "how-to-choose-vps-location-and-cpu",
     kind: "blog",
@@ -109,3 +111,11 @@ export const ARTICLES: Article[] = [
   },
   ...MORE_ARTICLES,
 ];
+
+/** Longer, checked versions replace the short ones with the same slug. */
+export const ARTICLES: Article[] = BASE_ARTICLES.map((a) => ({ ...a, ...DEEP[a.slug], ...DEEP2[a.slug] }));
+
+/** Account and panel how-tos for existing customers: useful to them, but too short to rank, so kept out of search. */
+const NOINDEX_CATEGORIES = new Set(["Billing", "Game Panel"]);
+export const isIndexable = (a: Article) => !NOINDEX_CATEGORIES.has(a.category);
+export const articlePath = (a: Article) => `/${a.kind === "blog" ? "blog" : "guides"}/${a.slug}`;

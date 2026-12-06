@@ -35,7 +35,7 @@ export default function VdsHostingPage() {
         badge="100% Dedicated CPU Slices · India"
         title={<>India <span className="serif-it font-normal">Virtual Dedicated</span> Servers</>}
         subtitle="Dedicated Intel® Xeon® & AMD EPYC™ CPU cores with ECC RAM and Enterprise NVMe in Noida & Delhi."
-        image="/images/vps.png"
+        image="/images/vps.webp"
       />
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
 
@@ -48,7 +48,7 @@ export default function VdsHostingPage() {
               family === "xeon-vds" ? "btn-lime" : "text-[var(--muted)]"
             }`}
           >
-            <img src="/cpu/intel.png" alt="Intel Xeon" className="h-4 w-4 rounded-sm object-contain" />
+            <img loading="lazy" decoding="async" src="/cpu/intel.png" alt="Intel Xeon" className="h-4 w-4 rounded-sm object-contain" />
             Intel® Xeon® VDS
           </button>
           <button
@@ -58,7 +58,7 @@ export default function VdsHostingPage() {
               family === "epyc-vds" ? "btn-lime" : "text-[var(--muted)]"
             }`}
           >
-            <img src="/cpu/epyc.png" alt="AMD EPYC" className="h-4 w-4 rounded-sm object-contain" />
+            <img loading="lazy" decoding="async" src="/cpu/epyc.png" alt="AMD EPYC" className="h-4 w-4 rounded-sm object-contain" />
             AMD EPYC™ VDS
           </button>
         </div>

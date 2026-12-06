@@ -25,7 +25,7 @@ export default function CreatorsSection() {
             <div className="mt-4 flex flex-wrap items-center justify-center gap-2 text-xs font-semibold">
               {c.country && (
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border)] bg-[var(--bg)] px-2.5 py-1">
-                  {c.flag && <img src={c.flag} alt="" className="h-3 w-4 rounded-sm object-cover" />}
+                  {c.flag && <img loading="lazy" decoding="async" src={c.flag} alt="" className="h-3 w-4 rounded-sm object-cover" />}
                   {c.flag ? c.country : `🇵🇰 ${c.country}`}
                 </span>
               )}

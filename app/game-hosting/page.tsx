@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Link from "next/link";
 import catalog from "../../src/data/catalog.json";
 import { useCurrency } from "../../src/context/CurrencyContext";
 import PageIntro from "../../src/components/PageIntro";
@@ -20,6 +21,7 @@ export default function GameHostingPage() {
       {groups.map((g) => (
         <section key={g.id} id={g.id} className="mx-auto max-w-4xl scroll-mt-24 px-4 pt-12 sm:px-6">
           <h2 className="mb-5 text-2xl font-extrabold">{g.title}</h2>
+          {g.id === "rust" && <p className="-mt-3 mb-5 text-sm text-[var(--muted)]">Details, sizing and setup help are on the <Link href="/rust-hosting" className="font-bold hover:underline">Rust server hosting page</Link>.</p>}
           <div className="grid gap-5 sm:grid-cols-2">
             {(g.plans as any[]).map((p) => (
               <div key={p.id} className="card-clean flex flex-col rounded-3xl p-6">

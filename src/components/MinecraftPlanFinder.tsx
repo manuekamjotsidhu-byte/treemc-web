@@ -86,7 +86,7 @@ export default function MinecraftPlanFinder({ region = "India" }: { region?: "In
                   : "text-[var(--muted)] hover:text-[var(--ink)]"
               }`}
             >
-              <img src={r === "India" ? "/flags/india.png" : "/flags/dubai.png"} alt={r} className="h-3.5 w-5 rounded-sm object-cover" />
+              <img loading="lazy" decoding="async" src={r === "India" ? "/flags/india.png" : "/flags/dubai.png"} alt={r} className="h-3.5 w-5 rounded-sm object-cover" />
               {r}
             </button>
           ))}
@@ -179,7 +179,7 @@ export default function MinecraftPlanFinder({ region = "India" }: { region?: "In
               <div>
                 <div className="flex items-center justify-between gap-2">
                   <span className="inline-flex items-center gap-2 text-xs font-bold">
-                    <img src={opt.img} alt={opt.tier} className="h-4 w-4 rounded-sm object-contain" />
+                    <img loading="lazy" decoding="async" src={opt.img} alt={opt.tier} className="h-4 w-4 rounded-sm object-contain" />
                     {opt.tier}
                   </span>
                   {opt.recommended && (

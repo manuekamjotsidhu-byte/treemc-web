@@ -130,7 +130,7 @@ export default function MacPanelShowcase() {
             <div className="overflow-hidden rounded-[42px] border-[7px] border-slate-900 bg-slate-950 shadow-2xl dark:border-slate-800">
               <div className="flex items-center justify-between bg-slate-950 px-5 pt-3 pb-1 text-[10px] font-bold text-white">
                 <span>9:41</span>
-                <div className="h-5 w-24 rounded-full bg-black shadow-inner" aria-label="Dynamic Island" />
+                <div className="h-5 w-24 rounded-full bg-black shadow-inner" />
                 <span>5G</span>
               </div>
               <ConsoleBody
@@ -222,7 +222,7 @@ export default function MacPanelShowcase() {
                       <div className="truncate text-[10px] text-[var(--muted)]">{ev.sub}</div>
                     </div>
                   </div>
-                  <span className="shrink-0 text-[10px] font-medium text-emerald-600 dark:text-sky-400">{ev.time}</span>
+                  <span className="shrink-0 text-[10px] font-medium text-emerald-700 dark:text-sky-400">{ev.time}</span>
                 </div>
               );
             })}

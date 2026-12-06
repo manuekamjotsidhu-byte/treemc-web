@@ -12,10 +12,12 @@ export default function PlanSpecs({ specs }: { specs: Spec[] }) {
         const Icon = ICONS[icon];
         return (
           <div key={label} className="flex items-center gap-2.5 px-3 py-2.5">
-            <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">
-              <Icon className="h-3.5 w-3.5" />
-            </span>
-            <dt className="shrink-0 text-[11px] font-medium text-[var(--muted)]">{label}</dt>
+            <dt className="flex shrink-0 items-center gap-2.5 text-[11px] font-medium text-[var(--muted)]">
+              <span aria-hidden="true" className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">
+                <Icon className="h-3.5 w-3.5" />
+              </span>
+              {label}
+            </dt>
             <dd className="ml-auto min-w-0 text-right text-xs font-bold leading-snug [overflow-wrap:anywhere]">{value}</dd>
           </div>
         );

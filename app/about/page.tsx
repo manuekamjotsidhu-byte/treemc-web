@@ -4,11 +4,19 @@ import PageIntro from "../../src/components/PageIntro";
 import CreatorsSection from "../../src/components/CreatorsSection";
 import { WhyTreeMC } from "../../src/components/HomeExtras";
 
-export const metadata = { title: "About | TreeMC", description: "Who runs TreeMC Host and what we offer." };
+import { pageMeta, breadcrumbLd } from "../../src/lib/seo";
+import JsonLd from "../../src/components/JsonLd";
+
+export const metadata = pageMeta({
+  title: "About TreeMC Host – Who We Are & What We Host",
+  description: "TreeMC Host is run by founder Abdullah and Ekamjot Singh (CEO & CTO). Learn what we host: Minecraft and game servers, VPS, VDS, Windows RDP, bots and web hosting.",
+  path: "/about",
+});
 
 export default function AboutPage() {
   return (
     <div>
+      <JsonLd data={breadcrumbLd([{ name: "About", path: "/about" }])} />
       <PageIntro kicker="About us" title={<>Meet <span className="serif-it font-normal">TreeMC</span></>} text="TreeMC Host provides Minecraft and game hosting, bots, web hosting, VPS, VDS and Windows RDP." />
       <div className="mx-auto grid max-w-3xl gap-4 px-4 pt-10 sm:grid-cols-2 sm:px-6">
         {[["Abdullah", "Founder & CEO"], ["Ekamjot Singh", "CEO & CTO"]].map(([name, role]) => (
@@ -21,7 +29,19 @@ export default function AboutPage() {
       </div>
       <WhyTreeMC />
       <CreatorsSection />
-      <p className="pb-16 text-center text-sm"><Link href="/support" className="font-bold hover:underline">Talk to us →</Link></p>
+      <div className="mx-auto max-w-3xl space-y-3 px-4 pb-12 text-sm leading-relaxed text-[var(--muted)] sm:px-6">
+        <h2 className="text-xl font-extrabold text-[var(--ink)]">What we host and where</h2>
+        <p>
+          Minecraft hosting runs in <Link href="/locations" className="font-bold hover:underline">India (Noida / Delhi) and Dubai</Link>. Cloud VPS is available in India, Germany, Singapore, the USA and Canada on{" "}
+          <Link href="/vps/intel-xeon" className="font-bold hover:underline">Intel Xeon</Link> and <Link href="/vps/amd-epyc" className="font-bold hover:underline">AMD EPYC</Link> processors. We also offer{" "}
+          <Link href="/rdp-hosting" className="font-bold hover:underline">Windows RDP</Link>, <Link href="/bot-hosting" className="font-bold hover:underline">bot hosting</Link>, <Link href="/webhosting" className="font-bold hover:underline">web hosting</Link>,{" "}
+          <Link href="/vds-hosting" className="font-bold hover:underline">VDS</Link> and <Link href="/game-hosting" className="font-bold hover:underline">game servers</Link>.
+        </p>
+        <p>
+          How we run the service is written down in our <Link href="/terms" className="font-bold hover:underline">Terms</Link>, <Link href="/sla" className="font-bold hover:underline">SLA</Link>, <Link href="/refund-policy" className="font-bold hover:underline">Refund Policy</Link> and <Link href="/privacy" className="font-bold hover:underline">Privacy Policy</Link>.
+        </p>
+      </div>
+      <p className="pb-16 text-center text-sm"><Link href="/contact" className="font-bold hover:underline">Contact us →</Link></p>
     </div>
   );
 }

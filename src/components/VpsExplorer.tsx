@@ -33,7 +33,7 @@ const LOCATIONS = [
   { id: "India", label: "India (Noida / Delhi)", flag: "/flags/india.png" },
   { id: "Germany", label: "Germany (Frankfurt)", flag: "/flags/germany.png" },
   { id: "Singapore", label: "Singapore", flag: "/flags/singapore.png" },
-  { id: "USA", label: "USA", flag: "/flags/usa.png" },
+  { id: "USA", label: "USA", flag: "/flags/usa.webp" },
   { id: "Canada", label: "Canada", flag: "/flags/canada.png" },
 ];
 
@@ -95,7 +95,7 @@ export function VpsConfigurator() {
           <div>
             <label className="mb-2 block text-xs font-bold uppercase tracking-wider text-[var(--muted)]">Location</label>
             <div className="rv card-clean flex items-center gap-3 rounded-2xl px-3.5 py-2.5">
-              <img src={calcFlag} alt={`${calcLoc} flag`} className="h-4 w-6 rounded object-cover shrink-0" />
+              <img loading="lazy" decoding="async" src={calcFlag} alt={`${calcLoc} flag`} className="h-4 w-6 rounded object-cover shrink-0" />
               <select
                 aria-label="Calculator VPS location"
                 value={calcLoc}
@@ -194,7 +194,7 @@ export default function VpsExplorer() {
     <div className="space-y-16">
       <div>
         <div className="rv card-clean mx-auto mb-6 flex max-w-sm items-center gap-3 rounded-2xl px-4 py-2.5">
-          <img src={activeFlag} alt={`${location} flag`} className="h-4 w-6 rounded object-cover shrink-0" />
+          <img loading="lazy" decoding="async" src={activeFlag} alt={`${location} flag`} className="h-4 w-6 rounded object-cover shrink-0" />
           <select
             aria-label="Select VPS location"
             value={location}
@@ -224,7 +224,7 @@ export default function VpsExplorer() {
                     : "border border-[var(--border)] bg-[var(--surface)] text-[var(--muted)] hover:text-[var(--ink)]"
                 }`}
               >
-                <img src={cpuImg} alt="" className="h-4 w-4 rounded-sm object-contain" />
+                <img loading="lazy" decoding="async" src={cpuImg} alt="" className="h-4 w-4 rounded-sm object-contain" />
                 {fam}
               </button>
             );
