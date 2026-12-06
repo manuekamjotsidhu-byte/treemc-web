@@ -4,3 +4,4 @@ out/
 __pycache__/
 *.log
 render_*.png
+tsconfig.tsbuildinfo
