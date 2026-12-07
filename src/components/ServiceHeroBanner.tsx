@@ -10,7 +10,7 @@ interface ServiceHeroBannerProps {
 export default function ServiceHeroBanner({ badge, title, subtitle, image }: ServiceHeroBannerProps) {
   return (
     <section className="relative overflow-hidden border-b border-[var(--border)] bg-white py-16 dark:bg-[#080c14] sm:py-24">
-      <img
+      <img width="1280" height="715"
         src={image}
         alt=""
         aria-hidden="true"

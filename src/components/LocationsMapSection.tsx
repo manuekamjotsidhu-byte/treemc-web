@@ -60,7 +60,7 @@ export default function LocationsMapSection() {
                         : "border-[var(--border)] bg-[var(--bg)] text-[var(--ink)] hover:border-slate-400/50"
                     }`}
                   >
-                    <img loading="lazy" decoding="async" src={r.flag} alt={r.name} className="h-4 w-6 rounded object-cover shrink-0" />
+                    <img width="24" height="16" loading="lazy" decoding="async" src={r.flag} alt={r.name} className="h-4 w-6 rounded object-cover shrink-0" />
                     <div className="min-w-0">
                       <div className="truncate text-xs font-bold">{r.name}</div>
                       <div className={`truncate text-[10px] ${isSelected ? "opacity-80" : "text-[var(--muted)]"}`}>{r.city}</div>
@@ -72,7 +72,7 @@ export default function LocationsMapSection() {
 
             <div className="rounded-2xl border border-[var(--border)] bg-[var(--bg)] p-5">
               <div className="flex items-center gap-3">
-                <img loading="lazy" decoding="async" src={active.flag} alt={active.name} className="h-6 w-9 rounded object-cover" />
+                <img width="36" height="24" loading="lazy" decoding="async" src={active.flag} alt={active.name} className="h-6 w-9 rounded object-cover" />
                 <div>
                   <h3 className="text-lg font-extrabold">{active.name}</h3>
                   <p className="text-xs text-[var(--muted)]">{active.city}</p>
@@ -92,7 +92,7 @@ export default function LocationsMapSection() {
           {/* Right Interactive World Map */}
           <div className="relative flex items-center justify-center overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--bg)] p-4 lg:col-span-7">
             <div className="relative w-full">
-              <img
+              <img width="201" height="97"
                 src="/images/world-map.svg"
                 alt="TreeMC Global Network Map"
                 className="w-full h-auto opacity-45 dark:invert dark:opacity-35 select-none pointer-events-none"

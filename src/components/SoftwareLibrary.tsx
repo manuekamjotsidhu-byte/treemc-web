@@ -27,7 +27,7 @@ export default function SoftwareLibrary({ heading = true }: { heading?: boolean 
           return (
             <div key={x.name} className="card-clean flex flex-col overflow-hidden rounded-3xl transition hover:-translate-y-0.5">
               <div className="relative h-28 bg-slate-100">
-                <img src={x.img} alt={x.name} loading="lazy" className={`absolute h-full w-full ${photo ? "inset-0 object-cover" : "inset-0 object-contain p-5"}`} />
+                <img width="400" height="300" src={x.img} alt={x.name} loading="lazy" className={`absolute h-full w-full ${photo ? "inset-0 object-cover" : "inset-0 object-contain p-5"}`} />
               </div>
               <div className="flex grow flex-col p-4">
                 <h3 className="text-sm font-bold">{x.name}</h3>

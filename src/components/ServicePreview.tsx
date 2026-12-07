@@ -5,7 +5,7 @@ export function ServicePreview({ kind }: { kind: "minecraft" | "rust" | "fps" | 
   if (kind === "minecraft") {
     return (
       <div className="relative h-36 w-full overflow-hidden rounded-2xl bg-slate-900">
-        <img loading="lazy" decoding="async" src="/images/minecraft-banner.webp" alt="Minecraft Hosting" className="h-full w-full object-cover opacity-90" />
+        <img width="1280" height="715" loading="lazy" decoding="async" src="/images/minecraft-banner.webp" alt="Minecraft Hosting" className="h-full w-full object-cover opacity-90" />
         <span className="absolute bottom-2.5 left-2.5 rounded-full bg-black/70 px-2.5 py-1 text-[10px] font-bold text-white backdrop-blur-sm">
           Java &amp; Bedrock · 20 TPS
         </span>
@@ -15,7 +15,7 @@ export function ServicePreview({ kind }: { kind: "minecraft" | "rust" | "fps" | 
   if (kind === "rust") {
     return (
       <div className="relative h-36 w-full overflow-hidden rounded-2xl bg-slate-900">
-        <img loading="lazy" decoding="async" src="/images/rust-banner.webp" alt="Rust Hosting" className="h-full w-full object-cover opacity-90" />
+        <img width="1280" height="715" loading="lazy" decoding="async" src="/images/rust-banner.webp" alt="Rust Hosting" className="h-full w-full object-cover opacity-90" />
         <span className="absolute bottom-2.5 left-2.5 rounded-full bg-black/70 px-2.5 py-1 text-[10px] font-bold text-white backdrop-blur-sm">
           Oxide / uMod · Wipe Ready
         </span>
@@ -25,7 +25,7 @@ export function ServicePreview({ kind }: { kind: "minecraft" | "rust" | "fps" | 
   if (kind === "fps") {
     return (
       <div className="relative h-36 w-full overflow-hidden rounded-2xl bg-slate-900">
-        <img loading="lazy" decoding="async" src="/images/fps-banner.webp" alt="FPS & Source Games" className="h-full w-full object-cover opacity-90" />
+        <img width="1280" height="715" loading="lazy" decoding="async" src="/images/fps-banner.webp" alt="FPS & Source Games" className="h-full w-full object-cover opacity-90" />
         <span className="absolute bottom-2.5 left-2.5 rounded-full bg-black/70 px-2.5 py-1 text-[10px] font-bold text-white backdrop-blur-sm">
           CS:GO · GMod · TF2 · ARK
         </span>
@@ -35,7 +35,7 @@ export function ServicePreview({ kind }: { kind: "minecraft" | "rust" | "fps" | 
   if (kind === "vps") {
     return (
       <div className="relative h-36 w-full overflow-hidden rounded-2xl bg-slate-100 dark:bg-slate-900">
-        <img loading="lazy" decoding="async" src="/images/vps.webp" alt="Cloud VPS" className="h-full w-full object-cover" />
+        <img width="1280" height="855" loading="lazy" decoding="async" src="/images/vps.webp" alt="Cloud VPS" className="h-full w-full object-cover" />
         <span className="absolute bottom-2.5 left-2.5 rounded-full bg-black/70 px-2.5 py-1 text-[10px] font-bold text-white backdrop-blur-sm">
           KVM Root · 5 Countries
         </span>
@@ -45,7 +45,7 @@ export function ServicePreview({ kind }: { kind: "minecraft" | "rust" | "fps" | 
   if (kind === "rdp") {
     return (
       <div className="relative h-36 w-full overflow-hidden rounded-2xl bg-sky-50 dark:bg-slate-900">
-        <img loading="lazy" decoding="async" src="/images/rdp-service.webp" alt="Windows RDP Hosting" className="h-full w-full object-cover" />
+        <img width="1280" height="1280" loading="lazy" decoding="async" src="/images/rdp-service.webp" alt="Windows RDP Hosting" className="h-full w-full object-cover" />
         <span className="absolute bottom-2.5 left-2.5 rounded-full bg-black/70 px-2.5 py-1 text-[10px] font-bold text-white backdrop-blur-sm">
           Windows Server · 1 Gbps RDP
         </span>
@@ -87,7 +87,7 @@ export function ServicePreview({ kind }: { kind: "minecraft" | "rust" | "fps" | 
         <span className="inline-flex items-center gap-1.5 rounded-lg bg-slate-900 px-2.5 py-1 text-[10px] font-bold text-white dark:bg-white dark:text-slate-950">
           <Server className="h-3 w-3" /> Dedicated Slices
         </span>
-        <div className="flex items-center gap-1.5"><img loading="lazy" decoding="async" src="/cpu/intel.png" alt="Intel Xeon" className="h-6 w-6 rounded object-contain" /><img loading="lazy" decoding="async" src="/cpu/epyc.png" alt="AMD EPYC" className="h-6 w-6 rounded object-contain" /></div>
+        <div className="flex items-center gap-1.5"><img width="24" height="24" loading="lazy" decoding="async" src="/cpu/intel.png" alt="Intel Xeon" className="h-6 w-6 rounded object-contain" /><img width="24" height="24" loading="lazy" decoding="async" src="/cpu/epyc.png" alt="AMD EPYC" className="h-6 w-6 rounded object-contain" /></div>
       </div>
       <div className="flex items-center gap-2 rounded-xl border border-[var(--border)] bg-white/90 p-2.5 text-[10px] font-semibold text-slate-800 dark:bg-slate-950/80 dark:text-slate-200">
         <Cpu className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" /> 100% Dedicated Xeon & EPYC Cores · Noida

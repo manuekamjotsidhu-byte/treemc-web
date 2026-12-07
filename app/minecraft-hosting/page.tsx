@@ -47,7 +47,7 @@ export default function MinecraftPage() {
                 region === r ? "bg-slate-900 text-white dark:bg-white dark:text-slate-950" : "text-[var(--muted)]"
               }`}
             >
-              <img loading="lazy" decoding="async" src={r === "India" ? "/flags/india.png" : "/flags/dubai.png"} alt={r} className="h-4 w-6 rounded object-cover" />
+              <img width="24" height="16" loading="lazy" decoding="async" src={r === "India" ? "/flags/india.png" : "/flags/dubai.png"} alt={r} className="h-4 w-6 rounded object-cover" />
               {r === "India" ? "India (Noida / Delhi)" : "Dubai (UAE)"}
             </button>
           ))}
@@ -61,7 +61,7 @@ export default function MinecraftPage() {
               cpuFamily === "xeon" ? "btn-lime" : "text-[var(--muted)]"
             }`}
           >
-            <img loading="lazy" decoding="async" src="/cpu/intel.png" alt="Intel Xeon" className="h-4 w-4 rounded-sm object-contain" />
+            <img width="16" height="16" loading="lazy" decoding="async" src="/cpu/intel.png" alt="Intel Xeon" className="h-4 w-4 rounded-sm object-contain" />
             Intel® Xeon®
           </button>
           <button
@@ -71,7 +71,7 @@ export default function MinecraftPage() {
               cpuFamily === "epyc" ? "btn-lime" : "text-[var(--muted)]"
             }`}
           >
-            <img loading="lazy" decoding="async" src="/cpu/epyc.png" alt="AMD EPYC" className="h-4 w-4 rounded-sm object-contain" />
+            <img width="16" height="16" loading="lazy" decoding="async" src="/cpu/epyc.png" alt="AMD EPYC" className="h-4 w-4 rounded-sm object-contain" />
             AMD EPYC™
           </button>
         </div>

@@ -121,7 +121,7 @@ export function OsAndPanelShowcase() {
           <div className="mt-6 flex flex-wrap gap-2.5">
             {osList.map((os) => (
               <span key={os.name} className="inline-flex items-center gap-2 rounded-full border border-[var(--border)] bg-[var(--bg)] px-3.5 py-1.5 text-xs font-semibold">
-                <img loading="lazy" decoding="async" src={os.img} alt={os.name} className="h-4 w-4 object-contain" />
+                <img width="16" height="16" loading="lazy" decoding="async" src={os.img} alt={os.name} className="h-4 w-4 object-contain" />
                 {os.name}
               </span>
             ))}

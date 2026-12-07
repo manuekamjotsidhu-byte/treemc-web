@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="mx-auto grid max-w-6xl gap-8 px-4 pt-14 pb-8 sm:grid-cols-2 lg:grid-cols-5 sm:px-6">
         <div className="lg:col-span-1">
           <div className="flex items-center gap-2 text-[var(--ink)]">
-            <img loading="lazy" decoding="async" src="/treemc-icon.png" alt="TreeMC" className="h-7 w-7 rounded-lg" />
+            <img width="28" height="28" loading="lazy" decoding="async" src="/treemc-icon.png" alt="TreeMC" className="h-7 w-7 rounded-lg" />
             <span className="text-base font-extrabold tracking-tight">
               <span>Tree</span><span className="text-blue-600 dark:text-blue-400">MC</span>
             </span>

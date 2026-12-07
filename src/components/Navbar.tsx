@@ -67,7 +67,7 @@ export default function Navbar() {
     <div className={`sticky z-50 px-2.5 sm:px-6 transition-all duration-200 ${scrolled ? "top-2" : "top-3"}`}>
       <header className={`mx-auto flex max-w-6xl items-center justify-between gap-2 rounded-full border border-[var(--border)] bg-[var(--surface)]/95 px-3 py-2 sm:px-4 backdrop-blur-xl transition-shadow duration-200 ${scrolled ? "shadow-xl shadow-slate-900/10" : "shadow-md shadow-slate-900/5"}`}>
         <Link href="/" className="flex items-center gap-2 shrink-0 pl-1">
-          <img src="/treemc-icon.png" alt="TreeMC" className="h-7 w-7 rounded-lg object-contain" />
+          <img width="28" height="28" src="/treemc-icon.png" alt="TreeMC" className="h-7 w-7 rounded-lg object-contain" />
           <span className="text-base font-extrabold tracking-tight">
             <span>Tree</span><span className="text-blue-600 dark:text-blue-400">MC</span>
           </span>

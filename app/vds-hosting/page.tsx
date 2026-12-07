@@ -48,7 +48,7 @@ export default function VdsHostingPage() {
               family === "xeon-vds" ? "btn-lime" : "text-[var(--muted)]"
             }`}
           >
-            <img loading="lazy" decoding="async" src="/cpu/intel.png" alt="Intel Xeon" className="h-4 w-4 rounded-sm object-contain" />
+            <img width="16" height="16" loading="lazy" decoding="async" src="/cpu/intel.png" alt="Intel Xeon" className="h-4 w-4 rounded-sm object-contain" />
             Intel® Xeon® VDS
           </button>
           <button
@@ -58,7 +58,7 @@ export default function VdsHostingPage() {
               family === "epyc-vds" ? "btn-lime" : "text-[var(--muted)]"
             }`}
           >
-            <img loading="lazy" decoding="async" src="/cpu/epyc.png" alt="AMD EPYC" className="h-4 w-4 rounded-sm object-contain" />
+            <img width="16" height="16" loading="lazy" decoding="async" src="/cpu/epyc.png" alt="AMD EPYC" className="h-4 w-4 rounded-sm object-contain" />
             AMD EPYC™ VDS
           </button>
         </div>
