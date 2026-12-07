@@ -17,6 +17,7 @@ import { HelpAndCommunity, LatestPosts } from "../components/HomeExtras";
 import SoftwareLibrary from "../components/SoftwareLibrary";
 import PopularPlans from "../components/PopularPlans";
 import MinecraftPlanFinder from "../components/MinecraftPlanFinder";
+import TrustpilotCard from "./TrustpilotCard";
 
 const HOME_FAQ = [
   { q: "Where are TreeMC servers located?", a: "We operate Cloud VPS in India, Germany, Singapore, USA, and Canada; Minecraft & Game servers in India (Noida / Delhi) and Dubai (UAE); and Windows RDP / VDS in India." },
@@ -168,6 +169,8 @@ export default function HomePage() {
       <SoftwareLibrary />
 
       <CreatorsSection />
+
+      <TrustpilotCard />
 
       <PanelFeatures />
 
