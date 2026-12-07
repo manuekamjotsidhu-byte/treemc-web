@@ -1,4 +1,5 @@
 import { MORE_ARTICLES } from "./articles-more";
+import { FIX_ARTICLES } from "./articles-fixes";
 import { DEEP } from "./articles-deep";
 import { DEEP2 } from "./articles-deep2";
 
@@ -110,6 +111,7 @@ const BASE_ARTICLES: Article[] = [
     ],
   },
   ...MORE_ARTICLES,
+  ...FIX_ARTICLES,
 ];
 
 /** Longer, checked versions replace the short ones with the same slug. */
