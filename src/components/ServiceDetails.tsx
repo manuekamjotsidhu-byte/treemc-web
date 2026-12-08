@@ -136,12 +136,11 @@ export function OsAndPanelShowcase() {
             <span className="ml-2">root@treemc-node:~#</span>
           </div>
           <div className="space-y-2 leading-relaxed">
-            <p><span className="text-emerald-600 dark:text-emerald-400">$</span> lscpu | grep &quot;Model name&quot;</p>
-            <p className="text-[var(--muted)]">Model name: AMD EPYC Milan / Ryzen 9 / Xeon Gold</p>
-            <p><span className="text-emerald-600 dark:text-emerald-400">$</span> fio --name=nvme-randread --rw=randread --bs=4k</p>
-            <p className="text-[var(--muted)]">READ: bw=3,840MiB/s (4.0GB/s), IOPS=983k</p>
-            <p><span className="text-emerald-600 dark:text-emerald-400">$</span> ping -c 3 sg.treemchost.pro</p>
-            <p className="text-emerald-600 dark:text-emerald-400">64 bytes: icmp_seq=1 ttl=57 time=14.2 ms</p>
+            <p className="text-[var(--muted)]"># Example first commands on a Debian or Ubuntu VPS</p>
+            <p><span className="text-emerald-600 dark:text-emerald-400">$</span> ssh root@your-server-ip</p>
+            <p><span className="text-emerald-600 dark:text-emerald-400">$</span> apt update &amp;&amp; apt upgrade -y</p>
+            <p><span className="text-emerald-600 dark:text-emerald-400">$</span> apt install docker.io</p>
+            <p><span className="text-emerald-600 dark:text-emerald-400">$</span> systemctl enable --now docker</p>
           </div>
         </div>
       </div>

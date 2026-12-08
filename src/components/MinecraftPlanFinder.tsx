@@ -3,7 +3,7 @@
 import React, { useMemo, useState } from "react";
 import { Check, Cpu, HardDrive, ShieldCheck, Sliders, Users } from "lucide-react";
 import PlanSpecs from "./PlanSpecs";
-import { orderUrl } from "../lib/order";
+import { inRegion, orderUrl } from "../lib/order";
 import catalog from "../data/catalog.json";
 import { useCurrency } from "../context/CurrencyContext";
 
@@ -33,14 +33,14 @@ export default function MinecraftPlanFinder({ region = "India" }: { region?: "In
   }, [players, workload]);
 
   const xeonMatch = useMemo(() => {
-    const sorted = [...catalog.mcBudget].sort((a, b) => parseRamGB(a.ram) - parseRamGB(b.ram));
+    const sorted = catalog.mcBudget.map((p) => inRegion(p, selectedRegion)).sort((a, b) => parseRamGB(a.ram) - parseRamGB(b.ram));
     return sorted.find((p) => parseRamGB(p.ram) >= recommendedRam) || sorted[sorted.length - 1];
-  }, [recommendedRam]);
+  }, [recommendedRam, selectedRegion]);
 
   const epycMatch = useMemo(() => {
-    const sorted = [...catalog.mcPerf].sort((a, b) => parseRamGB(a.ram) - parseRamGB(b.ram));
+    const sorted = catalog.mcPerf.map((p) => inRegion(p, selectedRegion)).sort((a, b) => parseRamGB(a.ram) - parseRamGB(b.ram));
     return sorted.find((p) => parseRamGB(p.ram) >= recommendedRam) || sorted[sorted.length - 1];
-  }, [recommendedRam]);
+  }, [recommendedRam, selectedRegion]);
 
   const options = [
     {

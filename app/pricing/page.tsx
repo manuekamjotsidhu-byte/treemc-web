@@ -4,7 +4,7 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { Check } from "lucide-react";
 import PlanSpecs from "../../src/components/PlanSpecs";
-import { orderUrl } from "../../src/lib/order";
+import { inRegion, orderUrl } from "../../src/lib/order";
 import catalog from "../../src/data/catalog.json";
 import { useCurrency } from "../../src/context/CurrencyContext";
 import VpsExplorer, { VpsConfigurator } from "../../src/components/VpsExplorer";
@@ -115,7 +115,7 @@ const COMMON_PLANS: {
       { icon: "cpu", text: "100% vCPU (Intel® Xeon®)" },
       { icon: "ram", text: "2 GB RAM" },
       { icon: "storage", text: "10 GB NVMe SSD" },
-      { icon: "network", text: "1 Offsite Backup" },
+      { icon: "network", text: "3 Offsite Backups" },
       { icon: "shield", text: "DDoS Protection" },
       { icon: "runtime", text: "Pterodactyl Panel + SFTP" },
     ],
@@ -219,13 +219,13 @@ export default function PricingPage() {
 
   const minecraftPlans = [
     ...catalog.mcBudget.map((p) => ({
-      ...p,
+      ...inRegion(p, "India"),
       badge: "Intel® Xeon®",
       subtitle: "India (Noida) · Java & Bedrock",
       href: orderUrl(p, "India"),
     })),
     ...catalog.mcPerf.map((p) => ({
-      ...p,
+      ...inRegion(p, "India"),
       badge: "AMD EPYC™",
       subtitle: "India (Noida / Delhi) · High-Clock",
       href: orderUrl(p, "India"),

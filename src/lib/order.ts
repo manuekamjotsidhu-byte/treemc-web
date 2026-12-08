@@ -12,3 +12,8 @@ export function orderUrl(plan: { billingUrl?: string } | undefined, region?: "In
   }
   return `${url}/checkout`;
 }
+
+/** India Minecraft plans have their own specs; the top-level ones are Dubai's. */
+export function inRegion<T extends object>(plan: T, region: "India" | "Dubai"): T {
+  return region === "India" && "india" in plan ? { ...plan, ...(plan as T & { india: Partial<T> }).india } : plan;
+}

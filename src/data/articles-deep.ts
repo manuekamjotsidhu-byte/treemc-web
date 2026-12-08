@@ -257,7 +257,7 @@ export const DEEP: Record<string, Partial<Article>> = {
       {
         heading: "Our plan sizes",
         body:
-          "Intel Xeon plans: Sprout 2 GB, Acorn 3 GB, Sapling 4 GB, Shrub 5 GB, Birch 6 GB, Grove 8 GB, Forest 12 GB, Canopy 16 GB, Redwood 24 GB, Titan Oak 32 GB. AMD EPYC plans: Ember 2 GB, Flare 3 GB, Spark 4 GB, Pulse 6 GB, Surge 8 GB, Storm 12 GB, Blaze 16 GB, Supernova 24 GB, Titan 32 GB. The plan pages show the current CPU share, storage and price for each.",
+          "Memory differs by region. India, Intel Xeon: Sprout 2 GB, Acorn 4 GB, Sapling 6 GB, Shrub 8 GB, Birch 10 GB, Grove 12 GB, Forest 16 GB, Canopy 20 GB, Redwood 24 GB, Titan Oak 32 GB. India, AMD EPYC: Ember 2 GB, Flare 4 GB, Spark 6 GB, Pulse 8 GB, Surge 12 GB, Storm 16 GB, Blaze 24 GB, Supernova 32 GB, Titan 48 GB. Dubai, Intel Xeon: Sprout 2 GB, Acorn 3 GB, Sapling 4 GB, Shrub 5 GB, Birch 6 GB, Grove 8 GB, Forest 12 GB, Canopy 16 GB, Redwood 24 GB, Titan Oak 32 GB. Dubai, AMD EPYC: Ember 2 GB, Flare 3 GB, Spark 4 GB, Pulse 6 GB, Surge 8 GB, Storm 12 GB, Blaze 16 GB, Supernova 24 GB, Titan 32 GB. The plan pages show the current CPU share, storage and price for each.",
       },
       {
         heading: "RAM is for the world, CPU is for the tick",

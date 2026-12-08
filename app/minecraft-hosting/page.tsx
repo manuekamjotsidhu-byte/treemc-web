@@ -5,7 +5,7 @@ import { MinecraftExtras } from "../../src/components/MinecraftExtras";
 import React, { useState } from "react";
 import { Check, Cpu, HardDrive, ShieldCheck } from "lucide-react";
 import PlanSpecs from "../../src/components/PlanSpecs";
-import { orderUrl } from "../../src/lib/order";
+import { inRegion, orderUrl } from "../../src/lib/order";
 import catalog from "../../src/data/catalog.json";
 import { useCurrency } from "../../src/context/CurrencyContext";
 import { CtaBanner, FaqSection, InfrastructureGrid } from "../../src/components/ServiceDetails";
@@ -24,7 +24,7 @@ export default function MinecraftPage() {
   const [region, setRegion] = useState<"India" | "Dubai">("India");
   const [cpuFamily, setCpuFamily] = useState<"xeon" | "epyc" | "ryzen">("xeon");
 
-  const plans = cpuFamily === "xeon" ? catalog.mcBudget : cpuFamily === "epyc" ? catalog.mcPerf : catalog.mcRyzen;
+  const plans = (cpuFamily === "xeon" ? catalog.mcBudget : cpuFamily === "epyc" ? catalog.mcPerf : catalog.mcRyzen).map((p) => inRegion(p, region));
   const cpuLabel = cpuFamily === "xeon" ? "Intel® Xeon®" : cpuFamily === "epyc" ? "AMD EPYC™" : "AMD Ryzen™ 9 9950X";
   const cpuShort = cpuFamily === "xeon" ? "Intel Xeon" : cpuFamily === "epyc" ? "AMD EPYC" : "Ryzen 9 9950X";
 

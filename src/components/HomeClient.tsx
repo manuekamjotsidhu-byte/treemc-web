@@ -2,12 +2,13 @@
 
 import React from "react";
 import Link from "next/link";
-import { ArrowUpRight, Bot, Check, Cloud, Cpu, Gamepad2, Gift, Globe, MessageSquare, Monitor, ShieldCheck, Terminal } from "lucide-react";
+import { ArrowUpRight, Bot, Check, Cloud, Cpu, Gamepad2, Gift, Globe, MessageSquare, Monitor, ShieldCheck } from "lucide-react";
 import { useCurrency } from "../context/CurrencyContext";
 import catalog from "../data/catalog.json";
-import { orderUrl } from "../lib/order";
+import { inRegion, orderUrl } from "../lib/order";
 import { FaqSection } from "./ServiceDetails";
 import Reveal from "./Reveal";
+import PanelDemo from "./PanelDemo";
 import LocationsMapSection from "./LocationsMapSection";
 import { LandingHighlights } from "./LandingHighlights";
 import CreatorsSection from "./CreatorsSection";
@@ -59,8 +60,8 @@ function Specs({ items }: { items: [string, string][] }) {
 
 export default function HomePage() {
   const { formatPrice } = useCurrency();
-  const grove = catalog.mcBudget.find((p) => p.id === "mc-grove") ?? catalog.mcBudget[0];
-  const sprout = catalog.mcBudget[0];
+  const grove = inRegion(catalog.mcBudget.find((p) => p.id === "mc-grove") ?? catalog.mcBudget[0], "India");
+  const sprout = inRegion(catalog.mcBudget[0], "India");
   const vps = catalog.vpsPlans[0];
   const rdp = catalog.rdpPlans[0];
   const bot = catalog.botPlans[0];
@@ -81,7 +82,7 @@ export default function HomePage() {
   ];
 
   const entry = [
-    { name: sprout.name, tag: "Minecraft", price: sprout.price, url: orderUrl(sprout, "India"), list: [`${sprout.ram} RAM`, sprout.cpu, sprout.nvme, `${sprout.backups} automated backup`, "DDoS protection"] },
+    { name: sprout.name, tag: "Minecraft", price: sprout.price, url: orderUrl(sprout, "India"), list: [`${sprout.ram} RAM`, sprout.cpu, sprout.nvme, `${sprout.backups} automated backups`, "DDoS protection"] },
     { name: bot.name, tag: "Bot Hosting", price: bot.price, url: orderUrl(bot), list: [bot.ram, bot.cpu, bot.storage, bot.runtime, "DDoS protection"] },
     { name: web.name, tag: "Web Hosting", price: web.price, url: orderUrl(web), list: [web.ram, web.cpu, web.storage, web.databases, web.backups] },
     { name: vps.name, tag: "Cloud VPS", price: vps.expectedSellingPrice, url: orderUrl(vps), list: [`${vps.ram} ECC RAM`, `${vps.vCores} vCores`, `${vps.storage} NVMe SSD`, vps.bandwidth, "DDoS protection"] },
@@ -127,29 +128,7 @@ export default function HomePage() {
         </div>
 
         <div className="relative mx-auto mt-12 h-[430px] max-w-5xl px-4 sm:h-[460px]">
-          {/* Plan preview, built from the real Grove plan */}
-          <div className="mx-auto w-full max-w-md rounded-t-[2.5rem] border-[10px] border-b-0 border-slate-950 bg-gradient-to-b from-emerald-700 to-emerald-900 text-white shadow-2xl">
-            <div className="mx-auto mt-2 h-5 w-28 rounded-full bg-slate-950" />
-            <div className="p-5 pb-0">
-              <p className="text-[11px] text-white/70">Panel preview</p>
-              <p className="text-sm font-bold">{grove.name} · Minecraft</p>
-              <p className="mt-4 text-5xl font-semibold tracking-tight">{grove.ram.replace(" GB", "")}<span className="ml-1 text-lg">GB RAM</span></p>
-              <div className="mt-4 flex gap-2 text-xs font-bold">
-                <span className="btn-lime rounded-xl px-5 py-2">Start</span>
-                <span className="rounded-xl bg-white px-5 py-2 text-slate-900">Restart</span>
-              </div>
-              <div className="mt-5 rounded-t-3xl bg-white p-4 pb-8 text-slate-900">
-                <p className="text-xs font-bold">In your panel</p>
-                <div className="mt-3 grid grid-cols-2 gap-2">
-                  {["Live console", "Files & SFTP", "Backups", "Version changer", "Plugins & mods", "Schedules"].map((t) => (
-                    <span key={t} className="flex items-center gap-2 rounded-xl bg-slate-100 px-3 py-3 text-[11px] font-semibold">
-                      <Terminal className="h-3.5 w-3.5 shrink-0 text-emerald-700" /> {t}
-                    </span>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </div>
+          <PanelDemo name={grove.name} ram={grove.ram.replace(" GB", "")} />
           <div className={`absolute left-4 top-24 hidden w-56 lg:block ${glass}`}>
             <p className="text-xs font-bold">{grove.name} resources</p>
             {[["CPU limit", grove.cpu.replace(" vCPU", "")], ["Memory", grove.ram], ["Storage", grove.nvme]].map(([k, v]) => (
@@ -161,7 +140,7 @@ export default function HomePage() {
           </div>
           <div className={`absolute right-4 top-36 hidden w-56 lg:block ${glass}`}>
             <p className="text-xs font-bold">Included</p>
-            {[`${grove.backups} automated backups`, "DDoS protection", "Java & Bedrock", "India or Dubai"].map((t) => (
+            {[`${grove.backups} automated backups`, "DDoS protection", "Java & Bedrock", "India plan"].map((t) => (
               <p key={t} className="mt-3 flex items-center gap-2 text-[11px] font-medium"><ShieldCheck className="h-3.5 w-3.5 text-emerald-600" /> {t}</p>
             ))}
           </div>
@@ -234,7 +213,7 @@ export default function HomePage() {
             </span>
             <span className="relative block">
               <span className="block rounded-2xl bg-white p-4 text-slate-900">
-                <span className="mb-3 block text-xs font-semibold">Example: {grove.name} · {formatPrice(grove.price)}/month</span>
+                <span className="mb-3 block text-xs font-semibold">Example: {grove.name} (India) · {formatPrice(grove.price)}/month</span>
                 <span className="grid grid-cols-3 gap-2">
                   {[["RAM", grove.ram], ["CPU", grove.cpu.replace(" vCPU", "")], ["NVMe", grove.nvme.replace(" NVMe", "")]].map(([k, v]) => (
                     <span key={k} className="rounded-xl bg-slate-100 p-2.5"><span className="block text-[10px] text-slate-500">{k}</span><b className="text-base">{v}</b></span>
