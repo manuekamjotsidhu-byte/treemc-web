@@ -16,15 +16,15 @@ export default function RdpPage() {
   return (
     <div>
       <ServiceHeroBanner
-        badge="Windows Server · Full Admin Access"
+        badge="India (Noida) · Windows Server · Full Admin Access"
         title={<>Windows <span className="serif-it font-normal">RDP Hosting</span></>}
-        subtitle="24/7 Windows Remote Desktop servers in India with ECC memory, NVMe SSD storage, and 1 Gbps unmetered bandwidth."
+        subtitle="24/7 Windows Remote Desktop servers in Noida, India with ECC memory, NVMe SSD storage, and 1 Gbps unmetered bandwidth."
         image="/images/rdp-service.webp"
       />
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
         <div className="rv card-clean mx-auto mb-8 max-w-3xl rounded-2xl p-4 text-center">
           <div className="text-[11px] font-bold uppercase tracking-wider text-[var(--muted)]">
-            Processors powering India Windows RDP
+            Processors powering Windows RDP in India (Noida)
           </div>
           <div className="mt-2.5 flex flex-wrap justify-center gap-2">
             {["Intel® Xeon® E5-2673 v4", "Intel® Xeon® E5-2682 v4", "Intel® Xeon® Platinum 8168", "Intel® Xeon® Platinum 8269CY"].map((m) => (

@@ -13,14 +13,14 @@ import ServiceHeroBanner from "../../src/components/ServiceHeroBanner";
 
 const VDS_CPUS = {
   "xeon-vds": [
-    "Intel® Xeon® E5-2673 v4 (2.30 GHz)",
-    "Intel® Xeon® E5-2682 v4 (2.50 GHz)",
-    "Intel® Xeon® Platinum 8168 (2.70 GHz)",
-    "Intel® Xeon® Platinum 8269CY (2.50 GHz)",
+    "Intel® Xeon® E5-2673 v4 (2.30 GHz) · Noida",
+    "Intel® Xeon® E5-2682 v4 (2.50 GHz) · Noida",
+    "Intel® Xeon® Platinum 8168 (2.70 GHz) · Noida",
+    "Intel® Xeon® Platinum 8269CY (2.50 GHz) · Noida",
   ],
   "epyc-vds": [
-    "AMD EPYC™ 7F72 (3.20 GHz)",
-    "AMD EPYC™ 7K62 (2.60 GHz)",
+    "AMD EPYC™ 7F72 (3.20 GHz) · Delhi",
+    "AMD EPYC™ 7K62 (2.60 GHz) · Noida",
   ],
 };
 
