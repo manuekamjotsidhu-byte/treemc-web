@@ -230,6 +230,12 @@ export default function PricingPage() {
       subtitle: "India (Noida / Delhi) · High-Clock",
       href: orderUrl(p, "India"),
     })),
+    ...catalog.mcRyzen.map((p) => ({
+      ...p,
+      badge: "Ryzen 9 9950X",
+      subtitle: "India (Delhi) · Java & Bedrock",
+      href: orderUrl(p, "India"),
+    })),
   ];
 
   return (

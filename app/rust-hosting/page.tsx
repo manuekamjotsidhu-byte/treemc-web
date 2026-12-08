@@ -18,7 +18,7 @@ const FAQ = [
   { q: "How much RAM does a Rust server need?", a: "Memory use grows with map size, player count and plugins. Rust Starter has 8 GB of RAM for small communities and Rust Pro has 16 GB for larger maps and busier servers. If memory or CPU stays at the limit in the panel, move up." },
   { q: "Can I use plugins?", a: "Rust plugins use the uMod (Oxide) framework. Install the framework, then add plugins to the oxide/plugins folder. Read our Rust setup guide for the steps." },
   { q: "How do wipes work?", a: "You decide your wipe schedule, and Rust requires an update on its monthly forced-wipe day. Take a backup before each wipe and tell players the schedule in advance." },
-  { q: "Is DDoS protection included?", a: "Yes, both Rust plans include DDoS protection." },
+  { q: "Is DDoS protection included?", a: "Yes, every Rust plan includes DDoS protection." },
 ];
 
 export default function RustHostingPage() {
@@ -52,7 +52,7 @@ export default function RustHostingPage() {
       <div className="mx-auto max-w-4xl space-y-8 px-4 pt-12 sm:px-6">
         <section>
           <h2 className="text-xl font-extrabold">Choosing between Starter and Pro</h2>
-          <p className="mt-2 text-sm leading-relaxed text-[var(--muted)]">Rust is memory-hungry, and the map is rebuilt at every wipe. Start with Rust Starter (8 GB) for a small community or a trial, and choose Rust Pro (16 GB) for larger maps, more players or more plugins. Watch the memory and CPU graphs in the panel during your first busy evening: a server that sits at the limit needs the bigger plan, one that stays far below it does not.</p>
+          <p className="mt-2 text-sm leading-relaxed text-[var(--muted)]">Rust is memory-hungry, and the map is rebuilt at every wipe. Start with Rust Starter (8 GB) for a small community or a trial, and choose Rust Pro (16 GB) for larger maps, more players or more plugins. Both sizes are also offered on AMD Ryzen™ 9 9950X in Delhi at a higher price. Watch the memory and CPU graphs in the panel during your first busy evening: a server that sits at the limit needs the bigger plan, one that stays far below it does not.</p>
         </section>
         <section>
           <h2 className="text-xl font-extrabold">What the panel gives you</h2>

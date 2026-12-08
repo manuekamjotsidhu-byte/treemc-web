@@ -15,23 +15,25 @@ import MinecraftPlanFinder from "../../src/components/MinecraftPlanFinder";
 const MC_FAQ = [
   { q: "Does TreeMC support both Java Edition and Bedrock / GeyserMC?", a: "Yes! You can run Paper, Purpur, Spigot, Fabric, Forge, Velocity, Bedrock Dedicated Server, or Java + Bedrock crossplay via GeyserMC & Floodgate." },
   { q: "What is the difference between Intel® Xeon® and AMD EPYC™ plans?", a: "Intel® Xeon® plans (Sprout–Titan Oak) deliver reliable multi-core performance for smooth survival SMPs, while AMD EPYC™ plans (Ember–Titan) provide high-clock performance for heavy modpacks and large player counts." },
+  { q: "Where are the Ryzen 9 plans?", a: "The AMD Ryzen™ 9 9950X plans run in Delhi, India. They have the same memory, storage and backup sizes as the AMD EPYC™ plans and cost more." },
   { q: "Are automated backups and SFTP included?", a: "Yes, every plan includes automated backups, full SFTP access, sub-user permissions, and one-click modpack/plugin installation in our Pterodactyl panel." },
 ];
 
 export default function MinecraftPage() {
   const { formatPrice } = useCurrency();
   const [region, setRegion] = useState<"India" | "Dubai">("India");
-  const [cpuFamily, setCpuFamily] = useState<"xeon" | "epyc">("xeon");
+  const [cpuFamily, setCpuFamily] = useState<"xeon" | "epyc" | "ryzen">("xeon");
 
-  const plans = cpuFamily === "xeon" ? catalog.mcBudget : catalog.mcPerf;
-  const cpuLabel = cpuFamily === "xeon" ? "Intel® Xeon®" : "AMD EPYC™";
+  const plans = cpuFamily === "xeon" ? catalog.mcBudget : cpuFamily === "epyc" ? catalog.mcPerf : catalog.mcRyzen;
+  const cpuLabel = cpuFamily === "xeon" ? "Intel® Xeon®" : cpuFamily === "epyc" ? "AMD EPYC™" : "AMD Ryzen™ 9 9950X";
+  const cpuShort = cpuFamily === "xeon" ? "Intel Xeon" : cpuFamily === "epyc" ? "AMD EPYC" : "Ryzen 9 9950X";
 
   return (
     <div>
       <ServiceHeroBanner
         badge="Java & Bedrock · Instant Pterodactyl Panel"
         title={<><span className="font-pixel tracking-normal">Minecraft</span> hosting <span className="serif-it font-normal">worldwide</span></>}
-        subtitle="Low-latency Java & Bedrock servers in India and Dubai on Intel® Xeon® and AMD EPYC™ processors with NVMe SSDs and DDoS protection."
+        subtitle="Low-latency Java & Bedrock servers in India and Dubai on Intel® Xeon®, AMD EPYC™ and, in Delhi, AMD Ryzen™ 9 9950X processors with NVMe SSDs and DDoS protection."
         image="/images/minecraft-banner.webp"
       />
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
@@ -42,7 +44,10 @@ export default function MinecraftPage() {
             <button
               key={r}
               type="button"
-              onClick={() => setRegion(r)}
+              onClick={() => {
+                setRegion(r);
+                if (r === "Dubai" && cpuFamily === "ryzen") setCpuFamily("xeon");
+              }}
               className={`inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition ${
                 region === r ? "bg-slate-900 text-white dark:bg-white dark:text-slate-950" : "text-[var(--muted)]"
               }`}
@@ -53,7 +58,7 @@ export default function MinecraftPage() {
           ))}
         </div>
 
-        <div className="card-clean inline-flex rounded-2xl p-1">
+        <div className="card-clean inline-flex flex-wrap justify-center rounded-2xl p-1">
           <button
             type="button"
             onClick={() => setCpuFamily("xeon")}
@@ -74,6 +79,19 @@ export default function MinecraftPage() {
             <img width="16" height="16" loading="lazy" decoding="async" src="/cpu/epyc.png" alt="AMD EPYC" className="h-4 w-4 rounded-sm object-contain" />
             AMD EPYC™
           </button>
+          <button
+            type="button"
+            onClick={() => {
+              setCpuFamily("ryzen");
+              setRegion("India");
+            }}
+            className={`inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition ${
+              cpuFamily === "ryzen" ? "btn-lime" : "text-[var(--muted)]"
+            }`}
+          >
+            <img width="16" height="16" loading="lazy" decoding="async" src="/cpu/ryzen9.png" alt="AMD Ryzen 9" className="h-4 w-4 rounded-sm object-contain" />
+            Ryzen 9
+          </button>
         </div>
       </div>
 
@@ -85,12 +103,12 @@ export default function MinecraftPage() {
                 <h3 className="text-lg font-bold">{p.name}</h3>
                 {p.popular && <span className="btn-lime rounded-full px-2.5 py-0.5 text-[11px] font-bold">Popular</span>}
               </div>
-              <p className="mt-1 text-xs text-[var(--muted)]">{region} · {cpuLabel}</p>
+              <p className="mt-1 text-xs text-[var(--muted)]">{cpuFamily === "ryzen" ? "India (Delhi)" : region} · {cpuLabel}</p>
               <div className="mt-4 flex items-baseline gap-1">
                 <span className="text-3xl font-extrabold">{formatPrice(p.price)}</span>
                 <span className="text-xs text-[var(--muted)]">/month</span>
               </div>
-              <PlanSpecs specs={[["ram", "Memory", p.ram], ["cpu", "CPU", `${p.cpu} ${cpuFamily === "xeon" ? "Intel Xeon" : "AMD EPYC"}`], ["storage", "Storage", p.nvme], ["backup", "Backups", `${p.backups} automated`], ["shield", "Protection", "DDoS Protection"]]} />
+              <PlanSpecs specs={[["ram", "Memory", p.ram], ["cpu", "CPU", `${p.cpu} ${cpuShort}`], ["storage", "Storage", p.nvme], ["backup", "Backups", `${p.backups} automated`], ["shield", "Protection", "DDoS Protection"]]} />
             </div>
             <a href={orderUrl(p, region)} target="_blank" rel="noopener noreferrer" className="btn-lime mt-5 block w-full rounded-xl py-2.5 text-center text-xs font-bold">
               Order Now ↗

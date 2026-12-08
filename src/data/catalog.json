@@ -8,23 +8,23 @@
       "name": "Xeon Standard XS",
       "category": "xeon-standard",
       "location": "India (Noida)",
-      "processorFamily": "Intel\u00ae Xeon\u00ae Standard",
+      "processorFamily": "Intel® Xeon® Standard",
       "cpuModels": [
         {
           "id": "e5-2673",
-          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz)"
+          "name": "Intel® Xeon® E5-2673 v4 (2.30 GHz)"
         },
         {
           "id": "e5-2682",
-          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz)"
+          "name": "Intel® Xeon® E5-2682 v4 (2.50 GHz)"
         },
         {
           "id": "plat-8168",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz)"
+          "name": "Intel® Xeon® Platinum 8168 (2.70 GHz)"
         },
         {
           "id": "plat-8269cy",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz)"
+          "name": "Intel® Xeon® Platinum 8269CY (2.50 GHz)"
         }
       ],
       "vCores": 2,
@@ -44,23 +44,23 @@
       "name": "Xeon Standard S",
       "category": "xeon-standard",
       "location": "India (Noida)",
-      "processorFamily": "Intel\u00ae Xeon\u00ae Standard",
+      "processorFamily": "Intel® Xeon® Standard",
       "cpuModels": [
         {
           "id": "e5-2673",
-          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz)"
+          "name": "Intel® Xeon® E5-2673 v4 (2.30 GHz)"
         },
         {
           "id": "e5-2682",
-          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz)"
+          "name": "Intel® Xeon® E5-2682 v4 (2.50 GHz)"
         },
         {
           "id": "plat-8168",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz)"
+          "name": "Intel® Xeon® Platinum 8168 (2.70 GHz)"
         },
         {
           "id": "plat-8269cy",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz)"
+          "name": "Intel® Xeon® Platinum 8269CY (2.50 GHz)"
         }
       ],
       "vCores": 2,
@@ -80,23 +80,23 @@
       "name": "Xeon Standard M",
       "category": "xeon-standard",
       "location": "India (Noida)",
-      "processorFamily": "Intel\u00ae Xeon\u00ae Standard",
+      "processorFamily": "Intel® Xeon® Standard",
       "cpuModels": [
         {
           "id": "e5-2673",
-          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz)"
+          "name": "Intel® Xeon® E5-2673 v4 (2.30 GHz)"
         },
         {
           "id": "e5-2682",
-          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz)"
+          "name": "Intel® Xeon® E5-2682 v4 (2.50 GHz)"
         },
         {
           "id": "plat-8168",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz)"
+          "name": "Intel® Xeon® Platinum 8168 (2.70 GHz)"
         },
         {
           "id": "plat-8269cy",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz)"
+          "name": "Intel® Xeon® Platinum 8269CY (2.50 GHz)"
         }
       ],
       "vCores": 4,
@@ -116,23 +116,23 @@
       "name": "Xeon Standard L",
       "category": "xeon-standard",
       "location": "India (Noida)",
-      "processorFamily": "Intel\u00ae Xeon\u00ae Standard",
+      "processorFamily": "Intel® Xeon® Standard",
       "cpuModels": [
         {
           "id": "e5-2673",
-          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz)"
+          "name": "Intel® Xeon® E5-2673 v4 (2.30 GHz)"
         },
         {
           "id": "e5-2682",
-          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz)"
+          "name": "Intel® Xeon® E5-2682 v4 (2.50 GHz)"
         },
         {
           "id": "plat-8168",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz)"
+          "name": "Intel® Xeon® Platinum 8168 (2.70 GHz)"
         },
         {
           "id": "plat-8269cy",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz)"
+          "name": "Intel® Xeon® Platinum 8269CY (2.50 GHz)"
         }
       ],
       "vCores": 6,
@@ -152,23 +152,23 @@
       "name": "Xeon Standard XL",
       "category": "xeon-standard",
       "location": "India (Noida)",
-      "processorFamily": "Intel\u00ae Xeon\u00ae Standard",
+      "processorFamily": "Intel® Xeon® Standard",
       "cpuModels": [
         {
           "id": "e5-2673",
-          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz)"
+          "name": "Intel® Xeon® E5-2673 v4 (2.30 GHz)"
         },
         {
           "id": "e5-2682",
-          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz)"
+          "name": "Intel® Xeon® E5-2682 v4 (2.50 GHz)"
         },
         {
           "id": "plat-8168",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz)"
+          "name": "Intel® Xeon® Platinum 8168 (2.70 GHz)"
         },
         {
           "id": "plat-8269cy",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz)"
+          "name": "Intel® Xeon® Platinum 8269CY (2.50 GHz)"
         }
       ],
       "vCores": 6,
@@ -189,23 +189,23 @@
       "name": "Xeon Standard XXL",
       "category": "xeon-standard",
       "location": "India (Noida)",
-      "processorFamily": "Intel\u00ae Xeon\u00ae Standard",
+      "processorFamily": "Intel® Xeon® Standard",
       "cpuModels": [
         {
           "id": "e5-2673",
-          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz)"
+          "name": "Intel® Xeon® E5-2673 v4 (2.30 GHz)"
         },
         {
           "id": "e5-2682",
-          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz)"
+          "name": "Intel® Xeon® E5-2682 v4 (2.50 GHz)"
         },
         {
           "id": "plat-8168",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz)"
+          "name": "Intel® Xeon® Platinum 8168 (2.70 GHz)"
         },
         {
           "id": "plat-8269cy",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz)"
+          "name": "Intel® Xeon® Platinum 8269CY (2.50 GHz)"
         }
       ],
       "vCores": 8,
@@ -225,23 +225,23 @@
       "name": "Xeon Standard 2XL",
       "category": "xeon-standard",
       "location": "India (Noida)",
-      "processorFamily": "Intel\u00ae Xeon\u00ae Standard",
+      "processorFamily": "Intel® Xeon® Standard",
       "cpuModels": [
         {
           "id": "e5-2673",
-          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz)"
+          "name": "Intel® Xeon® E5-2673 v4 (2.30 GHz)"
         },
         {
           "id": "e5-2682",
-          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz)"
+          "name": "Intel® Xeon® E5-2682 v4 (2.50 GHz)"
         },
         {
           "id": "plat-8168",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz)"
+          "name": "Intel® Xeon® Platinum 8168 (2.70 GHz)"
         },
         {
           "id": "plat-8269cy",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz)"
+          "name": "Intel® Xeon® Platinum 8269CY (2.50 GHz)"
         }
       ],
       "vCores": 10,
@@ -261,23 +261,23 @@
       "name": "Xeon Standard 3XL",
       "category": "xeon-standard",
       "location": "India (Noida)",
-      "processorFamily": "Intel\u00ae Xeon\u00ae Standard",
+      "processorFamily": "Intel® Xeon® Standard",
       "cpuModels": [
         {
           "id": "e5-2673",
-          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz)"
+          "name": "Intel® Xeon® E5-2673 v4 (2.30 GHz)"
         },
         {
           "id": "e5-2682",
-          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz)"
+          "name": "Intel® Xeon® E5-2682 v4 (2.50 GHz)"
         },
         {
           "id": "plat-8168",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz)"
+          "name": "Intel® Xeon® Platinum 8168 (2.70 GHz)"
         },
         {
           "id": "plat-8269cy",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz)"
+          "name": "Intel® Xeon® Platinum 8269CY (2.50 GHz)"
         }
       ],
       "vCores": 12,
@@ -297,7 +297,7 @@
       "name": "EPYC Premium XS",
       "category": "epyc-premium",
       "location": "India",
-      "processorFamily": "AMD EPYC\u2122 Premium",
+      "processorFamily": "AMD EPYC™ Premium",
       "cpuModels": [
         {
           "id": "epyc-7f72",
@@ -325,7 +325,7 @@
       "name": "EPYC Premium S",
       "category": "epyc-premium",
       "location": "India",
-      "processorFamily": "AMD EPYC\u2122 Premium",
+      "processorFamily": "AMD EPYC™ Premium",
       "cpuModels": [
         {
           "id": "epyc-7f72",
@@ -353,7 +353,7 @@
       "name": "EPYC Premium M",
       "category": "epyc-premium",
       "location": "India",
-      "processorFamily": "AMD EPYC\u2122 Premium",
+      "processorFamily": "AMD EPYC™ Premium",
       "cpuModels": [
         {
           "id": "epyc-7f72",
@@ -381,7 +381,7 @@
       "name": "EPYC Premium L",
       "category": "epyc-premium",
       "location": "India",
-      "processorFamily": "AMD EPYC\u2122 Premium",
+      "processorFamily": "AMD EPYC™ Premium",
       "cpuModels": [
         {
           "id": "epyc-7f72",
@@ -409,7 +409,7 @@
       "name": "EPYC Premium XL",
       "category": "epyc-premium",
       "location": "India",
-      "processorFamily": "AMD EPYC\u2122 Premium",
+      "processorFamily": "AMD EPYC™ Premium",
       "cpuModels": [
         {
           "id": "epyc-7f72",
@@ -438,7 +438,7 @@
       "name": "EPYC Premium XXL",
       "category": "epyc-premium",
       "location": "India",
-      "processorFamily": "AMD EPYC\u2122 Premium",
+      "processorFamily": "AMD EPYC™ Premium",
       "cpuModels": [
         {
           "id": "epyc-7f72",
@@ -466,7 +466,7 @@
       "name": "EPYC Premium 2XL",
       "category": "epyc-premium",
       "location": "India",
-      "processorFamily": "AMD EPYC\u2122 Premium",
+      "processorFamily": "AMD EPYC™ Premium",
       "cpuModels": [
         {
           "id": "epyc-7f72",
@@ -494,7 +494,7 @@
       "name": "EPYC Premium 3XL",
       "category": "epyc-premium",
       "location": "India",
-      "processorFamily": "AMD EPYC\u2122 Premium",
+      "processorFamily": "AMD EPYC™ Premium",
       "cpuModels": [
         {
           "id": "epyc-7f72",
@@ -522,7 +522,7 @@
       "name": "AMD Ryzen XS",
       "category": "ryzen-premium",
       "location": "India",
-      "processorFamily": "AMD Ryzen\u2122 Premium",
+      "processorFamily": "AMD Ryzen™ Premium",
       "cpuModels": [
         {
           "id": "ryzen-9950x",
@@ -552,7 +552,7 @@
       "name": "AMD Ryzen S",
       "category": "ryzen-premium",
       "location": "India",
-      "processorFamily": "AMD Ryzen\u2122 Premium",
+      "processorFamily": "AMD Ryzen™ Premium",
       "cpuModels": [
         {
           "id": "ryzen-9950x",
@@ -582,7 +582,7 @@
       "name": "AMD Ryzen L",
       "category": "ryzen-premium",
       "location": "India",
-      "processorFamily": "AMD Ryzen\u2122 Premium",
+      "processorFamily": "AMD Ryzen™ Premium",
       "cpuModels": [
         {
           "id": "ryzen-9950x",
@@ -612,7 +612,7 @@
       "name": "AMD Ryzen XL",
       "category": "ryzen-premium",
       "location": "India",
-      "processorFamily": "AMD Ryzen\u2122 Premium",
+      "processorFamily": "AMD Ryzen™ Premium",
       "cpuModels": [
         {
           "id": "ryzen-9950x",
@@ -643,7 +643,7 @@
       "name": "AMD Ryzen XXL",
       "category": "ryzen-premium",
       "location": "India",
-      "processorFamily": "AMD Ryzen\u2122 Premium",
+      "processorFamily": "AMD Ryzen™ Premium",
       "cpuModels": [
         {
           "id": "ryzen-9950x",
@@ -673,7 +673,7 @@
       "name": "AMD Ryzen 3XL",
       "category": "ryzen-premium",
       "location": "India",
-      "processorFamily": "AMD Ryzen\u2122 Premium",
+      "processorFamily": "AMD Ryzen™ Premium",
       "cpuModels": [
         {
           "id": "ryzen-9950x",
@@ -703,7 +703,7 @@
       "name": "Intel Gold XS",
       "category": "xeon-gold",
       "location": "Germany",
-      "processorFamily": "Intel\u00ae Xeon\u00ae Gold",
+      "processorFamily": "Intel® Xeon® Gold",
       "cpuModels": [
         {
           "id": "gold-6150",
@@ -727,7 +727,7 @@
       "name": "Intel Gold S",
       "category": "xeon-gold",
       "location": "Germany",
-      "processorFamily": "Intel\u00ae Xeon\u00ae Gold",
+      "processorFamily": "Intel® Xeon® Gold",
       "cpuModels": [
         {
           "id": "gold-6150",
@@ -751,7 +751,7 @@
       "name": "Intel Gold M",
       "category": "xeon-gold",
       "location": "Germany",
-      "processorFamily": "Intel\u00ae Xeon\u00ae Gold",
+      "processorFamily": "Intel® Xeon® Gold",
       "cpuModels": [
         {
           "id": "gold-6150",
@@ -775,7 +775,7 @@
       "name": "Intel Gold L",
       "category": "xeon-gold",
       "location": "Germany",
-      "processorFamily": "Intel\u00ae Xeon\u00ae Gold",
+      "processorFamily": "Intel® Xeon® Gold",
       "cpuModels": [
         {
           "id": "gold-6150",
@@ -799,7 +799,7 @@
       "name": "Intel Gold XL",
       "category": "xeon-gold",
       "location": "Germany",
-      "processorFamily": "Intel\u00ae Xeon\u00ae Gold",
+      "processorFamily": "Intel® Xeon® Gold",
       "cpuModels": [
         {
           "id": "gold-6150",
@@ -824,7 +824,7 @@
       "name": "Intel Gold XXL",
       "category": "xeon-gold",
       "location": "Germany",
-      "processorFamily": "Intel\u00ae Xeon\u00ae Gold",
+      "processorFamily": "Intel® Xeon® Gold",
       "cpuModels": [
         {
           "id": "gold-6150",
@@ -848,7 +848,7 @@
       "name": "Intel Gold 2XL",
       "category": "xeon-gold",
       "location": "Germany",
-      "processorFamily": "Intel\u00ae Xeon\u00ae Gold",
+      "processorFamily": "Intel® Xeon® Gold",
       "cpuModels": [
         {
           "id": "gold-6150",
@@ -872,7 +872,7 @@
       "name": "Intel Gold 3XL",
       "category": "xeon-gold",
       "location": "Germany",
-      "processorFamily": "Intel\u00ae Xeon\u00ae Gold",
+      "processorFamily": "Intel® Xeon® Gold",
       "cpuModels": [
         {
           "id": "gold-6150",
@@ -896,7 +896,7 @@
       "name": "Ryzen XS",
       "category": "ryzen-5900x",
       "location": "Germany",
-      "processorFamily": "AMD Ryzen\u2122 9 5900X",
+      "processorFamily": "AMD Ryzen™ 9 5900X",
       "cpuModels": [
         {
           "id": "ryzen-5900x",
@@ -920,7 +920,7 @@
       "name": "Ryzen S",
       "category": "ryzen-5900x",
       "location": "Germany",
-      "processorFamily": "AMD Ryzen\u2122 9 5900X",
+      "processorFamily": "AMD Ryzen™ 9 5900X",
       "cpuModels": [
         {
           "id": "ryzen-5900x",
@@ -944,7 +944,7 @@
       "name": "Ryzen M",
       "category": "ryzen-5900x",
       "location": "Germany",
-      "processorFamily": "AMD Ryzen\u2122 9 5900X",
+      "processorFamily": "AMD Ryzen™ 9 5900X",
       "cpuModels": [
         {
           "id": "ryzen-5900x",
@@ -968,7 +968,7 @@
       "name": "Ryzen L",
       "category": "ryzen-5900x",
       "location": "Germany",
-      "processorFamily": "AMD Ryzen\u2122 9 5900X",
+      "processorFamily": "AMD Ryzen™ 9 5900X",
       "cpuModels": [
         {
           "id": "ryzen-5900x",
@@ -993,7 +993,7 @@
       "name": "Ryzen XL",
       "category": "ryzen-5900x",
       "location": "Germany",
-      "processorFamily": "AMD Ryzen\u2122 9 5900X",
+      "processorFamily": "AMD Ryzen™ 9 5900X",
       "cpuModels": [
         {
           "id": "ryzen-5900x",
@@ -1017,7 +1017,7 @@
       "name": "Ryzen XXL",
       "category": "ryzen-5900x",
       "location": "Germany",
-      "processorFamily": "AMD Ryzen\u2122 9 5900X",
+      "processorFamily": "AMD Ryzen™ 9 5900X",
       "cpuModels": [
         {
           "id": "ryzen-5900x",
@@ -1041,11 +1041,11 @@
       "name": "EPYC Milan S",
       "category": "epyc-milan",
       "location": "Germany",
-      "processorFamily": "AMD EPYC\u2122 Milan",
+      "processorFamily": "AMD EPYC™ Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC\u2122 Milan"
+          "name": "AMD EPYC™ Milan"
         }
       ],
       "vCores": 4,
@@ -1065,11 +1065,11 @@
       "name": "EPYC Milan M",
       "category": "epyc-milan",
       "location": "Germany",
-      "processorFamily": "AMD EPYC\u2122 Milan",
+      "processorFamily": "AMD EPYC™ Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC\u2122 Milan"
+          "name": "AMD EPYC™ Milan"
         }
       ],
       "vCores": 6,
@@ -1089,11 +1089,11 @@
       "name": "EPYC Milan L",
       "category": "epyc-milan",
       "location": "Germany",
-      "processorFamily": "AMD EPYC\u2122 Milan",
+      "processorFamily": "AMD EPYC™ Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC\u2122 Milan"
+          "name": "AMD EPYC™ Milan"
         }
       ],
       "vCores": 8,
@@ -1114,11 +1114,11 @@
       "name": "EPYC Milan XL",
       "category": "epyc-milan",
       "location": "Germany",
-      "processorFamily": "AMD EPYC\u2122 Milan",
+      "processorFamily": "AMD EPYC™ Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC\u2122 Milan"
+          "name": "AMD EPYC™ Milan"
         }
       ],
       "vCores": 12,
@@ -1138,11 +1138,11 @@
       "name": "EPYC Milan XXL",
       "category": "epyc-milan",
       "location": "Germany",
-      "processorFamily": "AMD EPYC\u2122 Milan",
+      "processorFamily": "AMD EPYC™ Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC\u2122 Milan"
+          "name": "AMD EPYC™ Milan"
         }
       ],
       "vCores": 16,
@@ -1162,11 +1162,11 @@
       "name": "EPYC Standard S",
       "category": "epyc-milan",
       "location": "Singapore",
-      "processorFamily": "AMD EPYC\u2122 Milan",
+      "processorFamily": "AMD EPYC™ Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC\u2122 Milan"
+          "name": "AMD EPYC™ Milan"
         }
       ],
       "vCores": 4,
@@ -1186,11 +1186,11 @@
       "name": "EPYC Standard M",
       "category": "epyc-milan",
       "location": "Singapore",
-      "processorFamily": "AMD EPYC\u2122 Milan",
+      "processorFamily": "AMD EPYC™ Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC\u2122 Milan"
+          "name": "AMD EPYC™ Milan"
         }
       ],
       "vCores": 6,
@@ -1210,11 +1210,11 @@
       "name": "EPYC Standard L",
       "category": "epyc-milan",
       "location": "Singapore",
-      "processorFamily": "AMD EPYC\u2122 Milan",
+      "processorFamily": "AMD EPYC™ Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC\u2122 Milan"
+          "name": "AMD EPYC™ Milan"
         }
       ],
       "vCores": 8,
@@ -1235,11 +1235,11 @@
       "name": "EPYC Standard XL",
       "category": "epyc-milan",
       "location": "Singapore",
-      "processorFamily": "AMD EPYC\u2122 Milan",
+      "processorFamily": "AMD EPYC™ Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC\u2122 Milan"
+          "name": "AMD EPYC™ Milan"
         }
       ],
       "vCores": 12,
@@ -1259,11 +1259,11 @@
       "name": "EPYC Standard XXL",
       "category": "epyc-milan",
       "location": "Singapore",
-      "processorFamily": "AMD EPYC\u2122 Milan",
+      "processorFamily": "AMD EPYC™ Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC\u2122 Milan"
+          "name": "AMD EPYC™ Milan"
         }
       ],
       "vCores": 16,
@@ -1283,11 +1283,11 @@
       "name": "AMD EPYC S",
       "category": "epyc-milan",
       "location": "USA",
-      "processorFamily": "AMD EPYC\u2122 Milan",
+      "processorFamily": "AMD EPYC™ Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC\u2122 Milan"
+          "name": "AMD EPYC™ Milan"
         }
       ],
       "vCores": 4,
@@ -1307,11 +1307,11 @@
       "name": "AMD EPYC M",
       "category": "epyc-milan",
       "location": "USA",
-      "processorFamily": "AMD EPYC\u2122 Milan",
+      "processorFamily": "AMD EPYC™ Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC\u2122 Milan"
+          "name": "AMD EPYC™ Milan"
         }
       ],
       "vCores": 6,
@@ -1331,11 +1331,11 @@
       "name": "AMD EPYC L",
       "category": "epyc-milan",
       "location": "USA",
-      "processorFamily": "AMD EPYC\u2122 Milan",
+      "processorFamily": "AMD EPYC™ Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC\u2122 Milan"
+          "name": "AMD EPYC™ Milan"
         }
       ],
       "vCores": 8,
@@ -1356,11 +1356,11 @@
       "name": "AMD EPYC XL",
       "category": "epyc-milan",
       "location": "USA",
-      "processorFamily": "AMD EPYC\u2122 Milan",
+      "processorFamily": "AMD EPYC™ Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC\u2122 Milan"
+          "name": "AMD EPYC™ Milan"
         }
       ],
       "vCores": 12,
@@ -1380,11 +1380,11 @@
       "name": "AMD EPYC XXL",
       "category": "epyc-milan",
       "location": "USA",
-      "processorFamily": "AMD EPYC\u2122 Milan",
+      "processorFamily": "AMD EPYC™ Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC\u2122 Milan"
+          "name": "AMD EPYC™ Milan"
         }
       ],
       "vCores": 16,
@@ -1404,11 +1404,11 @@
       "name": "AMD EPYC S",
       "category": "epyc-premium",
       "location": "Canada",
-      "processorFamily": "AMD EPYC\u2122 Premium",
+      "processorFamily": "AMD EPYC™ Premium",
       "cpuModels": [
         {
           "id": "epyc-premium",
-          "name": "AMD EPYC\u2122 Premium"
+          "name": "AMD EPYC™ Premium"
         }
       ],
       "vCores": 4,
@@ -1428,11 +1428,11 @@
       "name": "AMD EPYC M",
       "category": "epyc-premium",
       "location": "Canada",
-      "processorFamily": "AMD EPYC\u2122 Premium",
+      "processorFamily": "AMD EPYC™ Premium",
       "cpuModels": [
         {
           "id": "epyc-premium",
-          "name": "AMD EPYC\u2122 Premium"
+          "name": "AMD EPYC™ Premium"
         }
       ],
       "vCores": 6,
@@ -1452,11 +1452,11 @@
       "name": "AMD EPYC L",
       "category": "epyc-premium",
       "location": "Canada",
-      "processorFamily": "AMD EPYC\u2122 Premium",
+      "processorFamily": "AMD EPYC™ Premium",
       "cpuModels": [
         {
           "id": "epyc-premium",
-          "name": "AMD EPYC\u2122 Premium"
+          "name": "AMD EPYC™ Premium"
         }
       ],
       "vCores": 8,
@@ -1477,11 +1477,11 @@
       "name": "AMD EPYC XL",
       "category": "epyc-premium",
       "location": "Canada",
-      "processorFamily": "AMD EPYC\u2122 Premium",
+      "processorFamily": "AMD EPYC™ Premium",
       "cpuModels": [
         {
           "id": "epyc-premium",
-          "name": "AMD EPYC\u2122 Premium"
+          "name": "AMD EPYC™ Premium"
         }
       ],
       "vCores": 12,
@@ -1501,11 +1501,11 @@
       "name": "AMD EPYC XXL",
       "category": "epyc-premium",
       "location": "Canada",
-      "processorFamily": "AMD EPYC\u2122 Premium",
+      "processorFamily": "AMD EPYC™ Premium",
       "cpuModels": [
         {
           "id": "epyc-premium",
-          "name": "AMD EPYC\u2122 Premium"
+          "name": "AMD EPYC™ Premium"
         }
       ],
       "vCores": 16,
@@ -1860,8 +1860,8 @@
     {
       "id": "vds-xeon-l",
       "family": "xeon-vds",
-      "familyLabel": "Intel\u00ae Xeon\u00ae VDS",
-      "name": "Intel\u00ae Xeon\u00ae VDS \u2014 L",
+      "familyLabel": "Intel® Xeon® VDS",
+      "name": "Intel® Xeon® VDS — L",
       "price": 1699,
       "vCores": "6 Dedicated vCores",
       "ram": "16 GB",
@@ -1874,8 +1874,8 @@
     {
       "id": "vds-xeon-xl",
       "family": "xeon-vds",
-      "familyLabel": "Intel\u00ae Xeon\u00ae VDS",
-      "name": "Intel\u00ae Xeon\u00ae VDS \u2014 XL",
+      "familyLabel": "Intel® Xeon® VDS",
+      "name": "Intel® Xeon® VDS — XL",
       "price": 2499,
       "vCores": "6 Dedicated vCores",
       "ram": "24 GB",
@@ -1888,8 +1888,8 @@
     {
       "id": "vds-xeon-xxl",
       "family": "xeon-vds",
-      "familyLabel": "Intel\u00ae Xeon\u00ae VDS",
-      "name": "Intel\u00ae Xeon\u00ae VDS \u2014 XXL",
+      "familyLabel": "Intel® Xeon® VDS",
+      "name": "Intel® Xeon® VDS — XXL",
       "price": 3199,
       "vCores": "8 Dedicated vCores",
       "ram": "32 GB",
@@ -1902,8 +1902,8 @@
     {
       "id": "vds-xeon-2xl",
       "family": "xeon-vds",
-      "familyLabel": "Intel\u00ae Xeon\u00ae VDS",
-      "name": "Intel\u00ae Xeon\u00ae VDS \u2014 2XL",
+      "familyLabel": "Intel® Xeon® VDS",
+      "name": "Intel® Xeon® VDS — 2XL",
       "price": 4899,
       "vCores": "10 Dedicated vCores",
       "ram": "48 GB",
@@ -1916,8 +1916,8 @@
     {
       "id": "vds-xeon-3xl",
       "family": "xeon-vds",
-      "familyLabel": "Intel\u00ae Xeon\u00ae VDS",
-      "name": "Intel\u00ae Xeon\u00ae VDS \u2014 3XL",
+      "familyLabel": "Intel® Xeon® VDS",
+      "name": "Intel® Xeon® VDS — 3XL",
       "price": 6199,
       "vCores": "12 Dedicated vCores",
       "ram": "64 GB",
@@ -1930,8 +1930,8 @@
     {
       "id": "vds-epyc-l",
       "family": "epyc-vds",
-      "familyLabel": "AMD EPYC\u2122 VDS",
-      "name": "AMD EPYC\u2122 VDS \u2014 L",
+      "familyLabel": "AMD EPYC™ VDS",
+      "name": "AMD EPYC™ VDS — L",
       "price": 1999,
       "vCores": "6 Dedicated vCores",
       "ram": "16 GB",
@@ -1944,8 +1944,8 @@
     {
       "id": "vds-epyc-xl",
       "family": "epyc-vds",
-      "familyLabel": "AMD EPYC\u2122 VDS",
-      "name": "AMD EPYC\u2122 VDS \u2014 XL",
+      "familyLabel": "AMD EPYC™ VDS",
+      "name": "AMD EPYC™ VDS — XL",
       "price": 2899,
       "vCores": "6 Dedicated vCores",
       "ram": "24 GB",
@@ -1958,8 +1958,8 @@
     {
       "id": "vds-epyc-xxl",
       "family": "epyc-vds",
-      "familyLabel": "AMD EPYC\u2122 VDS",
-      "name": "AMD EPYC\u2122 VDS \u2014 XXL",
+      "familyLabel": "AMD EPYC™ VDS",
+      "name": "AMD EPYC™ VDS — XXL",
       "price": 3699,
       "vCores": "8 Dedicated vCores",
       "ram": "32 GB",
@@ -1972,8 +1972,8 @@
     {
       "id": "vds-epyc-2xl",
       "family": "epyc-vds",
-      "familyLabel": "AMD EPYC\u2122 VDS",
-      "name": "AMD EPYC\u2122 VDS \u2014 2XL",
+      "familyLabel": "AMD EPYC™ VDS",
+      "name": "AMD EPYC™ VDS — 2XL",
       "price": 5499,
       "vCores": "10 Dedicated vCores",
       "ram": "48 GB",
@@ -1986,8 +1986,8 @@
     {
       "id": "vds-epyc-3xl",
       "family": "epyc-vds",
-      "familyLabel": "AMD EPYC\u2122 VDS",
-      "name": "AMD EPYC\u2122 VDS \u2014 3XL",
+      "familyLabel": "AMD EPYC™ VDS",
+      "name": "AMD EPYC™ VDS — 3XL",
       "price": 6999,
       "vCores": "12 Dedicated vCores",
       "ram": "64 GB",
@@ -2019,6 +2019,26 @@
       "storage": "80 GB NVMe",
       "protection": "DDoS Protection",
       "billingUrl": "https://billing.treemchost.pro/products/rust-hosting/rust-pro"
+    },
+    {
+      "id": "rust-starter-ryzen",
+      "name": "Rust Starter (India Ryzen 9)",
+      "price": 499,
+      "ram": "8 GB RAM",
+      "cpu": "200% CPU · Ryzen 9 9950X",
+      "storage": "40 GB NVMe",
+      "protection": "DDoS Protection",
+      "billingUrl": "https://billing.treemchost.pro/products/rust-hosting/rust-starter-ryzen"
+    },
+    {
+      "id": "rust-pro-ryzen",
+      "name": "Rust Pro (India Ryzen 9)",
+      "price": 939,
+      "ram": "16 GB RAM",
+      "cpu": "400% CPU · Ryzen 9 9950X",
+      "storage": "80 GB NVMe",
+      "protection": "DDoS Protection",
+      "billingUrl": "https://billing.treemchost.pro/products/rust-hosting/rust-pro-ryzen"
     }
   ],
   "fpsPlans": [
@@ -2041,6 +2061,119 @@
       "storage": "60 GB NVMe",
       "games": "CS:GO, Garry's Mod, TF2, ARK, Insurgency",
       "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/source-pro"
+    },
+    {
+      "id": "source-starter-ryzen",
+      "name": "Source Starter (India Ryzen 9)",
+      "price": 309,
+      "ram": "4 GB RAM",
+      "cpu": "150% CPU · Ryzen 9 9950X",
+      "storage": "30 GB NVMe",
+      "games": "CS:GO, Garry's Mod, TF2, ARK, Insurgency",
+      "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/source-starter-ryzen"
+    },
+    {
+      "id": "source-pro-ryzen",
+      "name": "Source Pro (India Ryzen 9)",
+      "price": 619,
+      "ram": "8 GB RAM",
+      "cpu": "300% CPU · Ryzen 9 9950X",
+      "storage": "60 GB NVMe",
+      "games": "CS:GO, Garry's Mod, TF2, ARK, Insurgency",
+      "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/source-pro-ryzen"
+    }
+  ],
+  "mcRyzen": [
+    {
+      "id": "mc-ryzen-ember",
+      "name": "Ember",
+      "price": 149,
+      "ram": "2 GB",
+      "cpu": "100% vCPU",
+      "nvme": "15 GB NVMe",
+      "backups": 3,
+      "billingUrl": "https://billing.treemchost.pro/products/minecraft-india-ryzen/mc-delhi-ryzen-ember"
+    },
+    {
+      "id": "mc-ryzen-flare",
+      "name": "Flare",
+      "price": 209,
+      "ram": "4 GB",
+      "cpu": "150% vCPU",
+      "nvme": "20 GB NVMe",
+      "backups": 3,
+      "billingUrl": "https://billing.treemchost.pro/products/minecraft-india-ryzen/mc-delhi-ryzen-flare"
+    },
+    {
+      "id": "mc-ryzen-spark",
+      "name": "Spark",
+      "price": 319,
+      "ram": "6 GB",
+      "cpu": "200% vCPU",
+      "nvme": "30 GB NVMe",
+      "backups": 3,
+      "billingUrl": "https://billing.treemchost.pro/products/minecraft-india-ryzen/mc-delhi-ryzen-spark"
+    },
+    {
+      "id": "mc-ryzen-pulse",
+      "name": "Pulse",
+      "price": 459,
+      "ram": "8 GB",
+      "cpu": "250% vCPU",
+      "nvme": "40 GB NVMe",
+      "backups": 3,
+      "billingUrl": "https://billing.treemchost.pro/products/minecraft-india-ryzen/mc-delhi-ryzen-pulse"
+    },
+    {
+      "id": "mc-ryzen-surge",
+      "name": "Surge",
+      "price": 619,
+      "ram": "12 GB",
+      "cpu": "300% vCPU",
+      "nvme": "60 GB NVMe",
+      "backups": 3,
+      "popular": true,
+      "billingUrl": "https://billing.treemchost.pro/products/minecraft-india-ryzen/mc-delhi-ryzen-surge"
+    },
+    {
+      "id": "mc-ryzen-storm",
+      "name": "Storm",
+      "price": 919,
+      "ram": "16 GB",
+      "cpu": "400% vCPU",
+      "nvme": "80 GB NVMe",
+      "backups": 4,
+      "billingUrl": "https://billing.treemchost.pro/products/minecraft-india-ryzen/mc-delhi-ryzen-storm"
+    },
+    {
+      "id": "mc-ryzen-blaze",
+      "name": "Blaze",
+      "price": 1219,
+      "ram": "24 GB",
+      "cpu": "500% vCPU",
+      "nvme": "100 GB NVMe",
+      "backups": 5,
+      "billingUrl": "https://billing.treemchost.pro/products/minecraft-india-ryzen/mc-delhi-ryzen-blaze"
+    },
+    {
+      "id": "mc-ryzen-supernova",
+      "name": "Supernova",
+      "price": 1809,
+      "ram": "32 GB",
+      "cpu": "600% vCPU",
+      "nvme": "128 GB NVMe",
+      "backups": 6,
+      "billingUrl": "https://billing.treemchost.pro/products/minecraft-india-ryzen/mc-delhi-ryzen-supernova"
+    },
+    {
+      "id": "mc-ryzen-titan",
+      "name": "Titan",
+      "price": 2449,
+      "ram": "48 GB",
+      "cpu": "800% vCPU",
+      "nvme": "160 GB NVMe",
+      "backups": 8,
+      "billingUrl": "https://billing.treemchost.pro/products/minecraft-india-ryzen/mc-delhi-ryzen-titan"
     }
   ]
 }
