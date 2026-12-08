@@ -2023,7 +2023,7 @@
     {
       "id": "rust-starter-ryzen",
       "name": "Rust Starter (India Ryzen 9)",
-      "price": 499,
+      "price": 569,
       "ram": "8 GB RAM",
       "cpu": "200% CPU · Ryzen 9 9950X",
       "storage": "40 GB NVMe",
@@ -2033,7 +2033,7 @@
     {
       "id": "rust-pro-ryzen",
       "name": "Rust Pro (India Ryzen 9)",
-      "price": 939,
+      "price": 1079,
       "ram": "16 GB RAM",
       "cpu": "400% CPU · Ryzen 9 9950X",
       "storage": "80 GB NVMe",
@@ -2065,7 +2065,7 @@
     {
       "id": "source-starter-ryzen",
       "name": "Source Starter (India Ryzen 9)",
-      "price": 309,
+      "price": 359,
       "ram": "4 GB RAM",
       "cpu": "150% CPU · Ryzen 9 9950X",
       "storage": "30 GB NVMe",
@@ -2075,7 +2075,7 @@
     {
       "id": "source-pro-ryzen",
       "name": "Source Pro (India Ryzen 9)",
-      "price": 619,
+      "price": 709,
       "ram": "8 GB RAM",
       "cpu": "300% CPU · Ryzen 9 9950X",
       "storage": "60 GB NVMe",
@@ -2087,7 +2087,7 @@
     {
       "id": "mc-ryzen-ember",
       "name": "Ember",
-      "price": 149,
+      "price": 169,
       "ram": "2 GB",
       "cpu": "100% vCPU",
       "nvme": "15 GB NVMe",
@@ -2097,7 +2097,7 @@
     {
       "id": "mc-ryzen-flare",
       "name": "Flare",
-      "price": 209,
+      "price": 239,
       "ram": "4 GB",
       "cpu": "150% vCPU",
       "nvme": "20 GB NVMe",
@@ -2107,7 +2107,7 @@
     {
       "id": "mc-ryzen-spark",
       "name": "Spark",
-      "price": 319,
+      "price": 369,
       "ram": "6 GB",
       "cpu": "200% vCPU",
       "nvme": "30 GB NVMe",
@@ -2117,7 +2117,7 @@
     {
       "id": "mc-ryzen-pulse",
       "name": "Pulse",
-      "price": 459,
+      "price": 529,
       "ram": "8 GB",
       "cpu": "250% vCPU",
       "nvme": "40 GB NVMe",
@@ -2127,7 +2127,7 @@
     {
       "id": "mc-ryzen-surge",
       "name": "Surge",
-      "price": 619,
+      "price": 709,
       "ram": "12 GB",
       "cpu": "300% vCPU",
       "nvme": "60 GB NVMe",
@@ -2138,7 +2138,7 @@
     {
       "id": "mc-ryzen-storm",
       "name": "Storm",
-      "price": 919,
+      "price": 1059,
       "ram": "16 GB",
       "cpu": "400% vCPU",
       "nvme": "80 GB NVMe",
@@ -2148,7 +2148,7 @@
     {
       "id": "mc-ryzen-blaze",
       "name": "Blaze",
-      "price": 1219,
+      "price": 1399,
       "ram": "24 GB",
       "cpu": "500% vCPU",
       "nvme": "100 GB NVMe",
@@ -2158,7 +2158,7 @@
     {
       "id": "mc-ryzen-supernova",
       "name": "Supernova",
-      "price": 1809,
+      "price": 2079,
       "ram": "32 GB",
       "cpu": "600% vCPU",
       "nvme": "128 GB NVMe",
@@ -2168,7 +2168,7 @@
     {
       "id": "mc-ryzen-titan",
       "name": "Titan",
-      "price": 2449,
+      "price": 2819,
       "ram": "48 GB",
       "cpu": "800% vCPU",
       "nvme": "160 GB NVMe",
