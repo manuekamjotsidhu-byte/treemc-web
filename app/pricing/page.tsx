@@ -114,7 +114,7 @@ const COMMON_PLANS: {
     specs: [
       { icon: "cpu", text: "100% vCPU (Intel® Xeon®)" },
       { icon: "ram", text: "2 GB RAM" },
-      { icon: "storage", text: "10 GB NVMe SSD" },
+      { icon: "storage", text: "8 GB NVMe SSD" },
       { icon: "network", text: "3 Offsite Backups" },
       { icon: "shield", text: "DDoS Protection" },
       { icon: "runtime", text: "Pterodactyl Panel + SFTP" },

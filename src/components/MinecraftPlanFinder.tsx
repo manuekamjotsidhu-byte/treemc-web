@@ -3,7 +3,7 @@
 import React, { useMemo, useState } from "react";
 import { Check, Cpu, HardDrive, ShieldCheck, Sliders, Users } from "lucide-react";
 import PlanSpecs from "./PlanSpecs";
-import { inRegion, orderUrl } from "../lib/order";
+import { MC_CPUS, inRegion, orderUrl } from "../lib/order";
 import catalog from "../data/catalog.json";
 import { useCurrency } from "../context/CurrencyContext";
 
@@ -25,6 +25,11 @@ export default function MinecraftPlanFinder({ region = "India" }: { region?: "In
   const [players, setPlayers] = useState(10);
   const [workload, setWorkload] = useState<Workload>("vanilla");
   const [selectedRegion, setSelectedRegion] = useState<"India" | "Dubai">(region);
+  const [pageRegion, setPageRegion] = useState(region);
+  if (region !== pageRegion) {
+    setPageRegion(region);
+    setSelectedRegion(region);
+  }
 
   const recommendedRam = useMemo(() => {
     if (workload === "vanilla") return Math.min(32, Math.max(2, Math.ceil(1.5 + players * 0.25)));
@@ -44,20 +49,22 @@ export default function MinecraftPlanFinder({ region = "India" }: { region?: "In
 
   const options = [
     {
+      cpu: "xeon",
       tier: "Intel® Xeon®",
       img: "/cpu/intel.png",
       subtitle: `${selectedRegion} · Java & Bedrock`,
       plan: xeonMatch,
-      recommended: workload !== "mods",
+      recommended: workload !== "mods" || selectedRegion === "Dubai",
     },
     {
+      cpu: "epyc",
       tier: "AMD EPYC™",
       img: "/cpu/epyc.png",
       subtitle: `${selectedRegion} · High-Clock`,
       plan: epycMatch,
       recommended: workload === "mods",
     },
-  ];
+  ].filter((o) => (MC_CPUS[selectedRegion] as readonly string[]).includes(o.cpu));
 
   return (
     <div className="rv card-clean mt-14 rounded-3xl p-6 sm:p-8">
@@ -70,7 +77,7 @@ export default function MinecraftPlanFinder({ region = "India" }: { region?: "In
             How many <span className="serif-it font-normal text-3xl sm:text-4xl">players</span> are joining?
           </h2>
           <p className="mt-1 text-xs text-[var(--muted)]">
-            Adjust concurrent players and server type to match the right Intel® Xeon® or AMD EPYC™ plan.
+            Adjust concurrent players and server type to match the right plan for your location.
           </p>
         </div>
 
@@ -166,7 +173,7 @@ export default function MinecraftPlanFinder({ region = "India" }: { region?: "In
         </div>
 
         {/* Matched Plans */}
-        <div className="grid gap-4 sm:grid-cols-2 lg:col-span-7">
+        <div className={`grid gap-4 lg:col-span-7 ${options.length > 1 ? "sm:grid-cols-2" : ""}`}>
           {options.map((opt) => (
             <div
               key={opt.tier}

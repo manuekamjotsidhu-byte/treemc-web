@@ -5,7 +5,7 @@ import { MinecraftExtras } from "../../src/components/MinecraftExtras";
 import React, { useState } from "react";
 import { Check, Cpu, HardDrive, ShieldCheck } from "lucide-react";
 import PlanSpecs from "../../src/components/PlanSpecs";
-import { inRegion, orderUrl } from "../../src/lib/order";
+import { MC_CPUS, inRegion, orderUrl } from "../../src/lib/order";
 import catalog from "../../src/data/catalog.json";
 import { useCurrency } from "../../src/context/CurrencyContext";
 import { CtaBanner, FaqSection, InfrastructureGrid } from "../../src/components/ServiceDetails";
@@ -33,7 +33,7 @@ export default function MinecraftPage() {
       <ServiceHeroBanner
         badge="Java & Bedrock · Instant Pterodactyl Panel"
         title={<><span className="font-pixel tracking-normal">Minecraft</span> hosting <span className="serif-it font-normal">worldwide</span></>}
-        subtitle="Low-latency Java & Bedrock servers in India and Dubai on Intel® Xeon®, AMD EPYC™ and, in Delhi, AMD Ryzen™ 9 9950X processors with NVMe SSDs and DDoS protection."
+        subtitle="Low-latency Java & Bedrock servers: Intel® Xeon® and AMD EPYC™ in India and Dubai, plus AMD Ryzen™ 9 9950X in Delhi, with NVMe SSDs and DDoS protection."
         image="/images/minecraft-banner.webp"
       />
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
@@ -46,7 +46,7 @@ export default function MinecraftPage() {
               type="button"
               onClick={() => {
                 setRegion(r);
-                if (r === "Dubai" && cpuFamily === "ryzen") setCpuFamily("xeon");
+                if (!(MC_CPUS[r] as readonly string[]).includes(cpuFamily)) setCpuFamily("xeon");
               }}
               className={`inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition ${
                 region === r ? "bg-slate-900 text-white dark:bg-white dark:text-slate-950" : "text-[var(--muted)]"
@@ -79,12 +79,10 @@ export default function MinecraftPage() {
             <img width="16" height="16" loading="lazy" decoding="async" src="/cpu/epyc.png" alt="AMD EPYC" className="h-4 w-4 rounded-sm object-contain" />
             AMD EPYC™
           </button>
+          {region === "India" && (
           <button
             type="button"
-            onClick={() => {
-              setCpuFamily("ryzen");
-              setRegion("India");
-            }}
+            onClick={() => setCpuFamily("ryzen")}
             className={`inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition ${
               cpuFamily === "ryzen" ? "btn-lime" : "text-[var(--muted)]"
             }`}
@@ -92,6 +90,7 @@ export default function MinecraftPage() {
             <img width="16" height="16" loading="lazy" decoding="async" src="/cpu/ryzen9.png" alt="AMD Ryzen 9" className="h-4 w-4 rounded-sm object-contain" />
             Ryzen 9
           </button>
+          )}
         </div>
       </div>
 

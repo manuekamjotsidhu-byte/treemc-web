@@ -1,5 +1,11 @@
 import catalog from "../data/catalog.json";
 
+/** Minecraft processors on sale in each location; the pages only show these. */
+export const MC_CPUS = {
+  India: ["xeon", "epyc", "ryzen"],
+  Dubai: ["xeon", "epyc"],
+} as const;
+
 /** Link straight to the checkout of one exact product in billing. */
 export function orderUrl(plan: { billingUrl?: string } | undefined, region?: "India" | "Dubai"): string {
   let url = plan?.billingUrl;

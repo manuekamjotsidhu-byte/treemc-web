@@ -17,7 +17,7 @@ export function MinecraftExtras() {
 
         <div className="grid gap-5 md:grid-cols-3">
           {[
-            { num: "1", title: "Pick a plan", desc: "Choose an Intel Xeon or AMD EPYC plan in India or Dubai.", icon: Cpu },
+            { num: "1", title: "Pick a plan", desc: "Choose your location, then a processor and plan size.", icon: Cpu },
             { num: "2", title: "Order in billing", desc: "Select your Minecraft egg (Paper, Purpur, Fabric, Forge, Bedrock) & pay via UPI.", icon: Box },
             { num: "3", title: "Share your IP", desc: "Send your server address to friends and start building right away.", icon: Globe },
           ].map((step) => {
