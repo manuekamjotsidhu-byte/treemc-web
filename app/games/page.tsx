@@ -1,5 +1,6 @@
 import React from "react";
 import PageIntro from "../../src/components/PageIntro";
+import { CtaBanner } from "../../src/components/ServiceDetails";
 import SoftwareLibrary from "../../src/components/SoftwareLibrary";
 import PopularPlans from "../../src/components/PopularPlans";
 
@@ -19,6 +20,7 @@ export default function GamesPage() {
       <PageIntro kicker="Library" title={<>Games &amp; <span className="serif-it font-normal">software</span></>} text="Everything you can choose when ordering a game, bot or web plan." />
       <SoftwareLibrary heading={false} />
       <PopularPlans />
+      <CtaBanner />
     </div>
   );
 }

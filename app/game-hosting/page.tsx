@@ -6,6 +6,7 @@ import catalog from "../../src/data/catalog.json";
 import { useCurrency } from "../../src/context/CurrencyContext";
 import PageIntro from "../../src/components/PageIntro";
 import PlanSpecs from "../../src/components/PlanSpecs";
+import { CtaBanner } from "../../src/components/ServiceDetails";
 import SoftwareLibrary from "../../src/components/SoftwareLibrary";
 import { orderUrl } from "../../src/lib/order";
 
@@ -35,6 +36,7 @@ export default function GameHostingPage() {
         </section>
       ))}
       <SoftwareLibrary />
+      <CtaBanner />
     </div>
   );
 }

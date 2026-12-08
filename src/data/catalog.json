@@ -35,7 +35,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 285.87,
       "expectedSellingPrice": 359,
       "billingUrl": "https://billing.treemchost.pro/products/vps-india-xeon-standard/vps-in-xeon-xs"
     },
@@ -71,7 +70,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 381.16,
       "expectedSellingPrice": 479,
       "billingUrl": "https://billing.treemchost.pro/products/vps-india-xeon-standard/vps-in-xeon-s"
     },
@@ -107,7 +105,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 571.74,
       "expectedSellingPrice": 719,
       "billingUrl": "https://billing.treemchost.pro/products/vps-india-xeon-standard/vps-in-xeon-m"
     },
@@ -143,7 +140,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 762.32,
       "expectedSellingPrice": 959,
       "billingUrl": "https://billing.treemchost.pro/products/vps-india-xeon-standard/vps-in-xeon-l"
     },
@@ -179,7 +175,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 1143.48,
       "expectedSellingPrice": 1429,
       "billingUrl": "https://billing.treemchost.pro/products/vps-india-xeon-standard/vps-in-xeon-xl",
       "badge": "Recommended"
@@ -216,7 +211,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 1524.64,
       "expectedSellingPrice": 1909,
       "billingUrl": "https://billing.treemchost.pro/products/vps-india-xeon-standard/vps-in-xeon-xxl"
     },
@@ -252,7 +246,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 2286.96,
       "expectedSellingPrice": 2699,
       "billingUrl": "https://billing.treemchost.pro/products/vps-india-xeon-standard/vps-in-xeon-2xl"
     },
@@ -288,7 +281,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 3049.28,
       "expectedSellingPrice": 3509,
       "billingUrl": "https://billing.treemchost.pro/products/vps-india-xeon-standard/vps-in-xeon-3xl"
     },
@@ -316,9 +308,8 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 381.16,
       "expectedSellingPrice": 479,
-      "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-epyc-xs"
+      "billingUrl": "https://billing.treemchost.pro/products/vps-india-epyc/vps-in-epyc-xs"
     },
     {
       "id": "in-epyc-s",
@@ -344,9 +335,8 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 571.74,
       "expectedSellingPrice": 719,
-      "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-epyc-s"
+      "billingUrl": "https://billing.treemchost.pro/products/vps-india-epyc/vps-in-epyc-s"
     },
     {
       "id": "in-epyc-m",
@@ -372,9 +362,8 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 952.9,
       "expectedSellingPrice": 1199,
-      "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-epyc-m"
+      "billingUrl": "https://billing.treemchost.pro/products/vps-india-epyc/vps-in-epyc-m"
     },
     {
       "id": "in-epyc-l",
@@ -400,9 +389,8 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 1143.48,
       "expectedSellingPrice": 1429,
-      "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-epyc-l"
+      "billingUrl": "https://billing.treemchost.pro/products/vps-india-epyc/vps-in-epyc-l"
     },
     {
       "id": "in-epyc-xl",
@@ -428,10 +416,9 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 1524.64,
       "expectedSellingPrice": 1909,
       "badge": "Recommended",
-      "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-epyc-xl"
+      "billingUrl": "https://billing.treemchost.pro/products/vps-india-epyc/vps-in-epyc-xl"
     },
     {
       "id": "in-epyc-xxl",
@@ -457,9 +444,8 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 1905.8,
       "expectedSellingPrice": 2389,
-      "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-epyc-xxl"
+      "billingUrl": "https://billing.treemchost.pro/products/vps-india-epyc/vps-in-epyc-xxl"
     },
     {
       "id": "in-epyc-2xl",
@@ -485,9 +471,8 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 2858.7,
       "expectedSellingPrice": 3379,
-      "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-epyc-2xl"
+      "billingUrl": "https://billing.treemchost.pro/products/vps-india-epyc/vps-in-epyc-2xl"
     },
     {
       "id": "in-epyc-3xl",
@@ -513,9 +498,8 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 3811.6,
       "expectedSellingPrice": 4389,
-      "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-epyc-3xl"
+      "billingUrl": "https://billing.treemchost.pro/products/vps-india-epyc/vps-in-epyc-3xl"
     },
     {
       "id": "in-ryzen-xs",
@@ -543,9 +527,8 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "up to 100 Gbps / OVH VAC up to 17 Tbps",
-      "costPrice": 621.01,
       "expectedSellingPrice": 779,
-      "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-ryzen-xs"
+      "billingUrl": "https://billing.treemchost.pro/products/vps-india-ryzen/vps-in-ryzen-xs"
     },
     {
       "id": "in-ryzen-s",
@@ -573,9 +556,8 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "up to 100 Gbps / OVH VAC up to 17 Tbps",
-      "costPrice": 1064.04,
       "expectedSellingPrice": 1339,
-      "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-ryzen-s"
+      "billingUrl": "https://billing.treemchost.pro/products/vps-india-ryzen/vps-in-ryzen-s"
     },
     {
       "id": "in-ryzen-l",
@@ -603,9 +585,8 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "up to 100 Gbps / OVH VAC up to 17 Tbps",
-      "costPrice": 1837.88,
       "expectedSellingPrice": 2299,
-      "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-ryzen-l"
+      "billingUrl": "https://billing.treemchost.pro/products/vps-india-ryzen/vps-in-ryzen-l"
     },
     {
       "id": "in-ryzen-xl",
@@ -633,10 +614,9 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "up to 100 Gbps / OVH VAC up to 17 Tbps",
-      "costPrice": 2515,
       "expectedSellingPrice": 3149,
       "badge": "Recommended",
-      "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-ryzen-xl"
+      "billingUrl": "https://billing.treemchost.pro/products/vps-india-ryzen/vps-in-ryzen-xl"
     },
     {
       "id": "in-ryzen-xxl",
@@ -664,9 +644,8 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "up to 100 Gbps / OVH VAC up to 17 Tbps",
-      "costPrice": 3675.77,
       "expectedSellingPrice": 4599,
-      "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-ryzen-xxl"
+      "billingUrl": "https://billing.treemchost.pro/products/vps-india-ryzen/vps-in-ryzen-xxl"
     },
     {
       "id": "in-ryzen-3xl",
@@ -694,9 +673,8 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "up to 100 Gbps / OVH VAC up to 17 Tbps",
-      "costPrice": 4836.54,
       "expectedSellingPrice": 5709,
-      "billingUrl": "https://billing.treemchost.pro/products/cloud-vps/vps-in-ryzen-3xl"
+      "billingUrl": "https://billing.treemchost.pro/products/vps-india-ryzen/vps-in-ryzen-3xl"
     },
     {
       "id": "de-gold-xs",
@@ -718,7 +696,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 381.16,
       "expectedSellingPrice": 479,
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-xeon/vps-de-gold-xs"
     },
@@ -742,7 +719,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 571.74,
       "expectedSellingPrice": 719,
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-xeon/vps-de-gold-s"
     },
@@ -766,7 +742,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 762.32,
       "expectedSellingPrice": 959,
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-xeon/vps-de-gold-m"
     },
@@ -790,7 +765,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 952.9,
       "expectedSellingPrice": 1199,
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-xeon/vps-de-gold-l"
     },
@@ -814,7 +788,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 1429.35,
       "expectedSellingPrice": 1789,
       "badge": "Recommended",
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-xeon/vps-de-gold-xl"
@@ -839,7 +812,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 1905.8,
       "expectedSellingPrice": 2389,
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-xeon/vps-de-gold-xxl"
     },
@@ -863,7 +835,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 2668.12,
       "expectedSellingPrice": 3149,
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-xeon/vps-de-gold-2xl"
     },
@@ -887,7 +858,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 3621.02,
       "expectedSellingPrice": 4169,
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-xeon/vps-de-gold-3xl"
     },
@@ -911,7 +881,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "17+ Tbit/s OVH VAC",
-      "costPrice": 762.32,
       "expectedSellingPrice": 959,
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-ryzen/vps-de-ryzen-xs"
     },
@@ -935,7 +904,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "17+ Tbit/s OVH VAC",
-      "costPrice": 952.9,
       "expectedSellingPrice": 1199,
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-ryzen/vps-de-ryzen-s"
     },
@@ -959,7 +927,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "17+ Tbit/s OVH VAC",
-      "costPrice": 1429.35,
       "expectedSellingPrice": 1789,
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-ryzen/vps-de-ryzen-m"
     },
@@ -983,7 +950,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "17+ Tbit/s OVH VAC",
-      "costPrice": 1905.8,
       "expectedSellingPrice": 2389,
       "badge": "Recommended",
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-ryzen/vps-de-ryzen-l"
@@ -1008,7 +974,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "17+ Tbit/s OVH VAC",
-      "costPrice": 2572.83,
       "expectedSellingPrice": 3219,
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-ryzen/vps-de-ryzen-xl"
     },
@@ -1032,7 +997,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "17+ Tbit/s OVH VAC",
-      "costPrice": 3049.28,
       "expectedSellingPrice": 3819,
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-ryzen/vps-de-ryzen-xxl"
     },
@@ -1056,7 +1020,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 667.03,
       "expectedSellingPrice": 839,
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-epyc/vps-de-milan-s"
     },
@@ -1080,7 +1043,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 1238.77,
       "expectedSellingPrice": 1549,
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-epyc/vps-de-milan-m"
     },
@@ -1104,7 +1066,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 1905.8,
       "expectedSellingPrice": 2389,
       "badge": "Recommended",
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-epyc/vps-de-milan-l"
@@ -1129,7 +1090,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 3335.15,
       "expectedSellingPrice": 3939,
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-epyc/vps-de-milan-xl"
     },
@@ -1153,7 +1113,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 4097.47,
       "expectedSellingPrice": 4719,
       "billingUrl": "https://billing.treemchost.pro/products/vps-germany-epyc/vps-de-milan-xxl"
     },
@@ -1177,7 +1136,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 952.9,
       "expectedSellingPrice": 1199,
       "billingUrl": "https://billing.treemchost.pro/products/vps-singapore-epyc/vps-sg-epyc-s"
     },
@@ -1201,7 +1159,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 1715.22,
       "expectedSellingPrice": 2149,
       "billingUrl": "https://billing.treemchost.pro/products/vps-singapore-epyc/vps-sg-epyc-m"
     },
@@ -1225,7 +1182,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 2858.7,
       "expectedSellingPrice": 3579,
       "badge": "Recommended",
       "billingUrl": "https://billing.treemchost.pro/products/vps-singapore-epyc/vps-sg-epyc-l"
@@ -1250,7 +1206,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 4764.5,
       "expectedSellingPrice": 5629,
       "billingUrl": "https://billing.treemchost.pro/products/vps-singapore-epyc/vps-sg-epyc-xl"
     },
@@ -1274,7 +1229,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 7146.75,
       "expectedSellingPrice": 8219,
       "billingUrl": "https://billing.treemchost.pro/products/vps-singapore-epyc/vps-sg-epyc-xxl"
     },
@@ -1298,7 +1252,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 857.61,
       "expectedSellingPrice": 1079,
       "billingUrl": "https://billing.treemchost.pro/products/vps-usa-epyc/vps-us-epyc-s"
     },
@@ -1322,7 +1275,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 1429.35,
       "expectedSellingPrice": 1789,
       "billingUrl": "https://billing.treemchost.pro/products/vps-usa-epyc/vps-us-epyc-m"
     },
@@ -1346,7 +1298,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 2286.96,
       "expectedSellingPrice": 2859,
       "badge": "Recommended",
       "billingUrl": "https://billing.treemchost.pro/products/vps-usa-epyc/vps-us-epyc-l"
@@ -1371,7 +1322,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 3811.6,
       "expectedSellingPrice": 4499,
       "billingUrl": "https://billing.treemchost.pro/products/vps-usa-epyc/vps-us-epyc-xl"
     },
@@ -1395,7 +1345,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 5717.4,
       "expectedSellingPrice": 6579,
       "billingUrl": "https://billing.treemchost.pro/products/vps-usa-epyc/vps-us-epyc-xxl"
     },
@@ -1419,7 +1368,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 773.76,
       "expectedSellingPrice": 969,
       "billingUrl": "https://billing.treemchost.pro/products/vps-canada-epyc/vps-ca-epyc-s"
     },
@@ -1443,7 +1391,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 1451.6,
       "expectedSellingPrice": 1819,
       "billingUrl": "https://billing.treemchost.pro/products/vps-canada-epyc/vps-ca-epyc-m"
     },
@@ -1467,7 +1414,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 2127.83,
       "expectedSellingPrice": 2659,
       "badge": "Recommended",
       "billingUrl": "https://billing.treemchost.pro/products/vps-canada-epyc/vps-ca-epyc-l"
@@ -1492,7 +1438,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 3481.9,
       "expectedSellingPrice": 4109,
       "billingUrl": "https://billing.treemchost.pro/products/vps-canada-epyc/vps-ca-epyc-xl"
     },
@@ -1516,7 +1461,6 @@
       "memoryType": "ECC RAM",
       "bandwidth": "1 Gbps Port",
       "protection": "DDoS Protection",
-      "costPrice": 4835.97,
       "expectedSellingPrice": 6049,
       "billingUrl": "https://billing.treemchost.pro/products/vps-canada-epyc/vps-ca-epyc-xxl"
     }

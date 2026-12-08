@@ -97,12 +97,12 @@ export default function VdsHostingPage() {
           </div>
         ))}
       </div>
+      </div>
 
+      <InfrastructureGrid variant="vds" />
       <ServicePageExtras variant="vds" />
-        <InfrastructureGrid variant="vds" />
       <ComparisonMatrix />
       <CtaBanner />
-    </div>
     </div>
   );
 }

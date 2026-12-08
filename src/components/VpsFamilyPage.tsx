@@ -38,16 +38,7 @@ export default function VpsFamilyPage(props: {
       />
       <PageIntro kicker={props.kicker} title={props.title} text={props.lead} />
 
-      <div className="mx-auto max-w-4xl space-y-8 px-4 pt-10 sm:px-6">
-        {props.sections.map((s) => (
-          <section key={s.heading}>
-            <h2 className="text-xl font-extrabold">{s.heading}</h2>
-            <p className="mt-2 whitespace-pre-line text-sm leading-relaxed text-[var(--muted)]">{s.body}</p>
-          </section>
-        ))}
-      </div>
-
-      <div className="mx-auto max-w-5xl px-4 pt-12 sm:px-6">
+      <div className="mx-auto max-w-5xl px-4 pt-10 sm:px-6">
         <h2 className="text-2xl font-extrabold">Plans and prices</h2>
         <p className="mt-2 text-sm text-[var(--muted)]">Prices are per month. Every row links to the exact plan in our billing portal.</p>
         {[...groups.entries()].map(([key, list]) => {
@@ -92,6 +83,14 @@ export default function VpsFamilyPage(props: {
         <p className="mt-8 text-sm text-[var(--muted)]">
           Compare every location and processor on the <Link href="/vps" className="font-bold hover:underline">VPS hosting page</Link>, or read how to choose in <Link href="/blog/how-to-choose-vps-location-and-cpu" className="font-bold hover:underline">choosing a VPS region and CPU</Link>.
         </p>
+      </div>
+      <div className="mx-auto max-w-4xl space-y-8 px-4 pt-12 sm:px-6">
+        {props.sections.map((s) => (
+          <section key={s.heading}>
+            <h2 className="text-xl font-extrabold">{s.heading}</h2>
+            <p className="mt-2 whitespace-pre-line text-sm leading-relaxed text-[var(--muted)]">{s.body}</p>
+          </section>
+        ))}
       </div>
       <FaqSection items={props.faq} title="Questions about this VPS" />
       <CtaBanner />

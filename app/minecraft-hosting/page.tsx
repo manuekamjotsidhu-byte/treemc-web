@@ -117,13 +117,13 @@ export default function MinecraftPage() {
         ))}
       </div>
 
-      <MinecraftPlanFinder region={region} />
+      <div className="mt-12"><MinecraftPlanFinder region={region} /></div>
+      </div>
 
+      <InfrastructureGrid variant="minecraft" />
       <MinecraftExtras />
-        <InfrastructureGrid variant="minecraft" />
       <FaqSection items={MC_FAQ} title="Minecraft Hosting FAQ" />
       <CtaBanner />
-    </div>
     </div>
   );
 }

@@ -121,38 +121,6 @@ const COMMON_PLANS: {
     ],
   },
   {
-    id: "common-vps",
-    orderHref: orderUrl(catalog.vpsPlans.find((p) => p.id === "in-xeon-xs")),
-    name: "India Standard XS",
-    badge: "Cloud VPS",
-    subtitle: "India · Intel® Xeon® Standard",
-    price: 359,
-    pageHref: "/vps",
-    specs: [
-      { icon: "cpu", text: "2 vCores" },
-      { icon: "ram", text: "6 GB ECC RAM" },
-      { icon: "storage", text: "50 GB NVMe SSD" },
-      { icon: "network", text: "1 Gbps Port" },
-      { icon: "shield", text: "DDoS Protection" },
-    ],
-  },
-  {
-    id: "common-rdp",
-    orderHref: orderUrl(catalog.rdpPlans.find((p) => p.id === "rdp-xs")),
-    name: "India - RDP XS",
-    badge: "Windows RDP",
-    subtitle: "India (Noida) · Windows Server",
-    price: 685,
-    pageHref: "/rdp-hosting",
-    specs: [
-      { icon: "cpu", text: "4 vCores (Intel® Xeon®)" },
-      { icon: "ram", text: "8 GB ECC RAM" },
-      { icon: "storage", text: "80 GB NVMe SSD" },
-      { icon: "network", text: "Unmetered 1 Gbps" },
-      { icon: "shield", text: "Full Admin + DDoS Protection" },
-    ],
-  },
-  {
     id: "common-bot",
     orderHref: orderUrl(catalog.botPlans.find((p) => p.id === "bot-1")),
     name: "BOT 1",
@@ -185,6 +153,22 @@ const COMMON_PLANS: {
     ],
   },
   {
+    id: "common-vps",
+    orderHref: orderUrl(catalog.vpsPlans.find((p) => p.id === "in-xeon-xs")),
+    name: "India Standard XS",
+    badge: "Cloud VPS",
+    subtitle: "India · Intel® Xeon® Standard",
+    price: 359,
+    pageHref: "/vps",
+    specs: [
+      { icon: "cpu", text: "2 vCores" },
+      { icon: "ram", text: "6 GB ECC RAM" },
+      { icon: "storage", text: "50 GB NVMe SSD" },
+      { icon: "network", text: "1 Gbps Port" },
+      { icon: "shield", text: "DDoS Protection" },
+    ],
+  },
+  {
     id: "common-vds",
     orderHref: orderUrl(catalog.vdsPlans.find((p) => p.id === "vds-xeon-l")),
     name: "Intel® Xeon® VDS — L",
@@ -200,6 +184,22 @@ const COMMON_PLANS: {
       { icon: "shield", text: "DDoS Protection" },
     ],
   },
+  {
+    id: "common-rdp",
+    orderHref: orderUrl(catalog.rdpPlans.find((p) => p.id === "rdp-xs")),
+    name: "India - RDP XS",
+    badge: "Windows RDP",
+    subtitle: "India (Noida) · Windows Server",
+    price: 685,
+    pageHref: "/rdp-hosting",
+    specs: [
+      { icon: "cpu", text: "4 vCores (Intel® Xeon®)" },
+      { icon: "ram", text: "8 GB ECC RAM" },
+      { icon: "storage", text: "80 GB NVMe SSD" },
+      { icon: "network", text: "Unmetered 1 Gbps" },
+      { icon: "shield", text: "Full Admin + DDoS Protection" },
+    ],
+  },
 ];
 
 export default function PricingPage() {
@@ -208,12 +208,12 @@ export default function PricingPage() {
 
   const tabs: { id: Tab; label: string }[] = [
     { id: "common", label: "Common Plans" },
-    { id: "vps", label: "Cloud VPS" },
     { id: "minecraft", label: "Minecraft" },
-    { id: "rdp", label: "Windows RDP" },
     { id: "bot", label: "Bot Hosting" },
     { id: "web", label: "Web Hosting" },
+    { id: "vps", label: "Cloud VPS" },
     { id: "vds", label: "India VDS" },
+    { id: "rdp", label: "Windows RDP" },
     { id: "calculator", label: "Plan Calculator" },
   ];
 
@@ -248,7 +248,7 @@ export default function PricingPage() {
           Start small, <span className="serif-it font-normal">scale when ready</span>
         </h1>
         <p className="mx-auto mt-2 max-w-xl text-sm text-[var(--muted)]">
-          Compare entry plans for Minecraft, Cloud VPS, Windows RDP, bots, web, and India VDS — or pick a category below for every tier.
+          Compare entry plans for Minecraft, bots, web, Cloud VPS, India VDS and Windows RDP — or pick a category below for every tier.
         </p>
 
         <div className="mt-5 flex flex-wrap items-center justify-center gap-2 text-xs font-medium text-[var(--muted)]">

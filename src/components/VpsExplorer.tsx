@@ -250,20 +250,15 @@ export default function VpsExplorer() {
           {visiblePlans.map((plan) => (
             <div key={plan.id} className="rv card-clean flex flex-col justify-between rounded-3xl p-6 transition hover:-translate-y-0.5">
               <div>
-                <div className="flex items-center justify-between gap-2">
-                  <h3 className="text-base font-bold">{plan.name}</h3>
-                  <span className="rounded-full border border-[var(--border)] bg-[var(--bg)] px-2.5 py-0.5 text-[11px] font-semibold text-[var(--muted)]">
-                    {plan.location}
-                  </span>
-                </div>
-                <p className="mt-1 text-xs text-[var(--muted)]">{plan.processorFamily}</p>
+                <h3 className="text-base font-bold">{plan.name}</h3>
+                <p className="mt-1 text-xs text-[var(--muted)]">{plan.location} · {plan.processorFamily}</p>
 
                 <div className="mt-4 flex items-baseline gap-1">
                   <span className="text-3xl font-extrabold tracking-tight">{formatPrice(plan.expectedSellingPrice)}</span>
                   <span className="text-xs text-[var(--muted)]">/month</span>
                 </div>
 
-                <PlanSpecs specs={[["cpu", "CPU", `${plan.vCores} vCores`], ["ram", "Memory", `${plan.ram} ${plan.memoryType}`], ["storage", "Storage", `${plan.storage} ${plan.storageType}`], ["network", "Network", plan.bandwidth], ["shield", "Protection", plan.protection]]} />
+                <PlanSpecs specs={[["cpu", "CPU", `${plan.vCores} vCores`], ["ram", "Memory", `${plan.ram} ${plan.memoryType.replace(" RAM", "")}`], ["storage", "Storage", `${plan.storage} NVMe`], ["network", "Network", plan.bandwidth], ["shield", "Protection", plan.protection]]} />
               </div>
 
               <a

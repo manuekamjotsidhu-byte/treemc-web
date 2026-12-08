@@ -72,11 +72,12 @@ export default function RdpPage() {
             </div>
           </div>
         </div>
-        <ServicePageExtras variant="rdp" />
-        <InfrastructureGrid variant="rdp" />
-        <ComparisonMatrix />
-        <CtaBanner />
       </div>
+
+      <InfrastructureGrid variant="rdp" />
+      <ServicePageExtras variant="rdp" />
+      <ComparisonMatrix />
+      <CtaBanner />
     </div>
   );
 }

@@ -42,10 +42,11 @@ export default function BotHostingPage() {
             </div>
           ))}
         </div>
-        <ServicePageExtras variant="bot" />
-        <InfrastructureGrid variant="bot" />
-        <CtaBanner />
       </div>
+
+      <InfrastructureGrid variant="bot" />
+      <ServicePageExtras variant="bot" />
+      <CtaBanner />
     </div>
   );
 }

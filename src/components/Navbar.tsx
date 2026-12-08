@@ -8,12 +8,12 @@ import { CurrencyCode, useCurrency } from "../context/CurrencyContext";
 
 const SERVICE_ITEMS = [
   { href: "/minecraft-hosting", label: "Minecraft Hosting", desc: "Java & Bedrock servers in India & Dubai.", icon: Gamepad2 },
-  { href: "/vps", label: "VPS Hosting", desc: "Intel Xeon, AMD EPYC & Ryzen across 5 countries.", icon: Cloud },
-  { href: "/rdp-hosting", label: "Windows VPS (RDP)", desc: "Windows Remote Desktop with administrator access.", icon: Monitor },
+  { href: "/game-hosting", label: "Rust & Source Games", desc: "Rust, GMod, TF2, ARK and more.", icon: Gamepad2 },
   { href: "/bot-hosting", label: "Bot Hosting", desc: "24/7 Discord bot runtimes & Lavalink.", icon: Bot },
   { href: "/webhosting", label: "Web Hosting", desc: "Fast NVMe web hosting on Pterodactyl Panel.", icon: Globe },
+  { href: "/vps", label: "VPS Hosting", desc: "Intel Xeon, AMD EPYC & Ryzen across 5 countries.", icon: Cloud },
   { href: "/vds-hosting", label: "VDS Hosting", desc: "Dedicated CPU cores in Noida & Delhi.", icon: Cpu },
-  { href: "/game-hosting", label: "Rust & Source Games", desc: "Rust, GMod, TF2, ARK and more.", icon: Gamepad2 },
+  { href: "/rdp-hosting", label: "Windows VPS (RDP)", desc: "Windows Remote Desktop with administrator access.", icon: Monitor },
   { href: "/games", label: "Games & Software", desc: "Everything you can host.", icon: Gamepad2 },
   { href: "/locations", label: "Locations", desc: "Where our servers are.", icon: Globe },
   { href: "/support", label: "Support", desc: "Help center, tickets and Discord.", icon: Shield },

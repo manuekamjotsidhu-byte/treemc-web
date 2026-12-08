@@ -58,10 +58,11 @@ export default function WebHostingPage() {
             ))}
           </div>
         </div>
-        <ServicePageExtras variant="web" />
-        <InfrastructureGrid variant="web" />
-        <CtaBanner />
       </div>
+
+      <InfrastructureGrid variant="web" />
+      <ServicePageExtras variant="web" />
+      <CtaBanner />
     </div>
   );
 }

@@ -2,6 +2,7 @@ import Link from "next/link";
 import catalog from "../../src/data/catalog.json";
 import JsonLd from "../../src/components/JsonLd";
 import Price from "../../src/components/Price";
+import PlanSpecs from "../../src/components/PlanSpecs";
 import PageIntro from "../../src/components/PageIntro";
 import { FaqSection, CtaBanner } from "../../src/components/ServiceDetails";
 import { orderUrl } from "../../src/lib/order";
@@ -38,12 +39,7 @@ export default function RustHostingPage() {
           <div key={p.id} className="card-clean flex flex-col rounded-3xl p-6">
             <h2 className="text-lg font-bold">{p.name}</h2>
             <p className="mt-3 text-3xl font-extrabold"><Price inr={p.price} /><span className="text-xs font-normal text-[var(--muted)]">/month</span></p>
-            <ul className="mt-4 space-y-1 text-sm text-[var(--muted)]">
-              <li>{p.ram}</li>
-              <li>{p.cpu}</li>
-              <li>{p.storage}</li>
-              <li>{p.protection}</li>
-            </ul>
+            <PlanSpecs specs={[["ram", "Memory", p.ram], ["cpu", "CPU", p.cpu], ["storage", "Storage", p.storage], ["shield", "Protection", p.protection]]} />
             <a href={orderUrl(p)} target="_blank" rel="noopener noreferrer" className="btn-lime mt-5 block rounded-xl py-2.5 text-center text-xs font-bold">Order Now ↗</a>
           </div>
         ))}

@@ -1,6 +1,7 @@
 import React from "react";
 import PageIntro from "../../src/components/PageIntro";
 import LocationsMapSection from "../../src/components/LocationsMapSection";
+import { CtaBanner } from "../../src/components/ServiceDetails";
 import PopularPlans from "../../src/components/PopularPlans";
 
 import { pageMeta, breadcrumbLd } from "../../src/lib/seo";
@@ -35,6 +36,7 @@ export default function LocationsPage() {
       </div>
       <LocationsMapSection />
       <PopularPlans />
+      <CtaBanner />
     </div>
   );
 }

@@ -38,9 +38,9 @@ export default function VpsPage() {
       <div className="mx-auto max-w-6xl px-4 pb-4 text-center text-sm text-[var(--muted)] sm:px-6">
         Looking at one processor family? See <Link href="/vps/amd-epyc" className="font-bold hover:underline">AMD EPYC VPS</Link> or <Link href="/vps/intel-xeon" className="font-bold hover:underline">Intel Xeon VPS</Link>, or read <Link href="/blog/how-to-choose-vps-location-and-cpu" className="font-bold hover:underline">how to choose a region and CPU</Link>.
       </div>
-      <ServicePageExtras variant="vps" />
-        <InfrastructureGrid variant="vps" />
+      <InfrastructureGrid variant="vps" />
       <OsAndPanelShowcase />
+      <ServicePageExtras variant="vps" />
       <ComparisonMatrix />
       <FaqSection items={VPS_FAQ} title="Cloud VPS FAQ" />
       <CtaBanner />
