@@ -34,12 +34,16 @@ const REGIONS = [
 ];
 
 const HERO_SLIDES = [
-  { name: "lake", ratio: [3840, 2160], label: "Forest lake" },
-  { name: "aurora", ratio: [3840, 2160], label: "Aurora" },
-  { name: "india", ratio: [3840, 2160], label: "India at night" },
-  { name: "racks", ratio: [3840, 2160], label: "Server hall" },
-].map((s) => ({ ...s, src: `/images/hero-${s.name}-1920.webp`, srcSet: `/images/hero-${s.name}-1920.webp 1920w, /images/hero-${s.name}-3840.webp 3840w` }));
-
+  { name: "bridge", hd: true, label: "Minecraft" },
+  { name: "racks", hd: true, label: "Servers" },
+  { name: "taiga", hd: false, label: "Minecraft biome" },
+].map((s) => ({
+  ...s,
+  src: `/images/hero-${s.name}-1920.webp`,
+  // only photos that really exist at 3840 wide offer that size
+  srcSet: s.hd ? `/images/hero-${s.name}-1920.webp 1920w, /images/hero-${s.name}-3840.webp 3840w` : `/images/hero-${s.name}-1920.webp 1920w`,
+  ratio: [3840, 2160],
+}));
 // Scenes crossfade slowly over a dark base. Only the first is preloaded; the rest start loading once it has shown,
 // and a scene joins the rotation only after it has loaded, so the top of the page never flashes or jumps.
 function HeroBackdrop() {

@@ -1,6 +1,5 @@
-Home page background photos (all free to use, no attribution required). Source: Wikimedia Commons.
-hero-lake-*    "Sparks Lake and sunset, Oregon" (Bonnie Moreland, US federal agency work) - Public domain
-hero-aurora-*  "Aurora borealis at Earthquake Lake, May 10 2024" (Ellen Butler, USDA Forest Service) - Public domain
-hero-india-*   "ISS-46 Northern India at night" (NASA) - Public domain
+Home page background images. Source: Wikimedia Commons. Credits are also shown in the site footer.
+hero-bridge-*  "Diagonal obsidian bridge over water" by KittyKot - CC BY-SA 4.0 (native 3840x2160 Minecraft screenshot)
+hero-taiga-*   "Minecraft - Taiga" by Xbox Mexico - CC BY 3.0 (source is 1920 wide, so only a 1920 version is provided)
 hero-racks-*   "Front of server racks at NERSC" - CC0
-Each is cropped to 16:9 and exported at 3840 and 1920 pixels wide.
+Minecraft is a trademark of Mojang Synergies AB. Not an official Minecraft product.

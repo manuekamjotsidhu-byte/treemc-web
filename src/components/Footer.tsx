@@ -100,6 +100,11 @@ export default function Footer() {
         <p className="mt-4 text-[11px] text-[var(--muted)]">
           © {new Date().getFullYear()} TreeMC Host · support@treemchost.pro
         </p>
+        <p className="mt-2 max-w-3xl text-[10px] leading-relaxed text-[var(--muted)]">
+          Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft. Minecraft is a trademark of Mojang Synergies AB.
+          Home page images: &ldquo;Diagonal obsidian bridge over water&rdquo; by KittyKot (<a className="underline" href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>);
+          &ldquo;Minecraft - Taiga&rdquo; by Xbox M&eacute;xico (<a className="underline" href="https://creativecommons.org/licenses/by/3.0" target="_blank" rel="noopener noreferrer">CC BY 3.0</a>); server racks at NERSC (CC0). Via Wikimedia Commons.
+        </p>
       </div>
     </footer>
   );
