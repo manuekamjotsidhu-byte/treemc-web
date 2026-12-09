@@ -34,9 +34,10 @@ const REGIONS = [
 ];
 
 const HERO_SLIDES = [
-  { name: "minecraft", ratio: [3840, 2160], label: "Minecraft" },
-  { name: "datacenter", ratio: [3840, 2160], label: "Data centre" },
-  { name: "cloud", ratio: [3840, 2160], label: "Cloud servers" },
+  { name: "lake", ratio: [3840, 2160], label: "Forest lake" },
+  { name: "aurora", ratio: [3840, 2160], label: "Aurora" },
+  { name: "india", ratio: [3840, 2160], label: "India at night" },
+  { name: "racks", ratio: [3840, 2160], label: "Server hall" },
 ].map((s) => ({ ...s, src: `/images/hero-${s.name}-1920.webp`, srcSet: `/images/hero-${s.name}-1920.webp 1920w, /images/hero-${s.name}-3840.webp 3840w` }));
 
 // Scenes crossfade slowly over a dark base. Only the first is preloaded; the rest start loading once it has shown,
