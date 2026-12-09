@@ -9,7 +9,7 @@ import JsonLd from "../../src/components/JsonLd";
 
 export const metadata = pageMeta({
   title: "About TreeMC Host – Who We Are & What We Host",
-  description: "TreeMC Host is run by founder Abdullah and Ekamjot Singh (CEO & CTO). Learn what we host: Minecraft and game servers, VPS, VDS, Windows RDP, bots and web hosting.",
+  description: "TreeMC Host is run by founder Abdullah and Ekamjot Singh (CEO & CTO). We host Minecraft and game servers, VPS, VDS, Windows RDP, bots and websites.",
   path: "/about",
 });
 

@@ -4,7 +4,7 @@ import { pageMeta, breadcrumbLd, productLd } from "../../src/lib/seo";
 
 export const metadata = pageMeta({
   title: "Web Hosting – PHP, Nginx & Next.js on NVMe from ₹59/mo",
-  description: "Fast NVMe web hosting for PHP-FPM, Nginx and Next.js sites with databases, backups and the Pterodactyl panel. Starter Web from ₹59 and Pro Web from ₹119 per month.",
+  description: "NVMe web hosting for PHP, Nginx and Next.js sites with databases, backups and the Pterodactyl panel. Starter Web from ₹59/month, Pro Web from ₹119.",
   path: "/webhosting",
 });
 

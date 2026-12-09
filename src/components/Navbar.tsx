@@ -51,7 +51,7 @@ export default function Navbar() {
     setDark(next);
     const d = document.documentElement;
     d.classList.toggle("dark", next);
-    d.style.backgroundColor = next ? "#080c14" : "#f6f7f9";
+    d.style.backgroundColor = next ? "#050a14" : "#f6f7f9";
     d.style.colorScheme = next ? "dark" : "light";
     localStorage.setItem("treemc_theme", next ? "dark" : "light");
   };

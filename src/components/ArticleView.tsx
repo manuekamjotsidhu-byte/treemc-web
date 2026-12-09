@@ -1,7 +1,7 @@
 import Link from "next/link";
 import JsonLd from "./JsonLd";
 import { ARTICLES, isIndexable, articlePath, type Article } from "../data/articles";
-import { SITE_URL, SITE_NAME, LOGO, abs, breadcrumbLd } from "../lib/seo";
+import { SITE_URL, SITE_NAME, LOGO, OG_IMAGE, abs, breadcrumbLd } from "../lib/seo";
 
 const PRODUCT_LINKS: Record<string, { href: string; label: string }> = {
   "Minecraft Guide": { href: "/minecraft-hosting", label: "Minecraft server hosting" },
@@ -38,6 +38,8 @@ export default function ArticleView({ article }: { article: Article }) {
             headline: article.title,
             description: article.summary,
             mainEntityOfPage: SITE_URL + path,
+            image: abs(OG_IMAGE),
+            inLanguage: "en",
             author: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
             publisher: { "@type": "Organization", name: SITE_NAME, logo: { "@type": "ImageObject", url: abs(LOGO) } },
           },

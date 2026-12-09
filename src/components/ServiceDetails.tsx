@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import { ArrowUpRight, Bot, ChevronDown, Cpu, Globe, HardDrive, Lock, Monitor, Network, ShieldCheck, Terminal, Zap } from "lucide-react";
 import catalog from "../data/catalog.json";
+import JsonLd from "./JsonLd";
 
 export interface FaqItem {
   q: string;
@@ -18,7 +19,7 @@ const GRID_DATA: Record<ServiceVariant, { icon: any; title: string; desc: string
     { icon: Network, title: "Up to 1 Gbps Uplinks", desc: "Redundant multi-homed bandwidth across India, Germany, Singapore, USA, Canada, and Dubai." },
     { icon: ShieldCheck, title: "Always-On DDoS Shield", desc: "Inline L3/L4/L7 mitigation filters volumetric floods and amplification attacks automatically." },
     { icon: Terminal, title: "Full Root & Panel Control", desc: "Manage VPS/VDS over SSH, Windows over RDP, and websites & game servers via Pterodactyl." },
-    { icon: Zap, title: "99.99% Uptime Architecture", desc: "Redundant power feeds, dual-port NICs, and proactive monitoring keep workloads online 24/7." },
+    { icon: Zap, title: "99.99% Uptime Target", desc: "Monitored servers with the uptime target, claims and limits set out in our SLA." },
   ],
   vps: [
     { icon: Cpu, title: "Xeon, EPYC & Ryzen 9", desc: "Choose Intel Xeon Standard/Gold, AMD EPYC Milan, or Ryzen 9 5900X/9950X depending on your region." },
@@ -199,6 +200,7 @@ export function FaqSection({ items, title = "Frequently asked questions" }: { it
   const [openIdx, setOpenIdx] = useState<number | null>(0);
   return (
     <section className="mx-auto max-w-3xl px-4 py-14 sm:px-6">
+      <JsonLd data={{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: items.map((it) => ({ "@type": "Question", name: it.q, acceptedAnswer: { "@type": "Answer", text: it.a } })) }} />
       <div className="mb-8 text-center">
         <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">FAQ</span>
         <h2 className="mt-1 text-3xl font-extrabold sm:text-4xl">{title}</h2>
@@ -231,13 +233,13 @@ export function CtaBanner() {
       <div className="rv card-clean flex flex-col items-center justify-between gap-6 rounded-3xl p-8 text-center sm:flex-row sm:text-left">
         <div>
           <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
-            <Lock className="h-3.5 w-3.5" /> Ready in minutes
+            <Lock className="h-3.5 w-3.5" /> Get started
           </span>
           <h2 className="mt-1 text-2xl font-extrabold sm:text-3xl">
             Launch your server with <span className="serif-it font-normal">TreeMC</span>
           </h2>
           <p className="mt-1 text-sm text-[var(--muted)]">
-            Need help sizing your VPS, Minecraft SMP, or RDP? Our team is active 24/7 on Discord.
+            Need help sizing your VPS, Minecraft SMP, or RDP? Ask our team on Discord.
           </p>
         </div>
         <div className="flex flex-wrap gap-3 shrink-0">

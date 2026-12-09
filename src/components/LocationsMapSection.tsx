@@ -30,7 +30,7 @@ export default function LocationsMapSection() {
   const active = REGIONS.find((r) => r.id === activeId) || REGIONS[0];
 
   return (
-    <section className="border-t border-[var(--border)] bg-[var(--surface)] py-16">
+    <section className="border-t border-[var(--border)] bg-[var(--surface)] py-16 dark:bg-transparent">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="rv mb-10 text-center">
           <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">Global Network</span>

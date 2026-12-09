@@ -6,7 +6,7 @@ import { pageMeta, breadcrumbLd } from "../../src/lib/seo";
 import JsonLd from "../../src/components/JsonLd";
 
 export const metadata = pageMeta({
-  title: "Support & Help Center – Tickets, Discord & Guides | TreeMC Host",
+  title: "Support & Help Center – Tickets, Discord & Guides",
   description: "Get help from TreeMC Host: open a ticket, join our Discord, email support@treemchost.pro or read step-by-step guides for your server.",
   path: "/support",
 });

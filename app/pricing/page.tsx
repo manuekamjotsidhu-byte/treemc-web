@@ -252,7 +252,7 @@ export default function PricingPage() {
         </p>
 
         <div className="mt-5 flex flex-wrap items-center justify-center gap-2 text-xs font-medium text-[var(--muted)]">
-          {["DDoS protection", "99.99% uptime target", "Full control panel", "24/7 Discord support", "Instant setup"].map((pill) => (
+          {["DDoS protection", "99.99% uptime target", "Full control panel", "Discord support", "Automatic setup"].map((pill) => (
             <span
               key={pill}
               className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border)] bg-[var(--surface)] px-3 py-1"

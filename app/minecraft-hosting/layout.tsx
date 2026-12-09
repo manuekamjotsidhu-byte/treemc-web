@@ -4,7 +4,7 @@ import { pageMeta, breadcrumbLd, productLd } from "../../src/lib/seo";
 
 export const metadata = pageMeta({
   title: "Minecraft Server Hosting India – Java & Bedrock from ₹89",
-  description: "Cheap Minecraft server hosting in India (Noida/Delhi) and Dubai: Java & Bedrock, NVMe SSD, DDoS protection, backups and an instant Pterodactyl panel from ₹89/month.",
+  description: "Minecraft server hosting in India and Dubai from ₹89/month: Java & Bedrock, NVMe SSD, DDoS protection, automated backups and the Pterodactyl panel.",
   path: "/minecraft-hosting",
 });
 
