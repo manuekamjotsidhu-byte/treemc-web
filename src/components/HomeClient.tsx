@@ -2,6 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
+import { preload } from "react-dom";
 import { ArrowUpRight, Bot, Check, Cloud, Cpu, Gamepad2, Globe, MessageSquare, Monitor } from "lucide-react";
 import { useCurrency } from "../context/CurrencyContext";
 import catalog from "../data/catalog.json";
@@ -30,6 +31,32 @@ const REGIONS = [
   { name: "USA", flag: "/flags/usa.webp" },
   { name: "Canada", flag: "/flags/canada.png" },
 ];
+
+const HERO_IMAGE = "/images/minecraft-banner.webp";
+
+// The scene is preloaded and fades in once it has loaded, over a dark base, so the top of the page never flashes or jumps.
+function HeroBackdrop() {
+  preload(HERO_IMAGE, { as: "image", fetchPriority: "high" });
+  const ref = React.useRef<HTMLImageElement>(null);
+  const [ready, setReady] = React.useState(false);
+  React.useEffect(() => {
+    if (ref.current?.complete && ref.current.naturalWidth > 0) setReady(true);
+  }, []);
+  return (
+    <img
+      ref={ref}
+      src={HERO_IMAGE}
+      width={1280}
+      height={715}
+      alt=""
+      aria-hidden="true"
+      fetchPriority="high"
+      decoding="async"
+      onLoad={() => setReady(true)}
+      className={`absolute inset-0 -z-10 h-full w-full object-cover transition-opacity duration-1000 ease-out ${ready ? "opacity-45" : "opacity-0"}`}
+    />
+  );
+}
 
 export default function HomePage() {
   const { formatPrice } = useCurrency();
@@ -82,14 +109,12 @@ export default function HomePage() {
   return (
     <div>
       {/* Hero: left-aligned, dark scene, server chooser */}
-      <section className="relative isolate -mt-20 overflow-hidden bg-slate-950 pt-32 text-white sm:pt-36">
-        <img src="/images/minecraft-banner.webp" width={1280} height={715} alt="" aria-hidden="true" fetchPriority="high" className="absolute inset-0 -z-10 h-full w-full object-cover opacity-45" />
+      <section className="relative isolate -mt-20 overflow-hidden bg-[#050a14] pt-32 text-white sm:pt-36">
+        <HeroBackdrop />
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-slate-950 via-slate-950/80 to-slate-950/20" />
-        <div className="mx-auto grid max-w-6xl gap-10 px-4 pb-16 sm:px-6 lg:grid-cols-[1.15fr_1fr] lg:items-center lg:pb-24">
-          <div>
-            <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-[var(--lime)]">
-              <span className="h-px w-8 bg-[var(--lime)]" /> TreeMC Host
-            </p>
+        <div className="mx-auto grid max-w-6xl gap-10 px-4 pb-16 sm:px-6 lg:grid-cols-[1.15fr_1fr] lg:items-start lg:pb-24">
+          <div className="lg:pt-6">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--lime)]">TreeMC Host</p>
             <h1 className="mt-5 text-4xl font-semibold leading-[1.05] tracking-tight sm:text-6xl">
               Pick your server.<br /><span className="text-[var(--lime)]">We run it.</span>
             </h1>
