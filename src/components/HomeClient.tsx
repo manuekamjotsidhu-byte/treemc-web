@@ -14,6 +14,7 @@ import CreatorsSection from "./CreatorsSection";
 import PanelFeatures from "./PanelFeatures";
 import { HelpAndCommunity, LatestPosts } from "./HomeExtras";
 import MinecraftPlanFinder from "./MinecraftPlanFinder";
+import EntryPlans from "./EntryPlans";
 import TrustpilotCard from "./TrustpilotCard";
 
 const HOME_FAQ = [
@@ -32,29 +33,82 @@ const REGIONS = [
   { name: "Canada", flag: "/flags/canada.png" },
 ];
 
-const HERO_IMAGE = "/images/minecraft-banner.webp";
+const HERO_SLIDES = [
+  { name: "minecraft", ratio: [3840, 2145], label: "Minecraft" },
+  { name: "rust", ratio: [3840, 2145], label: "Rust" },
+  { name: "fps", ratio: [3840, 2145], label: "Game servers" },
+  { name: "vps", ratio: [3840, 2565], label: "Cloud servers" },
+].map((s) => ({ ...s, src: `/images/hero-${s.name}-1920.webp`, srcSet: `/images/hero-${s.name}-1920.webp 1920w, /images/hero-${s.name}-3840.webp 3840w` }));
 
-// The scene is preloaded and fades in once it has loaded, over a dark base, so the top of the page never flashes or jumps.
+// Scenes crossfade slowly over a dark base. Only the first is preloaded; the rest start loading once it has shown,
+// and a scene joins the rotation only after it has loaded, so the top of the page never flashes or jumps.
 function HeroBackdrop() {
-  preload(HERO_IMAGE, { as: "image", fetchPriority: "high" });
-  const ref = React.useRef<HTMLImageElement>(null);
-  const [ready, setReady] = React.useState(false);
+  preload(HERO_SLIDES[0].src, { as: "image", fetchPriority: "high", imageSrcSet: HERO_SLIDES[0].srcSet, imageSizes: "100vw" });
+  const first = React.useRef<HTMLImageElement>(null);
+  const [loaded, setLoaded] = React.useState<number[]>([]);
+  const [active, setActive] = React.useState(0);
+  const [still, setStill] = React.useState(false);
+  const markLoaded = (i: number) => setLoaded((l) => (l.includes(i) ? l : [...l, i]));
+
   React.useEffect(() => {
-    if (ref.current?.complete && ref.current.naturalWidth > 0) setReady(true);
+    if (first.current?.complete && first.current.naturalWidth > 0) markLoaded(0);
+    setStill(window.matchMedia("(prefers-reduced-motion: reduce)").matches);
   }, []);
+
+  React.useEffect(() => {
+    if (still || loaded.length < 2) return;
+    const t = setInterval(() => {
+      setActive((a) => {
+        for (let i = 1; i <= HERO_SLIDES.length; i++) {
+          const k = (a + i) % HERO_SLIDES.length;
+          if (loaded.includes(k)) return k;
+        }
+        return a;
+      });
+    }, 6500);
+    return () => clearInterval(t);
+  }, [loaded, still, active]); // a click on a dot restarts the timer
+
+  const firstShown = loaded.includes(0);
   return (
-    <img
-      ref={ref}
-      src={HERO_IMAGE}
-      width={1280}
-      height={715}
-      alt=""
-      aria-hidden="true"
-      fetchPriority="high"
-      decoding="async"
-      onLoad={() => setReady(true)}
-      className={`absolute inset-0 -z-10 h-full w-full object-cover transition-opacity duration-1000 ease-out ${ready ? "opacity-45" : "opacity-0"}`}
-    />
+    <>
+      {HERO_SLIDES.map((s, i) =>
+        i === 0 || firstShown ? (
+          <img
+            key={s.src}
+            ref={i === 0 ? first : undefined}
+            src={s.src}
+            srcSet={s.srcSet}
+            sizes="100vw"
+            width={s.ratio[0]}
+            height={s.ratio[1]}
+            alt=""
+            aria-hidden="true"
+            fetchPriority={i === 0 ? "high" : "low"}
+            decoding="async"
+            onLoad={() => markLoaded(i)}
+            style={{ transition: "opacity 1.6s ease, transform 9s linear" }}
+            className={`absolute inset-0 -z-10 h-full w-full object-cover ${active === i && loaded.includes(i) ? "scale-105 opacity-80" : "scale-100 opacity-0"}`}
+          />
+        ) : null,
+      )}
+      {loaded.length > 1 && (
+        <div className="absolute bottom-14 right-5 z-10 flex gap-2 sm:right-8" role="group" aria-label="Background scene">
+          {HERO_SLIDES.map((s, i) =>
+            loaded.includes(i) ? (
+              <button
+                key={s.src}
+                type="button"
+                onClick={() => setActive(i)}
+                aria-label={`Show ${s.label} background`}
+                aria-current={active === i}
+                className={`h-2 rounded-full transition-all ${active === i ? "w-6 bg-[var(--lime)]" : "w-2 bg-white/40 hover:bg-white/70"}`}
+              />
+            ) : null,
+          )}
+        </div>
+      )}
+    </>
   );
 }
 
@@ -81,15 +135,6 @@ export default function HomePage() {
     { title: "Windows RDP", icon: Monitor, href: "/rdp-hosting", price: rdp.price, text: "Windows remote desktop with admin access, in India.", specs: [["RAM", gb(rdp.ram)], ["vCores", String(rdp.vCores)], ["NVMe", gb(rdp.storage)]] },
   ];
 
-  const entry = [
-    { name: sprout.name, tag: "Minecraft", price: sprout.price, url: orderUrl(sprout, "India"), list: [`${sprout.ram} RAM`, sprout.cpu, sprout.nvme, `${sprout.backups} automated backups`, "DDoS protection"] },
-    { name: bot.name, tag: "Bot Hosting", price: bot.price, url: orderUrl(bot), list: [bot.ram, bot.cpu, bot.storage, bot.runtime, "DDoS protection"] },
-    { name: web.name, tag: "Web Hosting", price: web.price, url: orderUrl(web), list: [web.ram, web.cpu, web.storage, web.databases, web.backups] },
-    { name: vps.name, tag: "Cloud VPS", price: vps.expectedSellingPrice, url: orderUrl(vps), list: [`${vps.ram} ECC RAM`, `${vps.vCores} vCores`, `${vps.storage} NVMe SSD`, vps.bandwidth, "DDoS protection"] },
-    { name: vds.name, tag: "India VDS", price: vds.price, url: orderUrl(vds), list: [`${vds.ram} ECC RAM`, vds.vCores, `${vds.storage} NVMe SSD`, vds.bandwidth, "DDoS protection"] },
-    { name: rdp.name, tag: "Windows RDP", price: rdp.price, url: orderUrl(rdp), list: [rdp.ram, `${rdp.vCores} vCores`, rdp.storage, rdp.bandwidth, "Full admin access"] },
-  ];
-
   const quick = [
     { label: "Minecraft", href: "/minecraft-hosting", price: sprout.price, icon: Gamepad2 },
     { label: "Rust & game servers", href: "/game-hosting", price: fps.price, icon: Gamepad2 },
@@ -111,7 +156,7 @@ export default function HomePage() {
       {/* Hero: left-aligned, dark scene, server chooser */}
       <section className="relative isolate -mt-20 overflow-hidden bg-[#050a14] pt-32 text-white sm:pt-36">
         <HeroBackdrop />
-        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-slate-950 via-slate-950/80 to-slate-950/20" />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-slate-950/90 via-slate-950/55 to-slate-950/5" />
         <div className="mx-auto grid max-w-6xl gap-10 px-4 pb-16 sm:px-6 lg:grid-cols-[1.15fr_1fr] lg:items-start lg:pb-24">
           <div className="lg:pt-6">
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--lime)]">TreeMC Host</p>
@@ -123,7 +168,7 @@ export default function HomePage() {
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <Link href="/pricing" className="btn-lime inline-flex items-center gap-2 rounded-xl px-6 py-3 text-sm font-bold shadow-lg">
-                Compare plans <ArrowUpRight className="h-4 w-4" />
+                View plans <ArrowUpRight className="h-4 w-4" />
               </Link>
               <a href={catalog.discordUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-xl border border-white/30 px-6 py-3 text-sm font-bold text-white transition hover:bg-white/10">
                 <MessageSquare className="h-4 w-4" /> Talk to us on Discord
@@ -238,24 +283,10 @@ export default function HomePage() {
       <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
         <div className="mb-8 max-w-2xl">
           <p className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--muted)]">Starting plans</p>
-          <h2 className="mt-2 text-3xl font-semibold tracking-tight sm:text-4xl">The smallest plan of each service</h2>
+          <h2 className="mt-2 text-3xl font-semibold tracking-tight sm:text-4xl">The smallest plan of each service, for the location and CPU you pick</h2>
           <p className="mt-2 text-sm text-[var(--muted)]">Every tier is on the <Link href="/pricing" className="font-semibold underline">pricing page</Link>.</p>
         </div>
-        <div className="overflow-hidden rounded-3xl border border-[var(--border)]">
-          {entry.map((p, i) => (
-            <div key={p.tag} className={`grid items-center gap-3 p-5 md:grid-cols-[1fr_1.6fr_auto_auto] ${i > 0 ? "border-t border-[var(--border)]" : ""}`}>
-              <div>
-                <span className="rounded-md bg-slate-900/[0.06] px-2 py-0.5 text-[11px] font-semibold dark:bg-white/10">{p.tag}</span>
-                <h3 className="mt-1.5 text-base font-semibold">{p.name}</h3>
-              </div>
-              <ul className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-[var(--muted)]">
-                {p.list.map((t) => (<li key={t} className="inline-flex items-center gap-1.5"><Check className="h-3 w-3" /> {t}</li>))}
-              </ul>
-              <p className="text-2xl font-semibold tracking-tight">{formatPrice(p.price)}<span className="text-xs font-normal text-[var(--muted)]"> /month</span></p>
-              <a href={p.url} target="_blank" rel="noopener noreferrer" className={`rounded-xl px-5 py-2.5 text-center text-sm font-bold ${i === 0 ? "btn-lime" : "bg-slate-900/[0.06] transition hover:bg-slate-900/10 dark:bg-white/10"}`}>Order now</a>
-            </div>
-          ))}
-        </div>
+        <EntryPlans />
       </section>
 
       <div className="cv-auto">
