@@ -70,7 +70,7 @@ export default function MinecraftPlanFinder({ region = "India" }: { region?: "In
     <div className="rv card-clean mt-14 rounded-3xl p-6 sm:p-8">
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
         <div>
-          <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">
+          <span className="kicker inline-flex items-center gap-1.5">
             <Sliders className="h-3.5 w-3.5" /> Minecraft Plan Finder
           </span>
           <h2 className="mt-1 text-2xl font-extrabold sm:text-3xl">
@@ -108,7 +108,7 @@ export default function MinecraftPlanFinder({ region = "India" }: { region?: "In
               <span className="inline-flex items-center gap-1.5 text-[var(--muted)]">
                 <Users className="h-4 w-4" /> Concurrent Players
               </span>
-              <span className="rounded-full border border-[var(--border)] bg-[var(--bg)] px-3 py-0.5 text-xs font-extrabold">
+              <span className="rounded-md border border-[var(--border)] bg-[var(--bg)] px-3 py-0.5 text-xs font-extrabold">
                 {players} {players === 1 ? "player" : "players"}
               </span>
             </div>
@@ -190,7 +190,7 @@ export default function MinecraftPlanFinder({ region = "India" }: { region?: "In
                     {opt.tier}
                   </span>
                   {opt.recommended && (
-                    <span className="btn-lime rounded-full px-2.5 py-0.5 text-[10px] font-bold">
+                    <span className="btn-lime rounded-md px-2.5 py-0.5 text-[10px] font-bold">
                       Best Match
                     </span>
                   )}

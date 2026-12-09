@@ -21,9 +21,9 @@ export default function ArticleBrowser({ articles, base, action }: { articles: A
         <Search className="h-4 w-4 shrink-0 text-[var(--muted)]" />
         <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search" aria-label="Search articles" className="w-full bg-transparent text-sm outline-none" />
       </label>
-      <div className="mb-8 flex flex-wrap justify-center gap-2">
+      <div className="mb-8 flex gap-1 overflow-x-auto border-b border-[var(--border)]">
         {topics.map((t) => (
-          <button key={t} type="button" onClick={() => setActive(t)} className={`rounded-full px-3.5 py-1.5 text-xs font-semibold ${active === t ? "bg-slate-900 text-white dark:bg-white dark:text-slate-950" : "border border-[var(--border)] bg-[var(--surface)] text-[var(--muted)]"}`}>
+          <button key={t} type="button" onClick={() => setActive(t)} className={`-mb-px shrink-0 whitespace-nowrap border-b-2 px-4 py-3 text-sm font-bold uppercase tracking-wide transition ${active === t ? "border-[var(--lime)] text-[var(--ink)]" : "border-transparent text-[var(--muted)] hover:text-[var(--ink)]"}`}>
             {t}
           </button>
         ))}
@@ -34,10 +34,10 @@ export default function ArticleBrowser({ articles, base, action }: { articles: A
           <Link key={a.slug} href={`${base}/${a.slug}`} className="card-clean group flex flex-col justify-between rounded-3xl p-6 transition hover:-translate-y-0.5">
             <div>
               <div className="flex items-center justify-between text-xs text-[var(--muted)]">
-                <span className="rounded-full border border-[var(--border)] bg-[var(--bg)] px-2.5 py-0.5 font-semibold">{a.category}</span>
+                <span className="rounded-md border border-[var(--border)] bg-[var(--bg)] px-2.5 py-0.5 font-semibold">{a.category}</span>
                 <span>{a.readTime}</span>
               </div>
-              <h2 className="mt-4 text-lg font-bold group-hover:underline">{a.title}</h2>
+              <h2 className="mt-4 text-lg group-hover:underline">{a.title}</h2>
               <p className="mt-2 text-sm text-[var(--muted)]">{a.summary}</p>
             </div>
             <div className="mt-5 inline-flex items-center gap-1 text-xs font-bold">

@@ -16,14 +16,14 @@
 }
 
 html.dark {
-  --bg: #050a14;
-  --surface: #0c121e;
-  --card: #0f1626;
-  --ink: #f8fafc;
-  --muted: #9aa7bd;
-  --border: rgba(255, 255, 255, 0.09);
+  --bg: #070b16;
+  --surface: #0b1120;
+  --card: #0e1526;
+  --ink: #f4f6fb;
+  --muted: #9aa5ba;
+  --border: rgba(255, 255, 255, 0.08);
   --hero-top: #0c1527;
-  --hero-mid: #050a14;
+  --hero-mid: #070b16;
 }
 
 html {
@@ -45,35 +45,45 @@ body {
   font-feature-settings: "cv11", "ss01";
 }
 
-.serif-it {
-  font-family: var(--font-serif), Georgia, serif;
-  font-style: italic;
-  font-weight: 400;
+/* Sharper corners everywhere: premium hosts use tight radii, not bubbles */
+@theme {
+  --radius-xl: 0.5rem;
+  --radius-2xl: 0.625rem;
+  --radius-3xl: 0.75rem;
 }
 
-.font-pixel {
-  font-family: var(--font-pixel), monospace;
+/* Display type: wide, heavy headings. In the base layer so a page can override with utilities. */
+@layer base {
+  h1, h2, .display {
+    font-family: var(--font-display), var(--font-sans), system-ui, sans-serif;
+    font-stretch: 125%;
+    font-variation-settings: "wdth" 125;
+    letter-spacing: -0.01em;
+    font-weight: 800;
+  }
+  h1 { text-transform: uppercase; line-height: 0.98; }
+  h2 { line-height: 1.08; }
 }
 
-.card-clean {
-  background: var(--card);
-  border: 1px solid var(--border);
-  box-shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 12px 32px -12px rgba(16, 24, 40, .14);
-  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, border-color 0.22s ease;
-}
-.card-clean:hover {
-  box-shadow: 0 12px 30px -8px rgba(15, 23, 42, 0.12);
-}
+/* Accent words inside headings: same face, brand colour, no italics */
+.serif-it, .font-pixel { font-family: inherit; font-style: normal; font-weight: inherit; color: #4d7c0f; }
+html.dark .serif-it, html.dark .font-pixel, .premium-band .serif-it { color: var(--lime); }
+
+/* Small uppercase label above headings (plain text, no pill) */
+.kicker { display: inline-block; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #4d7c0f; }
+html.dark .kicker, .premium-band .kicker { color: var(--lime); }
+
+.card-clean { background: var(--card); border: 1px solid var(--border); transition: border-color 0.18s ease, background-color 0.18s ease; }
+.card-clean:hover { border-color: rgba(15, 23, 42, 0.22); }
+html.dark .card-clean:hover { border-color: rgba(255, 255, 255, 0.2); }
 
 .btn-lime {
   background: var(--lime);
   color: var(--lime-ink);
   transition: background-color 0.18s ease, transform 0.15s ease;
 }
-.btn-lime:hover {
-  background: var(--lime-hover);
-  transform: translateY(-1px);
-}
+.btn-lime:hover { background: var(--lime-hover); }
+.btn-lime { text-transform: uppercase; letter-spacing: 0.04em; }
 
 .rv {
   opacity: 0;
@@ -93,49 +103,17 @@ body {
 /* Skip layout and paint work for home sections until they are near the viewport. */
 .cv-auto > * { content-visibility: auto; contain-intrinsic-size: auto 720px; }
 
-/* Premium dark band: continues the hero into the first sections of the home page */
-.premium-band {
-  --bg: #050a14;
-  --surface: #0c121e;
-  --card: #0f1626;
-  --ink: #f8fafc;
-  --muted: #9aa7bd;
-  --border: rgba(255, 255, 255, 0.09);
-  color-scheme: dark;
-  color: var(--ink);
-  background:
-    radial-gradient(60rem 28rem at 85% -5%, rgba(212, 244, 90, 0.07), transparent 60%),
-    radial-gradient(50rem 30rem at 0% 45%, rgba(56, 120, 255, 0.10), transparent 60%),
-    #050a14;
-}
-.premium-card {
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.02));
-  border: 1px solid var(--border);
-  transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
-}
-.premium-card:hover {
-  transform: translateY(-3px);
-  border-color: rgba(212, 244, 90, 0.45);
-  box-shadow: 0 18px 50px -20px rgba(212, 244, 90, 0.28);
-}
-@media (prefers-reduced-motion: reduce) { .premium-card, .premium-card:hover { transform: none; transition: none; } }
 
-/* Premium dark theme: ambient glow behind every page and lit cards */
-html.dark body {
-  background:
-    radial-gradient(70rem 36rem at 100% -10%, rgba(212, 244, 90, 0.06), transparent 60%),
-    radial-gradient(60rem 40rem at -10% 30%, rgba(56, 120, 255, 0.08), transparent 60%),
-    #050a14;
-  background-attachment: fixed;
+/* Dark band used on the home page */
+.premium-band {
+  --bg: #070b16; --surface: #0b1120; --card: #0e1526; --ink: #f4f6fb; --muted: #9aa5ba; --border: rgba(255, 255, 255, 0.08);
+  color-scheme: dark; color: var(--ink); background: #070b16;
 }
-html.dark .card-clean {
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.018)), var(--card);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 20px 40px -24px rgba(0, 0, 0, 0.6);
-}
-html.dark .card-clean:hover {
-  border-color: rgba(212, 244, 90, 0.35);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 18px 50px -20px rgba(212, 244, 90, 0.22);
-}
-html.dark .btn-lime { box-shadow: 0 8px 28px -10px rgba(212, 244, 90, 0.55); }
+.premium-card { background: var(--card); border: 1px solid var(--border); transition: border-color .18s ease, background-color .18s ease; }
+.premium-card:hover { border-color: rgba(255, 255, 255, 0.22); background: #111a2e; }
+
+/* Tinted alternating section band */
+.band { background: var(--surface); border-block: 1px solid var(--border); }
+
 ::selection { background: rgba(212, 244, 90, 0.85); color: #18240a; }
 :focus-visible { outline: 2px solid var(--lime); outline-offset: 2px; }

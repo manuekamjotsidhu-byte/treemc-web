@@ -18,19 +18,24 @@ export default function AboutPage() {
     <div>
       <JsonLd data={breadcrumbLd([{ name: "About", path: "/about" }])} />
       <PageIntro kicker="About us" title={<>Meet <span className="serif-it font-normal">TreeMC</span></>} text="TreeMC Host provides Minecraft and game hosting, bots, web hosting, VPS, VDS and Windows RDP." />
-      <div className="mx-auto grid max-w-3xl gap-4 px-4 pt-10 sm:grid-cols-2 sm:px-6">
-        {[["Abdullah", "Founder & CEO"], ["Ekamjot Singh", "CEO & CTO"]].map(([name, role]) => (
-          <div key={name} className="card-clean rounded-3xl p-6 text-center">
-            <div className="btn-lime mx-auto flex h-16 w-16 items-center justify-center rounded-full text-2xl font-extrabold">{name[0]}</div>
-            <h2 className="mt-3 text-lg font-bold">{name}</h2>
-            <p className="text-sm text-[var(--muted)]">{role}</p>
-          </div>
-        ))}
-      </div>
+      <section className="mx-auto grid max-w-6xl gap-10 px-4 py-16 sm:px-6 lg:grid-cols-[1fr_1.4fr]">
+        <div>
+          <p className="kicker">Leadership</p>
+          <h2 className="mt-3 text-3xl sm:text-4xl">The people running TreeMC</h2>
+        </div>
+        <dl className="divide-y divide-[var(--border)] border-y border-[var(--border)]">
+          {[["Abdullah", "Founder & CEO"], ["Ekamjot Singh", "CEO & CTO"]].map(([name, role]) => (
+            <div key={name} className="flex items-baseline justify-between gap-4 py-5">
+              <dt className="text-lg font-bold">{name}</dt>
+              <dd className="text-sm font-semibold uppercase tracking-wide text-[var(--muted)]">{role}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
       <WhyTreeMC />
       <CreatorsSection />
-      <div className="mx-auto max-w-3xl space-y-3 px-4 pb-12 text-sm leading-relaxed text-[var(--muted)] sm:px-6">
-        <h2 className="text-xl font-extrabold text-[var(--ink)]">What we host and where</h2>
+      <div className="mx-auto max-w-6xl space-y-4 px-4 pb-12 text-base leading-relaxed text-[var(--muted)] sm:px-6">
+        <h2 className="text-2xl text-[var(--ink)] sm:text-3xl">What we host and where</h2>
         <p>
           Minecraft hosting runs in <Link href="/locations" className="font-bold hover:underline">India (Noida / Delhi) and Dubai</Link>. Cloud VPS is available in India, Germany, Singapore, the USA and Canada on{" "}
           <Link href="/vps/intel-xeon" className="font-bold hover:underline">Intel Xeon</Link> and <Link href="/vps/amd-epyc" className="font-bold hover:underline">AMD EPYC</Link> processors. We also offer{" "}
@@ -41,7 +46,7 @@ export default function AboutPage() {
           How we run the service is written down in our <Link href="/terms" className="font-bold hover:underline">Terms</Link>, <Link href="/sla" className="font-bold hover:underline">SLA</Link>, <Link href="/refund-policy" className="font-bold hover:underline">Refund Policy</Link> and <Link href="/privacy" className="font-bold hover:underline">Privacy Policy</Link>.
         </p>
       </div>
-      <p className="pb-16 text-center text-sm"><Link href="/contact" className="font-bold hover:underline">Contact us →</Link></p>
+      <p className="mx-auto max-w-6xl px-4 pb-16 sm:px-6"><Link href="/contact" className="btn-lime inline-flex rounded-md px-6 py-3 text-sm font-bold uppercase tracking-wide">Contact us</Link></p>
     </div>
   );
 }

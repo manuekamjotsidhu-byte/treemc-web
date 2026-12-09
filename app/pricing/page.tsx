@@ -52,14 +52,14 @@ function PricingPlanCard({
       }`}
     >
       {topTag && (
-        <span className="btn-lime absolute -top-3 left-5 rounded-full px-3 py-0.5 text-[11px] font-bold shadow-sm">
+        <span className="btn-lime absolute -top-3 left-5 rounded-md px-3 py-0.5 text-[11px] font-bold shadow-sm">
           {topTag}
         </span>
       )}
       <div>
         <div className="flex items-center justify-between gap-2">
           <h3 className="text-base font-bold">{name}</h3>
-          <span className="shrink-0 rounded-full border border-[var(--border)] bg-[var(--bg)] px-2.5 py-0.5 text-[11px] font-semibold text-[var(--muted)]">
+          <span className="shrink-0 rounded-md border border-[var(--border)] bg-[var(--bg)] px-2.5 py-0.5 text-[11px] font-semibold text-[var(--muted)]">
             {badge}
           </span>
         </div>
@@ -240,40 +240,36 @@ export default function PricingPage() {
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
-      <div className="mb-8 text-center">
-        <span className="inline-block rounded-full border border-[var(--border)] bg-[var(--surface)] px-3.5 py-1 text-xs font-semibold text-[var(--muted)]">
-          Entry plans
-        </span>
-        <h1 className="mt-3 text-3xl font-extrabold sm:text-5xl">
-          Start small, <span className="serif-it font-normal">scale when ready</span>
+      <div className="mb-10">
+        <p className="kicker">Pricing</p>
+        <h1 className="mt-4 max-w-3xl text-4xl sm:text-6xl">
+          Start small, <span className="serif-it">scale when ready</span>
         </h1>
-        <p className="mx-auto mt-2 max-w-xl text-sm text-[var(--muted)]">
+        <p className="mt-5 max-w-2xl text-base leading-relaxed text-[var(--muted)] sm:text-lg">
           Compare entry plans for Minecraft, bots, web, Cloud VPS, India VDS and Windows RDP — or pick a category below for every tier.
         </p>
 
-        <div className="mt-5 flex flex-wrap items-center justify-center gap-2 text-xs font-medium text-[var(--muted)]">
+        <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm font-medium text-[var(--muted)]">
           {["DDoS protection", "99.99% uptime target", "Full control panel", "Discord support", "Automatic setup"].map((pill) => (
             <span
               key={pill}
-              className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border)] bg-[var(--surface)] px-3 py-1"
+              className="inline-flex items-center gap-1.5"
             >
-              <Check className="h-3 w-3 text-emerald-500" />
+              <Check className="h-4 w-4 text-[var(--lime)]" />
               {pill}
             </span>
           ))}
         </div>
       </div>
 
-      <div className="mb-10 flex flex-wrap justify-center gap-2">
+      <div className="mb-10 flex gap-1 overflow-x-auto border-b border-[var(--border)]">
         {tabs.map((t) => (
           <button
             key={t.id}
             type="button"
             onClick={() => setTab(t.id)}
-            className={`rounded-full px-4 py-2 text-sm font-semibold transition ${
-              tab === t.id
-                ? "bg-slate-900 text-white dark:bg-white dark:text-slate-950"
-                : "border border-[var(--border)] bg-[var(--surface)] text-[var(--muted)] hover:text-[var(--ink)]"
+            className={`-mb-px shrink-0 whitespace-nowrap border-b-2 px-4 py-3 text-sm font-bold uppercase tracking-wide transition ${
+              tab === t.id ? "border-[var(--lime)] text-[var(--ink)]" : "border-transparent text-[var(--muted)] hover:text-[var(--ink)]"
             }`}
           >
             {t.label}

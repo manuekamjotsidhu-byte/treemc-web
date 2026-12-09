@@ -11,14 +11,14 @@ export default function SoftwareLibrary({ heading = true }: { heading?: boolean 
   return (
     <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
       {heading && (
-        <div className="mb-6 text-center">
-          <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">Game &amp; software library</span>
+        <div className="mb-6">
+          <span className="kicker">Game &amp; software library</span>
           <h2 className="mt-1 text-3xl font-extrabold sm:text-4xl">Pick what you want to <span className="serif-it font-normal">host</span></h2>
         </div>
       )}
-      <div className="mb-8 flex flex-wrap justify-center gap-2">
+      <div className="mb-8 flex gap-1 overflow-x-auto border-b border-[var(--border)]">
         {GROUPS.map((g) => (
-          <button key={g} type="button" aria-pressed={g === group} onClick={() => setGroup(g)} className={`rounded-full px-4 py-2 text-sm font-semibold ${g === group ? "btn-lime" : "card-clean"}`}>{g}</button>
+          <button key={g} type="button" aria-pressed={g === group} onClick={() => setGroup(g)} className={`-mb-px shrink-0 whitespace-nowrap border-b-2 px-4 py-3 text-sm font-bold uppercase tracking-wide transition ${g === group ? "border-[var(--lime)] text-[var(--ink)]" : "border-transparent text-[var(--muted)] hover:text-[var(--ink)]"}`}>{g}</button>
         ))}
       </div>
       <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4">

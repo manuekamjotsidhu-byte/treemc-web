@@ -68,7 +68,7 @@ export function VpsConfigurator() {
   return (
     <div className="rv card-clean rounded-3xl p-6 sm:p-8">
       <div className="mb-6">
-        <span className="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Configurator</span>
+        <span className="kicker">Configurator</span>
         <h2 className="mt-1 text-2xl font-extrabold">
           Find your <span className="serif-it text-3xl">VPS</span>
         </h2>
@@ -218,7 +218,7 @@ export default function VpsExplorer() {
                 key={fam}
                 type="button"
                 onClick={() => setSelectedFamily(fam)}
-                className={`inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition ${
+                className={`inline-flex items-center gap-2 rounded-md px-4 py-2 text-sm font-semibold transition ${
                   active
                     ? "bg-slate-900 text-white shadow-sm dark:bg-white dark:text-slate-950"
                     : "border border-[var(--border)] bg-[var(--surface)] text-[var(--muted)] hover:text-[var(--ink)]"
@@ -238,7 +238,7 @@ export default function VpsExplorer() {
             </div>
             <div className="mt-2.5 flex flex-wrap justify-center gap-2">
               {familyCpuModels.map((name) => (
-                <span key={name} className="rounded-full border border-[var(--border)] bg-[var(--bg)] px-3 py-1 text-xs font-semibold">
+                <span key={name} className="rounded-md border border-[var(--border)] bg-[var(--bg)] px-3 py-1 text-xs font-semibold">
                   {name}
                 </span>
               ))}

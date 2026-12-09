@@ -3,6 +3,7 @@ import ArticleBrowser from "../../src/components/ArticleBrowser";
 import { ARTICLES } from "../../src/data/articles";
 
 import { pageMeta, breadcrumbLd } from "../../src/lib/seo";
+import PageIntro from "../../src/components/PageIntro";
 import JsonLd from "../../src/components/JsonLd";
 
 export const metadata = pageMeta({
@@ -14,16 +15,13 @@ export const metadata = pageMeta({
 export default function GuidesIndexPage() {
   const guides = ARTICLES.filter((a) => a.kind === "guide");
   return (
+    <>
+      <PageIntro kicker="Guides" title={<>Setup <span className="serif-it">guides &amp; tutorials</span></>} text="Step-by-step setup help for Minecraft, VPS, Windows RDP, bots and web hosting." />
     <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
       <JsonLd data={breadcrumbLd([{ name: "Guides", path: "/guides" }])} />
-      <div className="mb-10 text-center">
-        <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">Documentation</span>
-        <h1 className="mt-2 text-3xl font-extrabold sm:text-5xl">
-          Setup <span className="serif-it font-normal">guides</span> &amp; tutorials
-        </h1>
-      </div>
 
       <ArticleBrowser articles={guides} base="/guides" action="Open guide" />
     </div>
+    </>
   );
 }

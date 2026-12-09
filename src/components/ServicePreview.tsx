@@ -6,7 +6,7 @@ export function ServicePreview({ kind }: { kind: "minecraft" | "rust" | "fps" | 
     return (
       <div className="relative h-36 w-full overflow-hidden rounded-2xl bg-slate-900">
         <img width="1280" height="715" loading="lazy" decoding="async" src="/images/minecraft-banner.webp" alt="Minecraft Hosting" className="h-full w-full object-cover opacity-90" />
-        <span className="absolute bottom-2.5 left-2.5 rounded-full bg-black/70 px-2.5 py-1 text-[10px] font-bold text-white backdrop-blur-sm">
+        <span className="absolute bottom-2.5 left-2.5 rounded-md bg-black/70 px-2.5 py-1 text-[10px] font-bold text-white backdrop-blur-sm">
           Java &amp; Bedrock · 20 TPS
         </span>
       </div>
@@ -16,7 +16,7 @@ export function ServicePreview({ kind }: { kind: "minecraft" | "rust" | "fps" | 
     return (
       <div className="relative h-36 w-full overflow-hidden rounded-2xl bg-slate-900">
         <img width="1280" height="715" loading="lazy" decoding="async" src="/images/rust-banner.webp" alt="Rust Hosting" className="h-full w-full object-cover opacity-90" />
-        <span className="absolute bottom-2.5 left-2.5 rounded-full bg-black/70 px-2.5 py-1 text-[10px] font-bold text-white backdrop-blur-sm">
+        <span className="absolute bottom-2.5 left-2.5 rounded-md bg-black/70 px-2.5 py-1 text-[10px] font-bold text-white backdrop-blur-sm">
           Oxide / uMod · Wipe Ready
         </span>
       </div>
@@ -26,7 +26,7 @@ export function ServicePreview({ kind }: { kind: "minecraft" | "rust" | "fps" | 
     return (
       <div className="relative h-36 w-full overflow-hidden rounded-2xl bg-slate-900">
         <img width="1280" height="715" loading="lazy" decoding="async" src="/images/fps-banner.webp" alt="FPS & Source Games" className="h-full w-full object-cover opacity-90" />
-        <span className="absolute bottom-2.5 left-2.5 rounded-full bg-black/70 px-2.5 py-1 text-[10px] font-bold text-white backdrop-blur-sm">
+        <span className="absolute bottom-2.5 left-2.5 rounded-md bg-black/70 px-2.5 py-1 text-[10px] font-bold text-white backdrop-blur-sm">
           CS:GO · GMod · TF2 · ARK
         </span>
       </div>
@@ -36,7 +36,7 @@ export function ServicePreview({ kind }: { kind: "minecraft" | "rust" | "fps" | 
     return (
       <div className="relative h-36 w-full overflow-hidden rounded-2xl bg-slate-100 dark:bg-slate-900">
         <img width="1280" height="855" loading="lazy" decoding="async" src="/images/vps.webp" alt="Cloud VPS" className="h-full w-full object-cover" />
-        <span className="absolute bottom-2.5 left-2.5 rounded-full bg-black/70 px-2.5 py-1 text-[10px] font-bold text-white backdrop-blur-sm">
+        <span className="absolute bottom-2.5 left-2.5 rounded-md bg-black/70 px-2.5 py-1 text-[10px] font-bold text-white backdrop-blur-sm">
           KVM Root · 5 Countries
         </span>
       </div>
@@ -46,7 +46,7 @@ export function ServicePreview({ kind }: { kind: "minecraft" | "rust" | "fps" | 
     return (
       <div className="relative h-36 w-full overflow-hidden rounded-2xl bg-sky-50 dark:bg-slate-900">
         <img width="1280" height="1280" loading="lazy" decoding="async" src="/images/rdp-service.webp" alt="Windows RDP Hosting" className="h-full w-full object-cover" />
-        <span className="absolute bottom-2.5 left-2.5 rounded-full bg-black/70 px-2.5 py-1 text-[10px] font-bold text-white backdrop-blur-sm">
+        <span className="absolute bottom-2.5 left-2.5 rounded-md bg-black/70 px-2.5 py-1 text-[10px] font-bold text-white backdrop-blur-sm">
           Windows Server · 1 Gbps RDP
         </span>
       </div>

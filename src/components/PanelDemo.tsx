@@ -43,7 +43,7 @@ export default function PanelDemo({ name, ram }: { name: string; ram: string }) 
             <p className="text-[11px] text-white/70">Panel preview · demo</p>
             <p className="text-sm font-bold">{name} · Minecraft</p>
           </div>
-          <span role="status" className="inline-flex items-center gap-1.5 rounded-full bg-black/30 px-2.5 py-1 text-[11px] font-semibold">
+          <span role="status" className="inline-flex items-center gap-1.5 rounded-md bg-black/30 px-2.5 py-1 text-[11px] font-semibold">
             <span className={`h-2 w-2 rounded-full ${info.dot}`} /> {info.label}
           </span>
         </div>

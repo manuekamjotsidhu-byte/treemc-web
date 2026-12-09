@@ -1,4 +1,6 @@
 import React from "react";
+import { ArrowRight, MessageSquare } from "lucide-react";
+import catalog from "../data/catalog.json";
 
 interface ServiceHeroBannerProps {
   badge: string;
@@ -7,30 +9,34 @@ interface ServiceHeroBannerProps {
   image: string;
 }
 
+/** Left-aligned service hero: photo fades in from the right, heading in wide uppercase type. */
 export default function ServiceHeroBanner({ badge, title, subtitle, image }: ServiceHeroBannerProps) {
   return (
-    <section className="relative overflow-hidden border-b border-[var(--border)] bg-white py-20 dark:bg-[#050a14] sm:py-28">
-      <img width="1280" height="715"
+    <section className="relative isolate overflow-hidden border-b border-[var(--border)] bg-[#070b16] text-white">
+      <img
+        width="1280"
+        height="715"
         src={image}
         alt=""
         aria-hidden="true"
         fetchPriority="high"
         decoding="async"
-        className="absolute inset-0 h-full w-full scale-105 object-cover opacity-45 dark:opacity-40"
+        className="absolute inset-y-0 right-0 -z-10 h-full w-full object-cover opacity-60 md:w-[62%]"
       />
-      <div className="absolute inset-0 bg-gradient-to-b from-white/65 via-white/75 to-[var(--bg)] dark:from-[#050a14]/55 dark:via-[#050a14]/70 dark:to-[var(--bg)]" />
-      <div className="pointer-events-none absolute left-1/2 top-1/2 hidden h-72 w-[42rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[var(--lime)]/10 blur-3xl dark:block" aria-hidden="true" />
-      <div className="relative mx-auto max-w-4xl px-4 text-center sm:px-6">
-        <span className="inline-flex items-center gap-2 rounded-full border border-slate-900/10 bg-white/90 px-4 py-1.5 text-xs font-semibold text-slate-800 shadow-sm backdrop-blur-md dark:border-[var(--lime)]/30 dark:bg-[var(--lime)]/10 dark:text-[var(--lime)]">
-          <span className="h-1.5 w-1.5 rounded-full bg-[var(--lime)] shadow-[0_0_10px_var(--lime)]" aria-hidden="true" />
-          {badge}
-        </span>
-        <h1 className="mt-5 text-4xl font-extrabold tracking-tight text-slate-950 dark:text-white sm:text-6xl">
-          {title}
-        </h1>
-        <p className="mx-auto mt-5 max-w-2xl text-base font-medium leading-relaxed text-slate-700 dark:text-slate-300 sm:text-lg">
-          {subtitle}
-        </p>
+      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#070b16] from-30% via-[#070b16]/85 via-55% to-[#070b16]/20" />
+      <div className="absolute inset-x-0 bottom-0 -z-10 h-24 bg-gradient-to-t from-[#070b16] to-transparent" />
+      <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24">
+        <p className="kicker">{badge}</p>
+        <h1 className="mt-4 max-w-3xl text-4xl sm:text-6xl">{title}</h1>
+        <p className="mt-6 max-w-xl text-base leading-relaxed text-white/75 sm:text-lg">{subtitle}</p>
+        <div className="mt-8 flex flex-wrap gap-3">
+          <a href="#plans" className="btn-lime inline-flex items-center gap-2 rounded-md px-6 py-3 text-sm font-bold uppercase tracking-wide">
+            See plans <ArrowRight className="h-4 w-4" />
+          </a>
+          <a href={catalog.discordUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-md border border-white/25 px-6 py-3 text-sm font-bold uppercase tracking-wide text-white transition hover:border-white/60">
+            <MessageSquare className="h-4 w-4" /> Ask on Discord
+          </a>
+        </div>
       </div>
     </section>
   );

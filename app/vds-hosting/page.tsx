@@ -32,11 +32,12 @@ export default function VdsHostingPage() {
   return (
     <div>
       <ServiceHeroBanner
-        badge="100% Dedicated CPU Slices · India"
-        title={<>India <span className="serif-it font-normal">Virtual Dedicated</span> Servers</>}
+        badge="Dedicated CPU cores · India"
+        title={<>India <span className="serif-it">VDS hosting</span></>}
         subtitle="Dedicated Intel® Xeon® & AMD EPYC™ CPU cores with ECC RAM and Enterprise NVMe in Noida & Delhi."
         image="/images/vps.webp"
       />
+      <div id="plans" className="scroll-mt-20" />
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
 
       <div className="rv mb-8 flex justify-center">
@@ -70,7 +71,7 @@ export default function VdsHostingPage() {
         </div>
         <div className="mt-2.5 flex flex-wrap justify-center gap-2">
           {VDS_CPUS[family].map((m) => (
-            <span key={m} className="rounded-full border border-[var(--border)] bg-[var(--bg)] px-3 py-1 text-xs font-semibold">
+            <span key={m} className="rounded-md border border-[var(--border)] bg-[var(--bg)] px-3 py-1 text-xs font-semibold">
               {m}
             </span>
           ))}
@@ -82,8 +83,8 @@ export default function VdsHostingPage() {
           <div key={p.id} className="rv card-clean flex flex-col justify-between rounded-3xl p-6">
             <div>
               <div className="flex items-center justify-between">
-                <h2 className="text-xl font-bold">{p.name}</h2>
-                {p.popular && <span className="btn-lime rounded-full px-2.5 py-0.5 text-[11px] font-bold">Popular</span>}
+                <h2 className="text-xl">{p.name}</h2>
+                {p.popular && <span className="btn-lime rounded-md px-2.5 py-0.5 text-[11px] font-bold">Popular</span>}
               </div>
               <p className="text-xs text-[var(--muted)]">{p.location}</p>
               <div className="mt-4 text-3xl font-extrabold">

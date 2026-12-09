@@ -19,8 +19,8 @@ export default function PanelFeatures() {
   const f = FEATURES.find((x) => x.id === active) ?? FEATURES[0];
   return (
     <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
-      <div className="mb-8 text-center">
-        <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">Game panel</span>
+      <div className="mb-8">
+        <span className="kicker">Game panel</span>
         <h2 className="mt-1 text-3xl font-extrabold sm:text-4xl">Everything you need to <span className="serif-it font-normal">run it</span></h2>
       </div>
       <div className="grid gap-5 lg:grid-cols-[15rem_1fr]">

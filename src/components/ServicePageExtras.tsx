@@ -33,7 +33,7 @@ export function ServicePageExtras({ variant }: { variant: "vps" | "vds" | "rdp" 
   return (
     <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
       <section>
-        <div className="mb-8 text-center">
+        <div className="mb-8">
           <span className="inline-block rounded-lg bg-[#d4f45a] px-3 py-1 text-xs font-bold text-[#18240a]">
             How to start
           </span>
