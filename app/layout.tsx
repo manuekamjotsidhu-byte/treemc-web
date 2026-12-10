@@ -36,7 +36,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){try{var d=document.documentElement;var t=localStorage.getItem("treemc_theme");var isDark=t!=="light";if(isDark){d.classList.add("dark");d.style.backgroundColor="#070b16";d.style.colorScheme="dark";}else{d.style.backgroundColor="#f6f7f9";d.style.colorScheme="light";}}catch(e){}})();`,
+            __html: `(function(){try{var d=document.documentElement;var t=localStorage.getItem("treemc_theme");var isDark=t!=="light";if(isDark){d.classList.add("dark");d.style.backgroundColor="#070b16";d.style.colorScheme="dark";}else{d.style.backgroundColor="#ffffff";d.style.colorScheme="light";}}catch(e){}})();`,
           }}
         />
       </head>

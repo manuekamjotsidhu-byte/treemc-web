@@ -3,7 +3,7 @@
 
 :root {
   --bg: #ffffff;
-  --surface: #ffffff;
+  --surface: #f5f7fa;
   --card: #ffffff;
   --ink: #0d0f14;
   --muted: #5f6573;
@@ -11,11 +11,13 @@
   --lime: #d4f45a;
   --lime-hover: #c3e840;
   --lime-ink: #18240a;
+  --accent: #4d7c0f;
   --hero-top: #dbeafe;
   --hero-mid: #eff6ff;
 }
 
 html.dark {
+  --accent: var(--lime);
   --bg: #070b16;
   --surface: #0b1120;
   --card: #0e1526;
@@ -66,12 +68,10 @@ body {
 }
 
 /* Accent words inside headings: same face, brand colour, no italics */
-.serif-it, .font-pixel { font-family: inherit; font-style: normal; font-weight: inherit; color: #4d7c0f; }
-html.dark .serif-it, html.dark .font-pixel, .premium-band .serif-it { color: var(--lime); }
+.serif-it, .font-pixel { font-family: inherit; font-style: normal; font-weight: inherit; color: var(--accent); }
 
 /* Small uppercase label above headings (plain text, no pill) */
-.kicker { display: inline-block; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #4d7c0f; }
-html.dark .kicker, .premium-band .kicker { color: var(--lime); }
+.kicker { display: inline-block; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); }
 
 .card-clean { background: var(--card); border: 1px solid var(--border); transition: border-color 0.18s ease, background-color 0.18s ease; }
 .card-clean:hover { border-color: rgba(15, 23, 42, 0.22); }
@@ -106,7 +106,7 @@ html.dark .card-clean:hover { border-color: rgba(255, 255, 255, 0.2); }
 
 /* Dark band used on the home page */
 .premium-band {
-  --bg: #070b16; --surface: #0b1120; --card: #0e1526; --ink: #f4f6fb; --muted: #9aa5ba; --border: rgba(255, 255, 255, 0.08);
+  --accent: var(--lime); --bg: #070b16; --surface: #0b1120; --card: #0e1526; --ink: #f4f6fb; --muted: #9aa5ba; --border: rgba(255, 255, 255, 0.08);
   color-scheme: dark; color: var(--ink); background: #070b16;
 }
 .premium-card { background: var(--card); border: 1px solid var(--border); transition: border-color .18s ease, background-color .18s ease; }
@@ -117,3 +117,26 @@ html.dark .card-clean:hover { border-color: rgba(255, 255, 255, 0.2); }
 
 ::selection { background: rgba(212, 244, 90, 0.85); color: #18240a; }
 :focus-visible { outline: 2px solid var(--lime); outline-offset: 2px; }
+
+/* Theme switch: page-flip view transition (set by Navbar toggleTheme) */
+html[data-flip]::view-transition-image-pair(root) { perspective: 2200px; isolation: isolate; }
+html[data-flip]::view-transition-old(root),
+html[data-flip]::view-transition-new(root) { mix-blend-mode: normal; backface-visibility: hidden; }
+html[data-flip]::view-transition-old(root) {
+  z-index: 2;
+  transform-origin: left center;
+  animation: page-turn 0.85s cubic-bezier(0.55, 0, 0.3, 1) both;
+}
+html[data-flip]::view-transition-new(root) {
+  z-index: 1;
+  animation: page-reveal 0.85s cubic-bezier(0.55, 0, 0.3, 1) both;
+}
+@keyframes page-turn {
+  0% { transform: rotateY(0deg); filter: brightness(1); box-shadow: 0 0 0 rgba(0, 0, 0, 0); }
+  60% { filter: brightness(0.75); box-shadow: -40px 0 80px rgba(0, 0, 0, 0.45); }
+  100% { transform: rotateY(-95deg); filter: brightness(0.5); box-shadow: -60px 0 120px rgba(0, 0, 0, 0.6); }
+}
+@keyframes page-reveal {
+  0% { filter: brightness(0.55); }
+  100% { filter: brightness(1); }
+}

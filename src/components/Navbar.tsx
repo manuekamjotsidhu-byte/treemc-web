@@ -1,5 +1,6 @@
 "use client";
 
+import { flushSync } from "react-dom";
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -48,12 +49,22 @@ export default function Navbar() {
 
   const toggleTheme = () => {
     const next = !dark;
-    setDark(next);
     const d = document.documentElement;
-    d.classList.toggle("dark", next);
-    d.style.backgroundColor = next ? "#070b16" : "#f6f7f9";
-    d.style.colorScheme = next ? "dark" : "light";
-    localStorage.setItem("treemc_theme", next ? "dark" : "light");
+    const apply = () => {
+      flushSync(() => setDark(next));
+      d.classList.toggle("dark", next);
+      d.style.backgroundColor = next ? "#070b16" : "#ffffff";
+      d.style.colorScheme = next ? "dark" : "light";
+    };
+    try { localStorage.setItem("treemc_theme", next ? "dark" : "light"); } catch {}
+    const doc = document as Document & { startViewTransition?: (cb: () => void) => { finished: Promise<void> } };
+    if (!doc.startViewTransition || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      apply();
+      return;
+    }
+    // Page-flip: the old theme turns away like a book page, revealing the new one underneath.
+    d.dataset.flip = "1";
+    doc.startViewTransition(apply).finished.finally(() => { delete d.dataset.flip; });
   };
 
   const isActive = (href: string) => pathname === href || (href !== "/" && pathname.startsWith(href));
@@ -69,7 +80,7 @@ export default function Navbar() {
         <Link href="/" className="flex shrink-0 items-center gap-2.5">
           <img width="32" height="32" src="/treemc-icon.png" alt="TreeMC" className="h-8 w-8 object-contain" />
           <span className="display text-lg font-extrabold uppercase leading-none tracking-tight">
-            Tree<span className="text-[var(--lime)]">MC</span>
+            Tree<span className="text-[var(--accent)]">MC</span>
           </span>
         </Link>
 
@@ -85,7 +96,7 @@ export default function Navbar() {
                     const Icon = item.icon;
                     return (
                       <Link key={item.href} href={item.href} onClick={() => setActiveDd(null)} className="group flex items-start gap-3 bg-[var(--surface)] p-4 transition hover:bg-[var(--card)]">
-                        <Icon className="mt-0.5 h-4 w-4 shrink-0 text-[var(--muted)] transition group-hover:text-[var(--lime)]" />
+                        <Icon className="mt-0.5 h-4 w-4 shrink-0 text-[var(--muted)] transition group-hover:text-[var(--accent)]" />
                         <span>
                           <span className="block text-sm font-semibold text-[var(--ink)]">{item.label}</span>
                           <span className="mt-0.5 block text-xs leading-snug text-[var(--muted)]">{item.desc}</span>

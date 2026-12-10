@@ -255,7 +255,7 @@ export default function PricingPage() {
               key={pill}
               className="inline-flex items-center gap-1.5"
             >
-              <Check className="h-4 w-4 text-[var(--lime)]" />
+              <Check className="h-4 w-4 text-[var(--accent)]" />
               {pill}
             </span>
           ))}

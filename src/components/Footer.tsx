@@ -10,7 +10,7 @@ export default function Footer() {
           <div className="flex items-center gap-2 text-[var(--ink)]">
             <img width="28" height="28" loading="lazy" decoding="async" src="/treemc-icon.png" alt="TreeMC" className="h-7 w-7 rounded-lg" />
             <span className="text-base font-extrabold tracking-tight">
-              <span>Tree</span><span className="text-[#4d7c0f] dark:text-[var(--lime)]">MC</span>
+              <span>Tree</span><span className="text-[#4d7c0f] dark:text-[var(--accent)]">MC</span>
             </span>
           </div>
           <p className="mt-3 text-xs leading-relaxed">

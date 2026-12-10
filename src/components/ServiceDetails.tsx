@@ -87,7 +87,7 @@ export function InfrastructureGrid({ variant = "general" }: { variant?: ServiceV
           const Icon = it.icon;
           return (
             <div key={it.title} className="rv card-clean rounded-3xl p-6">
-              <div className="flex items-center text-[var(--lime)]">
+              <div className="flex items-center text-[var(--accent)]">
                 <Icon className="h-5 w-5" />
               </div>
               <h3 className="mt-4 text-base font-bold">{it.title}</h3>

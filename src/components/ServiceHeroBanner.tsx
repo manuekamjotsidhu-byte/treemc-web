@@ -12,7 +12,7 @@ interface ServiceHeroBannerProps {
 /** Left-aligned service hero: photo fades in from the right, heading in wide uppercase type. */
 export default function ServiceHeroBanner({ badge, title, subtitle, image }: ServiceHeroBannerProps) {
   return (
-    <section className="relative isolate overflow-hidden border-b border-[var(--border)] bg-[#070b16] text-white">
+    <section className="premium-band relative isolate overflow-hidden border-b border-[var(--border)] bg-[#070b16] text-white">
       <img
         width="1280"
         height="715"

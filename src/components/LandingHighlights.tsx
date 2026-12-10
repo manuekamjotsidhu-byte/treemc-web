@@ -111,7 +111,7 @@ export function LandingHighlights() {
             { title: "Pay and manage", text: "Pay your invoice by UPI or FamPay, then manage the service from your account and panel." },
           ].map((step, i) => (
             <li key={step.title} className="card-clean rounded-3xl p-6">
-              <span className="display text-4xl text-[var(--lime)]">{String(i + 1).padStart(2, "0")}</span>
+              <span className="display text-4xl text-[var(--accent)]">{String(i + 1).padStart(2, "0")}</span>
               <h3 className="mt-4 text-base font-bold">{step.title}</h3>
               <p className="mt-1 text-sm text-[var(--muted)]">{step.text}</p>
             </li>
@@ -139,8 +139,8 @@ export function LandingHighlights() {
                 const Icon = item.icon;
                 return (
                   <div key={item.title} className="flex gap-3.5">
-                    <div className="flex shrink-0 items-center text-[var(--lime)]">
-                      <Icon className="h-4 w-4 text-blue-500" />
+                    <div className="flex shrink-0 items-center text-[var(--accent)]">
+                      <Icon className="h-4 w-4" />
                     </div>
                     <div>
                       <div className="text-sm font-bold">{item.title}</div>
@@ -154,7 +154,7 @@ export function LandingHighlights() {
             <div className="mt-6 flex flex-wrap gap-2 text-xs font-medium">
               {["Scalable", "Quick setup", "Easy to manage", "Cloud Backups", "Egg Selector"].map((tag) => (
                 <span key={tag} className="inline-flex items-center gap-1 rounded-md border border-[var(--border)] bg-[var(--surface)] px-3 py-1">
-                  <Check className="h-3 w-3 text-blue-500" /> {tag}
+                  <Check className="h-3 w-3" /> {tag}
                 </span>
               ))}
             </div>

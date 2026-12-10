@@ -158,14 +158,14 @@ export default function HomePage() {
   return (
     <div>
       {/* Hero: left-aligned, dark scene, server chooser */}
-      <section className="relative isolate overflow-hidden bg-[#070b16] pt-16 text-white sm:pt-24">
+      <section className="premium-band relative isolate overflow-hidden bg-[#070b16] pt-16 text-white sm:pt-24">
         <HeroBackdrop />
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#070b16] via-[#070b16]/75 to-[#070b16]/10" />
         <div className="mx-auto grid max-w-6xl gap-10 px-4 pb-16 sm:px-6 lg:grid-cols-[1.15fr_1fr] lg:items-start lg:pb-24">
           <div className="lg:pt-6">
             <p className="kicker">TreeMC Host</p>
             <h1 className="mt-5 text-5xl sm:text-7xl">
-              Pick your server.<br /><span className="text-[var(--lime)]">We run it.</span>
+              Pick your server.<br /><span className="text-[var(--accent)]">We run it.</span>
             </h1>
             <p className="mt-5 max-w-xl text-base leading-relaxed text-white/80 sm:text-lg">
               Minecraft Java &amp; Bedrock from {formatPrice(sprout.price)}/month, Cloud VPS in five countries from {formatPrice(vps.expectedSellingPrice)}/month, and Windows RDP from {formatPrice(rdp.price)}/month. Pick a plan, pay monthly, ask us on Discord if you are unsure.
@@ -180,7 +180,7 @@ export default function HomePage() {
             </div>
             <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-xs font-medium text-white/75">
               {["6 server regions", "99.99% uptime target", "DDoS protection included"].map((t) => (
-                <li key={t} className="inline-flex items-center gap-1.5"><Check className="h-3.5 w-3.5 text-[var(--lime)]" /> {t}</li>
+                <li key={t} className="inline-flex items-center gap-1.5"><Check className="h-3.5 w-3.5 text-[var(--accent)]" /> {t}</li>
               ))}
             </ul>
           </div>
@@ -193,10 +193,10 @@ export default function HomePage() {
                 return (
                   <li key={q.label}>
                     <Link href={q.href} className="group flex items-center gap-3 px-5 py-3.5 transition hover:bg-white/[0.04]">
-                      <Icon className="h-4 w-4 text-[var(--lime)]" />
+                      <Icon className="h-4 w-4 text-[var(--accent)]" />
                       <span className="flex-1 text-sm font-semibold">{q.label}</span>
                       <span className="text-xs text-white/60">from <b className="text-sm text-white">{formatPrice(q.price)}</b>/mo</span>
-                      <ArrowUpRight className="h-4 w-4 text-white/40 transition group-hover:text-[var(--lime)]" />
+                      <ArrowUpRight className="h-4 w-4 text-white/40 transition group-hover:text-[var(--accent)]" />
                     </Link>
                   </li>
                 );
@@ -210,7 +210,7 @@ export default function HomePage() {
           <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-x-4 gap-y-1 px-4 py-3 text-center text-sm sm:px-6">
             <span className="rounded-sm bg-[var(--lime)] px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[#18240a]">Code WELCOME10</span>
             <span className="font-medium">10% off your first order on Minecraft and game server plans</span>
-            <span className="inline-flex items-center gap-1 font-bold text-[var(--lime)]">See plans <ArrowUpRight className="h-3.5 w-3.5" /></span>
+            <span className="inline-flex items-center gap-1 font-bold text-[var(--accent)]">See plans <ArrowUpRight className="h-3.5 w-3.5" /></span>
           </div>
         </Link>
       </section>
@@ -221,7 +221,7 @@ export default function HomePage() {
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {facts.map((f) => (
             <div key={f.small} className="premium-card rounded-2xl p-6">
-              <p className="text-4xl font-semibold tracking-tight text-[var(--lime)]">{f.big}</p>
+              <p className="text-4xl font-semibold tracking-tight text-[var(--accent)]">{f.big}</p>
               <p className="mt-2 text-sm font-semibold">{f.small}</p>
               <p className="mt-1.5 text-xs leading-relaxed text-[var(--muted)]">{f.note}</p>
             </div>
@@ -260,7 +260,7 @@ export default function HomePage() {
             const Icon = s.icon;
             return (
               <Link key={s.href} href={s.href} className="premium-card group flex flex-col rounded-3xl p-6">
-                <span className="flex items-center text-[var(--lime)]"><Icon className="h-5 w-5 text-[var(--lime)]" /></span>
+                <span className="flex items-center text-[var(--accent)]"><Icon className="h-5 w-5 text-[var(--accent)]" /></span>
                 <span className="mt-5 text-lg font-semibold">{s.title}</span>
                 <span className="mt-1.5 text-sm leading-relaxed text-[var(--muted)]">{s.text}</span>
                 <span className="mt-5 flex flex-wrap gap-2">
@@ -270,7 +270,7 @@ export default function HomePage() {
                 </span>
                 <span className="mt-auto flex items-center justify-between pt-6 text-sm">
                   <span className="text-[var(--muted)]">from <b className="text-lg text-white">{formatPrice(s.price)}</b>/mo</span>
-                  <ArrowUpRight className="h-5 w-5 text-white/50 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[var(--lime)]" />
+                  <ArrowUpRight className="h-5 w-5 text-white/50 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[var(--accent)]" />
                 </span>
               </Link>
             );
@@ -278,7 +278,7 @@ export default function HomePage() {
         </div>
         <a href={catalog.discordUrl} target="_blank" rel="noopener noreferrer" className="mt-5 flex flex-col gap-2 rounded-2xl border border-dashed border-[var(--border)] p-5 sm:flex-row sm:items-center sm:justify-between">
           <span className="text-sm"><b>Need something custom?</b> <span className="text-[var(--muted)]">Tell us the resources and software you want to run.</span></span>
-          <span className="inline-flex items-center gap-2 text-sm font-bold text-[var(--lime)]"><MessageSquare className="h-4 w-4" /> Ask on Discord <ArrowUpRight className="h-4 w-4" /></span>
+          <span className="inline-flex items-center gap-2 text-sm font-bold text-[var(--accent)]"><MessageSquare className="h-4 w-4" /> Ask on Discord <ArrowUpRight className="h-4 w-4" /></span>
         </a>
       </section>
 

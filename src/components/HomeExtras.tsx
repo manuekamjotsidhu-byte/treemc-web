@@ -20,7 +20,7 @@ export function WhyTreeMC() {
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {REASONS.map((r) => (
           <div key={r.title} className="card-clean rounded-3xl p-6">
-            <span className="flex items-center text-[var(--lime)]"><r.icon className="h-5 w-5" /></span>
+            <span className="flex items-center text-[var(--accent)]"><r.icon className="h-5 w-5" /></span>
             <h3 className="mt-4 text-base font-bold">{r.title}</h3>
             <p className="mt-1 text-sm text-[var(--muted)]">{r.text}</p>
           </div>
