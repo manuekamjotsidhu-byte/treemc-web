@@ -35,8 +35,6 @@ const REGIONS = [
 
 const HERO_SLIDES = [
   { name: "bridge", hd: true, label: "Minecraft" },
-  { name: "racks", hd: true, label: "Servers" },
-  { name: "taiga", hd: false, label: "Minecraft biome" },
 ].map((s) => ({
   ...s,
   src: `/images/hero-${s.name}-1920.webp`,
@@ -165,12 +163,23 @@ export default function HomePage() {
         <div className="mx-auto grid max-w-6xl gap-10 px-4 pb-16 sm:px-6 lg:grid-cols-[1.15fr_1fr] lg:items-start lg:pb-24">
           <div className="lg:pt-6">
             <p className="kicker">TreeMC Host</p>
-            <h1 className="mt-5 text-5xl sm:text-7xl">
+            <h1 className="mt-5 text-[2.5rem] sm:text-6xl">
               Pick your server.<br /><span className="text-[var(--accent)]">We run it.</span>
             </h1>
-            <p className="mt-5 max-w-xl text-base leading-relaxed text-[var(--muted)] sm:text-lg">
-              Minecraft Java &amp; Bedrock from {formatPrice(sprout.price)}/month, Cloud VPS in five countries from {formatPrice(vps.expectedSellingPrice)}/month, and Windows RDP from {formatPrice(rdp.price)}/month. Pick a plan, pay monthly, ask us on Discord if you are unsure.
-            </p>
+            <ul className="mt-5 max-w-sm">
+              {[
+                { label: "Minecraft", price: sprout.price },
+                { label: "Cloud VPS", price: vps.expectedSellingPrice },
+                { label: "Windows RDP", price: rdp.price },
+              ].map((r) => (
+                <li key={r.label} className="flex items-baseline gap-3 border-b border-[var(--border)] py-1.5 text-sm first:border-t">
+                  <span className="text-[var(--muted)]">{r.label}</span>
+                  <span className="flex-1" />
+                  <span className="font-bold text-[var(--ink)]">from {formatPrice(r.price)}<span className="text-xs font-normal text-[var(--muted)]">/mo</span></span>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-3 max-w-xl text-sm text-[var(--muted)]">Pick a plan, pay monthly, ask us on Discord if you are unsure.</p>
             <div className="mt-8 grid gap-3 sm:flex sm:flex-wrap sm:items-center">
               <Link href="/pricing" className="btn-lime inline-flex items-center justify-center gap-2 rounded-md px-6 py-3.5 text-sm font-bold uppercase tracking-wide">
                 View plans <ArrowUpRight className="h-4 w-4" />
