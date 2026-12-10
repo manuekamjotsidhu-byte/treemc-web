@@ -97,7 +97,7 @@ function HeroBackdrop() {
         ) : null,
       )}
       {loaded.length > 1 && (
-        <div className="absolute bottom-14 right-5 z-10 flex gap-2 sm:right-8" role="group" aria-label="Background scene">
+        <div className="absolute bottom-5 right-5 z-10 flex gap-2 sm:right-8" role="group" aria-label="Background scene">
           {HERO_SLIDES.map((s, i) =>
             loaded.includes(i) ? (
               <button
@@ -170,11 +170,11 @@ export default function HomePage() {
             <p className="mt-5 max-w-xl text-base leading-relaxed text-white/80 sm:text-lg">
               Minecraft Java &amp; Bedrock from {formatPrice(sprout.price)}/month, Cloud VPS in five countries from {formatPrice(vps.expectedSellingPrice)}/month, and Windows RDP from {formatPrice(rdp.price)}/month. Pick a plan, pay monthly, ask us on Discord if you are unsure.
             </p>
-            <div className="mt-8 flex flex-wrap items-center gap-3">
-              <Link href="/pricing" className="btn-lime inline-flex items-center gap-2 rounded-md px-6 py-3.5 text-sm font-bold uppercase tracking-wide">
+            <div className="mt-8 grid gap-3 sm:flex sm:flex-wrap sm:items-center">
+              <Link href="/pricing" className="btn-lime inline-flex items-center justify-center gap-2 rounded-md px-6 py-3.5 text-sm font-bold uppercase tracking-wide">
                 View plans <ArrowUpRight className="h-4 w-4" />
               </Link>
-              <a href={catalog.discordUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-md border border-white/25 px-6 py-3.5 text-sm font-bold uppercase tracking-wide text-white transition hover:border-white/60">
+              <a href={catalog.discordUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-md border border-white/25 px-6 py-3.5 text-sm font-bold uppercase tracking-wide text-white transition hover:border-white/60">
                 <MessageSquare className="h-4 w-4" /> Talk to us on Discord
               </a>
             </div>
@@ -205,7 +205,10 @@ export default function HomePage() {
           </div>
         </div>
 
-        {/* Offer bar */}
+      </section>
+
+      {/* Offer bar (outside the hero so the slide dots never sit on it) */}
+      <div className="premium-band">
         <Link href="/minecraft-hosting" className="block border-t border-white/10 bg-[#0b1120]">
           <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-x-4 gap-y-1 px-4 py-3 text-center text-sm sm:px-6">
             <span className="rounded-sm bg-[var(--lime)] px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[#18240a]">Code WELCOME10</span>
@@ -213,15 +216,15 @@ export default function HomePage() {
             <span className="inline-flex items-center gap-1 font-bold text-[var(--accent)]">See plans <ArrowUpRight className="h-3.5 w-3.5" /></span>
           </div>
         </Link>
-      </section>
+      </div>
 
-      <div className="premium-band dark">
+      <div>
       {/* Facts strip */}
-      <section className="mx-auto max-w-6xl px-4 pb-6 pt-16 sm:px-6">
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <section className="mx-auto max-w-6xl px-4 pb-6 pt-10 sm:px-6 sm:pt-16">
+        <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
           {facts.map((f) => (
-            <div key={f.small} className="premium-card rounded-2xl p-6">
-              <p className="text-4xl font-semibold tracking-tight text-[var(--accent)]">{f.big}</p>
+            <div key={f.small} className="card-clean rounded-2xl p-4 sm:p-6">
+              <p className="display text-2xl text-[var(--accent)] sm:text-4xl">{f.big}</p>
               <p className="mt-2 text-sm font-semibold">{f.small}</p>
               <p className="mt-1.5 text-xs leading-relaxed text-[var(--muted)]">{f.note}</p>
             </div>
@@ -229,7 +232,7 @@ export default function HomePage() {
         </div>
         <ul className="mt-6 flex flex-wrap justify-center gap-2">
           {REGIONS.map((r) => (
-            <li key={r.name} className="inline-flex items-center gap-2 rounded-md border border-[var(--border)] bg-white/[0.03] px-3.5 py-1.5 text-xs font-semibold">
+            <li key={r.name} className="inline-flex items-center gap-2 rounded-md border border-[var(--border)] bg-[var(--surface)] px-3.5 py-1.5 text-xs font-semibold">
               <img src={r.flag} alt="" width={24} height={16} loading="lazy" className="h-3.5 w-5 rounded-sm object-cover" /> {r.name}
             </li>
           ))}
@@ -242,7 +245,7 @@ export default function HomePage() {
           <p className="kicker">Services</p>
           <h2 className="mt-3 text-3xl tracking-tight sm:text-5xl">Everything we host, with the starting specs</h2>
         </div>
-        <Link href="/minecraft-hosting" className="premium-card group relative mb-5 flex flex-col gap-5 overflow-hidden rounded-3xl p-7 sm:flex-row sm:items-center sm:justify-between sm:p-9">
+        <Link href="/minecraft-hosting" className="premium-band premium-card group relative mb-5 flex flex-col gap-5 overflow-hidden rounded-3xl p-7 sm:flex-row sm:items-center sm:justify-between sm:p-9">
           <img src="/images/minecraft-banner.webp" alt="" width={1280} height={715} loading="lazy" className="absolute inset-0 h-full w-full object-cover opacity-30 transition duration-500 group-hover:scale-[1.03] group-hover:opacity-40" />
           <span className="absolute inset-0 bg-gradient-to-r from-[#050a14] via-[#050a14]/75 to-transparent" />
           <span className="relative max-w-xl">
@@ -259,18 +262,18 @@ export default function HomePage() {
           {services.map((s) => {
             const Icon = s.icon;
             return (
-              <Link key={s.href} href={s.href} className="premium-card group flex flex-col rounded-3xl p-6">
+              <Link key={s.href} href={s.href} className="card-clean group flex flex-col rounded-3xl p-6">
                 <span className="flex items-center text-[var(--accent)]"><Icon className="h-5 w-5 text-[var(--accent)]" /></span>
                 <span className="mt-5 text-lg font-semibold">{s.title}</span>
                 <span className="mt-1.5 text-sm leading-relaxed text-[var(--muted)]">{s.text}</span>
                 <span className="mt-5 flex flex-wrap gap-2">
                   {(s.specs as [string, string][]).map(([k, v]) => (
-                    <span key={k} className="rounded-lg bg-white/[0.06] px-2.5 py-1 text-xs"><span className="text-[var(--muted)]">{k} </span><b>{v}</b></span>
+                    <span key={k} className="rounded-lg bg-[var(--surface)] px-2.5 py-1 text-xs"><span className="text-[var(--muted)]">{k} </span><b>{v}</b></span>
                   ))}
                 </span>
                 <span className="mt-auto flex items-center justify-between pt-6 text-sm">
-                  <span className="text-[var(--muted)]">from <b className="text-lg text-white">{formatPrice(s.price)}</b>/mo</span>
-                  <ArrowUpRight className="h-5 w-5 text-white/50 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[var(--accent)]" />
+                  <span className="text-[var(--muted)]">from <b className="text-lg text-[var(--ink)]">{formatPrice(s.price)}</b>/mo</span>
+                  <ArrowUpRight className="h-5 w-5 text-[var(--muted)] transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[var(--accent)]" />
                 </span>
               </Link>
             );
@@ -287,7 +290,7 @@ export default function HomePage() {
         <div className="mb-10 max-w-3xl">
           <p className="kicker">Starting plans</p>
           <h2 className="mt-3 text-3xl tracking-tight sm:text-5xl">The smallest plan of each service, for the location and CPU you pick</h2>
-          <p className="mt-3 text-sm text-[var(--muted)]">Every tier is on the <Link href="/pricing" className="font-semibold text-white underline">pricing page</Link>.</p>
+          <p className="mt-3 text-sm text-[var(--muted)]">Every tier is on the <Link href="/pricing" className="font-semibold text-[var(--ink)] underline">pricing page</Link>.</p>
         </div>
         <EntryPlans />
       </section>

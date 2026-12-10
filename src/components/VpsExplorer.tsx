@@ -2,7 +2,7 @@
 
 import React, { useMemo, useState } from "react";
 import Link from "next/link";
-import { Check, Cpu, HardDrive, Network, ShieldCheck } from "lucide-react";
+import { Check, ChevronDown, Cpu, HardDrive, Network, ShieldCheck } from "lucide-react";
 import PlanSpecs from "./PlanSpecs";
 import { orderUrl } from "../lib/order";
 import catalog from "../data/catalog.json";
@@ -45,17 +45,26 @@ const segBtn = (active: boolean, lime = false) =>
   }`;
 const cpuIcon = (fam: string) => (fam.includes("Ryzen") ? "/cpu/ryzen9.png" : fam.includes("EPYC") ? "/cpu/epyc.png" : "/cpu/intel.png");
 
-function LocationPicker({ value, onChange }: { value: string; onChange: (v: string) => void }) {
+function LocationPicker({ value, onChange, id = "vps-location" }: { value: string; onChange: (v: string) => void; id?: string }) {
+  const current = LOCATIONS.find((l) => l.id === value) ?? LOCATIONS[0];
   return (
     <div>
-      <p className="mb-2 text-xs font-bold uppercase tracking-[0.14em] text-[var(--muted)]">Location</p>
-      <div className={`${SEG_BOX} grid-cols-3 sm:grid-cols-5`} role="radiogroup" aria-label="VPS location">
-        {LOCATIONS.map((l) => (
-          <button key={l.id} type="button" role="radio" aria-checked={value === l.id} onClick={() => onChange(l.id)} className={segBtn(value === l.id)}>
-            <img width="24" height="16" loading="lazy" decoding="async" src={l.flag} alt="" className="h-4 w-6 shrink-0 rounded object-cover" />
-            {l.id}
-          </button>
-        ))}
+      <label htmlFor={id} className="mb-2 block text-xs font-bold uppercase tracking-[0.14em] text-[var(--muted)]">Location</label>
+      <div className="relative rounded-md border border-[var(--border)] bg-[var(--surface)] transition focus-within:border-[var(--accent)] hover:border-[var(--muted)]">
+        <img width="24" height="16" loading="lazy" decoding="async" src={current.flag} alt="" className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-6 -translate-y-1/2 rounded object-cover" />
+        <select
+          id={id}
+          value={value}
+          onChange={(e) => onChange(e.target.value)}
+          className="w-full cursor-pointer appearance-none bg-transparent py-3 pl-12 pr-10 text-sm font-semibold text-[var(--ink)] outline-none focus-visible:outline-none"
+        >
+          {LOCATIONS.map((l) => (
+            <option key={l.id} value={l.id} className="bg-[var(--surface)] text-[var(--ink)]">
+              {l.label}
+            </option>
+          ))}
+        </select>
+        <ChevronDown aria-hidden="true" className="pointer-events-none absolute right-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[var(--muted)]" />
       </div>
     </div>
   );
@@ -65,7 +74,7 @@ function ProcessorPicker({ options, value, onChange }: { options: string[]; valu
   return (
     <div>
       <p className="mb-2 text-xs font-bold uppercase tracking-[0.14em] text-[var(--muted)]">Processor</p>
-      <div className={`${SEG_BOX} grid-cols-1 sm:grid-flow-col sm:auto-cols-fr sm:grid-cols-none`} role="radiogroup" aria-label="Processor family">
+      <div className={`${SEG_BOX} grid-cols-1 sm:w-fit sm:grid-flow-col sm:auto-cols-fr sm:grid-cols-none`} role="radiogroup" aria-label="Processor family">
         {options.map((fam) => (
           <button key={fam} type="button" role="radio" aria-checked={value === fam} onClick={() => onChange(fam)} className={segBtn(value === fam, true)}>
             {!fam.startsWith("All") && <img width="16" height="16" loading="lazy" decoding="async" src={cpuIcon(fam)} alt="" className="h-4 w-4 rounded-sm object-contain" />}
@@ -131,7 +140,7 @@ export function VpsConfigurator() {
             <input type="range" min={1} max={16} step={1} value={calcCores} onChange={(e) => setCalcCores(Number(e.target.value))} className="w-full accent-slate-900 dark:accent-lime-400" />
           </div>
 
-          <LocationPicker value={calcLoc} onChange={setCalcLoc} />
+          <LocationPicker id="calc-location" value={calcLoc} onChange={setCalcLoc} />
           <ProcessorPicker options={calcAvailableCpus} value={activeCalcCpu} onChange={setCalcCpu} />
         </div>
 
@@ -192,7 +201,7 @@ export default function VpsExplorer() {
   return (
     <div className="space-y-16">
       <div>
-        <div className="mb-6 grid gap-5 lg:grid-cols-[1.4fr_1fr] lg:items-end">
+        <div className="mb-6 grid gap-5 md:grid-cols-[minmax(0,20rem)_1fr] md:items-end">
           <LocationPicker value={location} onChange={setLocation} />
           <ProcessorPicker options={availableFamilies} value={activeFamily} onChange={setSelectedFamily} />
         </div>
