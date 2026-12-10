@@ -3,7 +3,6 @@ import ArticleBrowser from "../../src/components/ArticleBrowser";
 import { ARTICLES } from "../../src/data/articles";
 
 import { pageMeta, breadcrumbLd } from "../../src/lib/seo";
-import PageIntro from "../../src/components/PageIntro";
 import JsonLd from "../../src/components/JsonLd";
 
 export const metadata = pageMeta({
@@ -15,13 +14,16 @@ export const metadata = pageMeta({
 export default function BlogIndexPage() {
   const posts = ARTICLES.filter((a) => a.kind === "blog");
   return (
-    <>
-      <PageIntro kicker="Blog" title={<>Hosting <span className="serif-it">insights &amp; articles</span></>} text="Articles on Minecraft servers, VPS, bots and running your own hosting." />
     <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
       <JsonLd data={breadcrumbLd([{ name: "Blog", path: "/blog" }])} />
+      <div className="mb-10 text-center">
+        <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">TreeMC Blog</span>
+        <h1 className="mt-2 text-3xl font-extrabold sm:text-5xl">
+          Hosting <span className="serif-it font-normal">insights</span> &amp; articles
+        </h1>
+      </div>
 
       <ArticleBrowser articles={posts} base="/blog" action="Read article" />
     </div>
-    </>
   );
 }

@@ -27,12 +27,11 @@ export default function VpsPage() {
     <div>
       <JsonLd data={[breadcrumbLd([{ name: "VPS Hosting", path: "/vps" }]), productLd({ name: "Cloud KVM VPS", description: "KVM cloud VPS in India, Germany, Singapore, USA and Canada with NVMe storage and full root access.", path: "/vps", prices: catalog.vpsPlans.map((p) => p.expectedSellingPrice), image: "/images/vps.webp" })]} />
       <ServiceHeroBanner
-        badge="KVM Cloud VPS · 5 countries"
-        title={<>Cloud <span className="serif-it">VPS hosting</span></>}
-        subtitle="Full root KVM servers in India, Germany, Singapore, the USA and Canada. Pick a region and processor family below to see the plans."
+        badge="KVM Cloud VPS · 5 Countries · Gen4 NVMe"
+        title={<>Cloud VPS hosting <span className="serif-it font-normal">worldwide</span></>}
+        subtitle="Choose your region below to view available processor families, real-time currency pricing, and full root KVM access."
         image="/images/vps.webp"
       />
-      <div id="plans" className="scroll-mt-20" />
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
         <VpsExplorer />
       </div>

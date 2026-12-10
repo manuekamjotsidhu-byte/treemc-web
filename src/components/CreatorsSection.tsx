@@ -11,8 +11,8 @@ const CREATORS = [
 export default function CreatorsSection() {
   return (
     <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
-      <div className="mb-10">
-        <span className="kicker">Our community</span>
+      <div className="mb-10 text-center">
+        <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">Our community</span>
         <h2 className="mt-1 text-3xl font-extrabold sm:text-4xl">Creators who <span className="serif-it font-normal">trust</span> TreeMC</h2>
       </div>
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -24,12 +24,12 @@ export default function CreatorsSection() {
             <p className="mt-2 text-sm text-[var(--muted)]">{c.about}</p>
             <div className="mt-4 flex flex-wrap items-center justify-center gap-2 text-xs font-semibold">
               {c.country && (
-                <span className="inline-flex items-center gap-1.5 rounded-md border border-[var(--border)] bg-[var(--bg)] px-2.5 py-1">
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border)] bg-[var(--bg)] px-2.5 py-1">
                   {c.flag && <img width="16" height="12" loading="lazy" decoding="async" src={c.flag} alt="" className="h-3 w-4 rounded-sm object-cover" />}
                   {c.flag ? c.country : `🇵🇰 ${c.country}`}
                 </span>
               )}
-              <span className="rounded-md border border-[var(--border)] bg-[var(--bg)] px-2.5 py-1">{c.subs} subscribers</span>
+              <span className="rounded-full border border-[var(--border)] bg-[var(--bg)] px-2.5 py-1">{c.subs} subscribers</span>
             </div>
             <span className="mt-4 inline-flex items-center gap-1 text-xs font-bold group-hover:underline">Watch on YouTube <ArrowUpRight className="h-3.5 w-3.5" /></span>
           </a>

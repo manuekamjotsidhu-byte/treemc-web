@@ -30,14 +30,14 @@ export default function LocationsMapSection() {
   const active = REGIONS.find((r) => r.id === activeId) || REGIONS[0];
 
   return (
-    <section className="border-t border-[var(--border)] bg-[var(--surface)] py-16 dark:bg-transparent">
+    <section className="border-t border-[var(--border)] bg-[var(--surface)] py-16">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="rv mb-10">
-          <span className="kicker">Global Network</span>
+        <div className="rv mb-10 text-center">
+          <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">Global Network</span>
           <h2 className="mt-1 text-3xl font-extrabold sm:text-4xl">
             6 Locations <span className="serif-it font-normal">worldwide</span>
           </h2>
-          <p className="mt-2 max-w-xl text-sm text-[var(--muted)]">
+          <p className="mx-auto mt-2 max-w-xl text-sm text-[var(--muted)]">
             Click a country on the map or selector to inspect available processors and services.
           </p>
         </div>

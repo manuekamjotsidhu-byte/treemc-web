@@ -3,7 +3,7 @@
 
 :root {
   --bg: #ffffff;
-  --surface: #f5f7fa;
+  --surface: #ffffff;
   --card: #ffffff;
   --ink: #0d0f14;
   --muted: #5f6573;
@@ -11,21 +11,19 @@
   --lime: #d4f45a;
   --lime-hover: #c3e840;
   --lime-ink: #18240a;
-  --accent: #4d7c0f;
   --hero-top: #dbeafe;
   --hero-mid: #eff6ff;
 }
 
 html.dark {
-  --accent: var(--lime);
-  --bg: #070b16;
-  --surface: #0b1120;
-  --card: #0e1526;
-  --ink: #f4f6fb;
-  --muted: #9aa5ba;
+  --bg: #080c14;
+  --surface: #0c121e;
+  --card: #121a29;
+  --ink: #f8fafc;
+  --muted: #94a3b8;
   --border: rgba(255, 255, 255, 0.08);
   --hero-top: #0c1527;
-  --hero-mid: #070b16;
+  --hero-mid: #080c14;
 }
 
 html {
@@ -47,43 +45,35 @@ body {
   font-feature-settings: "cv11", "ss01";
 }
 
-/* Sharper corners everywhere: premium hosts use tight radii, not bubbles */
-@theme {
-  --radius-xl: 0.5rem;
-  --radius-2xl: 0.625rem;
-  --radius-3xl: 0.75rem;
+.serif-it {
+  font-family: var(--font-serif), Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
 }
 
-/* Display type: wide, heavy headings. In the base layer so a page can override with utilities. */
-@layer base {
-  h1, h2, .display {
-    font-family: var(--font-display), var(--font-sans), system-ui, sans-serif;
-    font-stretch: 125%;
-    font-variation-settings: "wdth" 125;
-    letter-spacing: -0.01em;
-    font-weight: 800;
-  }
-  h1 { text-transform: uppercase; line-height: 0.98; }
-  h2 { line-height: 1.08; }
+.font-pixel {
+  font-family: var(--font-pixel), monospace;
 }
 
-/* Accent words inside headings: same face, brand colour, no italics */
-.serif-it, .font-pixel { font-family: inherit; font-style: normal; font-weight: inherit; color: var(--accent); }
-
-/* Small uppercase label above headings (plain text, no pill) */
-.kicker { display: inline-block; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); }
-
-.card-clean { background: var(--card); border: 1px solid var(--border); transition: border-color 0.18s ease, background-color 0.18s ease; }
-.card-clean:hover { border-color: rgba(15, 23, 42, 0.22); }
-html.dark .card-clean:hover { border-color: rgba(255, 255, 255, 0.2); }
+.card-clean {
+  background: var(--card);
+  border: 1px solid var(--border);
+  box-shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 12px 32px -12px rgba(16, 24, 40, .14);
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, border-color 0.22s ease;
+}
+.card-clean:hover {
+  box-shadow: 0 12px 30px -8px rgba(15, 23, 42, 0.12);
+}
 
 .btn-lime {
   background: var(--lime);
   color: var(--lime-ink);
   transition: background-color 0.18s ease, transform 0.15s ease;
 }
-.btn-lime:hover { background: var(--lime-hover); }
-.btn-lime { text-transform: uppercase; letter-spacing: 0.04em; }
+.btn-lime:hover {
+  background: var(--lime-hover);
+  transform: translateY(-1px);
+}
 
 .rv {
   opacity: 0;
@@ -102,41 +92,3 @@ html.dark .card-clean:hover { border-color: rgba(255, 255, 255, 0.2); }
 
 /* Skip layout and paint work for home sections until they are near the viewport. */
 .cv-auto > * { content-visibility: auto; contain-intrinsic-size: auto 720px; }
-
-
-/* Dark band used on the home page */
-.premium-band {
-  --accent: var(--lime); --bg: #070b16; --surface: #0b1120; --card: #0e1526; --ink: #f4f6fb; --muted: #9aa5ba; --border: rgba(255, 255, 255, 0.08);
-  color-scheme: dark; color: var(--ink); background: #070b16;
-}
-.premium-card { background: var(--card); border: 1px solid var(--border); transition: border-color .18s ease, background-color .18s ease; }
-.premium-card:hover { border-color: rgba(255, 255, 255, 0.22); background: #111a2e; }
-
-/* Tinted alternating section band */
-.band { background: var(--surface); border-block: 1px solid var(--border); }
-
-::selection { background: rgba(212, 244, 90, 0.85); color: #18240a; }
-:focus-visible { outline: 2px solid var(--lime); outline-offset: 2px; }
-
-/* Theme switch: page-flip view transition (set by Navbar toggleTheme) */
-html[data-flip]::view-transition-image-pair(root) { perspective: 2200px; isolation: isolate; }
-html[data-flip]::view-transition-old(root),
-html[data-flip]::view-transition-new(root) { mix-blend-mode: normal; backface-visibility: hidden; }
-html[data-flip]::view-transition-old(root) {
-  z-index: 2;
-  transform-origin: left center;
-  animation: page-turn 0.85s cubic-bezier(0.55, 0, 0.3, 1) both;
-}
-html[data-flip]::view-transition-new(root) {
-  z-index: 1;
-  animation: page-reveal 0.85s cubic-bezier(0.55, 0, 0.3, 1) both;
-}
-@keyframes page-turn {
-  0% { transform: rotateY(0deg); filter: brightness(1); box-shadow: 0 0 0 rgba(0, 0, 0, 0); }
-  60% { filter: brightness(0.75); box-shadow: -40px 0 80px rgba(0, 0, 0, 0.45); }
-  100% { transform: rotateY(-95deg); filter: brightness(0.5); box-shadow: -60px 0 120px rgba(0, 0, 0, 0.6); }
-}
-@keyframes page-reveal {
-  0% { filter: brightness(0.55); }
-  100% { filter: brightness(1); }
-}

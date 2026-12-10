@@ -3,7 +3,6 @@
 import React, { useState } from "react";
 import { ArrowUpRight, Bot, ChevronDown, Cpu, Globe, HardDrive, Lock, Monitor, Network, ShieldCheck, Terminal, Zap } from "lucide-react";
 import catalog from "../data/catalog.json";
-import JsonLd from "./JsonLd";
 
 export interface FaqItem {
   q: string;
@@ -19,7 +18,7 @@ const GRID_DATA: Record<ServiceVariant, { icon: any; title: string; desc: string
     { icon: Network, title: "Up to 1 Gbps Uplinks", desc: "Redundant multi-homed bandwidth across India, Germany, Singapore, USA, Canada, and Dubai." },
     { icon: ShieldCheck, title: "Always-On DDoS Shield", desc: "Inline L3/L4/L7 mitigation filters volumetric floods and amplification attacks automatically." },
     { icon: Terminal, title: "Full Root & Panel Control", desc: "Manage VPS/VDS over SSH, Windows over RDP, and websites & game servers via Pterodactyl." },
-    { icon: Zap, title: "99.99% Uptime Target", desc: "Monitored servers with the uptime target, claims and limits set out in our SLA." },
+    { icon: Zap, title: "99.99% Uptime Architecture", desc: "Redundant power feeds, dual-port NICs, and proactive monitoring keep workloads online 24/7." },
   ],
   vps: [
     { icon: Cpu, title: "Xeon, EPYC & Ryzen 9", desc: "Choose Intel Xeon Standard/Gold, AMD EPYC Milan, or Ryzen 9 5900X/9950X depending on your region." },
@@ -75,8 +74,8 @@ export function InfrastructureGrid({ variant = "general" }: { variant?: ServiceV
   const items = GRID_DATA[variant] || GRID_DATA.general;
   return (
     <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
-      <div className="mb-10">
-        <span className="kicker">Included Features</span>
+      <div className="mb-10 text-center">
+        <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">Included Features</span>
         <h2 className="mt-1 text-3xl font-extrabold sm:text-4xl">
           Built for <span className="serif-it font-normal">reliable</span> performance
         </h2>
@@ -87,7 +86,7 @@ export function InfrastructureGrid({ variant = "general" }: { variant?: ServiceV
           const Icon = it.icon;
           return (
             <div key={it.title} className="rv card-clean rounded-3xl p-6">
-              <div className="flex items-center text-[var(--accent)]">
+              <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-slate-900 text-white dark:bg-white dark:text-slate-950">
                 <Icon className="h-5 w-5" />
               </div>
               <h3 className="mt-4 text-base font-bold">{it.title}</h3>
@@ -112,7 +111,7 @@ export function OsAndPanelShowcase() {
     <section className="border-y border-[var(--border)] bg-[var(--surface)] py-14">
       <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-2">
         <div>
-          <span className="kicker">OS &amp; Control</span>
+          <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">OS &amp; Control</span>
           <h2 className="mt-1 text-3xl font-extrabold sm:text-4xl">
             Deploy any OS <span className="serif-it font-normal">in minutes</span>
           </h2>
@@ -121,7 +120,7 @@ export function OsAndPanelShowcase() {
           </p>
           <div className="mt-6 flex flex-wrap gap-2.5">
             {osList.map((os) => (
-              <span key={os.name} className="inline-flex items-center gap-2 rounded-md border border-[var(--border)] bg-[var(--bg)] px-3.5 py-1.5 text-xs font-semibold">
+              <span key={os.name} className="inline-flex items-center gap-2 rounded-full border border-[var(--border)] bg-[var(--bg)] px-3.5 py-1.5 text-xs font-semibold">
                 <img width="16" height="16" loading="lazy" decoding="async" src={os.img} alt={os.name} className="h-4 w-4 object-contain" />
                 {os.name}
               </span>
@@ -161,8 +160,8 @@ export function ComparisonMatrix() {
 
   return (
     <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
-      <div className="mb-8">
-        <span className="kicker">Comparison</span>
+      <div className="mb-8 text-center">
+        <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">Comparison</span>
         <h2 className="mt-1 text-3xl font-extrabold sm:text-4xl">
           Pick the right <span className="serif-it font-normal">architecture</span>
         </h2>
@@ -199,13 +198,12 @@ export function ComparisonMatrix() {
 export function FaqSection({ items, title = "Frequently asked questions" }: { items: FaqItem[]; title?: string }) {
   const [openIdx, setOpenIdx] = useState<number | null>(0);
   return (
-    <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
-      <JsonLd data={{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: items.map((it) => ({ "@type": "Question", name: it.q, acceptedAnswer: { "@type": "Answer", text: it.a } })) }} />
-      <div className="mb-8">
-        <span className="kicker">FAQ</span>
+    <section className="mx-auto max-w-3xl px-4 py-14 sm:px-6">
+      <div className="mb-8 text-center">
+        <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">FAQ</span>
         <h2 className="mt-1 text-3xl font-extrabold sm:text-4xl">{title}</h2>
       </div>
-      <div className="max-w-4xl space-y-3">
+      <div className="space-y-3">
         {items.map((it, idx) => {
           const isOpen = openIdx === idx;
           return (
@@ -232,14 +230,14 @@ export function CtaBanner() {
     <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
       <div className="rv card-clean flex flex-col items-center justify-between gap-6 rounded-3xl p-8 text-center sm:flex-row sm:text-left">
         <div>
-          <span className="kicker inline-flex items-center gap-1.5">
-            <Lock className="h-3.5 w-3.5" /> Get started
+          <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
+            <Lock className="h-3.5 w-3.5" /> Ready in minutes
           </span>
           <h2 className="mt-1 text-2xl font-extrabold sm:text-3xl">
             Launch your server with <span className="serif-it font-normal">TreeMC</span>
           </h2>
           <p className="mt-1 text-sm text-[var(--muted)]">
-            Need help sizing your VPS, Minecraft SMP, or RDP? Ask our team on Discord.
+            Need help sizing your VPS, Minecraft SMP, or RDP? Our team is active 24/7 on Discord.
           </p>
         </div>
         <div className="flex flex-wrap gap-3 shrink-0">

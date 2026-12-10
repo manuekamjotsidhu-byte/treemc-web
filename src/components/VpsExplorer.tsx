@@ -2,7 +2,7 @@
 
 import React, { useMemo, useState } from "react";
 import Link from "next/link";
-import { Check, ChevronDown, Cpu, HardDrive, Network, ShieldCheck } from "lucide-react";
+import { Check, Cpu, HardDrive, Network, ShieldCheck } from "lucide-react";
 import PlanSpecs from "./PlanSpecs";
 import { orderUrl } from "../lib/order";
 import catalog from "../data/catalog.json";
@@ -37,55 +37,6 @@ const LOCATIONS = [
   { id: "Canada", label: "Canada", flag: "/flags/canada.png" },
 ];
 
-
-const SEG_BOX = "grid gap-1 rounded-md border border-[var(--border)] bg-[var(--surface)] p-1";
-const segBtn = (active: boolean, lime = false) =>
-  `inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-[5px] px-2 py-2.5 text-[13px] font-semibold transition sm:px-4 sm:text-sm ${
-    active ? (lime ? "btn-lime" : "bg-slate-900 text-white dark:bg-white dark:text-slate-950") : "text-[var(--muted)] hover:text-[var(--ink)]"
-  }`;
-const cpuIcon = (fam: string) => (fam.includes("Ryzen") ? "/cpu/ryzen9.png" : fam.includes("EPYC") ? "/cpu/epyc.png" : "/cpu/intel.png");
-
-function LocationPicker({ value, onChange, id = "vps-location" }: { value: string; onChange: (v: string) => void; id?: string }) {
-  const current = LOCATIONS.find((l) => l.id === value) ?? LOCATIONS[0];
-  return (
-    <div>
-      <label htmlFor={id} className="mb-2 block text-xs font-bold uppercase tracking-[0.14em] text-[var(--muted)]">Location</label>
-      <div className="relative rounded-md border border-[var(--border)] bg-[var(--surface)] transition focus-within:border-[var(--accent)] hover:border-[var(--muted)]">
-        <img width="24" height="16" loading="lazy" decoding="async" src={current.flag} alt="" className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-6 -translate-y-1/2 rounded object-cover" />
-        <select
-          id={id}
-          value={value}
-          onChange={(e) => onChange(e.target.value)}
-          className="w-full cursor-pointer appearance-none bg-transparent py-3 pl-12 pr-10 text-sm font-semibold text-[var(--ink)] outline-none focus-visible:outline-none"
-        >
-          {LOCATIONS.map((l) => (
-            <option key={l.id} value={l.id} className="bg-[var(--surface)] text-[var(--ink)]">
-              {l.label}
-            </option>
-          ))}
-        </select>
-        <ChevronDown aria-hidden="true" className="pointer-events-none absolute right-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[var(--muted)]" />
-      </div>
-    </div>
-  );
-}
-
-function ProcessorPicker({ options, value, onChange }: { options: string[]; value: string; onChange: (v: string) => void }) {
-  return (
-    <div>
-      <p className="mb-2 text-xs font-bold uppercase tracking-[0.14em] text-[var(--muted)]">Processor</p>
-      <div className={`${SEG_BOX} grid-cols-1 sm:w-fit sm:grid-flow-col sm:auto-cols-fr sm:grid-cols-none`} role="radiogroup" aria-label="Processor family">
-        {options.map((fam) => (
-          <button key={fam} type="button" role="radio" aria-checked={value === fam} onClick={() => onChange(fam)} className={segBtn(value === fam, true)}>
-            {!fam.startsWith("All") && <img width="16" height="16" loading="lazy" decoding="async" src={cpuIcon(fam)} alt="" className="h-4 w-4 rounded-sm object-contain" />}
-            {fam}
-          </button>
-        ))}
-      </div>
-    </div>
-  );
-}
-
 export function VpsConfigurator() {
   const { formatPrice } = useCurrency();
   const plans = catalog.vpsPlans as VpsPlan[];
@@ -112,11 +63,12 @@ export function VpsConfigurator() {
       .sort((a, b) => a.expectedSellingPrice - b.expectedSellingPrice)[0];
   }, [plans, calcLoc, activeCalcCpu, calcRam, calcCores]);
 
+  const calcFlag = LOCATIONS.find((l) => l.id === calcLoc)?.flag || "/flags/india.png";
 
   return (
     <div className="rv card-clean rounded-3xl p-6 sm:p-8">
       <div className="mb-6">
-        <span className="kicker">Configurator</span>
+        <span className="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Configurator</span>
         <h2 className="mt-1 text-2xl font-extrabold">
           Find your <span className="serif-it text-3xl">VPS</span>
         </h2>
@@ -140,8 +92,47 @@ export function VpsConfigurator() {
             <input type="range" min={1} max={16} step={1} value={calcCores} onChange={(e) => setCalcCores(Number(e.target.value))} className="w-full accent-slate-900 dark:accent-lime-400" />
           </div>
 
-          <LocationPicker id="calc-location" value={calcLoc} onChange={setCalcLoc} />
-          <ProcessorPicker options={calcAvailableCpus} value={activeCalcCpu} onChange={setCalcCpu} />
+          <div>
+            <label className="mb-2 block text-xs font-bold uppercase tracking-wider text-[var(--muted)]">Location</label>
+            <div className="rv card-clean flex items-center gap-3 rounded-2xl px-3.5 py-2.5">
+              <img width="24" height="16" loading="lazy" decoding="async" src={calcFlag} alt={`${calcLoc} flag`} className="h-4 w-6 rounded object-cover shrink-0" />
+              <select
+                aria-label="Calculator VPS location"
+                value={calcLoc}
+                onChange={(e) => setCalcLoc(e.target.value)}
+                className="w-full bg-transparent text-sm font-semibold outline-none cursor-pointer"
+              >
+                {LOCATIONS.map((l) => (
+                  <option key={l.id} value={l.id} className="bg-[var(--surface)] text-[var(--ink)]">
+                    {l.label}
+                  </option>
+                ))}
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label className="mb-2 block text-xs font-bold uppercase tracking-wider text-[var(--muted)]">Processor</label>
+            <div className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap">
+              {calcAvailableCpus.map((c) => {
+                const active = c === activeCalcCpu;
+                return (
+                  <button
+                    key={c}
+                    type="button"
+                    onClick={() => setCalcCpu(c)}
+                    className={`rounded-xl px-3.5 py-2 text-xs font-semibold transition ${
+                      active
+                        ? "btn-lime shadow-sm"
+                        : "border border-[var(--border)] bg-[var(--bg)] text-[var(--muted)] hover:text-[var(--ink)]"
+                    }`}
+                  >
+                    {c}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
         </div>
 
         <div className="flex flex-col justify-between rounded-2xl border border-[var(--border)] bg-[var(--bg)] p-6 lg:col-span-5">
@@ -197,23 +188,57 @@ export default function VpsExplorer() {
     return Array.from(map.values());
   }, [visiblePlans]);
 
+  const activeFlag = LOCATIONS.find((l) => l.id === location)?.flag || "/flags/india.png";
 
   return (
     <div className="space-y-16">
       <div>
-        <div className="mb-6 grid gap-5 md:grid-cols-[minmax(0,20rem)_1fr] md:items-end">
-          <LocationPicker value={location} onChange={setLocation} />
-          <ProcessorPicker options={availableFamilies} value={activeFamily} onChange={setSelectedFamily} />
+        <div className="rv card-clean mx-auto mb-6 flex max-w-sm items-center gap-3 rounded-2xl px-4 py-2.5">
+          <img width="24" height="16" loading="lazy" decoding="async" src={activeFlag} alt={`${location} flag`} className="h-4 w-6 rounded object-cover shrink-0" />
+          <select
+            aria-label="Select VPS location"
+            value={location}
+            onChange={(e) => setLocation(e.target.value)}
+            className="w-full bg-transparent text-sm font-semibold outline-none cursor-pointer"
+          >
+            {LOCATIONS.map((l) => (
+              <option key={l.id} value={l.id} className="bg-[var(--surface)] text-[var(--ink)]">
+                {l.label}
+              </option>
+            ))}
+          </select>
+        </div>
+
+        <div className="mb-8 flex flex-wrap items-center justify-center gap-2">
+          {availableFamilies.map((fam) => {
+            const active = fam === activeFamily;
+            const cpuImg = fam.includes("Ryzen") ? "/cpu/ryzen9.png" : fam.includes("EPYC") ? "/cpu/epyc.png" : "/cpu/intel.png";
+            return (
+              <button
+                key={fam}
+                type="button"
+                onClick={() => setSelectedFamily(fam)}
+                className={`inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition ${
+                  active
+                    ? "bg-slate-900 text-white shadow-sm dark:bg-white dark:text-slate-950"
+                    : "border border-[var(--border)] bg-[var(--surface)] text-[var(--muted)] hover:text-[var(--ink)]"
+                }`}
+              >
+                <img width="16" height="16" loading="lazy" decoding="async" src={cpuImg} alt="" className="h-4 w-4 rounded-sm object-contain" />
+                {fam}
+              </button>
+            );
+          })}
         </div>
 
         {familyCpuModels.length > 1 && (
-          <div className="mb-8 flex flex-wrap items-center gap-x-3 gap-y-2 border-y border-[var(--border)] py-3">
-            <span className="text-[11px] font-bold uppercase tracking-wider text-[var(--muted)]">
-              CPUs in {location} · {activeFamily}
-            </span>
-            <div className="flex flex-wrap gap-2">
+          <div className="rv card-clean mx-auto mb-8 max-w-3xl rounded-2xl p-4 text-center">
+            <div className="text-[11px] font-bold uppercase tracking-wider text-[var(--muted)]">
+              Processors powering {location} · {activeFamily}
+            </div>
+            <div className="mt-2.5 flex flex-wrap justify-center gap-2">
               {familyCpuModels.map((name) => (
-                <span key={name} className="rounded-md border border-[var(--border)] bg-[var(--bg)] px-3 py-1 text-xs font-semibold">
+                <span key={name} className="rounded-full border border-[var(--border)] bg-[var(--bg)] px-3 py-1 text-xs font-semibold">
                   {name}
                 </span>
               ))}

@@ -35,6 +35,8 @@ const REGIONS = [
 
 const HERO_SLIDES = [
   { name: "bridge", hd: true, label: "Minecraft" },
+  { name: "racks", hd: true, label: "Servers" },
+  { name: "taiga", hd: false, label: "Minecraft biome" },
 ].map((s) => ({
   ...s,
   src: `/images/hero-${s.name}-1920.webp`,
@@ -95,7 +97,7 @@ function HeroBackdrop() {
         ) : null,
       )}
       {loaded.length > 1 && (
-        <div className="absolute bottom-5 right-5 z-10 flex gap-2 sm:right-8" role="group" aria-label="Background scene">
+        <div className="absolute bottom-14 right-5 z-10 flex gap-2 sm:right-8" role="group" aria-label="Background scene">
           {HERO_SLIDES.map((s, i) =>
             loaded.includes(i) ? (
               <button
@@ -104,7 +106,7 @@ function HeroBackdrop() {
                 onClick={() => setActive(i)}
                 aria-label={`Show ${s.label} background`}
                 aria-current={active === i}
-                className={`h-2 rounded-full transition-all ${active === i ? "w-6 bg-[var(--lime)]" : "w-2 bg-[var(--muted)]/50 hover:bg-[var(--muted)]"}`}
+                className={`h-2 rounded-full transition-all ${active === i ? "w-6 bg-[var(--lime)]" : "w-2 bg-white/40 hover:bg-white/70"}`}
               />
             ) : null,
           )}
@@ -156,57 +158,46 @@ export default function HomePage() {
   return (
     <div>
       {/* Hero: left-aligned, dark scene, server chooser */}
-      <section className="relative isolate overflow-hidden bg-[var(--bg)] pt-16 text-[var(--ink)] sm:pt-24">
+      <section className="relative isolate -mt-20 overflow-hidden bg-[#050a14] pt-32 text-white sm:pt-36">
         <HeroBackdrop />
-        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[var(--bg)] via-[var(--bg)]/80 to-[var(--bg)]/10" />
-        <div className="absolute inset-0 -z-10 bg-[var(--bg)]/55 lg:hidden" />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-slate-950/90 via-slate-950/55 to-slate-950/5" />
         <div className="mx-auto grid max-w-6xl gap-10 px-4 pb-16 sm:px-6 lg:grid-cols-[1.15fr_1fr] lg:items-start lg:pb-24">
           <div className="lg:pt-6">
-            <p className="kicker">TreeMC Host</p>
-            <h1 className="mt-5 text-[2.5rem] sm:text-6xl">
-              Pick your server.<br /><span className="text-[var(--accent)]">We run it.</span>
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--lime)]">TreeMC Host</p>
+            <h1 className="mt-5 text-4xl font-semibold leading-[1.05] tracking-tight sm:text-6xl">
+              Pick your server.<br /><span className="text-[var(--lime)]">We run it.</span>
             </h1>
-            <ul className="mt-5 max-w-sm">
-              {[
-                { label: "Minecraft", price: sprout.price },
-                { label: "Cloud VPS", price: vps.expectedSellingPrice },
-                { label: "Windows RDP", price: rdp.price },
-              ].map((r) => (
-                <li key={r.label} className="flex items-baseline gap-3 border-b border-[var(--border)] py-1.5 text-sm first:border-t">
-                  <span className="text-[var(--muted)]">{r.label}</span>
-                  <span className="flex-1" />
-                  <span className="font-bold text-[var(--ink)]">from {formatPrice(r.price)}<span className="text-xs font-normal text-[var(--muted)]">/mo</span></span>
-                </li>
-              ))}
-            </ul>
-            <p className="mt-3 max-w-xl text-sm text-[var(--muted)]">Pick a plan, pay monthly, ask us on Discord if you are unsure.</p>
-            <div className="mt-8 grid gap-3 sm:flex sm:flex-wrap sm:items-center">
-              <Link href="/pricing" className="btn-lime inline-flex items-center justify-center gap-2 rounded-md px-6 py-3.5 text-sm font-bold uppercase tracking-wide">
+            <p className="mt-5 max-w-xl text-base leading-relaxed text-white/80 sm:text-lg">
+              Minecraft Java &amp; Bedrock from {formatPrice(sprout.price)}/month, Cloud VPS in five countries from {formatPrice(vps.expectedSellingPrice)}/month, and Windows RDP from {formatPrice(rdp.price)}/month. Pick a plan, pay monthly, ask us on Discord if you are unsure.
+            </p>
+            <div className="mt-8 flex flex-wrap items-center gap-3">
+              <Link href="/pricing" className="btn-lime inline-flex items-center gap-2 rounded-xl px-6 py-3 text-sm font-bold shadow-lg">
                 View plans <ArrowUpRight className="h-4 w-4" />
               </Link>
-              <a href={catalog.discordUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-md border border-[var(--border)] bg-[var(--bg)]/60 px-6 py-3.5 text-sm font-bold uppercase tracking-wide text-[var(--ink)] transition hover:border-[var(--muted)]">
+              <a href={catalog.discordUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-xl border border-white/30 px-6 py-3 text-sm font-bold text-white transition hover:bg-white/10">
                 <MessageSquare className="h-4 w-4" /> Talk to us on Discord
               </a>
             </div>
-            <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-xs font-medium text-[var(--muted)]">
+            <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-xs font-medium text-white/75">
               {["6 server regions", "99.99% uptime target", "DDoS protection included"].map((t) => (
-                <li key={t} className="inline-flex items-center gap-1.5"><Check className="h-3.5 w-3.5 text-[var(--accent)]" /> {t}</li>
+                <li key={t} className="inline-flex items-center gap-1.5"><Check className="h-3.5 w-3.5 text-[var(--lime)]" /> {t}</li>
               ))}
             </ul>
           </div>
 
-          <div className="rounded-md border border-[var(--border)] bg-[var(--card)]/95 shadow-sm backdrop-blur">
-            <p className="border-b border-[var(--border)] px-5 py-4 text-xs font-bold uppercase tracking-[0.16em] text-[var(--muted)]">What do you want to run?</p>
-            <ul className="divide-y divide-[var(--border)]">
+          <div className="rounded-3xl border border-white/15 bg-white/[0.07] p-5 backdrop-blur-md sm:p-6">
+            <p className="text-sm font-semibold">What do you want to run?</p>
+            <p className="mt-1 text-xs text-white/60">Choose one and see its plans.</p>
+            <ul className="mt-4 divide-y divide-white/10">
               {quick.map((q) => {
                 const Icon = q.icon;
                 return (
                   <li key={q.label}>
-                    <Link href={q.href} className="group flex items-center gap-3 px-5 py-3.5 transition hover:bg-[var(--surface)]">
-                      <Icon className="h-4 w-4 text-[var(--accent)]" />
+                    <Link href={q.href} className="group flex items-center gap-3 py-3 transition hover:pl-1">
+                      <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-white/10"><Icon className="h-4 w-4 text-[var(--lime)]" /></span>
                       <span className="flex-1 text-sm font-semibold">{q.label}</span>
-                      <span className="text-xs text-[var(--muted)]">from <b className="text-sm text-[var(--ink)]">{formatPrice(q.price)}</b>/mo</span>
-                      <ArrowUpRight className="h-4 w-4 text-[var(--muted)] transition group-hover:text-[var(--accent)]" />
+                      <span className="text-xs text-white/60">from {formatPrice(q.price)}/mo</span>
+                      <ArrowUpRight className="h-4 w-4 text-white/40 transition group-hover:text-[var(--lime)]" />
                     </Link>
                   </li>
                 );
@@ -215,92 +206,89 @@ export default function HomePage() {
           </div>
         </div>
 
-      </section>
-
-      {/* Offer bar (outside the hero so the slide dots never sit on it) */}
-      <div>
-        <Link href="/minecraft-hosting" className="block border-y border-[var(--border)] bg-[var(--surface)]">
+        {/* Offer bar */}
+        <Link href="/minecraft-hosting" className="block border-t border-white/10 bg-black/40 backdrop-blur">
           <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-x-4 gap-y-1 px-4 py-3 text-center text-sm sm:px-6">
-            <span className="rounded-sm bg-[var(--lime)] px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[#18240a]">Code WELCOME10</span>
+            <span className="rounded bg-[var(--lime)] px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#18240a]">Code WELCOME10</span>
             <span className="font-medium">10% off your first order on Minecraft and game server plans</span>
-            <span className="inline-flex items-center gap-1 font-bold text-[var(--accent)]">See plans <ArrowUpRight className="h-3.5 w-3.5" /></span>
+            <span className="inline-flex items-center gap-1 font-bold text-[var(--lime)]">See plans <ArrowUpRight className="h-3.5 w-3.5" /></span>
           </div>
         </Link>
-      </div>
+      </section>
 
-      <div>
       {/* Facts strip */}
-      <section className="mx-auto max-w-6xl px-4 pb-6 pt-10 sm:px-6 sm:pt-16">
-        <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
+      <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+        <div className="grid divide-y divide-[var(--border)] overflow-hidden rounded-2xl border border-[var(--border)] sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4 lg:divide-x">
           {facts.map((f) => (
-            <div key={f.small} className="card-clean rounded-2xl p-4 sm:p-6">
-              <p className="display text-2xl text-[var(--accent)] sm:text-4xl">{f.big}</p>
-              <p className="mt-2 text-sm font-semibold">{f.small}</p>
-              <p className="mt-1.5 text-xs leading-relaxed text-[var(--muted)]">{f.note}</p>
+            <div key={f.small} className="p-6">
+              <p className="text-3xl font-semibold tracking-tight">{f.big}</p>
+              <p className="mt-1 text-sm font-medium">{f.small}</p>
+              <p className="mt-2 text-xs text-[var(--muted)]">{f.note}</p>
             </div>
           ))}
         </div>
-        <ul className="mt-6 flex flex-wrap justify-center gap-2">
+        <ul className="mt-5 flex flex-wrap justify-center gap-2">
           {REGIONS.map((r) => (
-            <li key={r.name} className="inline-flex items-center gap-2 rounded-md border border-[var(--border)] bg-[var(--surface)] px-3.5 py-1.5 text-xs font-semibold">
+            <li key={r.name} className="inline-flex items-center gap-2 rounded-full border border-[var(--border)] px-3.5 py-1.5 text-xs font-semibold">
               <img src={r.flag} alt="" width={24} height={16} loading="lazy" className="h-3.5 w-5 rounded-sm object-cover" /> {r.name}
             </li>
           ))}
         </ul>
       </section>
 
-      {/* Services as cards */}
-      <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-        <div className="mb-10 max-w-2xl">
-          <p className="kicker">Services</p>
-          <h2 className="mt-3 text-3xl tracking-tight sm:text-5xl">Everything we host, with the starting specs</h2>
+      {/* Services as rows */}
+      <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
+        <div className="mb-8 max-w-2xl">
+          <p className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--muted)]">Services</p>
+          <h2 className="mt-2 text-3xl font-semibold tracking-tight sm:text-4xl">Everything we host, with the starting specs</h2>
         </div>
-        <Link href="/minecraft-hosting" className="card-clean group relative mb-5 flex flex-col gap-5 overflow-hidden rounded-3xl p-7 sm:flex-row sm:items-center sm:justify-between sm:p-9">
-          <img src="/images/minecraft-banner.webp" alt="" width={1280} height={715} loading="lazy" className="absolute inset-0 h-full w-full object-cover opacity-60 transition duration-500 group-hover:scale-[1.03] dark:opacity-30 dark:group-hover:opacity-40" />
-          <span className="absolute inset-0 bg-gradient-to-r from-[var(--card)] via-[var(--card)]/80 to-[var(--card)]/50" />
-          <span className="relative max-w-xl">
-            <span className="rounded-md bg-[var(--lime)] px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-[#18240a]">Most popular</span>
-            <span className="mt-4 block text-2xl font-semibold sm:text-3xl">Minecraft Hosting</span>
-            <span className="mt-2 block text-sm leading-relaxed text-[var(--muted)]">Java &amp; Bedrock servers in India and Dubai. Example: {grove.name} · {grove.ram} RAM · {grove.cpu.replace(" vCPU", "")} CPU · {grove.nvme}.</span>
-          </span>
-          <span className="relative flex items-center gap-4 text-sm">
-            <span className="text-[var(--muted)]">From <b className="text-xl text-[var(--ink)]">{formatPrice(sprout.price)}</b>/mo</span>
-            <span className="btn-lime flex h-11 w-11 items-center justify-center rounded-xl"><ArrowUpRight className="h-5 w-5" /></span>
-          </span>
-        </Link>
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="overflow-hidden rounded-3xl border border-[var(--border)]">
+          <Link href="/minecraft-hosting" className="relative flex flex-col gap-4 overflow-hidden bg-slate-900 p-6 text-white sm:flex-row sm:items-center sm:justify-between">
+            <img src="/images/minecraft-banner.webp" alt="" width={1280} height={715} loading="lazy" className="absolute inset-0 h-full w-full object-cover opacity-35" />
+            <span className="absolute inset-0 bg-gradient-to-r from-slate-950/90 to-slate-950/30" />
+            <span className="relative">
+              <span className="text-xl font-semibold">Minecraft Hosting</span>
+              <span className="mt-1 block text-sm text-white/80">Java &amp; Bedrock servers in India and Dubai. Example: {grove.name} · {grove.ram} RAM · {grove.cpu.replace(" vCPU", "")} CPU · {grove.nvme}.</span>
+            </span>
+            <span className="relative flex items-center gap-3 text-sm">
+              <span>From <b>{formatPrice(sprout.price)}/mo</b></span>
+              <span className="btn-lime flex h-9 w-9 items-center justify-center rounded-xl"><ArrowUpRight className="h-4 w-4" /></span>
+            </span>
+          </Link>
           {services.map((s) => {
             const Icon = s.icon;
             return (
-              <Link key={s.href} href={s.href} className="card-clean group flex flex-col rounded-3xl p-6">
-                <span className="flex items-center text-[var(--accent)]"><Icon className="h-5 w-5 text-[var(--accent)]" /></span>
-                <span className="mt-5 text-lg font-semibold">{s.title}</span>
-                <span className="mt-1.5 text-sm leading-relaxed text-[var(--muted)]">{s.text}</span>
-                <span className="mt-5 flex flex-wrap gap-2">
+              <Link key={s.href} href={s.href} className="group grid items-center gap-3 border-t border-[var(--border)] p-5 transition hover:bg-slate-900/[0.03] dark:hover:bg-white/[0.04] md:grid-cols-[1.1fr_1.4fr_1.2fr_auto]">
+                <span className="flex items-center gap-3">
+                  <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-slate-900/[0.05] dark:bg-white/10"><Icon className="h-4 w-4" /></span>
+                  <span className="text-base font-semibold">{s.title}</span>
+                </span>
+                <span className="text-sm text-[var(--muted)]">{s.text}</span>
+                <span className="flex flex-wrap gap-x-4 gap-y-1 text-xs">
                   {(s.specs as [string, string][]).map(([k, v]) => (
-                    <span key={k} className="rounded-lg bg-[var(--surface)] px-2.5 py-1 text-xs"><span className="text-[var(--muted)]">{k} </span><b>{v}</b></span>
+                    <span key={k}><span className="text-[var(--muted)]">{k} </span><b>{v}</b></span>
                   ))}
                 </span>
-                <span className="mt-auto flex items-center justify-between pt-6 text-sm">
-                  <span className="text-[var(--muted)]">from <b className="text-lg text-[var(--ink)]">{formatPrice(s.price)}</b>/mo</span>
-                  <ArrowUpRight className="h-5 w-5 text-[var(--muted)] transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[var(--accent)]" />
+                <span className="flex items-center justify-between gap-3 text-sm md:justify-end">
+                  <span className="text-[var(--muted)]">from <b className="text-[var(--ink)]">{formatPrice(s.price)}/mo</b></span>
+                  <ArrowUpRight className="h-4 w-4 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                 </span>
               </Link>
             );
           })}
+          <a href={catalog.discordUrl} target="_blank" rel="noopener noreferrer" className="flex flex-col gap-2 border-t border-dashed border-[var(--border)] p-5 sm:flex-row sm:items-center sm:justify-between">
+            <span className="text-sm"><b>Need something custom?</b> <span className="text-[var(--muted)]">Tell us the resources and software you want to run.</span></span>
+            <span className="inline-flex items-center gap-2 text-sm font-bold"><MessageSquare className="h-4 w-4" /> Ask on Discord <ArrowUpRight className="h-4 w-4" /></span>
+          </a>
         </div>
-        <a href={catalog.discordUrl} target="_blank" rel="noopener noreferrer" className="mt-5 flex flex-col gap-2 rounded-2xl border border-dashed border-[var(--border)] p-5 sm:flex-row sm:items-center sm:justify-between">
-          <span className="text-sm"><b>Need something custom?</b> <span className="text-[var(--muted)]">Tell us the resources and software you want to run.</span></span>
-          <span className="inline-flex items-center gap-2 text-sm font-bold text-[var(--accent)]"><MessageSquare className="h-4 w-4" /> Ask on Discord <ArrowUpRight className="h-4 w-4" /></span>
-        </a>
       </section>
 
-      {/* Entry plans */}
-      <section className="mx-auto max-w-6xl px-4 pb-20 sm:px-6">
-        <div className="mb-10 max-w-3xl">
-          <p className="kicker">Starting plans</p>
-          <h2 className="mt-3 text-3xl tracking-tight sm:text-5xl">The smallest plan of each service, for the location and CPU you pick</h2>
-          <p className="mt-3 text-sm text-[var(--muted)]">Every tier is on the <Link href="/pricing" className="font-semibold text-[var(--ink)] underline">pricing page</Link>.</p>
+      {/* Entry plans as a table */}
+      <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
+        <div className="mb-8 max-w-2xl">
+          <p className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--muted)]">Starting plans</p>
+          <h2 className="mt-2 text-3xl font-semibold tracking-tight sm:text-4xl">The smallest plan of each service, for the location and CPU you pick</h2>
+          <p className="mt-2 text-sm text-[var(--muted)]">Every tier is on the <Link href="/pricing" className="font-semibold underline">pricing page</Link>.</p>
         </div>
         <EntryPlans />
       </section>
@@ -318,18 +306,17 @@ export default function HomePage() {
 
         {/* Closing banner */}
         <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
-          <div className="relative isolate overflow-hidden rounded-3xl border border-[var(--border)] px-6 py-16 text-center text-[var(--ink)]">
+          <div className="relative isolate overflow-hidden rounded-3xl px-6 py-16 text-center text-white">
             <img src="/images/minecraft-banner.webp" alt="" width={1280} height={715} loading="lazy" className="absolute inset-0 -z-10 h-full w-full object-cover" />
-            <div className="absolute inset-0 -z-10 bg-white/75 dark:bg-slate-950/55" />
-            <h2 className="text-3xl tracking-tight sm:text-4xl">Ready to start your <span className="serif-it font-normal">server?</span></h2>
-            <p className="mt-2 text-sm text-[var(--muted)]">Order in billing, or ask our team on Discord which plan fits.</p>
+            <div className="absolute inset-0 -z-10 bg-slate-950/55" />
+            <h2 className="text-3xl font-medium tracking-tight sm:text-4xl">Ready to start your <span className="serif-it font-normal">server?</span></h2>
+            <p className="mt-2 text-sm text-white/85">Order in billing, or ask our team on Discord which plan fits.</p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
-              <a href={catalog.billingUrl} target="_blank" rel="noopener noreferrer" className="btn-lime inline-flex items-center gap-2 rounded-md px-6 py-3 text-sm font-bold">Order in billing <ArrowUpRight className="h-4 w-4" /></a>
-              <a href={catalog.discordUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-md bg-slate-900 px-6 py-3 text-sm font-bold uppercase tracking-wide text-white dark:bg-white dark:text-slate-900">Join our Discord</a>
+              <a href={catalog.billingUrl} target="_blank" rel="noopener noreferrer" className="btn-lime inline-flex items-center gap-2 rounded-2xl px-6 py-3 text-sm font-bold">Order in billing <ArrowUpRight className="h-4 w-4" /></a>
+              <a href={catalog.discordUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-2xl bg-white px-6 py-3 text-sm font-bold text-slate-900">Join our Discord</a>
             </div>
           </div>
         </section>
-      </div>
       </div>
     </div>
   );

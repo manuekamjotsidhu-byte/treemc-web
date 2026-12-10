@@ -1,5 +1,5 @@
-import type { Metadata, Viewport } from "next";
-import { Inter, Archivo } from "next/font/google";
+import type { Metadata } from "next";
+import { Inter, Instrument_Serif, Pixelify_Sans } from "next/font/google";
 import "./globals.css";
 import { CurrencyProvider } from "../src/context/CurrencyContext";
 import Navbar from "../src/components/Navbar";
@@ -9,7 +9,8 @@ import JsonLd from "../src/components/JsonLd";
 import { SITE_URL, SITE_NAME, OG_IMAGE, organizationLd, websiteLd } from "../src/lib/seo";
 
 const sans = Inter({ subsets: ["latin"], variable: "--font-sans" });
-const display = Archivo({ subsets: ["latin"], axes: ["wdth"], variable: "--font-display" });
+const serif = Instrument_Serif({ subsets: ["latin"], weight: "400", style: ["normal", "italic"], variable: "--font-serif" });
+const pixel = Pixelify_Sans({ subsets: ["latin"], weight: ["400", "600", "700"], variable: "--font-pixel" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -19,24 +20,15 @@ export const metadata: Metadata = {
   applicationName: SITE_NAME,
   openGraph: { type: "website", siteName: SITE_NAME, locale: "en_IN", images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: SITE_NAME }] },
   twitter: { card: "summary_large_image", images: [OG_IMAGE] },
-  manifest: "/manifest.webmanifest",
-  appleWebApp: { title: SITE_NAME, statusBarStyle: "black-translucent" },
-  formatDetection: { telephone: false },
-  robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
-};
-
-export const viewport: Viewport = {
-  themeColor: "#070b16",
-  colorScheme: "dark light",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${sans.variable} ${display.variable}`} suppressHydrationWarning>
+    <html lang="en" className={`${sans.variable} ${serif.variable} ${pixel.variable}`} suppressHydrationWarning>
       <head>
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){try{var d=document.documentElement;var t=localStorage.getItem("treemc_theme");var isDark=t!=="light";if(isDark){d.classList.add("dark");d.style.backgroundColor="#070b16";d.style.colorScheme="dark";}else{d.style.backgroundColor="#ffffff";d.style.colorScheme="light";}}catch(e){}})();`,
+            __html: `(function(){try{var d=document.documentElement;var t=localStorage.getItem("treemc_theme");var isDark=t==="dark"||(!t&&window.matchMedia("(prefers-color-scheme: dark)").matches);if(isDark){d.classList.add("dark");d.style.backgroundColor="#080c14";d.style.colorScheme="dark";if(!t)localStorage.setItem("treemc_theme","dark");}else{d.style.backgroundColor="#f6f7f9";d.style.colorScheme="light";}}catch(e){}})();`,
           }}
         />
       </head>

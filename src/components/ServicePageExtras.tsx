@@ -33,23 +33,30 @@ export function ServicePageExtras({ variant }: { variant: "vps" | "vds" | "rdp" 
   return (
     <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
       <section>
-        <div className="mb-8">
-          <p className="kicker">How to start</p>
-          <h2 className="mt-1 text-3xl sm:text-4xl">Online in <span className="serif-it">three steps</span></h2>
+        <div className="mb-8 text-center">
+          <span className="inline-block rounded-lg bg-[#d4f45a] px-3 py-1 text-xs font-bold text-[#18240a]">
+            How to start
+          </span>
+          <h2 className="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight">
+            Online in <span className="serif-it font-normal">three steps</span>
+          </h2>
         </div>
-        <ol className="grid gap-5 md:grid-cols-3">
+
+        <div className="grid gap-5 md:grid-cols-3">
           {[
-            { title: "Pick a plan", desc: `Compare ${m.label} specs and select the tier that fits your workload.` },
-            { title: "Configure in billing", desc: m.step2 },
-            { title: "Deploy & manage", desc: m.step3 },
-          ].map((step, i) => (
-            <li key={step.title} className="card-clean rounded-3xl p-6">
-              <span className="display text-4xl text-[var(--accent)]">{String(i + 1).padStart(2, "0")}</span>
-              <h3 className="mt-4 text-base font-bold">{step.title}</h3>
-              <p className="mt-1 text-sm leading-relaxed text-[var(--muted)]">{step.desc}</p>
-            </li>
+            { num: "1", title: "Pick a plan", desc: `Compare ${m.label} specs and select the tier that fits your workload.` },
+            { num: "2", title: "Configure in billing", desc: m.step2 },
+            { num: "3", title: "Deploy & manage", desc: m.step3 },
+          ].map((step) => (
+            <div key={step.num} className="card-clean rounded-3xl p-6 relative overflow-hidden">
+              <span className="serif-it absolute top-3 right-5 text-4xl text-[var(--muted)]/20 select-none">
+                {step.num}
+              </span>
+              <h3 className="text-base font-bold">{step.title}</h3>
+              <p className="mt-1.5 text-xs text-[var(--muted)] leading-relaxed">{step.desc}</p>
+            </div>
           ))}
-        </ol>
+        </div>
       </section>
     </div>
   );

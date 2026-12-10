@@ -25,12 +25,12 @@ export default function PopularPlans() {
   const [tab, setTab] = useState(0);
   return (
     <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
-      <div className="mb-6">
+      <div className="mb-6 text-center">
         <h2 className="text-3xl font-extrabold sm:text-4xl">Order in <span className="serif-it font-normal">one click</span></h2>
       </div>
-      <div className="mb-8 flex gap-1 overflow-x-auto border-b border-[var(--border)]">
+      <div className="mb-8 flex flex-wrap justify-center gap-2">
         {TABS.map((t, i) => (
-          <button key={t.label} type="button" aria-pressed={i === tab} onClick={() => setTab(i)} className={`-mb-px shrink-0 whitespace-nowrap border-b-2 px-4 py-3 text-sm font-bold uppercase tracking-wide transition ${i === tab ? "border-[var(--lime)] text-[var(--ink)]" : "border-transparent text-[var(--muted)] hover:text-[var(--ink)]"}`}>{t.label}</button>
+          <button key={t.label} type="button" aria-pressed={i === tab} onClick={() => setTab(i)} className={`rounded-full px-4 py-2 text-sm font-semibold ${i === tab ? "btn-lime" : "card-clean"}`}>{t.label}</button>
         ))}
       </div>
       <div className="grid gap-5 md:grid-cols-3">

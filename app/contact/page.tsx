@@ -28,17 +28,17 @@ export default function ContactPage() {
       <div className="mx-auto grid max-w-4xl gap-5 px-4 pt-10 sm:grid-cols-3 sm:px-6">
         {CHANNELS.map((c) => (
           <div key={c.title} className="card-clean flex flex-col rounded-3xl p-6">
-            <h2 className="text-lg">{c.title}</h2>
+            <h2 className="text-lg font-bold">{c.title}</h2>
             <p className="mt-2 flex-1 text-sm text-[var(--muted)]">{c.text}</p>
             <a href={c.href} target={c.href.startsWith("http") ? "_blank" : undefined} rel="noopener noreferrer" className="btn-lime mt-5 block rounded-xl py-2.5 text-center text-xs font-bold">{c.label}</a>
           </div>
         ))}
       </div>
-      <div className="mx-auto max-w-6xl space-y-4 px-4 py-12 text-base leading-relaxed text-[var(--muted)] sm:px-6"><div className="max-w-3xl space-y-4">
+      <div className="mx-auto max-w-3xl space-y-4 px-4 py-12 text-sm leading-relaxed text-[var(--muted)] sm:px-6">
         <h2 className="text-xl font-extrabold text-[var(--ink)]">Who runs TreeMC Host</h2>
         <p>TreeMC Host was founded by Abdullah (Founder &amp; CEO) and Ekamjot Singh (CEO &amp; CTO). We host Minecraft and game servers, bots, websites, VPS, VDS and Windows RDP. Read more on the <a href="/about" className="font-bold hover:underline">About page</a>.</p>
         <p>Before you contact us, the <a href="/support" className="font-bold hover:underline">help center</a> and <a href="/guides" className="font-bold hover:underline">guides</a> answer many common questions. Our <a href="/terms" className="font-bold hover:underline">Terms of Service</a>, <a href="/privacy" className="font-bold hover:underline">Privacy Policy</a>, <a href="/refund-policy" className="font-bold hover:underline">Refund Policy</a> and <a href="/sla" className="font-bold hover:underline">SLA</a> explain how the service works.</p>
-      </div></div>
+      </div>
     </div>
   );
 }

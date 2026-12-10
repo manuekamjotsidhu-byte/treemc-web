@@ -4,7 +4,7 @@ import { pageMeta, breadcrumbLd, productLd } from "../../src/lib/seo";
 
 export const metadata = pageMeta({
   title: "Discord Bot Hosting – 24/7 Node.js, Python & Java from ₹49",
-  description: "Discord and Telegram bot hosting for Node.js, Python, Go, Java and Lavalink. Always-on runtimes, NVMe storage and the Pterodactyl panel from ₹49/month.",
+  description: "Discord and Telegram bot hosting with 24/7 uptime-focused runtimes for Node.js, Python, Go, Java and Lavalink. NVMe storage and an instant panel from ₹49 per month.",
   path: "/bot-hosting",
 });
 

@@ -5,7 +5,7 @@ import { pageMeta } from "../src/lib/seo";
 export const metadata = pageMeta({
   title: "TreeMC Host – Minecraft, Game Server & VPS Hosting in India",
   description:
-    "Minecraft and game server hosting, cloud VPS, Windows RDP, bot and web hosting from ₹49/month. Servers in India, Dubai, Germany, Singapore, USA and Canada.",
+    "TreeMC Host: Minecraft and game server hosting, cloud VPS, Windows RDP, Discord bot and web hosting. Servers in India, Dubai, Germany, Singapore, USA and Canada.",
   path: "/",
 });
 

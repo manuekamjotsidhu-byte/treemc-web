@@ -6,29 +6,37 @@ export function MinecraftExtras() {
     <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
       {/* Three steps to play */}
       <section>
-        <div className="mb-8">
-          <p className="kicker">How to start</p>
-          <h2 className="mt-1 text-3xl sm:text-4xl">Three steps <span className="serif-it">to play</span></h2>
+        <div className="text-center mb-8">
+          <span className="inline-block rounded-lg bg-[#d4f45a] px-3 py-1 text-xs font-bold text-[#18240a]">
+            How to start
+          </span>
+          <h2 className="font-pixel mt-3 text-2xl sm:text-3xl font-bold tracking-tight">
+            Three steps to play
+          </h2>
         </div>
-        <ol className="grid gap-5 md:grid-cols-3">
+
+        <div className="grid gap-5 md:grid-cols-3">
           {[
-            { title: "Pick a plan", desc: "Choose your location, then a processor and plan size.", icon: Cpu },
-            { title: "Order in billing", desc: "Select your Minecraft egg (Paper, Purpur, Fabric, Forge, Bedrock) & pay via UPI.", icon: Box },
-            { title: "Share your IP", desc: "Send your server address to friends and start building right away.", icon: Globe },
-          ].map((step, i) => {
+            { num: "1", title: "Pick a plan", desc: "Choose your location, then a processor and plan size.", icon: Cpu },
+            { num: "2", title: "Order in billing", desc: "Select your Minecraft egg (Paper, Purpur, Fabric, Forge, Bedrock) & pay via UPI.", icon: Box },
+            { num: "3", title: "Share your IP", desc: "Send your server address to friends and start building right away.", icon: Globe },
+          ].map((step) => {
             const Icon = step.icon;
             return (
-              <li key={step.title} className="card-clean rounded-3xl p-6">
-                <div className="flex items-center justify-between">
-                  <span className="display text-4xl text-[var(--accent)]">{String(i + 1).padStart(2, "0")}</span>
-                  <Icon className="h-5 w-5 text-[var(--muted)]" />
+              <div key={step.num} className="card-clean rounded-3xl p-6 relative overflow-hidden">
+                <span className="font-pixel absolute top-4 right-5 text-3xl text-[var(--muted)]/20 select-none">
+                  {step.num}
+                </span>
+                <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-[var(--border)] bg-[var(--surface)] mb-4">
+                  <Icon className="h-5 w-5 text-blue-500" />
                 </div>
-                <h3 className="mt-4 text-base font-bold">{step.title}</h3>
-                <p className="mt-1 text-sm leading-relaxed text-[var(--muted)]">{step.desc}</p>
-              </li>
+                <h3 className="text-base font-bold">{step.title}</h3>
+                <p className="mt-1.5 text-xs text-[var(--muted)] leading-relaxed">{step.desc}</p>
+              </div>
             );
           })}
-        </ol>
+        </div>
+
       </section>
     </div>
   );

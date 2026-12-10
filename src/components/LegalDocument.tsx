@@ -26,8 +26,10 @@ export default function LegalDocument({ data }: { data: PolicyData }) {
     <div className="mx-auto max-w-4xl px-4 py-14 sm:px-6">
       <div className="rv card-clean rounded-3xl p-6 sm:p-10">
         <div className="border-b border-[var(--border)] pb-6">
-          <p className="kicker">TreeMC Host legal</p>
-          <h1 className="mt-4 text-3xl sm:text-5xl">{data.title}</h1>
+          <span className="inline-block rounded-full border border-[var(--border)] bg-[var(--bg)] px-3 py-1 text-xs font-semibold text-[var(--muted)]">
+            TreeMC Host Legal
+          </span>
+          <h1 className="mt-3 text-3xl font-extrabold sm:text-4xl">{data.title}</h1>
           <div className="mt-2 flex flex-wrap gap-4 text-xs text-[var(--muted)]">
             {data.lastUpdated && <span>Last Updated: {data.lastUpdated}</span>}
             {data.contactEmail && <span>Contact: {data.contactEmail}</span>}
@@ -59,7 +61,7 @@ export default function LegalDocument({ data }: { data: PolicyData }) {
         <div className="mt-8 space-y-8">
           {data.sections.map((sec, idx) => (
             <section key={sec.id || idx} className="space-y-3">
-              <h2 className="text-lg">{sec.title}</h2>
+              <h2 className="text-lg font-bold">{sec.title}</h2>
               {sec.content && <p className="whitespace-pre-line text-sm leading-relaxed text-[var(--muted)]">{sec.content}</p>}
               {sec.paragraphs?.map((p, i) => (
                 <p key={i} className="text-sm leading-relaxed text-[var(--muted)]">{p}</p>
@@ -85,7 +87,7 @@ export default function LegalDocument({ data }: { data: PolicyData }) {
 
           {data.qualifyingIncidents && (
             <section className="space-y-2">
-              <h2 className="text-lg">Qualifying Incidents</h2>
+              <h2 className="text-lg font-bold">Qualifying Incidents</h2>
               <ul className="list-disc space-y-1.5 pl-5 text-sm text-[var(--muted)]">
                 {data.qualifyingIncidents.map((q, i) => <li key={i}>{q}</li>)}
               </ul>
@@ -94,7 +96,7 @@ export default function LegalDocument({ data }: { data: PolicyData }) {
 
           {data.notEligible && (
             <section className="space-y-2">
-              <h2 className="text-lg">Exclusions &amp; Non-Eligible Incidents</h2>
+              <h2 className="text-lg font-bold">Exclusions &amp; Non-Eligible Incidents</h2>
               <ul className="list-disc space-y-1.5 pl-5 text-sm text-[var(--muted)]">
                 {data.notEligible.map((n, i) => <li key={i}>{n}</li>)}
               </ul>

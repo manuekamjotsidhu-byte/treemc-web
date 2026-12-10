@@ -3,7 +3,7 @@ import catalog from "../../src/data/catalog.json";
 import JsonLd from "../../src/components/JsonLd";
 import Price from "../../src/components/Price";
 import PlanSpecs from "../../src/components/PlanSpecs";
-import ServiceHeroBanner from "../../src/components/ServiceHeroBanner";
+import PageIntro from "../../src/components/PageIntro";
 import { FaqSection, CtaBanner } from "../../src/components/ServiceDetails";
 import { orderUrl } from "../../src/lib/order";
 import { pageMeta, breadcrumbLd, productLd } from "../../src/lib/seo";
@@ -32,18 +32,12 @@ export default function RustHostingPage() {
           productLd({ name: "Rust server hosting", description: "Rust game servers with NVMe storage, DDoS protection and the Pterodactyl panel.", path: "/rust-hosting", prices: plans.map((p) => p.price), image: "/images/rust-banner.webp" }),
         ]}
       />
-      <ServiceHeroBanner
-        badge="Rust · uMod (Oxide) plugins"
-        title={<>Rust <span className="serif-it">server hosting</span></>}
-        subtitle="Dedicated Rust servers with NVMe storage, DDoS protection and a panel for console, files and backups."
-        image="/images/rust-banner.webp"
-      />
-      <div id="plans" className="scroll-mt-20" />
+      <PageIntro kicker="Rust hosting" title={<>Rust <span className="serif-it font-normal">server hosting</span></>} text="Dedicated Rust servers with NVMe storage, DDoS protection and a panel for console, files and backups." />
 
       <div className="mx-auto grid max-w-4xl gap-5 px-4 pt-10 sm:grid-cols-2 sm:px-6">
         {plans.map((p) => (
           <div key={p.id} className="card-clean flex flex-col rounded-3xl p-6">
-            <h2 className="text-lg">{p.name}</h2>
+            <h2 className="text-lg font-bold">{p.name}</h2>
             <p className="mt-3 text-3xl font-extrabold"><Price inr={p.price} /><span className="text-xs font-normal text-[var(--muted)]">/month</span></p>
             <PlanSpecs specs={[["ram", "Memory", p.ram], ["cpu", "CPU", p.cpu], ["storage", "Storage", p.storage], ["shield", "Protection", p.protection]]} />
             <a href={orderUrl(p)} target="_blank" rel="noopener noreferrer" className="btn-lime mt-5 block rounded-xl py-2.5 text-center text-xs font-bold">Order Now ↗</a>
@@ -51,7 +45,7 @@ export default function RustHostingPage() {
         ))}
       </div>
 
-      <div className="mx-auto max-w-6xl space-y-8 px-4 pt-12 sm:px-6">
+      <div className="mx-auto max-w-4xl space-y-8 px-4 pt-12 sm:px-6">
         <section>
           <h2 className="text-xl font-extrabold">Choosing between Starter and Pro</h2>
           <p className="mt-2 text-sm leading-relaxed text-[var(--muted)]">Rust is memory-hungry, and the map is rebuilt at every wipe. Start with Rust Starter (8 GB) for a small community or a trial, and choose Rust Pro (16 GB) for larger maps, more players or more plugins. Both sizes are also offered on AMD Ryzen™ 9 9950X in Delhi at a higher price. Watch the memory and CPU graphs in the panel during your first busy evening: a server that sits at the limit needs the bigger plan, one that stays far below it does not.</p>

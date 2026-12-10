@@ -1,14 +1,11 @@
 import React from "react";
 
-/** Left-aligned page header on a tinted band, used by info pages. */
 export default function PageIntro({ kicker, title, text }: { kicker: string; title: React.ReactNode; text: string }) {
   return (
-    <div className="band">
-      <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
-        <p className="kicker">{kicker}</p>
-        <h1 className="mt-4 max-w-3xl text-4xl sm:text-6xl">{title}</h1>
-        <p className="mt-5 max-w-2xl text-base leading-relaxed text-[var(--muted)] sm:text-lg">{text}</p>
-      </div>
+    <div className="mx-auto max-w-3xl px-4 pt-14 text-center sm:px-6">
+      <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">{kicker}</span>
+      <h1 className="mt-2 text-3xl font-extrabold sm:text-5xl">{title}</h1>
+      <p className="mt-3 text-sm text-[var(--muted)] sm:text-base">{text}</p>
     </div>
   );
 }

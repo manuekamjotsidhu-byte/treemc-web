@@ -16,20 +16,19 @@ export default function WebHostingPage() {
   return (
     <div>
       <ServiceHeroBanner
-        badge="Web hosting · NVMe"
-        title={<>Web <span className="serif-it">hosting</span></>}
-        subtitle="NVMe web hosting on the Pterodactyl panel for PHP-FPM, Nginx, Node.js and Next.js sites, with databases and backups."
+        badge="Pterodactyl Panel · NVMe"
+        title={<>Fast <span className="serif-it font-normal">Web Hosting</span></>}
+        subtitle="Fast NVMe web hosting powered by Pterodactyl Panel for PHP-FPM, Nginx, Node.js & Next.js."
         image="/images/features-6.png"
       />
-      <div id="plans" className="scroll-mt-20" />
       <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6">
         <div className="mx-auto grid max-w-3xl gap-6 sm:grid-cols-2">
           {catalog.webPlans.map((p) => (
             <div key={p.id} className="rv card-clean flex flex-col justify-between rounded-3xl p-6">
               <div>
                 <div className="flex items-center justify-between">
-                  <h2 className="text-xl">{p.name}</h2>
-                  {p.popular && <span className="btn-lime rounded-md px-2.5 py-0.5 text-[11px] font-bold">Popular</span>}
+                  <h2 className="text-xl font-bold">{p.name}</h2>
+                  {p.popular && <span className="btn-lime rounded-full px-2.5 py-0.5 text-[11px] font-bold">Popular</span>}
                 </div>
                 <div className="mt-4 text-3xl font-extrabold">
                   {formatPrice(p.price)}<span className="text-xs font-normal text-[var(--muted)]">/month</span>
@@ -43,7 +42,7 @@ export default function WebHostingPage() {
           ))}
         </div>
         <div className="mt-12 card-clean rounded-2xl p-6">
-          <h2 className="text-lg tracking-tight">Supported Web Stacks</h2>
+          <h2 className="text-lg font-bold tracking-tight">Supported Web Stacks</h2>
           <p className="mt-1 text-xs text-[var(--muted)]">Pick your preferred web runtime at checkout — deployed directly on Pterodactyl Panel with SFTP &amp; AutoSSL.</p>
           <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {[

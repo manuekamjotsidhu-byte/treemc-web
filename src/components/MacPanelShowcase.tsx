@@ -263,7 +263,7 @@ function ConsoleBody({
               <div className="text-[11px] font-medium text-sky-400">{node.region}</div>
               <div className="flex items-center gap-2 text-sm font-bold">
                 <span>{node.title}</span>
-                <span className="inline-flex items-center gap-1 rounded-md bg-white/10 px-2 py-0.5 text-[10px] font-semibold">
+                <span className="inline-flex items-center gap-1 rounded-full bg-white/10 px-2 py-0.5 text-[10px] font-semibold">
                   <span className={`h-1.5 w-1.5 rounded-full ${status === "online" ? "bg-lime-400" : "bg-amber-300 animate-ping"}`} />
                   {status === "online" ? "Online" : "Restarting…"}
                 </span>
@@ -297,7 +297,7 @@ function ConsoleBody({
               <span className="text-4xl font-extrabold tracking-tight">{node.metricVal}</span>
               <span className="text-sm text-slate-400">{node.metricSub}</span>
             </div>
-            <div className="mt-2 inline-block rounded-md border border-white/10 bg-white/5 px-3 py-1 text-[11px] font-medium text-slate-200">
+            <div className="mt-2 inline-block rounded-full border border-white/10 bg-white/5 px-3 py-1 text-[11px] font-medium text-slate-200">
               {node.spec}
             </div>
             <div className="mt-4 flex flex-wrap gap-2">

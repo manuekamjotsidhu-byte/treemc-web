@@ -10,7 +10,7 @@ export default function Footer() {
           <div className="flex items-center gap-2 text-[var(--ink)]">
             <img width="28" height="28" loading="lazy" decoding="async" src="/treemc-icon.png" alt="TreeMC" className="h-7 w-7 rounded-lg" />
             <span className="text-base font-extrabold tracking-tight">
-              <span>Tree</span><span className="text-[#4d7c0f] dark:text-[var(--accent)]">MC</span>
+              <span>Tree</span><span className="text-blue-600 dark:text-blue-400">MC</span>
             </span>
           </div>
           <p className="mt-3 text-xs leading-relaxed">
@@ -89,13 +89,21 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="mx-auto mt-10 max-w-6xl border-t border-[var(--border)] px-4 pt-6 pb-8 text-center sm:px-6">
-        <p className="text-[11px] text-[var(--muted)]">
+      {/* Giant TREEMC Watermark */}
+      <div className="mx-auto max-w-6xl px-4 pt-4 pb-6 text-center sm:px-6">
+        <div
+          aria-hidden="true"
+          className="select-none text-[clamp(4.2rem,17vw,12.5rem)] font-black leading-[0.88] tracking-tighter text-slate-900/[0.05] dark:text-white/[0.04]"
+        >
+          TREEMC
+        </div>
+        <p className="mt-4 text-[11px] text-[var(--muted)]">
           © {new Date().getFullYear()} TreeMC Host · support@treemchost.pro
         </p>
         <p className="mt-2 max-w-3xl text-[10px] leading-relaxed text-[var(--muted)]">
           Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft. Minecraft is a trademark of Mojang Synergies AB.
-          Home page image: &ldquo;Diagonal obsidian bridge over water&rdquo; by KittyKot (<a className="underline" href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>). Via Wikimedia Commons.
+          Home page images: &ldquo;Diagonal obsidian bridge over water&rdquo; by KittyKot (<a className="underline" href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>);
+          &ldquo;Minecraft - Taiga&rdquo; by Xbox M&eacute;xico (<a className="underline" href="https://creativecommons.org/licenses/by/3.0" target="_blank" rel="noopener noreferrer">CC BY 3.0</a>); server racks at NERSC (CC0). Via Wikimedia Commons.
         </p>
       </div>
     </footer>

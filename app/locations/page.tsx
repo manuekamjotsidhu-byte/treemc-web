@@ -30,7 +30,7 @@ export default function LocationsPage() {
         {rows.map(([name, flag, services]) => (
           <div key={name} className="card-clean flex items-center gap-4 rounded-3xl p-5">
             <img width="56" height="36" loading="lazy" decoding="async" src={flag} alt={`${name} flag`} className="h-9 w-14 rounded-lg object-cover shadow" />
-            <div><h2 className="text-base">{name}</h2><p className="text-xs text-[var(--muted)]">{services}</p></div>
+            <div><h2 className="text-base font-bold">{name}</h2><p className="text-xs text-[var(--muted)]">{services}</p></div>
           </div>
         ))}
       </div>

@@ -98,8 +98,8 @@ export function LandingHighlights() {
   return (
     <div className="space-y-20 py-12">
       <section className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="mb-8">
-          <span className="kicker">How to order</span>
+        <div className="mb-8 text-center">
+          <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">How to order</span>
           <h2 className="mt-1 text-3xl sm:text-4xl font-extrabold tracking-tight">
             Online in <span className="serif-it font-normal">three steps</span>
           </h2>
@@ -111,7 +111,7 @@ export function LandingHighlights() {
             { title: "Pay and manage", text: "Pay your invoice by UPI or FamPay, then manage the service from your account and panel." },
           ].map((step, i) => (
             <li key={step.title} className="card-clean rounded-3xl p-6">
-              <span className="display text-4xl text-[var(--accent)]">{String(i + 1).padStart(2, "0")}</span>
+              <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#d4f45a] text-sm font-extrabold text-[#17240c]">{i + 1}</span>
               <h3 className="mt-4 text-base font-bold">{step.title}</h3>
               <p className="mt-1 text-sm text-[var(--muted)]">{step.text}</p>
             </li>
@@ -124,23 +124,23 @@ export function LandingHighlights() {
         <div className="grid gap-8 lg:grid-cols-2">
           {/* Why TreeMC */}
           <div className="card-clean rounded-3xl p-6 sm:p-8">
-            <span className="kicker">Why TreeMC</span>
+            <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">Why TreeMC</span>
             <h2 className="mt-1 text-3xl font-extrabold tracking-tight">
-              What you <span className="serif-it">get</span>
+              Fast, protected <span className="serif-it font-normal">and always there</span>
             </h2>
-            
+            <div className="mt-2 h-0.5 w-24 bg-[#c3e840]" />
 
             <div className="mt-6 space-y-5">
               {[
                 { icon: Zap, title: "Fast and low latency", desc: "Choose a region near your players: India, Dubai, Singapore, Germany, USA, or Canada." },
-                { icon: ShieldCheck, title: "DDoS Protection", desc: "DDoS protection is included on game, VPS, VDS and RDP servers." },
-                { icon: MessageSquare, title: "Discord support", desc: "Reach our team on Discord for migrations, upgrades, or custom setups." },
+                { icon: ShieldCheck, title: "DDoS Protection", desc: "Always-on L3/L4/L7 mitigation across all game, VPS, VDS, and RDP nodes." },
+                { icon: MessageSquare, title: "24/7 Discord support", desc: "Reach our team on Discord anytime for migrations, upgrades, or custom setups." },
               ].map((item) => {
                 const Icon = item.icon;
                 return (
                   <div key={item.title} className="flex gap-3.5">
-                    <div className="flex shrink-0 items-center text-[var(--accent)]">
-                      <Icon className="h-4 w-4" />
+                    <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-[var(--border)] bg-[var(--surface)]">
+                      <Icon className="h-4 w-4 text-blue-500" />
                     </div>
                     <div>
                       <div className="text-sm font-bold">{item.title}</div>
@@ -153,8 +153,8 @@ export function LandingHighlights() {
 
             <div className="mt-6 flex flex-wrap gap-2 text-xs font-medium">
               {["Scalable", "Quick setup", "Easy to manage", "Cloud Backups", "Egg Selector"].map((tag) => (
-                <span key={tag} className="inline-flex items-center gap-1 rounded-md border border-[var(--border)] bg-[var(--surface)] px-3 py-1">
-                  <Check className="h-3 w-3" /> {tag}
+                <span key={tag} className="inline-flex items-center gap-1 rounded-full border border-[var(--border)] bg-[var(--surface)] px-3 py-1">
+                  <Check className="h-3 w-3 text-blue-500" /> {tag}
                 </span>
               ))}
             </div>
@@ -163,12 +163,12 @@ export function LandingHighlights() {
           {/* We Accept Payment Methods */}
           <div className="card-clean rounded-3xl p-6 sm:p-8 flex flex-col justify-between">
             <div>
-              <span className="kicker">We accept</span>
+              <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">We accept</span>
               <h2 className="mt-1 text-3xl font-extrabold tracking-tight">
-                Payment <span className="serif-it">methods</span>
+                Instant INR <span className="serif-it font-normal">&amp; global payments</span>
               </h2>
               <p className="mt-2 text-xs text-[var(--muted)]">
-                Pay in INR by UPI or FamPay. For other currencies and methods, arrange payment with us on Discord.
+                Pay seamlessly in INR via UPI / FamPay Instant, or use international payment methods via Discord Manual.
               </p>
 
               <div className="mt-6 flex flex-wrap gap-2.5">

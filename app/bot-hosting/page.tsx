@@ -16,20 +16,19 @@ export default function BotHostingPage() {
   return (
     <div>
       <ServiceHeroBanner
-        badge="Discord & Telegram bots"
-        title={<>Discord <span className="serif-it">bot hosting</span></>}
-        subtitle="Keep Node.js, Python, Java, Go and Lavalink bots online around the clock, managed from the Pterodactyl panel."
+        badge="24/7 Always-On Bot Runtimes"
+        title={<>Discord <span className="serif-it font-normal">Bot Hosting</span></>}
+        subtitle="Run Node.js, Python, Java, Go, and Lavalink bots 24/7 with instant Pterodactyl panel access."
         image="/images/treemc-banner.webp"
       />
-      <div id="plans" className="scroll-mt-20" />
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
         <div className="grid gap-6 sm:grid-cols-3">
           {catalog.botPlans.map((p) => (
             <div key={p.id} className="rv card-clean flex flex-col justify-between rounded-3xl p-6">
               <div>
                 <div className="flex items-center justify-between">
-                  <h2 className="text-xl">{p.name}</h2>
-                  {p.popular && <span className="btn-lime rounded-md px-2.5 py-0.5 text-[11px] font-bold">Popular</span>}
+                  <h2 className="text-xl font-bold">{p.name}</h2>
+                  {p.popular && <span className="btn-lime rounded-full px-2.5 py-0.5 text-[11px] font-bold">Popular</span>}
                 </div>
                 <div className="mt-4 text-3xl font-extrabold">
                   {formatPrice(p.price)}<span className="text-xs font-normal text-[var(--muted)]">/month</span>

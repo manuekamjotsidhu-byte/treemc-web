@@ -31,16 +31,15 @@ export default function MinecraftPage() {
   return (
     <div>
       <ServiceHeroBanner
-        badge="Java & Bedrock · India & Dubai"
-        title={<>Minecraft <span className="serif-it">server hosting</span></>}
+        badge="Java & Bedrock · Instant Pterodactyl Panel"
+        title={<><span className="font-pixel tracking-normal">Minecraft</span> hosting <span className="serif-it font-normal">worldwide</span></>}
         subtitle="Low-latency Java & Bedrock servers: Intel® Xeon® and AMD EPYC™ in India and Dubai, plus AMD Ryzen™ 9 9950X in Delhi, with NVMe SSDs and DDoS protection."
         image="/images/minecraft-banner.webp"
       />
-      <div id="plans" className="scroll-mt-20" />
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
 
-      <div className="rv mb-8 flex flex-col gap-5 sm:flex-row sm:items-end">
-        <div className="w-full sm:w-auto"><p className="mb-2 text-xs font-bold uppercase tracking-[0.14em] text-[var(--muted)]">Location</p><div className="grid grid-flow-col auto-cols-fr gap-1 rounded-md border border-[var(--border)] bg-[var(--surface)] p-1">
+      <div className="rv mb-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
+        <div className="card-clean inline-flex rounded-2xl p-1">
           {(["India", "Dubai"] as const).map((r) => (
             <button
               key={r}
@@ -49,50 +48,50 @@ export default function MinecraftPage() {
                 setRegion(r);
                 if (!(MC_CPUS[r] as readonly string[]).includes(cpuFamily)) setCpuFamily("xeon");
               }}
-              className={`inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-[5px] px-2 py-2.5 text-[13px] font-semibold transition sm:px-4 sm:text-sm ${
+              className={`inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition ${
                 region === r ? "bg-slate-900 text-white dark:bg-white dark:text-slate-950" : "text-[var(--muted)]"
               }`}
             >
               <img width="24" height="16" loading="lazy" decoding="async" src={r === "India" ? "/flags/india.png" : "/flags/dubai.png"} alt={r} className="h-4 w-6 rounded object-cover" />
-              {r === "India" ? "India" : "Dubai"}
+              {r === "India" ? "India (Noida / Delhi)" : "Dubai (UAE)"}
             </button>
           ))}
-        </div></div>
+        </div>
 
-        <div className="w-full sm:w-auto"><p className="mb-2 text-xs font-bold uppercase tracking-[0.14em] text-[var(--muted)]">Processor</p><div className="grid grid-flow-col auto-cols-fr gap-1 rounded-md border border-[var(--border)] bg-[var(--surface)] p-1">
+        <div className="card-clean inline-flex flex-wrap justify-center rounded-2xl p-1">
           <button
             type="button"
             onClick={() => setCpuFamily("xeon")}
-            className={`inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-[5px] px-2 py-2.5 text-[13px] font-semibold transition sm:px-4 sm:text-sm ${
+            className={`inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition ${
               cpuFamily === "xeon" ? "btn-lime" : "text-[var(--muted)]"
             }`}
           >
-            <img width="16" height="16" loading="lazy" decoding="async" src="/cpu/intel.png" alt="Intel Xeon" className="hidden h-4 w-4 rounded-sm object-contain sm:block" />
+            <img width="16" height="16" loading="lazy" decoding="async" src="/cpu/intel.png" alt="Intel Xeon" className="h-4 w-4 rounded-sm object-contain" />
             Intel® Xeon®
           </button>
           <button
             type="button"
             onClick={() => setCpuFamily("epyc")}
-            className={`inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-[5px] px-2 py-2.5 text-[13px] font-semibold transition sm:px-4 sm:text-sm ${
+            className={`inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition ${
               cpuFamily === "epyc" ? "btn-lime" : "text-[var(--muted)]"
             }`}
           >
-            <img width="16" height="16" loading="lazy" decoding="async" src="/cpu/epyc.png" alt="AMD EPYC" className="hidden h-4 w-4 rounded-sm object-contain sm:block" />
+            <img width="16" height="16" loading="lazy" decoding="async" src="/cpu/epyc.png" alt="AMD EPYC" className="h-4 w-4 rounded-sm object-contain" />
             AMD EPYC™
           </button>
           {region === "India" && (
           <button
             type="button"
             onClick={() => setCpuFamily("ryzen")}
-            className={`inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-[5px] px-2 py-2.5 text-[13px] font-semibold transition sm:px-4 sm:text-sm ${
+            className={`inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition ${
               cpuFamily === "ryzen" ? "btn-lime" : "text-[var(--muted)]"
             }`}
           >
-            <img width="16" height="16" loading="lazy" decoding="async" src="/cpu/ryzen9.png" alt="AMD Ryzen 9" className="hidden h-4 w-4 rounded-sm object-contain sm:block" />
+            <img width="16" height="16" loading="lazy" decoding="async" src="/cpu/ryzen9.png" alt="AMD Ryzen 9" className="h-4 w-4 rounded-sm object-contain" />
             Ryzen 9
           </button>
           )}
-        </div></div>
+        </div>
       </div>
 
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -101,7 +100,7 @@ export default function MinecraftPage() {
             <div>
               <div className="flex items-center justify-between">
                 <h3 className="text-lg font-bold">{p.name}</h3>
-                {p.popular && <span className="btn-lime rounded-md px-2.5 py-0.5 text-[11px] font-bold">Popular</span>}
+                {p.popular && <span className="btn-lime rounded-full px-2.5 py-0.5 text-[11px] font-bold">Popular</span>}
               </div>
               <p className="mt-1 text-xs text-[var(--muted)]">{cpuFamily === "ryzen" ? "India (Delhi)" : region} · {cpuLabel}</p>
               <div className="mt-4 flex items-baseline gap-1">

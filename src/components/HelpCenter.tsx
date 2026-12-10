@@ -28,12 +28,12 @@ export default function HelpCenter() {
     { icon: BookOpen, title: "Guides", text: "Step-by-step instructions.", href: "/guides" },
   ];
   return (
-    <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+    <div className="mx-auto max-w-4xl px-4 py-12 sm:px-6">
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {contacts.map((c) => (
           <a key={c.title} href={c.href} className="card-clean rounded-3xl p-5 transition hover:-translate-y-0.5">
             <c.icon className="h-6 w-6 text-emerald-500" />
-            <h2 className="mt-3 text-base">{c.title}</h2>
+            <h2 className="mt-3 text-base font-bold">{c.title}</h2>
             <p className="mt-1 break-words text-xs text-[var(--muted)]">{c.text}</p>
           </a>
         ))}
