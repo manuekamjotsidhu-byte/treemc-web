@@ -3,7 +3,7 @@ import catalog from "../../src/data/catalog.json";
 import JsonLd from "../../src/components/JsonLd";
 import Price from "../../src/components/Price";
 import PlanSpecs from "../../src/components/PlanSpecs";
-import PageIntro from "../../src/components/PageIntro";
+import ServiceHeroBanner from "../../src/components/ServiceHeroBanner";
 import { FaqSection, CtaBanner } from "../../src/components/ServiceDetails";
 import { orderUrl } from "../../src/lib/order";
 import { pageMeta, breadcrumbLd, productLd } from "../../src/lib/seo";
@@ -32,7 +32,13 @@ export default function RustHostingPage() {
           productLd({ name: "Rust server hosting", description: "Rust game servers with NVMe storage, DDoS protection and the Pterodactyl panel.", path: "/rust-hosting", prices: plans.map((p) => p.price), image: "/images/rust-banner.webp" }),
         ]}
       />
-      <PageIntro kicker="Rust hosting" title={<>Rust <span className="serif-it font-normal">server hosting</span></>} text="Dedicated Rust servers with NVMe storage, DDoS protection and a panel for console, files and backups." />
+      <ServiceHeroBanner
+        badge="Rust · uMod (Oxide) plugins"
+        title={<>Rust <span className="serif-it">server hosting</span></>}
+        subtitle="Dedicated Rust servers with NVMe storage, DDoS protection and a panel for console, files and backups."
+        image="/images/rust-banner.webp"
+      />
+      <div id="plans" className="scroll-mt-20" />
 
       <div className="mx-auto grid max-w-4xl gap-5 px-4 pt-10 sm:grid-cols-2 sm:px-6">
         {plans.map((p) => (
