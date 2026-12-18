@@ -70,13 +70,13 @@ export default function Node3DShowcase() {
         <div className="grid items-center gap-6 p-5 sm:p-8 lg:grid-cols-[1.05fr_1fr]">
           <div className="min-w-0">
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-lime-700 dark:text-[var(--lime)]">
-              Interactive Infrastructure
+              L3/L4/L7 DDoS Mitigation
             </p>
             <h2 className="mt-2 text-2xl font-semibold tracking-tight sm:text-3xl">
-              Inspect our physical server racks in 3D
+              Live attack filtering at line rate
             </h2>
             <p className="mt-2 text-sm text-[var(--muted)]">
-              Pick a region and processor tier below, or drag the open 3D server rack to inspect the live hardware inside.
+              Red attack floods are dropped at the scrubbing shield while green player and app traffic passes straight to your node.
             </p>
 
             <div className="mt-5 grid grid-cols-1 gap-2 sm:grid-cols-2">
@@ -148,11 +148,27 @@ export default function Node3DShowcase() {
             <ServerNodeCanvas
               accentHex={selected.accent}
               speed={selected.speed}
-              label={`${selected.cpu} in ${selected.region}`}
+              label={`DDoS traffic filtering for ${selected.cpu} in ${selected.region}`}
             />
+            <div className="pointer-events-none absolute top-3 left-3 right-3 flex flex-wrap items-center justify-between gap-2 text-[11px]">
+              <div className="flex items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--bg)]/85 px-2.5 py-1 backdrop-blur-md">
+                <span className="inline-flex items-center gap-1.5 font-medium text-red-500">
+                  <span className="h-2 w-2 rounded-full bg-red-500" />
+                  Attack Blocked
+                </span>
+                <span className="text-[var(--muted)]">·</span>
+                <span className="inline-flex items-center gap-1.5 font-medium text-emerald-500">
+                  <span className="h-2 w-2 rounded-full bg-emerald-500" />
+                  Real Passed
+                </span>
+              </div>
+              <span className="hidden rounded-xl border border-[var(--border)] bg-[var(--bg)]/85 px-2.5 py-1 font-medium text-[var(--muted)] backdrop-blur-md sm:inline-block">
+                Drag to rotate
+              </span>
+            </div>
             <div className="pointer-events-none absolute bottom-3 left-3 right-3 flex items-center justify-between rounded-xl border border-[var(--border)] bg-[var(--bg)]/80 px-3 py-1.5 text-[11px] backdrop-blur-md">
               <span className="font-semibold">{selected.region}</span>
-              <span className="text-[var(--muted)]">Drag to rotate</span>
+              <span className="text-emerald-600 dark:text-emerald-400">Clean traffic protected</span>
             </div>
           </div>
         </div>
