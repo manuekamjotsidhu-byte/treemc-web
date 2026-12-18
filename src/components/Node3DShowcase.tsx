@@ -63,6 +63,7 @@ const NODES = [
 
 export default function Node3DShowcase() {
   const [selected, setSelected] = useState(NODES[0]);
+  const [attackSpike, setAttackSpike] = useState(false);
 
   return (
     <section className="rv mx-auto max-w-6xl px-4 pb-14 sm:px-6">
@@ -137,10 +138,19 @@ export default function Node3DShowcase() {
               >
                 Explore {selected.region} plans <ArrowUpRight className="h-4 w-4" />
               </Link>
-              <span className="inline-flex items-center gap-1.5 text-xs text-[var(--muted)]">
-                <ShieldCheck className="h-4 w-4 text-lime-700 dark:text-[var(--lime)]" />
-                Always-on DDoS protection
-              </span>
+              <button
+                type="button"
+                onClick={() => setAttackSpike((prev) => !prev)}
+                aria-pressed={attackSpike}
+                className={`inline-flex min-h-[44px] items-center gap-2 rounded-xl border px-4 py-2.5 text-xs font-semibold transition ${
+                  attackSpike
+                    ? "border-red-500/60 bg-red-500/10 text-red-500"
+                    : "border-[var(--border)] bg-[var(--surface)] text-[var(--ink)] hover:border-red-500/40"
+                }`}
+              >
+                <ShieldCheck className="h-4 w-4" />
+                {attackSpike ? "Stop Attack Spike" : "Simulate Attack Spike"}
+              </button>
             </div>
           </div>
 
@@ -148,6 +158,7 @@ export default function Node3DShowcase() {
             <ServerNodeCanvas
               accentHex={selected.accent}
               speed={selected.speed}
+              attackIntensity={attackSpike ? 2.4 : 1}
               label={`DDoS traffic filtering for ${selected.cpu} in ${selected.region}`}
             />
             <div className="pointer-events-none absolute top-3 left-3 right-3 flex flex-wrap items-center justify-between gap-2 text-[11px]">
@@ -168,7 +179,9 @@ export default function Node3DShowcase() {
             </div>
             <div className="pointer-events-none absolute bottom-3 left-3 right-3 flex items-center justify-between rounded-xl border border-[var(--border)] bg-[var(--bg)]/80 px-3 py-1.5 text-[11px] backdrop-blur-md">
               <span className="font-semibold">{selected.region}</span>
-              <span className="text-emerald-600 dark:text-emerald-400">Clean traffic protected</span>
+              <span className={attackSpike ? "font-semibold text-red-500" : "text-emerald-600 dark:text-emerald-400"}>
+                {attackSpike ? "Mitigating flood spike · Clean traffic protected" : "Clean traffic protected"}
+              </span>
             </div>
           </div>
         </div>
