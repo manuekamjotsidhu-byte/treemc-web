@@ -21,17 +21,17 @@ export default function PanelFeatures() {
     <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
       <div className="mb-8 text-center">
         <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">Game panel</span>
-        <h2 className="mt-1 text-3xl font-extrabold sm:text-4xl">Everything you need to <span className="serif-it font-normal">run it</span></h2>
+        <h2 className="mt-1 text-3xl font-extrabold tracking-tight sm:text-4xl">Everything you need to run your server</h2>
       </div>
       <div className="grid gap-5 lg:grid-cols-[15rem_1fr]">
         <div className="grid grid-cols-2 gap-2 lg:flex lg:flex-col">
           {FEATURES.map((x) => (
-            <button key={x.id} type="button" aria-pressed={x.id === active} onClick={() => setActive(x.id)} className={`flex items-center gap-2.5 rounded-2xl px-3.5 py-3 text-left text-sm font-semibold transition ${x.id === active ? "btn-lime" : "card-clean"}`}>
+            <button key={x.id} type="button" aria-pressed={x.id === active} onClick={() => setActive(x.id)} className={`flex min-h-[44px] items-center gap-2.5 rounded-xl px-3.5 py-2.5 text-left text-sm font-semibold transition ${x.id === active ? "btn-lime" : "card-clean"}`}>
               <x.icon className="h-4 w-4 shrink-0" /> {x.label}
             </button>
           ))}
         </div>
-        <div className={`card-clean grid min-w-0 gap-6 rounded-3xl p-5 sm:p-6 ${PANEL_SHOTS[f.id] ? "" : "md:grid-cols-2"}`}>
+        <div className="card-clean grid min-w-0 gap-6 rounded-2xl p-5 sm:p-6">
           <div className="flex flex-col">
             <h3 className="text-xl font-extrabold">{f.label}</h3>
             <p className="mt-2 text-sm text-[var(--muted)]">{f.text}</p>
@@ -40,18 +40,12 @@ export default function PanelFeatures() {
                 <li key={p} className="flex items-center gap-2"><Check className="h-4 w-4 shrink-0 text-emerald-500" /> {p}</li>
               ))}
             </ul>
-            <Link href={`/guides/${f.guide}`} className="mt-5 inline-flex items-center gap-1 text-sm font-bold hover:underline">Read the guide <ArrowRight className="h-4 w-4" /></Link>
+            <Link href={`/guides/${f.guide}`} className="mt-5 inline-flex min-h-[44px] items-center gap-1 self-start text-sm font-bold hover:underline">Read the guide <ArrowRight className="h-4 w-4" /></Link>
           </div>
-          {PANEL_SHOTS[f.id] ? (
+          {PANEL_SHOTS[f.id] && (
             <a href={PANEL_SHOTS[f.id]} target="_blank" rel="noopener noreferrer" title="Open full size">
-              <img src={PANEL_SHOTS[f.id]} alt={`TreeMC panel: ${f.label}`} width={1440} height={900} loading="lazy" className="h-auto w-full rounded-2xl border border-slate-800" />
+              <img src={PANEL_SHOTS[f.id]} alt={`TreeMC panel: ${f.label}`} width={1440} height={900} loading="lazy" className="h-auto w-full rounded-xl border border-[var(--border)]" />
             </a>
-          ) : (
-          <div className="overflow-hidden rounded-2xl border border-slate-800 bg-slate-950">
-            <div className="flex gap-1.5 border-b border-slate-800 px-4 py-3"><span className="h-2.5 w-2.5 rounded-full bg-red-400" /><span className="h-2.5 w-2.5 rounded-full bg-amber-400" /><span className="h-2.5 w-2.5 rounded-full bg-emerald-400" /></div>
-            <pre className="min-h-40 overflow-x-auto p-4 font-mono text-xs leading-7 text-emerald-300">{f.lines.join("\n")}</pre>
-            <p className="px-4 pb-3 text-[10px] text-slate-500">Illustration</p>
-          </div>
           )}
         </div>
       </div>

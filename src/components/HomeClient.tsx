@@ -175,7 +175,7 @@ export default function HomePage() {
             </p>
             <div className="hero-stagger mt-8 flex flex-wrap items-center gap-3" style={{ "--d": "210ms" } as React.CSSProperties}>
               <Link href="/pricing" className="btn-lime inline-flex min-h-[44px] items-center gap-2 rounded-xl px-6 py-3 text-sm font-bold shadow-lg">
-                View plans <ArrowUpRight className="h-4 w-4" />
+                View plans
               </Link>
               <a href={catalog.discordUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-slate-900/20 bg-white/60 px-6 py-3 text-sm font-bold text-slate-900 transition hover:bg-white dark:border-white/30 dark:bg-transparent dark:text-white dark:hover:bg-white/10">
                 <MessageSquare className="h-4 w-4" /> Talk to us on Discord
@@ -188,7 +188,7 @@ export default function HomePage() {
             </ul>
           </div>
 
-          <div className="hero-stagger spotlight rounded-3xl border border-slate-900/10 bg-white/85 p-5 shadow-xl dark:border-white/15 dark:bg-white/[0.07] dark:shadow-none backdrop-blur-md sm:p-6" style={{ "--d": "180ms" } as React.CSSProperties}>
+          <div className="hero-stagger rounded-2xl border border-slate-900/10 bg-white/90 p-5 shadow-xl dark:border-white/15 dark:bg-white/[0.07] dark:shadow-none backdrop-blur-md sm:p-6" style={{ "--d": "180ms" } as React.CSSProperties}>
             <p className="text-sm font-semibold">What do you want to run?</p>
             <p className="mt-1 text-xs text-slate-500 dark:text-white/60">Choose one and see its plans.</p>
             <ul className="mt-4 divide-y divide-slate-900/10 dark:divide-white/10">
@@ -214,14 +214,14 @@ export default function HomePage() {
           <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-x-4 gap-y-1 px-4 py-3 text-center text-sm sm:px-6">
             <span className="rounded bg-[var(--lime)] px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#18240a]">Code WELCOME10</span>
             <span className="font-medium">10% off your first order on Minecraft and game server plans</span>
-            <span className="inline-flex items-center gap-1 font-bold text-lime-700 dark:text-[var(--lime)]">See plans <ArrowUpRight className="h-3.5 w-3.5" /></span>
+            <span className="inline-flex items-center gap-1 font-bold text-lime-700 dark:text-[var(--lime)]">See plans</span>
           </div>
         </Link>
       </section>
 
       {/* Facts strip */}
       <section className="rv mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
-        <div className="spotlight grid divide-y divide-[var(--border)] overflow-hidden rounded-2xl border border-[var(--border)] sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4 lg:divide-x">
+        <div className="grid divide-y divide-[var(--border)] overflow-hidden rounded-2xl border border-[var(--border)] sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4 lg:divide-x">
           {facts.map((f) => (
             <div key={f.small} className="p-6">
               {f.big === "6" ? (
@@ -255,7 +255,7 @@ export default function HomePage() {
           <p className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--muted)]">Services</p>
           <h2 className="mt-2 text-3xl font-semibold tracking-tight sm:text-4xl">Everything we host, with the starting specs</h2>
         </div>
-        <div className="spotlight overflow-hidden rounded-3xl border border-[var(--border)]">
+        <div className="overflow-hidden rounded-2xl border border-[var(--border)]">
           <Link href="/minecraft-hosting" className="relative flex flex-col gap-4 overflow-hidden bg-slate-100 p-6 text-slate-900 sm:flex-row dark:bg-slate-900 dark:text-white sm:items-center sm:justify-between">
             <img src="/images/minecraft-banner.webp" alt="" width={1280} height={715} loading="lazy" className="absolute inset-0 h-full w-full object-cover opacity-85 dark:opacity-45" />
             <span className="absolute inset-0 bg-gradient-to-r from-white/92 via-white/70 to-white/15 dark:from-slate-950/90 dark:via-slate-950/60 dark:to-slate-950/25" />
@@ -319,14 +319,14 @@ export default function HomePage() {
 
         {/* Closing banner */}
         <section className="rv mx-auto max-w-6xl px-4 pb-16 sm:px-6">
-          <div className="spotlight relative isolate overflow-hidden rounded-3xl border border-[var(--border)] px-6 py-16 text-center text-slate-900 dark:border-transparent dark:text-white">
+          <div className="relative isolate overflow-hidden rounded-2xl border border-[var(--border)] px-6 py-16 text-center text-slate-900 dark:border-transparent dark:text-white">
             <img src="/images/minecraft-banner.webp" alt="" width={1280} height={715} loading="lazy" className="absolute inset-0 -z-10 h-full w-full object-cover opacity-90 dark:opacity-80" />
             <div className="absolute inset-0 -z-10 bg-gradient-to-b from-white/80 via-white/65 to-white/82 dark:from-slate-950/55 dark:via-slate-950/50 dark:to-slate-950/65" />
             <h2 className="text-3xl font-medium tracking-tight sm:text-4xl">Ready to start your <span className="serif-it font-normal">server?</span></h2>
             <p className="mt-2 text-sm text-slate-700 dark:text-white/85">Order in billing, or ask our team on Discord which plan fits.</p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
               <a href={catalog.billingUrl} target="_blank" rel="noopener noreferrer" className="btn-lime inline-flex items-center gap-2 rounded-2xl px-6 py-3 text-sm font-bold">Order in billing <ArrowUpRight className="h-4 w-4" /></a>
-              <a href={catalog.discordUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-2xl bg-slate-900 px-6 py-3 text-sm font-bold text-white dark:bg-white dark:text-slate-900">Join our Discord</a>
+              <a href={catalog.discordUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[44px] items-center gap-2 rounded-xl bg-slate-900 px-6 py-3 text-sm font-bold text-white dark:bg-white dark:text-slate-900">Join our Discord</a>
             </div>
           </div>
         </section>

@@ -76,7 +76,7 @@ export default function VpsFamilyPage(props: {
         {vds.length > 0 && props.vds && (
           <div className="mt-10">
             <h3 className="text-lg font-bold">{props.vds.title}</h3>
-            <p className="mt-1 text-sm text-[var(--muted)]">Need dedicated vCores instead of shared ones? See the <Link href="/vds-hosting" className="font-semibold hover:underline">VDS plans</Link>: {vds.map((v) => v.name.replace("— ", "")).join(", ")}.</p>
+            <p className="mt-1 text-sm text-[var(--muted)]">Need dedicated vCores instead of shared ones? See the <Link href="/vds-hosting" className="font-semibold hover:underline">VDS plans</Link>: {vds.map((v) => v.name.replace(/[—-]\s*/g, "")).join(", ")}.</p>
           </div>
         )}
 

@@ -141,8 +141,7 @@ body {
     animation: none;
     transition: none;
   }
-  .scroll-progress,
-  .spotlight::before {
+  .scroll-progress {
     display: none;
   }
 }
@@ -176,34 +175,4 @@ body {
 .hero-stagger {
   animation: hero-rise 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
   animation-delay: var(--d, 0ms);
-}
-
-/* Subtle cursor-tracking spotlight on interactive surfaces */
-.spotlight {
-  position: relative;
-}
-.spotlight::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  pointer-events: none;
-  opacity: 0;
-  background: radial-gradient(
-    360px circle at var(--mx, 50%) var(--my, 50%),
-    rgba(163, 230, 53, 0.1),
-    transparent 65%
-  );
-  transition: opacity 0.25s ease;
-  z-index: 1;
-}
-html.dark .spotlight::before {
-  background: radial-gradient(
-    380px circle at var(--mx, 50%) var(--my, 50%),
-    rgba(212, 244, 90, 0.09),
-    transparent 65%
-  );
-}
-.spotlight:hover::before {
-  opacity: 1;
 }

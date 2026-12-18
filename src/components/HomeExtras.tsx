@@ -36,21 +36,21 @@ export function HelpAndCommunity() {
   return (
     <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
       <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
-        <h2 className="text-3xl font-extrabold">Start with a <span className="serif-it font-normal">guide</span></h2>
-        <Link href="/guides" className="inline-flex items-center gap-1 text-sm font-bold hover:underline">All guides <ArrowRight className="h-4 w-4" /></Link>
+        <h2 className="text-2xl font-extrabold tracking-tight sm:text-3xl">Start with a guide</h2>
+        <Link href="/guides" className="inline-flex min-h-[44px] items-center text-sm font-bold hover:underline">All guides</Link>
       </div>
       <div className="grid gap-4 md:grid-cols-3">
         {guides.map((g) => (
-          <Link key={g.slug} href={`/guides/${g.slug}`} className="card-clean rounded-3xl p-6 transition hover:-translate-y-0.5">
+          <Link key={g.slug} href={`/guides/${g.slug}`} className="card-clean rounded-2xl p-5 transition hover:-translate-y-0.5">
             <span className="text-xs font-semibold text-[var(--muted)]">{g.category} · {g.readTime}</span>
             <h3 className="mt-2 text-base font-bold">{g.title}</h3>
             <p className="mt-1 text-sm text-[var(--muted)]">{g.summary}</p>
           </Link>
         ))}
       </div>
-      <div className="card-clean mt-6 flex flex-wrap items-center justify-between gap-4 rounded-3xl p-6">
+      <div className="card-clean mt-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl p-6">
         <div><h3 className="text-lg font-extrabold">Join the TreeMC Discord</h3><p className="text-sm text-[var(--muted)]">Ask questions, get support and hear about new plans.</p></div>
-        <a href={catalog.discordUrl} target="_blank" rel="noopener noreferrer" className="btn-lime rounded-xl px-5 py-3 text-sm font-bold">Join Discord ↗</a>
+        <a href={catalog.discordUrl} target="_blank" rel="noopener noreferrer" className="btn-lime inline-flex min-h-[44px] items-center rounded-xl px-5 py-2.5 text-sm font-bold">Join Discord ↗</a>
       </div>
     </section>
   );
@@ -61,12 +61,12 @@ export function LatestPosts() {
   return (
     <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
       <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
-        <h2 className="text-3xl font-extrabold">From the <span className="serif-it font-normal">blog</span></h2>
-        <Link href="/blog" className="inline-flex items-center gap-1 text-sm font-bold hover:underline">All posts <ArrowRight className="h-4 w-4" /></Link>
+        <h2 className="text-2xl font-extrabold tracking-tight sm:text-3xl">From the blog</h2>
+        <Link href="/blog" className="inline-flex min-h-[44px] items-center text-sm font-bold hover:underline">All posts</Link>
       </div>
       <div className="grid gap-4 md:grid-cols-3">
         {posts.map((p) => (
-          <Link key={p.slug} href={`/blog/${p.slug}`} className="card-clean rounded-3xl p-6 transition hover:-translate-y-0.5">
+          <Link key={p.slug} href={`/blog/${p.slug}`} className="card-clean rounded-2xl p-5 transition hover:-translate-y-0.5">
             <span className="text-xs font-semibold text-[var(--muted)]">{p.category} · {p.readTime}</span>
             <h3 className="mt-2 text-base font-bold">{p.title}</h3>
             <p className="mt-1 text-sm text-[var(--muted)]">{p.summary}</p>

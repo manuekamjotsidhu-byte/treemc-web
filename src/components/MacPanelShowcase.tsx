@@ -57,7 +57,7 @@ const NODES: Record<
     ramW: "w-[45%]",
     net: "0.8 ms",
     netW: "w-[96%]",
-    cmd: "root@fra-epyc-prod-01:~# uptime — up 47 days, 0 packet loss",
+    cmd: "root@fra-epyc-prod-01:~# lscpu | grep 'Model name' && df -h /",
   },
   vds: {
     label: "India VDS",

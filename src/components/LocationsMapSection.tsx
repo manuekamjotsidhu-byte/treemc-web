@@ -34,15 +34,15 @@ export default function LocationsMapSection() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="rv mb-10 text-center">
           <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">Global Network</span>
-          <h2 className="mt-1 text-3xl font-extrabold sm:text-4xl">
-            6 Locations <span className="serif-it font-normal">worldwide</span>
+          <h2 className="mt-1 text-3xl font-extrabold tracking-tight sm:text-4xl">
+            6 Locations worldwide
           </h2>
           <p className="mx-auto mt-2 max-w-xl text-sm text-[var(--muted)]">
             Click a country on the map or selector to inspect available processors and services.
           </p>
         </div>
 
-        <div className="rv card-clean grid gap-6 rounded-3xl p-5 sm:p-8 lg:grid-cols-12">
+        <div className="rv card-clean grid gap-6 rounded-2xl p-5 sm:p-8 lg:grid-cols-12">
           {/* Left Region Selector */}
           <div className="flex flex-col justify-between gap-4 lg:col-span-5">
             <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-2">
@@ -82,9 +82,9 @@ export default function LocationsMapSection() {
               <p className="mt-1 text-xs text-[var(--muted)]">CPUs: {active.cpus}</p>
               <Link
                 href={active.href}
-                className="btn-lime mt-4 inline-flex items-center gap-1.5 rounded-xl px-4 py-2 text-xs font-bold"
+                className="btn-lime mt-4 inline-flex min-h-[44px] items-center gap-1.5 rounded-xl px-4 py-2 text-xs font-bold"
               >
-                View {active.name} plans <ArrowUpRight className="h-3.5 w-3.5" />
+                View {active.name} plans
               </Link>
             </div>
           </div>

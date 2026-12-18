@@ -13,11 +13,11 @@ export default function CreatorsSection() {
     <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
       <div className="mb-10 text-center">
         <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">Our community</span>
-        <h2 className="mt-1 text-3xl font-extrabold sm:text-4xl">Creators who <span className="serif-it font-normal">trust</span> TreeMC</h2>
+        <h2 className="mt-1 text-3xl font-extrabold tracking-tight sm:text-4xl">Creators running on TreeMC</h2>
       </div>
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {CREATORS.map((c) => (
-          <a key={c.handle} href={`https://www.youtube.com/@${c.handle}`} target="_blank" rel="noopener noreferrer" className="card-clean group flex flex-col items-center rounded-3xl p-6 text-center transition hover:-translate-y-0.5">
+          <a key={c.handle} href={`https://www.youtube.com/@${c.handle}`} target="_blank" rel="noopener noreferrer" className="card-clean group flex flex-col items-center rounded-2xl p-6 text-center transition hover:-translate-y-0.5">
             <img src={c.img} alt={`${c.name} channel picture`} width={96} height={96} loading="lazy" className="h-24 w-24 rounded-full border-4 border-[var(--lime)] object-cover" />
             <h3 className="mt-4 text-lg font-extrabold">{c.name}</h3>
             <p className="text-xs text-[var(--muted)]">@{c.handle}</p>

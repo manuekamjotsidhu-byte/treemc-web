@@ -43,7 +43,7 @@ export default function WebHostingPage() {
         </div>
         <div className="mt-12 card-clean rounded-2xl p-6">
           <h2 className="text-lg font-bold tracking-tight">Supported Web Stacks</h2>
-          <p className="mt-1 text-xs text-[var(--muted)]">Pick your preferred web runtime at checkout — deployed directly on Pterodactyl Panel with SFTP &amp; AutoSSL.</p>
+          <p className="mt-1 text-xs text-[var(--muted)]">Pick your preferred web runtime at checkout, deployed directly on Pterodactyl Panel with SFTP &amp; AutoSSL.</p>
           <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {[
               { name: "PHP-FPM + Nginx", desc: "WordPress, Laravel, custom PHP apps" },

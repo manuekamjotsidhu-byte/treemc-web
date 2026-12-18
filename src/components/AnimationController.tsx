@@ -91,34 +91,9 @@ export default function AnimationController() {
       }
     };
 
-    let spotRaf = 0;
-    let lastTarget: HTMLElement | null = null;
-    let lastX = 0;
-    let lastY = 0;
-    const canHover = !reduced && window.matchMedia("(hover: hover) and (pointer: fine)").matches;
-    const onPointerMove = (e: PointerEvent) => {
-      const target = (e.target as HTMLElement | null)?.closest<HTMLElement>(".spotlight, .card-clean");
-      if (!target) return;
-      lastTarget = target;
-      lastX = e.clientX;
-      lastY = e.clientY;
-      if (!spotRaf) {
-        spotRaf = requestAnimationFrame(() => {
-          spotRaf = 0;
-          if (!lastTarget) return;
-          const rect = lastTarget.getBoundingClientRect();
-          lastTarget.style.setProperty("--mx", `${lastX - rect.left}px`);
-          lastTarget.style.setProperty("--my", `${lastY - rect.top}px`);
-        });
-      }
-    };
-
     scan();
     if (!reduced) updateProgress();
     window.addEventListener("scroll", onScroll, { passive: true });
-    if (canHover) {
-      window.addEventListener("pointermove", onPointerMove, { passive: true });
-    }
 
     const mo = new MutationObserver(() => {
       requestAnimationFrame(scan);
@@ -127,9 +102,7 @@ export default function AnimationController() {
 
     return () => {
       window.removeEventListener("scroll", onScroll);
-      if (canHover) window.removeEventListener("pointermove", onPointerMove);
       if (scrollRaf) cancelAnimationFrame(scrollRaf);
-      if (spotRaf) cancelAnimationFrame(spotRaf);
       mo.disconnect();
       obs.disconnect();
       countObs.disconnect();

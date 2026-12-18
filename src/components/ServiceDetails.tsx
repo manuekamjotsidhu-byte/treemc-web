@@ -61,7 +61,7 @@ const GRID_DATA: Record<ServiceVariant, { icon: any; title: string; desc: string
     { icon: Zap, title: "Instant Activation", desc: "Your Pterodactyl web container deploys automatically after ordering so you can publish right away." },
   ],
   vds: [
-    { icon: Cpu, title: "100% Dedicated CPU Cores", desc: "Zero CPU contention — every core assigned to your India VDS belongs exclusively to your workload." },
+    { icon: Cpu, title: "100% Dedicated CPU Cores", desc: "Zero CPU contention: every core assigned to your India VDS belongs exclusively to your workload." },
     { icon: HardDrive, title: "ECC RAM + NVMe", desc: "Error-correcting memory paired with enterprise NVMe for mission-critical databases and game nodes." },
     { icon: Network, title: "Noida / Delhi Peering", desc: "Low-latency Indian routing built for high-concurrency regional applications." },
     { icon: ShieldCheck, title: "Always-On DDoS Protection", desc: "Multi-layer L3/L4/L7 mitigation protects public services without manual intervention." },

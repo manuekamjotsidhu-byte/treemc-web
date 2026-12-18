@@ -67,7 +67,7 @@ export default function Node3DShowcase() {
 
   return (
     <section className="rv mx-auto max-w-6xl px-4 pb-14 sm:px-6">
-      <div className="spotlight overflow-hidden rounded-3xl border border-[var(--border)] bg-[var(--card)]">
+      <div className="overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--card)]">
         <div className="grid items-center gap-6 p-5 sm:p-8 lg:grid-cols-[1.05fr_1fr]">
           <div className="min-w-0">
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-lime-700 dark:text-[var(--lime)]">

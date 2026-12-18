@@ -23,7 +23,7 @@ export default function ArticleBrowser({ articles, base, action }: { articles: A
       </label>
       <div className="mb-8 flex flex-wrap justify-center gap-2">
         {topics.map((t) => (
-          <button key={t} type="button" onClick={() => setActive(t)} className={`rounded-full px-3.5 py-1.5 text-xs font-semibold ${active === t ? "bg-slate-900 text-white dark:bg-white dark:text-slate-950" : "border border-[var(--border)] bg-[var(--surface)] text-[var(--muted)]"}`}>
+          <button key={t} type="button" onClick={() => setActive(t)} className={`min-h-[44px] rounded-full px-4 py-2 text-xs font-semibold ${active === t ? "bg-slate-900 text-white dark:bg-white dark:text-slate-950" : "border border-[var(--border)] bg-[var(--surface)] text-[var(--muted)]"}`}>
             {t}
           </button>
         ))}
@@ -31,7 +31,7 @@ export default function ArticleBrowser({ articles, base, action }: { articles: A
       {shown.length === 0 && <p className="text-center text-sm text-[var(--muted)]">Nothing matches that search.</p>}
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {shown.map((a) => (
-          <Link key={a.slug} href={`${base}/${a.slug}`} className="card-clean group flex flex-col justify-between rounded-3xl p-6 transition hover:-translate-y-0.5">
+          <Link key={a.slug} href={`${base}/${a.slug}`} className="card-clean group flex flex-col justify-between rounded-2xl p-6 transition hover:-translate-y-0.5">
             <div>
               <div className="flex items-center justify-between text-xs text-[var(--muted)]">
                 <span className="rounded-full border border-[var(--border)] bg-[var(--bg)] px-2.5 py-0.5 font-semibold">{a.category}</span>

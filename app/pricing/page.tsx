@@ -171,7 +171,7 @@ const COMMON_PLANS: {
   {
     id: "common-vds",
     orderHref: orderUrl(catalog.vdsPlans.find((p) => p.id === "vds-xeon-l")),
-    name: "Intel® Xeon® VDS — L",
+    name: "Intel® Xeon® VDS - L",
     badge: "India VDS",
     subtitle: "India (Noida / Delhi) · Dedicated",
     price: 1699,
@@ -248,7 +248,7 @@ export default function PricingPage() {
           Start small, <span className="serif-it font-normal">scale when ready</span>
         </h1>
         <p className="mx-auto mt-2 max-w-xl text-sm text-[var(--muted)]">
-          Compare entry plans for Minecraft, bots, web, Cloud VPS, India VDS and Windows RDP — or pick a category below for every tier.
+          Compare entry plans for Minecraft, bots, web, Cloud VPS, India VDS and Windows RDP, or pick a category below for every tier.
         </p>
 
         <div className="mt-5 flex flex-wrap items-center justify-center gap-2 text-xs font-medium text-[var(--muted)]">
