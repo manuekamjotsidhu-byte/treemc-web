@@ -93,12 +93,12 @@ function HeroBackdrop() {
             decoding="async"
             onLoad={() => markLoaded(i)}
             style={{ transition: "opacity 1.6s ease, transform 9s linear" }}
-            className={`absolute inset-0 -z-10 h-full w-full object-cover ${active === i && loaded.includes(i) ? "scale-105 opacity-80" : "scale-100 opacity-0"}`}
+            className={`absolute inset-0 -z-10 h-full w-full object-cover ${active === i && loaded.includes(i) ? "scale-105 opacity-95" : "scale-100 opacity-0"}`}
           />
         ) : null,
       )}
       {loaded.length > 1 && (
-        <div className="absolute bottom-28 right-5 z-10 flex gap-2 sm:bottom-14 sm:right-8" role="group" aria-label="Background scene">
+        <div className="absolute bottom-14 right-4 z-10 flex items-center gap-1 sm:bottom-14 sm:right-8" role="group" aria-label="Background scene">
           {HERO_SLIDES.map((s, i) =>
             loaded.includes(i) ? (
               <button
@@ -107,8 +107,10 @@ function HeroBackdrop() {
                 onClick={() => setActive(i)}
                 aria-label={`Show ${s.label} background`}
                 aria-current={active === i}
-                className={`h-2 rounded-full transition-all ${active === i ? "w-6 bg-[var(--lime)]" : "w-2 bg-slate-900/30 hover:bg-slate-900/60 dark:bg-white/40 dark:hover:bg-white/70"}`}
-              />
+                className="inline-flex min-h-[44px] min-w-[28px] items-center justify-center px-1"
+              >
+                <span className={`block h-2 rounded-full transition-all ${active === i ? "w-6 bg-[var(--lime)] shadow-sm" : "w-2 bg-slate-900/40 hover:bg-slate-900/70 dark:bg-white/45 dark:hover:bg-white/80"}`} />
+              </button>
             ) : null,
           )}
         </div>
@@ -158,11 +160,10 @@ export default function HomePage() {
 
   return (
     <div>
-      {/* Hero: left-aligned, dark scene, server chooser */}
-      <section className="relative isolate -mt-20 overflow-hidden bg-white pt-32 text-slate-900 sm:pt-36 dark:bg-[#050a14] dark:text-white">
+      {/* Hero: left-aligned, crisp scene visibility in both light & dark themes */}
+      <section className="relative isolate -mt-20 overflow-hidden bg-slate-100 pt-32 text-slate-900 sm:pt-36 dark:bg-[#050a14] dark:text-white">
         <HeroBackdrop />
-        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-white/95 via-white/80 to-white/20 dark:from-slate-950/90 dark:via-slate-950/55 dark:to-slate-950/5" />
-        <div className="absolute inset-0 -z-10 bg-white/55 lg:hidden dark:hidden" />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-white/92 via-white/62 to-white/10 lg:via-white/48 lg:to-transparent dark:from-slate-950/90 dark:via-slate-950/55 dark:to-slate-950/10" />
         <div className="mx-auto grid max-w-6xl gap-10 px-4 pb-16 sm:px-6 lg:grid-cols-[1.15fr_1fr] lg:items-start lg:pb-24">
           <div className="lg:pt-6">
             <p className="hero-stagger text-xs font-bold uppercase tracking-[0.18em] text-lime-700 dark:text-[var(--lime)]" style={{ "--d": "0ms" } as React.CSSProperties}>TreeMC Host</p>
@@ -255,9 +256,9 @@ export default function HomePage() {
           <h2 className="mt-2 text-3xl font-semibold tracking-tight sm:text-4xl">Everything we host, with the starting specs</h2>
         </div>
         <div className="spotlight overflow-hidden rounded-3xl border border-[var(--border)]">
-          <Link href="/minecraft-hosting" className="relative flex flex-col gap-4 overflow-hidden bg-slate-50 p-6 text-slate-900 sm:flex-row dark:bg-slate-900 dark:text-white sm:items-center sm:justify-between">
-            <img src="/images/minecraft-banner.webp" alt="" width={1280} height={715} loading="lazy" className="absolute inset-0 h-full w-full object-cover opacity-60 dark:opacity-35" />
-            <span className="absolute inset-0 bg-gradient-to-r from-white/95 via-white/85 to-white/50 dark:from-slate-950/90 dark:via-slate-950/60 dark:to-slate-950/30" />
+          <Link href="/minecraft-hosting" className="relative flex flex-col gap-4 overflow-hidden bg-slate-100 p-6 text-slate-900 sm:flex-row dark:bg-slate-900 dark:text-white sm:items-center sm:justify-between">
+            <img src="/images/minecraft-banner.webp" alt="" width={1280} height={715} loading="lazy" className="absolute inset-0 h-full w-full object-cover opacity-85 dark:opacity-45" />
+            <span className="absolute inset-0 bg-gradient-to-r from-white/92 via-white/70 to-white/15 dark:from-slate-950/90 dark:via-slate-950/60 dark:to-slate-950/25" />
             <span className="relative">
               <span className="text-xl font-semibold">Minecraft Hosting</span>
               <span className="mt-1 block text-sm text-slate-700 dark:text-white/80">Java &amp; Bedrock servers in India and Dubai. Example: {grove.name} · {grove.ram} RAM · {grove.cpu.replace(" vCPU", "")} CPU · {grove.nvme}.</span>
@@ -319,8 +320,8 @@ export default function HomePage() {
         {/* Closing banner */}
         <section className="rv mx-auto max-w-6xl px-4 pb-16 sm:px-6">
           <div className="spotlight relative isolate overflow-hidden rounded-3xl border border-[var(--border)] px-6 py-16 text-center text-slate-900 dark:border-transparent dark:text-white">
-            <img src="/images/minecraft-banner.webp" alt="" width={1280} height={715} loading="lazy" className="absolute inset-0 -z-10 h-full w-full object-cover" />
-            <div className="absolute inset-0 -z-10 bg-white/80 dark:bg-slate-950/55" />
+            <img src="/images/minecraft-banner.webp" alt="" width={1280} height={715} loading="lazy" className="absolute inset-0 -z-10 h-full w-full object-cover opacity-90 dark:opacity-80" />
+            <div className="absolute inset-0 -z-10 bg-gradient-to-b from-white/80 via-white/65 to-white/82 dark:from-slate-950/55 dark:via-slate-950/50 dark:to-slate-950/65" />
             <h2 className="text-3xl font-medium tracking-tight sm:text-4xl">Ready to start your <span className="serif-it font-normal">server?</span></h2>
             <p className="mt-2 text-sm text-slate-700 dark:text-white/85">Order in billing, or ask our team on Discord which plan fits.</p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">

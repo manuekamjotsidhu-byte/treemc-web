@@ -95,7 +95,7 @@ export default function LocationsMapSection() {
               <img width="201" height="97"
                 src="/images/world-map.svg"
                 alt="TreeMC Global Network Map"
-                className="w-full h-auto opacity-45 dark:invert dark:opacity-35 select-none pointer-events-none"
+                className="w-full h-auto opacity-65 dark:invert dark:opacity-40 select-none pointer-events-none"
               />
               {REGIONS.map((r) => {
                 const isSelected = r.id === activeId;
@@ -106,7 +106,7 @@ export default function LocationsMapSection() {
                     aria-label={`Select ${r.name}`}
                     onClick={() => setActiveId(r.id)}
                     style={{ left: r.x, top: r.y }}
-                    className="group absolute -translate-x-1/2 -translate-y-1/2 focus:outline-none"
+                    className="group absolute flex min-h-[36px] min-w-[36px] -translate-x-1/2 -translate-y-1/2 items-center justify-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--lime)]"
                   >
                     <span className={`relative flex h-5 w-5 items-center justify-center rounded-full transition-transform ${isSelected ? "scale-125" : "hover:scale-110"}`}>
                       {isSelected && <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-lime-400 opacity-75" />}

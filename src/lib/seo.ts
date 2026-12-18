@@ -24,7 +24,9 @@ export function pageMeta({ title, description: rawDescription, path, image = OG_
     alternates: { canonical: url },
     openGraph: { type: "website", url, siteName: SITE_NAME, title, description, locale: "en_IN", images: [{ url: image, width: 1200, height: 630, alt: title }] },
     twitter: { card: "summary_large_image", title, description, images: [image] },
-    ...(noindex ? { robots: { index: false, follow: true } } : {}),
+    robots: noindex
+      ? { index: false, follow: true }
+      : { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
   };
 }
 
@@ -87,3 +89,18 @@ export function productLd(opts: { name: string; description: string; path: strin
 }
 
 export const minPrice = (prices: number[]) => Math.min(...prices);
+
+export function faqLd(items: { q: string; a: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: items.map((it) => ({
+      "@type": "Question",
+      name: it.q,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: it.a,
+      },
+    })),
+  };
+}

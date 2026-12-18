@@ -25,14 +25,14 @@ export default function Footer() {
             Open panel <ArrowUpRight className="h-3.5 w-3.5" />
           </a>
           <div className="mt-3 flex items-center gap-2">
-            <a href="mailto:support@treemchost.pro" aria-label="Email support" className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-[var(--border)] bg-[var(--bg)] text-[var(--ink)] hover:opacity-80">
-              <Mail className="h-3.5 w-3.5" />
+            <a href="mailto:support@treemchost.pro" aria-label="Email support" className="inline-flex h-10 w-10 sm:h-9 sm:w-9 items-center justify-center rounded-lg border border-[var(--border)] bg-[var(--bg)] text-[var(--ink)] hover:opacity-80">
+              <Mail className="h-4 w-4" />
             </a>
-            <a href="https://discord.gg/wbH8ZVAsYg" target="_blank" rel="noopener noreferrer" aria-label="Discord" className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-[var(--border)] bg-[var(--bg)] text-[var(--ink)] hover:opacity-80">
-              <MessageSquare className="h-3.5 w-3.5" />
+            <a href="https://discord.gg/wbH8ZVAsYg" target="_blank" rel="noopener noreferrer" aria-label="Discord" className="inline-flex h-10 w-10 sm:h-9 sm:w-9 items-center justify-center rounded-lg border border-[var(--border)] bg-[var(--bg)] text-[var(--ink)] hover:opacity-80">
+              <MessageSquare className="h-4 w-4" />
             </a>
-            <a href="https://panel.treemchost.pro" target="_blank" rel="noopener noreferrer" aria-label="Control panel" className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-[var(--border)] bg-[var(--bg)] text-[var(--ink)] hover:opacity-80">
-              <Terminal className="h-3.5 w-3.5" />
+            <a href="https://panel.treemchost.pro" target="_blank" rel="noopener noreferrer" aria-label="Control panel" className="inline-flex h-10 w-10 sm:h-9 sm:w-9 items-center justify-center rounded-lg border border-[var(--border)] bg-[var(--bg)] text-[var(--ink)] hover:opacity-80">
+              <Terminal className="h-4 w-4" />
             </a>
           </div>
         </div>

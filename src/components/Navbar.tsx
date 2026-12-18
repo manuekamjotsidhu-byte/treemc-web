@@ -179,7 +179,7 @@ export default function Navbar() {
             type="button"
             aria-label="Toggle theme"
             onClick={toggleTheme}
-            className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-[var(--border)] bg-[var(--bg)] transition hover:bg-slate-500/10"
+            className="inline-flex h-10 w-10 sm:h-9 sm:w-9 items-center justify-center rounded-full border border-[var(--border)] bg-[var(--bg)] transition hover:bg-slate-500/10"
           >
             <Sun className="hidden h-3.5 w-3.5 dark:block" />
             <Moon className="block h-3.5 w-3.5 dark:hidden" />
@@ -206,8 +206,9 @@ export default function Navbar() {
           <button
             type="button"
             aria-label="Toggle menu"
+            aria-expanded={open}
             onClick={() => setOpen((v) => !v)}
-            className="inline-flex xl:hidden h-8 w-8 items-center justify-center rounded-full border border-[var(--border)]"
+            className="inline-flex xl:hidden h-10 w-10 items-center justify-center rounded-full border border-[var(--border)]"
           >
             {open ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
           </button>
@@ -215,14 +216,14 @@ export default function Navbar() {
       </header>
 
       {open && (
-        <div className="mx-auto mt-2 max-h-[80vh] max-w-6xl overflow-y-auto rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-2xl xl:hidden animate-[fadeDown_0.16s_ease-out]">
+        <div className="mx-auto mt-2 max-h-[78dvh] max-w-6xl overflow-y-auto rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-2xl xl:hidden animate-[fadeDown_0.16s_ease-out]">
           <div className="space-y-2">
             {/* Collapsible Services */}
             <div className="rounded-2xl border border-[var(--border)] bg-[var(--bg)] p-2">
               <button
                 type="button"
                 onClick={() => setMobServices((v) => !v)}
-                className="flex w-full items-center justify-between px-2 py-1.5 text-xs font-bold uppercase tracking-wider text-[var(--muted)]"
+                className="flex min-h-[44px] w-full items-center justify-between px-2 py-1.5 text-xs font-bold uppercase tracking-wider text-[var(--muted)]"
               >
                 <span>Services</span>
                 <ChevronDown className={`h-4 w-4 transition-transform ${mobServices ? "rotate-180" : ""}`} />
@@ -236,7 +237,7 @@ export default function Navbar() {
                         key={l.href}
                         href={l.href}
                         onClick={() => setOpen(false)}
-                        className="flex items-center gap-2.5 rounded-xl px-2.5 py-2 text-xs font-semibold hover:bg-slate-500/10"
+                        className="flex min-h-[44px] items-center gap-2.5 rounded-xl px-2.5 py-2 text-xs font-semibold hover:bg-slate-500/10"
                       >
                         <Icon className="h-3.5 w-3.5 text-blue-600 dark:text-blue-400" />
                         <span>{l.label}</span>
@@ -249,9 +250,9 @@ export default function Navbar() {
 
             {/* Direct links */}
             <div className="grid grid-cols-3 gap-1.5">
-              <Link href="/pricing" onClick={() => setOpen(false)} className="rounded-xl border border-[var(--border)] bg-[var(--bg)] py-2 text-center text-xs font-semibold">Pricing</Link>
-              <Link href="/blog" onClick={() => setOpen(false)} className="rounded-xl border border-[var(--border)] bg-[var(--bg)] py-2 text-center text-xs font-semibold">Blog</Link>
-              <Link href="/guides" onClick={() => setOpen(false)} className="rounded-xl border border-[var(--border)] bg-[var(--bg)] py-2 text-center text-xs font-semibold">Guides</Link>
+              <Link href="/pricing" onClick={() => setOpen(false)} className="flex min-h-[44px] items-center justify-center rounded-xl border border-[var(--border)] bg-[var(--bg)] py-2 text-center text-xs font-semibold">Pricing</Link>
+              <Link href="/blog" onClick={() => setOpen(false)} className="flex min-h-[44px] items-center justify-center rounded-xl border border-[var(--border)] bg-[var(--bg)] py-2 text-center text-xs font-semibold">Blog</Link>
+              <Link href="/guides" onClick={() => setOpen(false)} className="flex min-h-[44px] items-center justify-center rounded-xl border border-[var(--border)] bg-[var(--bg)] py-2 text-center text-xs font-semibold">Guides</Link>
             </div>
 
             {/* Collapsible Policies */}
@@ -259,7 +260,7 @@ export default function Navbar() {
               <button
                 type="button"
                 onClick={() => setMobPolicies((v) => !v)}
-                className="flex w-full items-center justify-between px-2 py-1.5 text-xs font-bold uppercase tracking-wider text-[var(--muted)]"
+                className="flex min-h-[44px] w-full items-center justify-between px-2 py-1.5 text-xs font-bold uppercase tracking-wider text-[var(--muted)]"
               >
                 <span>Policies</span>
                 <ChevronDown className={`h-4 w-4 transition-transform ${mobPolicies ? "rotate-180" : ""}`} />
@@ -271,7 +272,7 @@ export default function Navbar() {
                       key={p.href}
                       href={p.href}
                       onClick={() => setOpen(false)}
-                      className="flex items-center gap-2.5 rounded-xl px-2.5 py-2 text-xs font-semibold hover:bg-slate-500/10"
+                      className="flex min-h-[44px] items-center gap-2.5 rounded-xl px-2.5 py-2 text-xs font-semibold hover:bg-slate-500/10"
                     >
                       <Shield className="h-3.5 w-3.5 text-blue-600 dark:text-blue-400" />
                       <span>{p.label}</span>
@@ -282,8 +283,8 @@ export default function Navbar() {
             </div>
 
             <div className="flex gap-2 pt-1">
-              <a href="https://billing.treemchost.pro" target="_blank" rel="noopener noreferrer" className="flex-1 rounded-full border border-[var(--border)] py-2.5 text-center text-xs font-semibold">Log in</a>
-              <a href="https://discord.gg/wbH8ZVAsYg" target="_blank" rel="noopener noreferrer" className="btn-lime flex-1 rounded-full py-2.5 text-center text-xs font-bold">Join Discord</a>
+              <a href="https://billing.treemchost.pro" target="_blank" rel="noopener noreferrer" className="flex min-h-[44px] flex-1 items-center justify-center rounded-full border border-[var(--border)] py-2.5 text-center text-xs font-semibold">Log in</a>
+              <a href="https://discord.gg/wbH8ZVAsYg" target="_blank" rel="noopener noreferrer" className="btn-lime flex min-h-[44px] flex-1 items-center justify-center rounded-full py-2.5 text-center text-xs font-bold">Join Discord</a>
             </div>
           </div>
         </div>
