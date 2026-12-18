@@ -16,6 +16,7 @@ import { HelpAndCommunity, LatestPosts } from "./HomeExtras";
 import MinecraftPlanFinder from "./MinecraftPlanFinder";
 import EntryPlans from "./EntryPlans";
 import TrustpilotCard from "./TrustpilotCard";
+import WorkloadMarquee from "./WorkloadMarquee";
 
 const HOME_FAQ = [
   { q: "Where are TreeMC servers located?", a: "We operate Cloud VPS in India, Germany, Singapore, USA, and Canada; Minecraft & Game servers in India (Noida / Delhi) and Dubai (UAE); and Windows RDP / VDS in India." },
@@ -236,6 +237,8 @@ export default function HomePage() {
           ))}
         </ul>
       </section>
+
+      <WorkloadMarquee />
 
       {/* Services as rows */}
       <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
