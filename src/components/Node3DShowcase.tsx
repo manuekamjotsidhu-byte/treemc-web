@@ -73,10 +73,10 @@ export default function Node3DShowcase() {
               Interactive Infrastructure
             </p>
             <h2 className="mt-2 text-2xl font-semibold tracking-tight sm:text-3xl">
-              Inspect our compute nodes in 3D
+              Inspect our physical server racks in 3D
             </h2>
             <p className="mt-2 text-sm text-[var(--muted)]">
-              Pick a region and processor tier below, or drag the 3D node core to inspect our cluster hardware.
+              Pick a region and processor tier below, or drag the open 3D server rack to inspect the live hardware inside.
             </p>
 
             <div className="mt-5 grid grid-cols-1 gap-2 sm:grid-cols-2">
