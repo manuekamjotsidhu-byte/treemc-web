@@ -1,11 +1,10 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 
 export default function AnimationController() {
   const pathname = usePathname();
-  const barRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     if (typeof window !== "undefined" && !window.location.hash) {
@@ -58,16 +57,6 @@ export default function AnimationController() {
       { threshold: 0.2 }
     );
 
-    let scrollRaf = 0;
-    const updateProgress = () => {
-      scrollRaf = 0;
-      const bar = barRef.current;
-      if (!bar) return;
-      const max = document.documentElement.scrollHeight - window.innerHeight;
-      const pct = max > 0 ? Math.min(Math.max(window.scrollY / max, 0), 1) : 0;
-      bar.style.transform = `scaleX(${pct})`;
-    };
-
     const scan = () => {
       document.querySelectorAll<HTMLElement>(".rv:not(.in)").forEach((el, idx) => {
         el.style.transitionDelay = `${Math.min((idx % 6) * 45, 225)}ms`;
@@ -86,13 +75,9 @@ export default function AnimationController() {
 
     const onScroll = () => {
       scan();
-      if (!reduced && !scrollRaf) {
-        scrollRaf = requestAnimationFrame(updateProgress);
-      }
     };
 
     scan();
-    if (!reduced) updateProgress();
     window.addEventListener("scroll", onScroll, { passive: true });
 
     const mo = new MutationObserver(() => {
@@ -102,12 +87,11 @@ export default function AnimationController() {
 
     return () => {
       window.removeEventListener("scroll", onScroll);
-      if (scrollRaf) cancelAnimationFrame(scrollRaf);
       mo.disconnect();
       obs.disconnect();
       countObs.disconnect();
     };
   }, [pathname]);
 
-  return <div ref={barRef} className="scroll-progress" aria-hidden="true" />;
+  return null;
 }

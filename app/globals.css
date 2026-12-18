@@ -141,24 +141,6 @@ body {
     animation: none;
     transition: none;
   }
-  .scroll-progress {
-    display: none;
-  }
-}
-
-/* Scroll progress indicator */
-.scroll-progress {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 2px;
-  background: var(--lime);
-  transform-origin: left center;
-  transform: scaleX(0);
-  z-index: 60;
-  pointer-events: none;
-  will-change: transform;
 }
 
 /* Hero staggered entrance */
