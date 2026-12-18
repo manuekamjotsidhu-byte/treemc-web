@@ -17,6 +17,7 @@ import MinecraftPlanFinder from "./MinecraftPlanFinder";
 import EntryPlans from "./EntryPlans";
 import TrustpilotCard from "./TrustpilotCard";
 import WorkloadMarquee from "./WorkloadMarquee";
+import Node3DShowcase from "./Node3DShowcase";
 
 const HOME_FAQ = [
   { q: "Where are TreeMC servers located?", a: "We operate Cloud VPS in India, Germany, Singapore, USA, and Canada; Minecraft & Game servers in India (Noida / Delhi) and Dubai (UAE); and Windows RDP / VDS in India." },
@@ -165,29 +166,29 @@ export default function HomePage() {
         <div className="absolute inset-0 -z-10 bg-white/55 lg:hidden dark:hidden" />
         <div className="mx-auto grid max-w-6xl gap-10 px-4 pb-16 sm:px-6 lg:grid-cols-[1.15fr_1fr] lg:items-start lg:pb-24">
           <div className="lg:pt-6">
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-lime-700 dark:text-[var(--lime)]">TreeMC Host</p>
-            <h1 className="mt-5 text-4xl font-semibold leading-[1.05] tracking-tight sm:text-6xl">
+            <p className="hero-stagger text-xs font-bold uppercase tracking-[0.18em] text-lime-700 dark:text-[var(--lime)]" style={{ "--d": "0ms" } as React.CSSProperties}>TreeMC Host</p>
+            <h1 className="hero-stagger mt-5 text-[clamp(2.1rem,7vw,3.75rem)] font-semibold leading-[1.05] tracking-tight" style={{ "--d": "70ms" } as React.CSSProperties}>
               Pick your server.<br /><span className="text-lime-700 dark:text-[var(--lime)]">We run it.</span>
             </h1>
-            <p className="mt-5 max-w-xl text-base leading-relaxed text-slate-700 sm:text-lg dark:text-white/80">
+            <p className="hero-stagger mt-5 max-w-xl text-base leading-relaxed text-slate-700 sm:text-lg dark:text-white/80" style={{ "--d": "140ms" } as React.CSSProperties}>
               Minecraft Java &amp; Bedrock from {formatPrice(sprout.price)}/month, Cloud VPS in five countries from {formatPrice(vps.expectedSellingPrice)}/month, and Windows RDP from {formatPrice(rdp.price)}/month. Pick a plan, pay monthly, ask us on Discord if you are unsure.
             </p>
-            <div className="mt-8 flex flex-wrap items-center gap-3">
-              <Link href="/pricing" className="btn-lime inline-flex items-center gap-2 rounded-xl px-6 py-3 text-sm font-bold shadow-lg">
+            <div className="hero-stagger mt-8 flex flex-wrap items-center gap-3" style={{ "--d": "210ms" } as React.CSSProperties}>
+              <Link href="/pricing" className="btn-lime inline-flex min-h-[44px] items-center gap-2 rounded-xl px-6 py-3 text-sm font-bold shadow-lg">
                 View plans <ArrowUpRight className="h-4 w-4" />
               </Link>
-              <a href={catalog.discordUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-xl border border-slate-900/20 bg-white/60 px-6 py-3 text-sm font-bold text-slate-900 transition hover:bg-white dark:border-white/30 dark:bg-transparent dark:text-white dark:hover:bg-white/10">
+              <a href={catalog.discordUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-slate-900/20 bg-white/60 px-6 py-3 text-sm font-bold text-slate-900 transition hover:bg-white dark:border-white/30 dark:bg-transparent dark:text-white dark:hover:bg-white/10">
                 <MessageSquare className="h-4 w-4" /> Talk to us on Discord
               </a>
             </div>
-            <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-xs font-medium text-slate-700 dark:text-white/75">
+            <ul className="hero-stagger mt-8 flex flex-wrap gap-x-6 gap-y-2 text-xs font-medium text-slate-700 dark:text-white/75" style={{ "--d": "280ms" } as React.CSSProperties}>
               {["6 server regions", "99.99% uptime target", "DDoS protection included"].map((t) => (
                 <li key={t} className="inline-flex items-center gap-1.5"><Check className="h-3.5 w-3.5 text-lime-700 dark:text-[var(--lime)]" /> {t}</li>
               ))}
             </ul>
           </div>
 
-          <div className="rounded-3xl border border-slate-900/10 bg-white/85 p-5 shadow-xl dark:border-white/15 dark:bg-white/[0.07] dark:shadow-none backdrop-blur-md sm:p-6">
+          <div className="hero-stagger spotlight rounded-3xl border border-slate-900/10 bg-white/85 p-5 shadow-xl dark:border-white/15 dark:bg-white/[0.07] dark:shadow-none backdrop-blur-md sm:p-6" style={{ "--d": "180ms" } as React.CSSProperties}>
             <p className="text-sm font-semibold">What do you want to run?</p>
             <p className="mt-1 text-xs text-slate-500 dark:text-white/60">Choose one and see its plans.</p>
             <ul className="mt-4 divide-y divide-slate-900/10 dark:divide-white/10">
@@ -219,11 +220,17 @@ export default function HomePage() {
       </section>
 
       {/* Facts strip */}
-      <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
-        <div className="grid divide-y divide-[var(--border)] overflow-hidden rounded-2xl border border-[var(--border)] sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4 lg:divide-x">
+      <section className="rv mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+        <div className="spotlight grid divide-y divide-[var(--border)] overflow-hidden rounded-2xl border border-[var(--border)] sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4 lg:divide-x">
           {facts.map((f) => (
             <div key={f.small} className="p-6">
-              <p className="text-3xl font-semibold tracking-tight">{f.big}</p>
+              {f.big === "6" ? (
+                <p className="text-3xl font-semibold tracking-tight tabular-nums" data-count="6" data-decimals="0">6</p>
+              ) : f.big === "99.99%" ? (
+                <p className="text-3xl font-semibold tracking-tight tabular-nums" data-count="99.99" data-decimals="2" data-suffix="%">99.99%</p>
+              ) : (
+                <p className="text-3xl font-semibold tracking-tight">{f.big}</p>
+              )}
               <p className="mt-1 text-sm font-medium">{f.small}</p>
               <p className="mt-2 text-xs text-[var(--muted)]">{f.note}</p>
             </div>
@@ -240,13 +247,15 @@ export default function HomePage() {
 
       <WorkloadMarquee />
 
+      <Node3DShowcase />
+
       {/* Services as rows */}
-      <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
+      <section className="rv mx-auto max-w-6xl px-4 pb-16 sm:px-6">
         <div className="mb-8 max-w-2xl">
           <p className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--muted)]">Services</p>
           <h2 className="mt-2 text-3xl font-semibold tracking-tight sm:text-4xl">Everything we host, with the starting specs</h2>
         </div>
-        <div className="overflow-hidden rounded-3xl border border-[var(--border)]">
+        <div className="spotlight overflow-hidden rounded-3xl border border-[var(--border)]">
           <Link href="/minecraft-hosting" className="relative flex flex-col gap-4 overflow-hidden bg-slate-50 p-6 text-slate-900 sm:flex-row dark:bg-slate-900 dark:text-white sm:items-center sm:justify-between">
             <img src="/images/minecraft-banner.webp" alt="" width={1280} height={715} loading="lazy" className="absolute inset-0 h-full w-full object-cover opacity-60 dark:opacity-35" />
             <span className="absolute inset-0 bg-gradient-to-r from-white/95 via-white/85 to-white/50 dark:from-slate-950/90 dark:via-slate-950/60 dark:to-slate-950/30" />
@@ -288,7 +297,7 @@ export default function HomePage() {
       </section>
 
       {/* Entry plans as a table */}
-      <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
+      <section className="rv mx-auto max-w-6xl px-4 pb-16 sm:px-6">
         <div className="mb-8 max-w-2xl">
           <p className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--muted)]">Starting plans</p>
           <h2 className="mt-2 text-3xl font-semibold tracking-tight sm:text-4xl">The smallest plan of each service, for the location and CPU you pick</h2>
@@ -309,8 +318,8 @@ export default function HomePage() {
         <FaqSection items={HOME_FAQ} />
 
         {/* Closing banner */}
-        <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
-          <div className="relative isolate overflow-hidden rounded-3xl border border-[var(--border)] px-6 py-16 text-center text-slate-900 dark:border-transparent dark:text-white">
+        <section className="rv mx-auto max-w-6xl px-4 pb-16 sm:px-6">
+          <div className="spotlight relative isolate overflow-hidden rounded-3xl border border-[var(--border)] px-6 py-16 text-center text-slate-900 dark:border-transparent dark:text-white">
             <img src="/images/minecraft-banner.webp" alt="" width={1280} height={715} loading="lazy" className="absolute inset-0 -z-10 h-full w-full object-cover" />
             <div className="absolute inset-0 -z-10 bg-white/80 dark:bg-slate-950/55" />
             <h2 className="text-3xl font-medium tracking-tight sm:text-4xl">Ready to start your <span className="serif-it font-normal">server?</span></h2>
