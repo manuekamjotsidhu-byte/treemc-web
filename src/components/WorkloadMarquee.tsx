@@ -33,13 +33,13 @@ const INFRASTRUCTURE: MarqueeItem[] = [
 
 function MarqueeRow({ items, reverse = false }: { items: MarqueeItem[]; reverse?: boolean }) {
   return (
-    <div className="flex w-full overflow-hidden">
+    <div className="w-full overflow-hidden">
       <div className={`marquee-track ${reverse ? "is-reverse" : ""}`}>
         {[0, 1].map((copy) => (
           <div
             key={copy}
             aria-hidden={copy === 1 ? true : undefined}
-            className={`flex items-center gap-3 ${copy === 1 ? "marquee-clone" : ""}`}
+            className={`flex shrink-0 items-center gap-3 ${copy === 1 ? "marquee-clone" : ""}`}
           >
             {items.map((item) => {
               const Icon = item.icon;
