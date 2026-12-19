@@ -10,6 +10,9 @@ interface Flake {
   vy: number;
   vx: number;
   phase: number;
+  rot: number;
+  vrot: number;
+  crystal: boolean;
   alpha: number;
 }
 
@@ -52,16 +55,36 @@ export default function ChristmasEffects() {
     resize();
     window.addEventListener("resize", resize);
 
-    const count = w < 640 ? 34 : 68;
-    const flakes: Flake[] = Array.from({ length: count }, () => ({
+    const count = w < 640 ? 36 : 72;
+    const flakes: Flake[] = Array.from({ length: count }, (_, i) => ({
       x: Math.random() * w,
       y: Math.random() * h,
-      r: 1.4 + Math.random() * 2.6,
-      vy: 0.45 + Math.random() * 0.95,
+      r: i % 5 === 0 ? 3.8 + Math.random() * 2.4 : 1.4 + Math.random() * 2.4,
+      vy: 0.45 + Math.random() * 0.9,
       vx: -0.25 + Math.random() * 0.5,
       phase: Math.random() * Math.PI * 2,
-      alpha: 0.35 + Math.random() * 0.55,
+      rot: Math.random() * Math.PI,
+      vrot: (Math.random() - 0.5) * 0.02,
+      crystal: i % 5 === 0,
+      alpha: 0.38 + Math.random() * 0.52,
     }));
+
+    const drawCrystal = (x: number, y: number, r: number, rot: number, color: string) => {
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.rotate(rot);
+      ctx.strokeStyle = color;
+      ctx.lineWidth = 1;
+      ctx.lineCap = "round";
+      for (let a = 0; a < 3; a++) {
+        ctx.rotate(Math.PI / 3);
+        ctx.beginPath();
+        ctx.moveTo(-r, 0);
+        ctx.lineTo(r, 0);
+        ctx.stroke();
+      }
+      ctx.restore();
+    };
 
     let tick = 0;
     const draw = () => {
@@ -73,19 +96,26 @@ export default function ChristmasEffects() {
         for (const f of flakes) {
           f.y += f.vy;
           f.x += f.vx + Math.sin(tick + f.phase) * 0.32;
-          if (f.y > h + 8) {
-            f.y = -8;
+          f.rot += f.vrot;
+          if (f.y > h + 10) {
+            f.y = -10;
             f.x = Math.random() * w;
           }
-          if (f.x > w + 8) f.x = -8;
-          if (f.x < -8) f.x = w + 8;
+          if (f.x > w + 10) f.x = -10;
+          if (f.x < -10) f.x = w + 10;
 
-          ctx.beginPath();
-          ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
-          ctx.fillStyle = isDark
+          const color = isDark
             ? `rgba(255, 255, 255, ${f.alpha})`
-            : `rgba(96, 165, 250, ${f.alpha * 0.72})`;
-          ctx.fill();
+            : `rgba(96, 165, 250, ${f.alpha * 0.78})`;
+
+          if (f.crystal) {
+            drawCrystal(f.x, f.y, f.r, f.rot, color);
+          } else {
+            ctx.beginPath();
+            ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+            ctx.fillStyle = color;
+            ctx.fill();
+          }
         }
       }
       raf = requestAnimationFrame(draw);
