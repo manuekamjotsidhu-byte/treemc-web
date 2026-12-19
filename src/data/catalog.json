@@ -8,23 +8,23 @@
       "name": "Xeon Standard XS",
       "category": "xeon-standard",
       "location": "India (Noida)",
-      "processorFamily": "Intel® Xeon® Standard",
+      "processorFamily": "Intel\u00ae Xeon\u00ae Standard",
       "cpuModels": [
         {
           "id": "e5-2673",
-          "name": "Intel® Xeon® E5-2673 v4 (2.30 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz) (Noida)"
         },
         {
           "id": "e5-2682",
-          "name": "Intel® Xeon® E5-2682 v4 (2.50 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz) (Noida)"
         },
         {
           "id": "plat-8168",
-          "name": "Intel® Xeon® Platinum 8168 (2.70 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz) (Noida)"
         },
         {
           "id": "plat-8269cy",
-          "name": "Intel® Xeon® Platinum 8269CY (2.50 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz) (Noida)"
         }
       ],
       "vCores": 2,
@@ -43,23 +43,23 @@
       "name": "Xeon Standard S",
       "category": "xeon-standard",
       "location": "India (Noida)",
-      "processorFamily": "Intel® Xeon® Standard",
+      "processorFamily": "Intel\u00ae Xeon\u00ae Standard",
       "cpuModels": [
         {
           "id": "e5-2673",
-          "name": "Intel® Xeon® E5-2673 v4 (2.30 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz) (Noida)"
         },
         {
           "id": "e5-2682",
-          "name": "Intel® Xeon® E5-2682 v4 (2.50 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz) (Noida)"
         },
         {
           "id": "plat-8168",
-          "name": "Intel® Xeon® Platinum 8168 (2.70 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz) (Noida)"
         },
         {
           "id": "plat-8269cy",
-          "name": "Intel® Xeon® Platinum 8269CY (2.50 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz) (Noida)"
         }
       ],
       "vCores": 2,
@@ -78,23 +78,23 @@
       "name": "Xeon Standard M",
       "category": "xeon-standard",
       "location": "India (Noida)",
-      "processorFamily": "Intel® Xeon® Standard",
+      "processorFamily": "Intel\u00ae Xeon\u00ae Standard",
       "cpuModels": [
         {
           "id": "e5-2673",
-          "name": "Intel® Xeon® E5-2673 v4 (2.30 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz) (Noida)"
         },
         {
           "id": "e5-2682",
-          "name": "Intel® Xeon® E5-2682 v4 (2.50 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz) (Noida)"
         },
         {
           "id": "plat-8168",
-          "name": "Intel® Xeon® Platinum 8168 (2.70 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz) (Noida)"
         },
         {
           "id": "plat-8269cy",
-          "name": "Intel® Xeon® Platinum 8269CY (2.50 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz) (Noida)"
         }
       ],
       "vCores": 4,
@@ -113,23 +113,23 @@
       "name": "Xeon Standard L",
       "category": "xeon-standard",
       "location": "India (Noida)",
-      "processorFamily": "Intel® Xeon® Standard",
+      "processorFamily": "Intel\u00ae Xeon\u00ae Standard",
       "cpuModels": [
         {
           "id": "e5-2673",
-          "name": "Intel® Xeon® E5-2673 v4 (2.30 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz) (Noida)"
         },
         {
           "id": "e5-2682",
-          "name": "Intel® Xeon® E5-2682 v4 (2.50 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz) (Noida)"
         },
         {
           "id": "plat-8168",
-          "name": "Intel® Xeon® Platinum 8168 (2.70 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz) (Noida)"
         },
         {
           "id": "plat-8269cy",
-          "name": "Intel® Xeon® Platinum 8269CY (2.50 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz) (Noida)"
         }
       ],
       "vCores": 6,
@@ -148,23 +148,23 @@
       "name": "Xeon Standard XL",
       "category": "xeon-standard",
       "location": "India (Noida)",
-      "processorFamily": "Intel® Xeon® Standard",
+      "processorFamily": "Intel\u00ae Xeon\u00ae Standard",
       "cpuModels": [
         {
           "id": "e5-2673",
-          "name": "Intel® Xeon® E5-2673 v4 (2.30 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz) (Noida)"
         },
         {
           "id": "e5-2682",
-          "name": "Intel® Xeon® E5-2682 v4 (2.50 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz) (Noida)"
         },
         {
           "id": "plat-8168",
-          "name": "Intel® Xeon® Platinum 8168 (2.70 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz) (Noida)"
         },
         {
           "id": "plat-8269cy",
-          "name": "Intel® Xeon® Platinum 8269CY (2.50 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz) (Noida)"
         }
       ],
       "vCores": 6,
@@ -184,23 +184,23 @@
       "name": "Xeon Standard XXL",
       "category": "xeon-standard",
       "location": "India (Noida)",
-      "processorFamily": "Intel® Xeon® Standard",
+      "processorFamily": "Intel\u00ae Xeon\u00ae Standard",
       "cpuModels": [
         {
           "id": "e5-2673",
-          "name": "Intel® Xeon® E5-2673 v4 (2.30 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz) (Noida)"
         },
         {
           "id": "e5-2682",
-          "name": "Intel® Xeon® E5-2682 v4 (2.50 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz) (Noida)"
         },
         {
           "id": "plat-8168",
-          "name": "Intel® Xeon® Platinum 8168 (2.70 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz) (Noida)"
         },
         {
           "id": "plat-8269cy",
-          "name": "Intel® Xeon® Platinum 8269CY (2.50 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz) (Noida)"
         }
       ],
       "vCores": 8,
@@ -219,23 +219,23 @@
       "name": "Xeon Standard 2XL",
       "category": "xeon-standard",
       "location": "India (Noida)",
-      "processorFamily": "Intel® Xeon® Standard",
+      "processorFamily": "Intel\u00ae Xeon\u00ae Standard",
       "cpuModels": [
         {
           "id": "e5-2673",
-          "name": "Intel® Xeon® E5-2673 v4 (2.30 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz) (Noida)"
         },
         {
           "id": "e5-2682",
-          "name": "Intel® Xeon® E5-2682 v4 (2.50 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz) (Noida)"
         },
         {
           "id": "plat-8168",
-          "name": "Intel® Xeon® Platinum 8168 (2.70 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz) (Noida)"
         },
         {
           "id": "plat-8269cy",
-          "name": "Intel® Xeon® Platinum 8269CY (2.50 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz) (Noida)"
         }
       ],
       "vCores": 10,
@@ -254,23 +254,23 @@
       "name": "Xeon Standard 3XL",
       "category": "xeon-standard",
       "location": "India (Noida)",
-      "processorFamily": "Intel® Xeon® Standard",
+      "processorFamily": "Intel\u00ae Xeon\u00ae Standard",
       "cpuModels": [
         {
           "id": "e5-2673",
-          "name": "Intel® Xeon® E5-2673 v4 (2.30 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz) (Noida)"
         },
         {
           "id": "e5-2682",
-          "name": "Intel® Xeon® E5-2682 v4 (2.50 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz) (Noida)"
         },
         {
           "id": "plat-8168",
-          "name": "Intel® Xeon® Platinum 8168 (2.70 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz) (Noida)"
         },
         {
           "id": "plat-8269cy",
-          "name": "Intel® Xeon® Platinum 8269CY (2.50 GHz) (Noida)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz) (Noida)"
         }
       ],
       "vCores": 12,
@@ -289,7 +289,7 @@
       "name": "EPYC Premium XS",
       "category": "epyc-premium",
       "location": "India",
-      "processorFamily": "AMD EPYC™ Premium",
+      "processorFamily": "AMD EPYC\u2122 Premium",
       "cpuModels": [
         {
           "id": "epyc-7f72",
@@ -316,7 +316,7 @@
       "name": "EPYC Premium S",
       "category": "epyc-premium",
       "location": "India",
-      "processorFamily": "AMD EPYC™ Premium",
+      "processorFamily": "AMD EPYC\u2122 Premium",
       "cpuModels": [
         {
           "id": "epyc-7f72",
@@ -343,7 +343,7 @@
       "name": "EPYC Premium M",
       "category": "epyc-premium",
       "location": "India",
-      "processorFamily": "AMD EPYC™ Premium",
+      "processorFamily": "AMD EPYC\u2122 Premium",
       "cpuModels": [
         {
           "id": "epyc-7f72",
@@ -370,7 +370,7 @@
       "name": "EPYC Premium L",
       "category": "epyc-premium",
       "location": "India",
-      "processorFamily": "AMD EPYC™ Premium",
+      "processorFamily": "AMD EPYC\u2122 Premium",
       "cpuModels": [
         {
           "id": "epyc-7f72",
@@ -397,7 +397,7 @@
       "name": "EPYC Premium XL",
       "category": "epyc-premium",
       "location": "India",
-      "processorFamily": "AMD EPYC™ Premium",
+      "processorFamily": "AMD EPYC\u2122 Premium",
       "cpuModels": [
         {
           "id": "epyc-7f72",
@@ -425,7 +425,7 @@
       "name": "EPYC Premium XXL",
       "category": "epyc-premium",
       "location": "India",
-      "processorFamily": "AMD EPYC™ Premium",
+      "processorFamily": "AMD EPYC\u2122 Premium",
       "cpuModels": [
         {
           "id": "epyc-7f72",
@@ -452,7 +452,7 @@
       "name": "EPYC Premium 2XL",
       "category": "epyc-premium",
       "location": "India",
-      "processorFamily": "AMD EPYC™ Premium",
+      "processorFamily": "AMD EPYC\u2122 Premium",
       "cpuModels": [
         {
           "id": "epyc-7f72",
@@ -479,7 +479,7 @@
       "name": "EPYC Premium 3XL",
       "category": "epyc-premium",
       "location": "India",
-      "processorFamily": "AMD EPYC™ Premium",
+      "processorFamily": "AMD EPYC\u2122 Premium",
       "cpuModels": [
         {
           "id": "epyc-7f72",
@@ -506,7 +506,7 @@
       "name": "AMD Ryzen XS",
       "category": "ryzen-premium",
       "location": "India",
-      "processorFamily": "AMD Ryzen™ Premium",
+      "processorFamily": "AMD Ryzen\u2122 Premium",
       "cpuModels": [
         {
           "id": "ryzen-9950x",
@@ -535,7 +535,7 @@
       "name": "AMD Ryzen S",
       "category": "ryzen-premium",
       "location": "India",
-      "processorFamily": "AMD Ryzen™ Premium",
+      "processorFamily": "AMD Ryzen\u2122 Premium",
       "cpuModels": [
         {
           "id": "ryzen-9950x",
@@ -564,7 +564,7 @@
       "name": "AMD Ryzen L",
       "category": "ryzen-premium",
       "location": "India",
-      "processorFamily": "AMD Ryzen™ Premium",
+      "processorFamily": "AMD Ryzen\u2122 Premium",
       "cpuModels": [
         {
           "id": "ryzen-9950x",
@@ -593,7 +593,7 @@
       "name": "AMD Ryzen XL",
       "category": "ryzen-premium",
       "location": "India",
-      "processorFamily": "AMD Ryzen™ Premium",
+      "processorFamily": "AMD Ryzen\u2122 Premium",
       "cpuModels": [
         {
           "id": "ryzen-9950x",
@@ -623,7 +623,7 @@
       "name": "AMD Ryzen XXL",
       "category": "ryzen-premium",
       "location": "India",
-      "processorFamily": "AMD Ryzen™ Premium",
+      "processorFamily": "AMD Ryzen\u2122 Premium",
       "cpuModels": [
         {
           "id": "ryzen-9950x",
@@ -652,7 +652,7 @@
       "name": "AMD Ryzen 3XL",
       "category": "ryzen-premium",
       "location": "India",
-      "processorFamily": "AMD Ryzen™ Premium",
+      "processorFamily": "AMD Ryzen\u2122 Premium",
       "cpuModels": [
         {
           "id": "ryzen-9950x",
@@ -681,7 +681,7 @@
       "name": "Intel Gold XS",
       "category": "xeon-gold",
       "location": "Germany",
-      "processorFamily": "Intel® Xeon® Gold",
+      "processorFamily": "Intel\u00ae Xeon\u00ae Gold",
       "cpuModels": [
         {
           "id": "gold-6150",
@@ -704,7 +704,7 @@
       "name": "Intel Gold S",
       "category": "xeon-gold",
       "location": "Germany",
-      "processorFamily": "Intel® Xeon® Gold",
+      "processorFamily": "Intel\u00ae Xeon\u00ae Gold",
       "cpuModels": [
         {
           "id": "gold-6150",
@@ -727,7 +727,7 @@
       "name": "Intel Gold M",
       "category": "xeon-gold",
       "location": "Germany",
-      "processorFamily": "Intel® Xeon® Gold",
+      "processorFamily": "Intel\u00ae Xeon\u00ae Gold",
       "cpuModels": [
         {
           "id": "gold-6150",
@@ -750,7 +750,7 @@
       "name": "Intel Gold L",
       "category": "xeon-gold",
       "location": "Germany",
-      "processorFamily": "Intel® Xeon® Gold",
+      "processorFamily": "Intel\u00ae Xeon\u00ae Gold",
       "cpuModels": [
         {
           "id": "gold-6150",
@@ -773,7 +773,7 @@
       "name": "Intel Gold XL",
       "category": "xeon-gold",
       "location": "Germany",
-      "processorFamily": "Intel® Xeon® Gold",
+      "processorFamily": "Intel\u00ae Xeon\u00ae Gold",
       "cpuModels": [
         {
           "id": "gold-6150",
@@ -797,7 +797,7 @@
       "name": "Intel Gold XXL",
       "category": "xeon-gold",
       "location": "Germany",
-      "processorFamily": "Intel® Xeon® Gold",
+      "processorFamily": "Intel\u00ae Xeon\u00ae Gold",
       "cpuModels": [
         {
           "id": "gold-6150",
@@ -820,7 +820,7 @@
       "name": "Intel Gold 2XL",
       "category": "xeon-gold",
       "location": "Germany",
-      "processorFamily": "Intel® Xeon® Gold",
+      "processorFamily": "Intel\u00ae Xeon\u00ae Gold",
       "cpuModels": [
         {
           "id": "gold-6150",
@@ -843,7 +843,7 @@
       "name": "Intel Gold 3XL",
       "category": "xeon-gold",
       "location": "Germany",
-      "processorFamily": "Intel® Xeon® Gold",
+      "processorFamily": "Intel\u00ae Xeon\u00ae Gold",
       "cpuModels": [
         {
           "id": "gold-6150",
@@ -866,7 +866,7 @@
       "name": "Ryzen XS",
       "category": "ryzen-5900x",
       "location": "Germany",
-      "processorFamily": "AMD Ryzen™ 9 5900X",
+      "processorFamily": "AMD Ryzen\u2122 9 5900X",
       "cpuModels": [
         {
           "id": "ryzen-5900x",
@@ -889,7 +889,7 @@
       "name": "Ryzen S",
       "category": "ryzen-5900x",
       "location": "Germany",
-      "processorFamily": "AMD Ryzen™ 9 5900X",
+      "processorFamily": "AMD Ryzen\u2122 9 5900X",
       "cpuModels": [
         {
           "id": "ryzen-5900x",
@@ -912,7 +912,7 @@
       "name": "Ryzen M",
       "category": "ryzen-5900x",
       "location": "Germany",
-      "processorFamily": "AMD Ryzen™ 9 5900X",
+      "processorFamily": "AMD Ryzen\u2122 9 5900X",
       "cpuModels": [
         {
           "id": "ryzen-5900x",
@@ -935,7 +935,7 @@
       "name": "Ryzen L",
       "category": "ryzen-5900x",
       "location": "Germany",
-      "processorFamily": "AMD Ryzen™ 9 5900X",
+      "processorFamily": "AMD Ryzen\u2122 9 5900X",
       "cpuModels": [
         {
           "id": "ryzen-5900x",
@@ -959,7 +959,7 @@
       "name": "Ryzen XL",
       "category": "ryzen-5900x",
       "location": "Germany",
-      "processorFamily": "AMD Ryzen™ 9 5900X",
+      "processorFamily": "AMD Ryzen\u2122 9 5900X",
       "cpuModels": [
         {
           "id": "ryzen-5900x",
@@ -982,7 +982,7 @@
       "name": "Ryzen XXL",
       "category": "ryzen-5900x",
       "location": "Germany",
-      "processorFamily": "AMD Ryzen™ 9 5900X",
+      "processorFamily": "AMD Ryzen\u2122 9 5900X",
       "cpuModels": [
         {
           "id": "ryzen-5900x",
@@ -1005,11 +1005,11 @@
       "name": "EPYC Milan S",
       "category": "epyc-milan",
       "location": "Germany",
-      "processorFamily": "AMD EPYC™ Milan",
+      "processorFamily": "AMD EPYC\u2122 Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC™ Milan"
+          "name": "AMD EPYC\u2122 Milan"
         }
       ],
       "vCores": 4,
@@ -1028,11 +1028,11 @@
       "name": "EPYC Milan M",
       "category": "epyc-milan",
       "location": "Germany",
-      "processorFamily": "AMD EPYC™ Milan",
+      "processorFamily": "AMD EPYC\u2122 Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC™ Milan"
+          "name": "AMD EPYC\u2122 Milan"
         }
       ],
       "vCores": 6,
@@ -1051,11 +1051,11 @@
       "name": "EPYC Milan L",
       "category": "epyc-milan",
       "location": "Germany",
-      "processorFamily": "AMD EPYC™ Milan",
+      "processorFamily": "AMD EPYC\u2122 Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC™ Milan"
+          "name": "AMD EPYC\u2122 Milan"
         }
       ],
       "vCores": 8,
@@ -1075,11 +1075,11 @@
       "name": "EPYC Milan XL",
       "category": "epyc-milan",
       "location": "Germany",
-      "processorFamily": "AMD EPYC™ Milan",
+      "processorFamily": "AMD EPYC\u2122 Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC™ Milan"
+          "name": "AMD EPYC\u2122 Milan"
         }
       ],
       "vCores": 12,
@@ -1098,11 +1098,11 @@
       "name": "EPYC Milan XXL",
       "category": "epyc-milan",
       "location": "Germany",
-      "processorFamily": "AMD EPYC™ Milan",
+      "processorFamily": "AMD EPYC\u2122 Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC™ Milan"
+          "name": "AMD EPYC\u2122 Milan"
         }
       ],
       "vCores": 16,
@@ -1121,11 +1121,11 @@
       "name": "EPYC Standard S",
       "category": "epyc-milan",
       "location": "Singapore",
-      "processorFamily": "AMD EPYC™ Milan",
+      "processorFamily": "AMD EPYC\u2122 Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC™ Milan"
+          "name": "AMD EPYC\u2122 Milan"
         }
       ],
       "vCores": 4,
@@ -1144,11 +1144,11 @@
       "name": "EPYC Standard M",
       "category": "epyc-milan",
       "location": "Singapore",
-      "processorFamily": "AMD EPYC™ Milan",
+      "processorFamily": "AMD EPYC\u2122 Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC™ Milan"
+          "name": "AMD EPYC\u2122 Milan"
         }
       ],
       "vCores": 6,
@@ -1167,11 +1167,11 @@
       "name": "EPYC Standard L",
       "category": "epyc-milan",
       "location": "Singapore",
-      "processorFamily": "AMD EPYC™ Milan",
+      "processorFamily": "AMD EPYC\u2122 Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC™ Milan"
+          "name": "AMD EPYC\u2122 Milan"
         }
       ],
       "vCores": 8,
@@ -1191,11 +1191,11 @@
       "name": "EPYC Standard XL",
       "category": "epyc-milan",
       "location": "Singapore",
-      "processorFamily": "AMD EPYC™ Milan",
+      "processorFamily": "AMD EPYC\u2122 Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC™ Milan"
+          "name": "AMD EPYC\u2122 Milan"
         }
       ],
       "vCores": 12,
@@ -1214,11 +1214,11 @@
       "name": "EPYC Standard XXL",
       "category": "epyc-milan",
       "location": "Singapore",
-      "processorFamily": "AMD EPYC™ Milan",
+      "processorFamily": "AMD EPYC\u2122 Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC™ Milan"
+          "name": "AMD EPYC\u2122 Milan"
         }
       ],
       "vCores": 16,
@@ -1237,11 +1237,11 @@
       "name": "AMD EPYC S",
       "category": "epyc-milan",
       "location": "USA",
-      "processorFamily": "AMD EPYC™ Milan",
+      "processorFamily": "AMD EPYC\u2122 Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC™ Milan"
+          "name": "AMD EPYC\u2122 Milan"
         }
       ],
       "vCores": 4,
@@ -1260,11 +1260,11 @@
       "name": "AMD EPYC M",
       "category": "epyc-milan",
       "location": "USA",
-      "processorFamily": "AMD EPYC™ Milan",
+      "processorFamily": "AMD EPYC\u2122 Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC™ Milan"
+          "name": "AMD EPYC\u2122 Milan"
         }
       ],
       "vCores": 6,
@@ -1283,11 +1283,11 @@
       "name": "AMD EPYC L",
       "category": "epyc-milan",
       "location": "USA",
-      "processorFamily": "AMD EPYC™ Milan",
+      "processorFamily": "AMD EPYC\u2122 Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC™ Milan"
+          "name": "AMD EPYC\u2122 Milan"
         }
       ],
       "vCores": 8,
@@ -1307,11 +1307,11 @@
       "name": "AMD EPYC XL",
       "category": "epyc-milan",
       "location": "USA",
-      "processorFamily": "AMD EPYC™ Milan",
+      "processorFamily": "AMD EPYC\u2122 Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC™ Milan"
+          "name": "AMD EPYC\u2122 Milan"
         }
       ],
       "vCores": 12,
@@ -1330,11 +1330,11 @@
       "name": "AMD EPYC XXL",
       "category": "epyc-milan",
       "location": "USA",
-      "processorFamily": "AMD EPYC™ Milan",
+      "processorFamily": "AMD EPYC\u2122 Milan",
       "cpuModels": [
         {
           "id": "epyc-milan",
-          "name": "AMD EPYC™ Milan"
+          "name": "AMD EPYC\u2122 Milan"
         }
       ],
       "vCores": 16,
@@ -1353,11 +1353,11 @@
       "name": "AMD EPYC S",
       "category": "epyc-premium",
       "location": "Canada",
-      "processorFamily": "AMD EPYC™ Premium",
+      "processorFamily": "AMD EPYC\u2122 Premium",
       "cpuModels": [
         {
           "id": "epyc-premium",
-          "name": "AMD EPYC™ Premium"
+          "name": "AMD EPYC\u2122 Premium"
         }
       ],
       "vCores": 4,
@@ -1376,11 +1376,11 @@
       "name": "AMD EPYC M",
       "category": "epyc-premium",
       "location": "Canada",
-      "processorFamily": "AMD EPYC™ Premium",
+      "processorFamily": "AMD EPYC\u2122 Premium",
       "cpuModels": [
         {
           "id": "epyc-premium",
-          "name": "AMD EPYC™ Premium"
+          "name": "AMD EPYC\u2122 Premium"
         }
       ],
       "vCores": 6,
@@ -1399,11 +1399,11 @@
       "name": "AMD EPYC L",
       "category": "epyc-premium",
       "location": "Canada",
-      "processorFamily": "AMD EPYC™ Premium",
+      "processorFamily": "AMD EPYC\u2122 Premium",
       "cpuModels": [
         {
           "id": "epyc-premium",
-          "name": "AMD EPYC™ Premium"
+          "name": "AMD EPYC\u2122 Premium"
         }
       ],
       "vCores": 8,
@@ -1423,11 +1423,11 @@
       "name": "AMD EPYC XL",
       "category": "epyc-premium",
       "location": "Canada",
-      "processorFamily": "AMD EPYC™ Premium",
+      "processorFamily": "AMD EPYC\u2122 Premium",
       "cpuModels": [
         {
           "id": "epyc-premium",
-          "name": "AMD EPYC™ Premium"
+          "name": "AMD EPYC\u2122 Premium"
         }
       ],
       "vCores": 12,
@@ -1446,11 +1446,11 @@
       "name": "AMD EPYC XXL",
       "category": "epyc-premium",
       "location": "Canada",
-      "processorFamily": "AMD EPYC™ Premium",
+      "processorFamily": "AMD EPYC\u2122 Premium",
       "cpuModels": [
         {
           "id": "epyc-premium",
-          "name": "AMD EPYC™ Premium"
+          "name": "AMD EPYC\u2122 Premium"
         }
       ],
       "vCores": 16,
@@ -1474,7 +1474,12 @@
       "cpu": "100% vCPU",
       "nvme": "8 GB NVMe",
       "backups": 1,
-      "india": {"ram": "2 GB", "cpu": "100% vCPU", "nvme": "8 GB NVMe", "backups": 3},
+      "india": {
+        "ram": "2 GB",
+        "cpu": "100% vCPU",
+        "nvme": "8 GB NVMe",
+        "backups": 3
+      },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-intel/mc-dubai-intel-mc-sprout"
     },
     {
@@ -1485,7 +1490,12 @@
       "cpu": "100% vCPU",
       "nvme": "12 GB NVMe",
       "backups": 1,
-      "india": {"ram": "4 GB", "cpu": "150% vCPU", "nvme": "15 GB NVMe", "backups": 3},
+      "india": {
+        "ram": "4 GB",
+        "cpu": "150% vCPU",
+        "nvme": "15 GB NVMe",
+        "backups": 3
+      },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-intel/mc-dubai-intel-mc-acorn"
     },
     {
@@ -1496,7 +1506,12 @@
       "cpu": "150% vCPU",
       "nvme": "15 GB NVMe",
       "backups": 1,
-      "india": {"ram": "6 GB", "cpu": "200% vCPU", "nvme": "25 GB NVMe", "backups": 3},
+      "india": {
+        "ram": "6 GB",
+        "cpu": "200% vCPU",
+        "nvme": "25 GB NVMe",
+        "backups": 3
+      },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-intel/mc-dubai-intel-mc-sapling"
     },
     {
@@ -1507,7 +1522,12 @@
       "cpu": "150% vCPU",
       "nvme": "20 GB NVMe",
       "backups": 2,
-      "india": {"ram": "8 GB", "cpu": "250% vCPU", "nvme": "30 GB NVMe", "backups": 3},
+      "india": {
+        "ram": "8 GB",
+        "cpu": "250% vCPU",
+        "nvme": "30 GB NVMe",
+        "backups": 3
+      },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-intel/mc-dubai-intel-mc-shrub"
     },
     {
@@ -1518,7 +1538,12 @@
       "cpu": "200% vCPU",
       "nvme": "25 GB NVMe",
       "backups": 2,
-      "india": {"ram": "10 GB", "cpu": "300% vCPU", "nvme": "40 GB NVMe", "backups": 3},
+      "india": {
+        "ram": "10 GB",
+        "cpu": "300% vCPU",
+        "nvme": "40 GB NVMe",
+        "backups": 3
+      },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-intel/mc-dubai-intel-mc-birch"
     },
     {
@@ -1530,7 +1555,12 @@
       "nvme": "30 GB NVMe",
       "backups": 2,
       "popular": true,
-      "india": {"ram": "12 GB", "cpu": "350% vCPU", "nvme": "45 GB NVMe", "backups": 3},
+      "india": {
+        "ram": "12 GB",
+        "cpu": "350% vCPU",
+        "nvme": "45 GB NVMe",
+        "backups": 3
+      },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-intel/mc-dubai-intel-mc-grove"
     },
     {
@@ -1541,7 +1571,12 @@
       "cpu": "350% vCPU",
       "nvme": "45 GB NVMe",
       "backups": 3,
-      "india": {"ram": "16 GB", "cpu": "400% vCPU", "nvme": "60 GB NVMe", "backups": 3},
+      "india": {
+        "ram": "16 GB",
+        "cpu": "400% vCPU",
+        "nvme": "60 GB NVMe",
+        "backups": 3
+      },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-intel/mc-dubai-intel-mc-forest"
     },
     {
@@ -1552,7 +1587,12 @@
       "cpu": "400% vCPU",
       "nvme": "55 GB NVMe",
       "backups": 4,
-      "india": {"ram": "20 GB", "cpu": "500% vCPU", "nvme": "75 GB NVMe", "backups": 4},
+      "india": {
+        "ram": "20 GB",
+        "cpu": "500% vCPU",
+        "nvme": "75 GB NVMe",
+        "backups": 4
+      },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-intel/mc-dubai-intel-mc-canopy"
     },
     {
@@ -1563,7 +1603,12 @@
       "cpu": "600% vCPU",
       "nvme": "85 GB NVMe",
       "backups": 5,
-      "india": {"ram": "24 GB", "cpu": "600% vCPU", "nvme": "90 GB NVMe", "backups": 5},
+      "india": {
+        "ram": "24 GB",
+        "cpu": "600% vCPU",
+        "nvme": "90 GB NVMe",
+        "backups": 5
+      },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-intel/mc-dubai-intel-mc-redwood"
     },
     {
@@ -1574,7 +1619,12 @@
       "cpu": "800% vCPU",
       "nvme": "105 GB NVMe",
       "backups": 6,
-      "india": {"ram": "32 GB", "cpu": "800% vCPU", "nvme": "120 GB NVMe", "backups": 6},
+      "india": {
+        "ram": "32 GB",
+        "cpu": "800% vCPU",
+        "nvme": "120 GB NVMe",
+        "backups": 6
+      },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-intel/mc-dubai-intel-mc-titan-oak"
     }
   ],
@@ -1587,7 +1637,12 @@
       "cpu": "100% vCPU",
       "nvme": "12 GB NVMe",
       "backups": 2,
-      "india": {"ram": "2 GB", "cpu": "100% vCPU", "nvme": "12 GB NVMe", "backups": 3},
+      "india": {
+        "ram": "2 GB",
+        "cpu": "100% vCPU",
+        "nvme": "12 GB NVMe",
+        "backups": 3
+      },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-epyc/mc-dubai-epyc-mc-ember"
     },
     {
@@ -1598,7 +1653,12 @@
       "cpu": "100% vCPU",
       "nvme": "15 GB NVMe",
       "backups": 2,
-      "india": {"ram": "4 GB", "cpu": "150% vCPU", "nvme": "15 GB NVMe", "backups": 3},
+      "india": {
+        "ram": "4 GB",
+        "cpu": "150% vCPU",
+        "nvme": "15 GB NVMe",
+        "backups": 3
+      },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-epyc/mc-dubai-epyc-mc-flare"
     },
     {
@@ -1609,7 +1669,12 @@
       "cpu": "150% vCPU",
       "nvme": "20 GB NVMe",
       "backups": 2,
-      "india": {"ram": "6 GB", "cpu": "200% vCPU", "nvme": "25 GB NVMe", "backups": 3},
+      "india": {
+        "ram": "6 GB",
+        "cpu": "200% vCPU",
+        "nvme": "25 GB NVMe",
+        "backups": 3
+      },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-epyc/mc-dubai-epyc-mc-spark"
     },
     {
@@ -1620,7 +1685,12 @@
       "cpu": "200% vCPU",
       "nvme": "25 GB NVMe",
       "backups": 3,
-      "india": {"ram": "8 GB", "cpu": "250% vCPU", "nvme": "30 GB NVMe", "backups": 3},
+      "india": {
+        "ram": "8 GB",
+        "cpu": "250% vCPU",
+        "nvme": "30 GB NVMe",
+        "backups": 3
+      },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-epyc/mc-dubai-epyc-mc-pulse"
     },
     {
@@ -1632,7 +1702,12 @@
       "nvme": "35 GB NVMe",
       "backups": 3,
       "popular": true,
-      "india": {"ram": "12 GB", "cpu": "300% vCPU", "nvme": "45 GB NVMe", "backups": 3},
+      "india": {
+        "ram": "12 GB",
+        "cpu": "300% vCPU",
+        "nvme": "45 GB NVMe",
+        "backups": 3
+      },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-epyc/mc-dubai-epyc-mc-surge"
     },
     {
@@ -1643,7 +1718,12 @@
       "cpu": "350% vCPU",
       "nvme": "50 GB NVMe",
       "backups": 4,
-      "india": {"ram": "16 GB", "cpu": "400% vCPU", "nvme": "60 GB NVMe", "backups": 4},
+      "india": {
+        "ram": "16 GB",
+        "cpu": "400% vCPU",
+        "nvme": "60 GB NVMe",
+        "backups": 4
+      },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-epyc/mc-dubai-epyc-mc-storm"
     },
     {
@@ -1654,7 +1734,12 @@
       "cpu": "400% vCPU",
       "nvme": "65 GB NVMe",
       "backups": 5,
-      "india": {"ram": "24 GB", "cpu": "500% vCPU", "nvme": "75 GB NVMe", "backups": 5},
+      "india": {
+        "ram": "24 GB",
+        "cpu": "500% vCPU",
+        "nvme": "75 GB NVMe",
+        "backups": 5
+      },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-epyc/mc-dubai-epyc-mc-blaze"
     },
     {
@@ -1665,7 +1750,12 @@
       "cpu": "600% vCPU",
       "nvme": "95 GB NVMe",
       "backups": 6,
-      "india": {"ram": "32 GB", "cpu": "600% vCPU", "nvme": "95 GB NVMe", "backups": 6},
+      "india": {
+        "ram": "32 GB",
+        "cpu": "600% vCPU",
+        "nvme": "95 GB NVMe",
+        "backups": 6
+      },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-epyc/mc-dubai-epyc-mc-supernova"
     },
     {
@@ -1676,7 +1766,12 @@
       "cpu": "800% vCPU",
       "nvme": "120 GB NVMe",
       "backups": 8,
-      "india": {"ram": "48 GB", "cpu": "800% vCPU", "nvme": "120 GB NVMe", "backups": 8},
+      "india": {
+        "ram": "48 GB",
+        "cpu": "800% vCPU",
+        "nvme": "120 GB NVMe",
+        "backups": 8
+      },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-epyc/mc-dubai-epyc-mc-titan"
     }
   ],
@@ -1823,8 +1918,8 @@
     {
       "id": "vds-xeon-l",
       "family": "xeon-vds",
-      "familyLabel": "Intel® Xeon® VDS",
-      "name": "Intel® Xeon® VDS — L",
+      "familyLabel": "Intel\u00ae Xeon\u00ae VDS",
+      "name": "Intel\u00ae Xeon\u00ae VDS \u2014 L",
       "price": 1699,
       "vCores": "6 Dedicated vCores",
       "ram": "16 GB",
@@ -1837,8 +1932,8 @@
     {
       "id": "vds-xeon-xl",
       "family": "xeon-vds",
-      "familyLabel": "Intel® Xeon® VDS",
-      "name": "Intel® Xeon® VDS — XL",
+      "familyLabel": "Intel\u00ae Xeon\u00ae VDS",
+      "name": "Intel\u00ae Xeon\u00ae VDS \u2014 XL",
       "price": 2499,
       "vCores": "6 Dedicated vCores",
       "ram": "24 GB",
@@ -1851,8 +1946,8 @@
     {
       "id": "vds-xeon-xxl",
       "family": "xeon-vds",
-      "familyLabel": "Intel® Xeon® VDS",
-      "name": "Intel® Xeon® VDS — XXL",
+      "familyLabel": "Intel\u00ae Xeon\u00ae VDS",
+      "name": "Intel\u00ae Xeon\u00ae VDS \u2014 XXL",
       "price": 3199,
       "vCores": "8 Dedicated vCores",
       "ram": "32 GB",
@@ -1865,8 +1960,8 @@
     {
       "id": "vds-xeon-2xl",
       "family": "xeon-vds",
-      "familyLabel": "Intel® Xeon® VDS",
-      "name": "Intel® Xeon® VDS — 2XL",
+      "familyLabel": "Intel\u00ae Xeon\u00ae VDS",
+      "name": "Intel\u00ae Xeon\u00ae VDS \u2014 2XL",
       "price": 4899,
       "vCores": "10 Dedicated vCores",
       "ram": "48 GB",
@@ -1879,8 +1974,8 @@
     {
       "id": "vds-xeon-3xl",
       "family": "xeon-vds",
-      "familyLabel": "Intel® Xeon® VDS",
-      "name": "Intel® Xeon® VDS — 3XL",
+      "familyLabel": "Intel\u00ae Xeon\u00ae VDS",
+      "name": "Intel\u00ae Xeon\u00ae VDS \u2014 3XL",
       "price": 6199,
       "vCores": "12 Dedicated vCores",
       "ram": "64 GB",
@@ -1893,8 +1988,8 @@
     {
       "id": "vds-epyc-l",
       "family": "epyc-vds",
-      "familyLabel": "AMD EPYC™ VDS",
-      "name": "AMD EPYC™ VDS — L",
+      "familyLabel": "AMD EPYC\u2122 VDS",
+      "name": "AMD EPYC\u2122 VDS \u2014 L",
       "price": 1999,
       "vCores": "6 Dedicated vCores",
       "ram": "16 GB",
@@ -1907,8 +2002,8 @@
     {
       "id": "vds-epyc-xl",
       "family": "epyc-vds",
-      "familyLabel": "AMD EPYC™ VDS",
-      "name": "AMD EPYC™ VDS — XL",
+      "familyLabel": "AMD EPYC\u2122 VDS",
+      "name": "AMD EPYC\u2122 VDS \u2014 XL",
       "price": 2899,
       "vCores": "6 Dedicated vCores",
       "ram": "24 GB",
@@ -1921,8 +2016,8 @@
     {
       "id": "vds-epyc-xxl",
       "family": "epyc-vds",
-      "familyLabel": "AMD EPYC™ VDS",
-      "name": "AMD EPYC™ VDS — XXL",
+      "familyLabel": "AMD EPYC\u2122 VDS",
+      "name": "AMD EPYC\u2122 VDS \u2014 XXL",
       "price": 3699,
       "vCores": "8 Dedicated vCores",
       "ram": "32 GB",
@@ -1935,8 +2030,8 @@
     {
       "id": "vds-epyc-2xl",
       "family": "epyc-vds",
-      "familyLabel": "AMD EPYC™ VDS",
-      "name": "AMD EPYC™ VDS — 2XL",
+      "familyLabel": "AMD EPYC\u2122 VDS",
+      "name": "AMD EPYC\u2122 VDS \u2014 2XL",
       "price": 5499,
       "vCores": "10 Dedicated vCores",
       "ram": "48 GB",
@@ -1949,8 +2044,8 @@
     {
       "id": "vds-epyc-3xl",
       "family": "epyc-vds",
-      "familyLabel": "AMD EPYC™ VDS",
-      "name": "AMD EPYC™ VDS — 3XL",
+      "familyLabel": "AMD EPYC\u2122 VDS",
+      "name": "AMD EPYC\u2122 VDS \u2014 3XL",
       "price": 6999,
       "vCores": "12 Dedicated vCores",
       "ram": "64 GB",
@@ -1988,7 +2083,7 @@
       "name": "Rust Starter (India Ryzen 9)",
       "price": 569,
       "ram": "8 GB RAM",
-      "cpu": "200% CPU · Ryzen 9 9950X",
+      "cpu": "200% CPU \u00b7 Ryzen 9 9950X",
       "storage": "40 GB NVMe",
       "protection": "DDoS Protection",
       "billingUrl": "https://billing.treemchost.pro/products/rust-hosting/rust-starter-ryzen"
@@ -1998,7 +2093,7 @@
       "name": "Rust Pro (India Ryzen 9)",
       "price": 1079,
       "ram": "16 GB RAM",
-      "cpu": "400% CPU · Ryzen 9 9950X",
+      "cpu": "400% CPU \u00b7 Ryzen 9 9950X",
       "storage": "80 GB NVMe",
       "protection": "DDoS Protection",
       "billingUrl": "https://billing.treemchost.pro/products/rust-hosting/rust-pro-ryzen"
@@ -2030,7 +2125,7 @@
       "name": "Source Starter (India Ryzen 9)",
       "price": 359,
       "ram": "4 GB RAM",
-      "cpu": "150% CPU · Ryzen 9 9950X",
+      "cpu": "150% CPU \u00b7 Ryzen 9 9950X",
       "storage": "30 GB NVMe",
       "games": "CS:GO, Garry's Mod, TF2, ARK, Insurgency",
       "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/source-starter-ryzen"
@@ -2040,10 +2135,40 @@
       "name": "Source Pro (India Ryzen 9)",
       "price": 709,
       "ram": "8 GB RAM",
-      "cpu": "300% CPU · Ryzen 9 9950X",
+      "cpu": "300% CPU \u00b7 Ryzen 9 9950X",
       "storage": "60 GB NVMe",
       "games": "CS:GO, Garry's Mod, TF2, ARK, Insurgency",
       "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/source-pro-ryzen"
+    },
+    {
+      "id": "cs2-starter-in",
+      "name": "CS2 Starter (India)",
+      "ram": "4 GB RAM",
+      "cpu": "200% vCPU",
+      "storage": "45 GB NVMe",
+      "games": "Counter-Strike 2",
+      "price": 249,
+      "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/cs2-starter-india"
+    },
+    {
+      "id": "cs2-pro-in",
+      "name": "CS2 Pro (India EPYC)",
+      "ram": "8 GB RAM",
+      "cpu": "350% vCPU",
+      "storage": "70 GB NVMe",
+      "games": "Counter-Strike 2",
+      "price": 549,
+      "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/cs2-pro-india"
+    },
+    {
+      "id": "l4d2-in",
+      "name": "Left 4 Dead 2 (India)",
+      "ram": "4 GB RAM",
+      "cpu": "150% vCPU",
+      "storage": "30 GB NVMe",
+      "games": "Left 4 Dead 2",
+      "price": 219,
+      "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/l4d2-india"
     }
   ],
   "mcRyzen": [
@@ -2137,6 +2262,195 @@
       "nvme": "120 GB NVMe",
       "backups": 8,
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-india-ryzen/mc-delhi-ryzen-titan"
+    }
+  ],
+  "palworldPlans": [
+    {
+      "id": "pal-starter-in",
+      "name": "Palworld Starter (India)",
+      "ram": "8 GB RAM",
+      "cpu": "200% vCPU",
+      "storage": "40 GB NVMe",
+      "price": 349,
+      "region": "India",
+      "billingUrl": "https://billing.treemchost.pro/products/palworld-hosting/palworld-starter-india"
+    },
+    {
+      "id": "pal-starter-ae",
+      "name": "Palworld Starter (Dubai)",
+      "ram": "8 GB RAM",
+      "cpu": "200% vCPU",
+      "storage": "40 GB NVMe",
+      "price": 399,
+      "region": "Dubai",
+      "billingUrl": "https://billing.treemchost.pro/products/palworld-hosting/palworld-starter-dubai"
+    },
+    {
+      "id": "pal-pro-ae",
+      "name": "Palworld Pro (Dubai)",
+      "ram": "16 GB RAM",
+      "cpu": "400% vCPU",
+      "storage": "80 GB NVMe",
+      "price": 749,
+      "region": "Dubai",
+      "billingUrl": "https://billing.treemchost.pro/products/palworld-hosting/palworld-pro-dubai"
+    },
+    {
+      "id": "pal-pro-in",
+      "name": "Palworld Pro (India Ryzen 9)",
+      "ram": "16 GB RAM",
+      "cpu": "400% vCPU",
+      "storage": "80 GB NVMe",
+      "price": 999,
+      "region": "India",
+      "billingUrl": "https://billing.treemchost.pro/products/palworld-hosting/palworld-pro-india"
+    }
+  ],
+  "survivalPlans": [
+    {
+      "id": "terraria-in",
+      "name": "Terraria TShock",
+      "game": "Terraria",
+      "ram": "2 GB RAM",
+      "cpu": "100% vCPU",
+      "storage": "10 GB NVMe",
+      "price": 119,
+      "region": "India",
+      "billingUrl": "https://billing.treemchost.pro/products/survival-sandbox-hosting/terraria-tshock-india"
+    },
+    {
+      "id": "tmodloader-in",
+      "name": "Terraria tModLoader",
+      "game": "Terraria Modded",
+      "ram": "4 GB RAM",
+      "cpu": "150% vCPU",
+      "storage": "20 GB NVMe",
+      "price": 219,
+      "region": "India",
+      "billingUrl": "https://billing.treemchost.pro/products/survival-sandbox-hosting/terraria-tmodloader-india"
+    },
+    {
+      "id": "valheim-in",
+      "name": "Valheim (India)",
+      "game": "Valheim",
+      "ram": "4 GB RAM",
+      "cpu": "150% vCPU",
+      "storage": "25 GB NVMe",
+      "price": 219,
+      "region": "India",
+      "billingUrl": "https://billing.treemchost.pro/products/survival-sandbox-hosting/valheim-india"
+    },
+    {
+      "id": "valheim-ae",
+      "name": "Valheim (Dubai)",
+      "game": "Valheim",
+      "ram": "4 GB RAM",
+      "cpu": "150% vCPU",
+      "storage": "25 GB NVMe",
+      "price": 249,
+      "region": "Dubai",
+      "billingUrl": "https://billing.treemchost.pro/products/survival-sandbox-hosting/valheim-dubai"
+    },
+    {
+      "id": "factorio-in",
+      "name": "Factorio",
+      "game": "Factorio",
+      "ram": "4 GB RAM",
+      "cpu": "150% vCPU",
+      "storage": "20 GB NVMe",
+      "price": 219,
+      "region": "India",
+      "billingUrl": "https://billing.treemchost.pro/products/survival-sandbox-hosting/factorio-india"
+    },
+    {
+      "id": "unturned-in",
+      "name": "Unturned",
+      "game": "Unturned",
+      "ram": "4 GB RAM",
+      "cpu": "150% vCPU",
+      "storage": "25 GB NVMe",
+      "price": 219,
+      "region": "India",
+      "billingUrl": "https://billing.treemchost.pro/products/survival-sandbox-hosting/unturned-india"
+    },
+    {
+      "id": "zomboid-in",
+      "name": "Project Zomboid",
+      "game": "Project Zomboid",
+      "ram": "8 GB RAM",
+      "cpu": "200% vCPU",
+      "storage": "35 GB NVMe",
+      "price": 349,
+      "region": "India",
+      "billingUrl": "https://billing.treemchost.pro/products/survival-sandbox-hosting/project-zomboid-india"
+    },
+    {
+      "id": "vrising-in",
+      "name": "V Rising",
+      "game": "V Rising",
+      "ram": "8 GB RAM",
+      "cpu": "250% vCPU",
+      "storage": "35 GB NVMe",
+      "price": 379,
+      "region": "India",
+      "billingUrl": "https://billing.treemchost.pro/products/survival-sandbox-hosting/v-rising-india"
+    },
+    {
+      "id": "satisfactory-in",
+      "name": "Satisfactory",
+      "game": "Satisfactory",
+      "ram": "8 GB RAM",
+      "cpu": "250% vCPU",
+      "storage": "40 GB NVMe",
+      "price": 379,
+      "region": "India",
+      "billingUrl": "https://billing.treemchost.pro/products/survival-sandbox-hosting/satisfactory-india"
+    }
+  ],
+  "roleplayPlans": [
+    {
+      "id": "fivem-starter-in",
+      "name": "FiveM Starter (India)",
+      "game": "FiveM GTA RP",
+      "ram": "4 GB RAM",
+      "cpu": "200% vCPU",
+      "storage": "35 GB NVMe",
+      "price": 279,
+      "region": "India",
+      "billingUrl": "https://billing.treemchost.pro/products/fivem-beammp-hosting/fivem-starter-india"
+    },
+    {
+      "id": "fivem-pro-ae",
+      "name": "FiveM Pro (Dubai)",
+      "game": "FiveM GTA RP",
+      "ram": "8 GB RAM",
+      "cpu": "350% vCPU",
+      "storage": "60 GB NVMe",
+      "price": 549,
+      "region": "Dubai",
+      "billingUrl": "https://billing.treemchost.pro/products/fivem-beammp-hosting/fivem-pro-dubai"
+    },
+    {
+      "id": "fivem-pro-in",
+      "name": "FiveM Pro (India EPYC)",
+      "game": "FiveM GTA RP",
+      "ram": "8 GB RAM",
+      "cpu": "350% vCPU",
+      "storage": "60 GB NVMe",
+      "price": 599,
+      "region": "India",
+      "billingUrl": "https://billing.treemchost.pro/products/fivem-beammp-hosting/fivem-pro-india"
+    },
+    {
+      "id": "beammp-in",
+      "name": "BeamMP Server (India)",
+      "game": "BeamNG.drive MP",
+      "ram": "4 GB RAM",
+      "cpu": "150% vCPU",
+      "storage": "25 GB NVMe",
+      "price": 219,
+      "region": "India",
+      "billingUrl": "https://billing.treemchost.pro/products/fivem-beammp-hosting/beammp-india"
     }
   ]
 }

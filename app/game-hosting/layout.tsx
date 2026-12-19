@@ -3,15 +3,26 @@ import JsonLd from "../../src/components/JsonLd";
 import { pageMeta, breadcrumbLd, productLd } from "../../src/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Game Server Hosting – Rust, CS:GO, Garry’s Mod, TF2 & ARK",
-  description: "Game server hosting for Rust, CS:GO, Garry’s Mod, Team Fortress 2, ARK and Insurgency with DDoS protection and an instant panel. From ₹249 per month.",
+  title: "Game Server Hosting – Minecraft, Palworld, Rust, CS2, FiveM & More",
+  description: "Game server hosting for Minecraft, Palworld, Rust, Counter-Strike 2, FiveM, Valheim, Terraria, ARK, Project Zomboid, V Rising and Satisfactory with DDoS protection and instant Pterodactyl panel.",
   path: "/game-hosting",
 });
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
     <>
-      <JsonLd data={[breadcrumbLd([{ name: "Game Hosting", path: "/game-hosting" }]), productLd({ name: "Game server hosting", description: "Rust and Source-engine game servers with DDoS protection, NVMe storage and the Pterodactyl panel.", path: "/game-hosting", prices: [...catalog.rustPlans, ...catalog.fpsPlans].map((p) => p.price), image: "/images/rust-banner.webp" }), ]} />
+      <JsonLd
+        data={[
+          breadcrumbLd([{ name: "Game Hosting", path: "/game-hosting" }]),
+          productLd({
+            name: "Game server hosting",
+            description: "Minecraft, Palworld, Rust, CS2, FiveM, Valheim, Terraria and Source-engine game servers with DDoS protection, NVMe storage and the Pterodactyl panel.",
+            path: "/game-hosting",
+            prices: [...catalog.mcBudget, ...catalog.palworldPlans, ...catalog.rustPlans, ...catalog.fpsPlans, ...catalog.survivalPlans, ...catalog.roleplayPlans].map((p) => p.price),
+            image: "/images/rust-banner.webp",
+          }),
+        ]}
+      />
       {children}
     </>
   );

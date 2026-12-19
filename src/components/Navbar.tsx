@@ -7,8 +7,8 @@ import { Bot, ChevronDown, Cloud, Cpu, Gamepad2, Globe, Menu, Monitor, Moon, Shi
 import { CurrencyCode, useCurrency } from "../context/CurrencyContext";
 
 const SERVICE_ITEMS = [
-  { href: "/minecraft-hosting", label: "Minecraft Hosting", desc: "Java & Bedrock servers in India & Dubai.", icon: Gamepad2 },
-  { href: "/game-hosting", label: "Rust & Source Games", desc: "Rust, GMod, TF2, ARK and more.", icon: Gamepad2 },
+  { href: "/game-hosting", label: "Game Hosting", desc: "Minecraft, Palworld, Rust, CS2, FiveM & more.", icon: Gamepad2 },
+  { href: "/game-hosting#minecraft", label: "Minecraft (Subcategory)", desc: "Java & Bedrock servers in India & Dubai.", icon: Gamepad2 },
   { href: "/bot-hosting", label: "Bot Hosting", desc: "24/7 Discord bot runtimes & Lavalink.", icon: Bot },
   { href: "/webhosting", label: "Web Hosting", desc: "Fast NVMe web hosting on Pterodactyl Panel.", icon: Globe },
   { href: "/vps", label: "VPS Hosting", desc: "Intel Xeon, AMD EPYC & Ryzen across 5 countries.", icon: Cloud },
@@ -116,7 +116,7 @@ export default function Navbar() {
             )}
           </div>
 
-          <Link href="/minecraft-hosting" className={navLinkCls("/minecraft-hosting")}>Minecraft</Link>
+          <Link href="/game-hosting" className={navLinkCls("/game-hosting")}>Games</Link>
           <Link href="/vps" className={navLinkCls("/vps")}>VPS</Link>
           <Link href="/pricing" className={navLinkCls("/pricing")}>Pricing</Link>
           <Link href="/blog" className={navLinkCls("/blog")}>Blog</Link>

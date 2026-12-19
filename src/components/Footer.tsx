@@ -40,9 +40,9 @@ export default function Footer() {
         <div>
           <h3 className="text-xs font-bold uppercase tracking-wider text-[var(--ink)]">Hosting</h3>
           <ul className="mt-3 space-y-2 text-xs">
-            <li><Link href="/minecraft-hosting" className="hover:text-[var(--ink)]">Minecraft Hosting</Link></li>
+            <li><Link href="/game-hosting" className="hover:text-[var(--ink)]">Game Hosting</Link></li>
+            <li><Link href="/game-hosting#minecraft" className="hover:text-[var(--ink)]">Minecraft (Subcategory)</Link></li>
             <li><Link href="/rust-hosting" className="hover:text-[var(--ink)]">Rust Hosting</Link></li>
-            <li><Link href="/game-hosting" className="hover:text-[var(--ink)]">Rust &amp; Source Games</Link></li>
             <li><Link href="/bot-hosting" className="hover:text-[var(--ink)]">Bot Hosting</Link></li>
             <li><Link href="/webhosting" className="hover:text-[var(--ink)]">Web Hosting</Link></li>
             <li><Link href="/pricing" className="hover:text-[var(--ink)]">All Pricing</Link></li>

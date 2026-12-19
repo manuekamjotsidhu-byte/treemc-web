@@ -10,7 +10,8 @@ import { useCurrency } from "../../src/context/CurrencyContext";
 import VpsExplorer, { VpsConfigurator } from "../../src/components/VpsExplorer";
 import MinecraftPlanFinder from "../../src/components/MinecraftPlanFinder";
 
-type Tab = "common" | "vps" | "minecraft" | "rdp" | "bot" | "web" | "vds" | "calculator";
+type Tab = "common" | "vps" | "games" | "rdp" | "bot" | "web" | "vds" | "calculator";
+type GameSub = "minecraft" | "palworld" | "rust" | "fps" | "survival" | "roleplay";
 
 interface SpecItem {
   icon: "cpu" | "ram" | "storage" | "network" | "shield" | "globe" | "runtime";
@@ -105,12 +106,12 @@ const COMMON_PLANS: {
     id: "common-mc",
     orderHref: orderUrl(catalog.mcBudget.find((p) => p.id === "mc-sprout"), "India"),
     name: "Sprout",
-    badge: "Minecraft",
+    badge: "Games · Minecraft",
     subtitle: "India (Noida) · Java & Bedrock",
     price: 89,
     featured: true,
     topTag: "Entry plan",
-    pageHref: "/minecraft-hosting",
+    pageHref: "/game-hosting#minecraft",
     specs: [
       { icon: "cpu", text: "100% vCPU (Intel® Xeon®)" },
       { icon: "ram", text: "2 GB RAM" },
@@ -204,17 +205,27 @@ const COMMON_PLANS: {
 
 export default function PricingPage() {
   const [tab, setTab] = useState<Tab>("common");
+  const [gameSub, setGameSub] = useState<GameSub>("minecraft");
   const [vdsFamily, setVdsFamily] = useState<"xeon-vds" | "epyc-vds">("xeon-vds");
 
   const tabs: { id: Tab; label: string }[] = [
     { id: "common", label: "Common Plans" },
-    { id: "minecraft", label: "Minecraft" },
+    { id: "games", label: "Game Hosting" },
     { id: "bot", label: "Bot Hosting" },
     { id: "web", label: "Web Hosting" },
     { id: "vps", label: "Cloud VPS" },
     { id: "vds", label: "India VDS" },
     { id: "rdp", label: "Windows RDP" },
     { id: "calculator", label: "Plan Calculator" },
+  ];
+
+  const gameSubs: { id: GameSub; label: string }[] = [
+    { id: "minecraft", label: "Minecraft" },
+    { id: "palworld", label: "Palworld" },
+    { id: "rust", label: "Rust" },
+    { id: "fps", label: "CS2 & Source" },
+    { id: "survival", label: "Survival & Sandbox" },
+    { id: "roleplay", label: "FiveM & Roleplay" },
   ];
 
   const minecraftPlans = [
@@ -310,25 +321,149 @@ export default function PricingPage() {
 
       {tab === "vps" && <VpsExplorer />}
 
-      {tab === "minecraft" && (
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {minecraftPlans.map((p) => (
-            <PricingPlanCard
-              key={p.id}
-              name={p.name}
-              badge={p.badge}
-              subtitle={p.subtitle}
-              href={p.href}
-              price={p.price}
-              specs={[
-                { icon: "cpu", text: p.cpu },
-                { icon: "ram", text: `${p.ram} RAM` },
-                { icon: "storage", text: p.nvme },
-                { icon: "network", text: `${p.backups} Offsite Backups` },
-                { icon: "shield", text: "DDoS Protection" },
-              ]}
-            />
-          ))}
+      {tab === "games" && (
+        <div>
+          <div className="mb-8 flex flex-wrap justify-center gap-2">
+            {gameSubs.map((g) => (
+              <button
+                key={g.id}
+                type="button"
+                onClick={() => setGameSub(g.id)}
+                className={`rounded-full px-3.5 py-1.5 text-xs font-bold transition ${
+                  gameSub === g.id ? "btn-lime" : "card-clean text-[var(--muted)] hover:text-[var(--ink)]"
+                }`}
+              >
+                {g.label}
+              </button>
+            ))}
+          </div>
+
+          {gameSub === "minecraft" && (
+            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              {minecraftPlans.map((p) => (
+                <PricingPlanCard
+                  key={p.id}
+                  name={p.name}
+                  badge={p.badge}
+                  subtitle={p.subtitle}
+                  href={p.href}
+                  price={p.price}
+                  specs={[
+                    { icon: "cpu", text: p.cpu },
+                    { icon: "ram", text: `${p.ram} RAM` },
+                    { icon: "storage", text: p.nvme },
+                    { icon: "network", text: `${p.backups} Offsite Backups` },
+                    { icon: "shield", text: "DDoS Protection" },
+                  ]}
+                />
+              ))}
+            </div>
+          )}
+
+          {gameSub === "palworld" && (
+            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              {(catalog.palworldPlans as any[]).map((p) => (
+                <PricingPlanCard
+                  key={p.id}
+                  name={p.name}
+                  badge={p.region}
+                  subtitle="Palworld Dedicated Server"
+                  href={orderUrl(p)}
+                  price={p.price}
+                  specs={[
+                    { icon: "cpu", text: p.cpu },
+                    { icon: "ram", text: p.ram },
+                    { icon: "storage", text: p.storage },
+                    { icon: "shield", text: "DDoS Protection" },
+                  ]}
+                />
+              ))}
+            </div>
+          )}
+
+          {gameSub === "rust" && (
+            <div className="grid gap-5 sm:grid-cols-2">
+              {(catalog.rustPlans as any[]).map((p) => (
+                <PricingPlanCard
+                  key={p.id}
+                  name={p.name}
+                  badge="Rust"
+                  subtitle="Oxide / uMod Ready"
+                  href={orderUrl(p)}
+                  price={p.price}
+                  specs={[
+                    { icon: "cpu", text: p.cpu },
+                    { icon: "ram", text: p.ram },
+                    { icon: "storage", text: p.storage },
+                    { icon: "shield", text: "DDoS Protection" },
+                  ]}
+                />
+              ))}
+            </div>
+          )}
+
+          {gameSub === "fps" && (
+            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {(catalog.fpsPlans as any[]).map((p) => (
+                <PricingPlanCard
+                  key={p.id}
+                  name={p.name}
+                  badge="FPS / Source"
+                  subtitle={p.games}
+                  href={orderUrl(p)}
+                  price={p.price}
+                  specs={[
+                    { icon: "cpu", text: p.cpu },
+                    { icon: "ram", text: p.ram },
+                    { icon: "storage", text: p.storage },
+                    { icon: "shield", text: "DDoS Protection" },
+                  ]}
+                />
+              ))}
+            </div>
+          )}
+
+          {gameSub === "survival" && (
+            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {(catalog.survivalPlans as any[]).map((p) => (
+                <PricingPlanCard
+                  key={p.id}
+                  name={p.name}
+                  badge={p.region}
+                  subtitle={p.game}
+                  href={orderUrl(p)}
+                  price={p.price}
+                  specs={[
+                    { icon: "cpu", text: p.cpu },
+                    { icon: "ram", text: p.ram },
+                    { icon: "storage", text: p.storage },
+                    { icon: "shield", text: "DDoS Protection" },
+                  ]}
+                />
+              ))}
+            </div>
+          )}
+
+          {gameSub === "roleplay" && (
+            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              {(catalog.roleplayPlans as any[]).map((p) => (
+                <PricingPlanCard
+                  key={p.id}
+                  name={p.name}
+                  badge={p.region}
+                  subtitle={p.game}
+                  href={orderUrl(p)}
+                  price={p.price}
+                  specs={[
+                    { icon: "cpu", text: p.cpu },
+                    { icon: "ram", text: p.ram },
+                    { icon: "storage", text: p.storage },
+                    { icon: "shield", text: "DDoS Protection" },
+                  ]}
+                />
+              ))}
+            </div>
+          )}
         </div>
       )}
 

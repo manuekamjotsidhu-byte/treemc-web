@@ -31,7 +31,7 @@ export default function MinecraftPage() {
   return (
     <div>
       <ServiceHeroBanner
-        badge="Java & Bedrock · Instant Pterodactyl Panel"
+        badge="Game Hosting Subcategory · Java & Bedrock"
         title={<><span className="font-pixel tracking-normal">Minecraft</span> hosting <span className="serif-it font-normal">worldwide</span></>}
         subtitle="Low-latency Java & Bedrock servers: Intel® Xeon® and AMD EPYC™ in India and Dubai, plus AMD Ryzen™ 9 9950X in Delhi, with NVMe SSDs and DDoS protection."
         image="/images/minecraft-banner.webp"
