@@ -5,6 +5,7 @@ import { CurrencyProvider } from "../src/context/CurrencyContext";
 import Navbar from "../src/components/Navbar";
 import Footer from "../src/components/Footer";
 import AnimationController from "../src/components/AnimationController";
+import ChristmasEffects from "../src/components/ChristmasEffects";
 import JsonLd from "../src/components/JsonLd";
 import { SITE_URL, SITE_NAME, OG_IMAGE, organizationLd, websiteLd } from "../src/lib/seo";
 
@@ -36,6 +37,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <JsonLd data={[organizationLd(), websiteLd()]} />
         <CurrencyProvider>
           <AnimationController />
+          <ChristmasEffects />
           <Navbar />
           <main className="flex-1">{children}</main>
           <Footer />
