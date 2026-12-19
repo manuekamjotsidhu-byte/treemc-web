@@ -11,12 +11,8 @@ export type Software = {
   guide: string;
 };
 
-const mc = "/game-hosting#minecraft";
-const pal = "/game-hosting#palworld";
-const rust = "/game-hosting#rust";
-const fps = "/game-hosting#fps";
-const surv = "/game-hosting#survival";
-const rp = "/game-hosting#roleplay";
+const mc = "/game-hosting/minecraft";
+const gh = (slug: string) => `/game-hosting/${slug}`;
 const bot = "/bot-hosting";
 const web = "/webhosting";
 
@@ -52,28 +48,28 @@ export const SOFTWARE: Software[] = [
   g("Minecraft", "Bedrock", "bedrock.png", "For phone, console and Windows players.", mc, "bedrock-dedicated-server"),
 
   // Games -> Survival & Sandbox subcategory
-  g("Survival & Sandbox", "Palworld", "palworld.jpg", "Multiplayer monster-taming survival worlds.", pal, "rust-server-setup"),
-  g("Survival & Sandbox", "Rust", "rust.webp", "Survival servers with plugins and wipes.", rust, "rust-server-setup"),
-  g("Survival & Sandbox", "Valheim", "valheim.jpg", "Viking co-op survival and exploration.", surv, "rust-server-setup"),
-  g("Survival & Sandbox", "Terraria (TShock / tModLoader)", "terraria.jpg", "Classic 2D sandbox & modded worlds.", surv, "rust-server-setup"),
-  g("Survival & Sandbox", "ARK: Survival Evolved", "ark.jpg", "Dinosaur survival worlds.", surv, "ark-server-setup"),
-  g("Survival & Sandbox", "Project Zomboid", "zomboid.jpg", "Hardcore zombie survival multiplayer.", surv, "rust-server-setup"),
-  g("Survival & Sandbox", "V Rising", "vrising.jpg", "Vampire survival and castle building.", surv, "rust-server-setup"),
-  g("Survival & Sandbox", "Satisfactory", "satisfactory.jpg", "Co-op 3D factory building servers.", surv, "rust-server-setup"),
-  g("Survival & Sandbox", "Factorio", "factorio.jpg", "Automated factory multiplayer.", surv, "rust-server-setup"),
-  g("Survival & Sandbox", "Unturned", "unturned.jpg", "Low-poly zombie survival sandbox.", surv, "rust-server-setup"),
+  g("Survival & Sandbox", "Palworld", "palworld.jpg", "Multiplayer monster-taming survival worlds.", gh("palworld"), "rust-server-setup"),
+  g("Survival & Sandbox", "Rust", "rust.webp", "Survival servers with plugins and wipes.", gh("rust"), "rust-server-setup"),
+  g("Survival & Sandbox", "Valheim", "valheim.jpg", "Viking co-op survival and exploration.", gh("valheim"), "rust-server-setup"),
+  g("Survival & Sandbox", "Terraria (TShock / tModLoader)", "terraria.jpg", "Classic 2D sandbox & modded worlds.", gh("terraria"), "rust-server-setup"),
+  g("Survival & Sandbox", "ARK: Survival Evolved", "ark.jpg", "Dinosaur survival worlds.", gh("ark"), "ark-server-setup"),
+  g("Survival & Sandbox", "Project Zomboid", "zomboid.jpg", "Hardcore zombie survival multiplayer.", gh("project-zomboid"), "rust-server-setup"),
+  g("Survival & Sandbox", "V Rising", "vrising.jpg", "Vampire survival and castle building.", gh("v-rising"), "rust-server-setup"),
+  g("Survival & Sandbox", "Satisfactory", "satisfactory.jpg", "Co-op 3D factory building servers.", gh("satisfactory"), "rust-server-setup"),
+  g("Survival & Sandbox", "Factorio", "factorio.jpg", "Automated factory multiplayer.", gh("factorio"), "rust-server-setup"),
+  g("Survival & Sandbox", "Unturned", "unturned.jpg", "Low-poly zombie survival sandbox.", gh("unturned"), "rust-server-setup"),
 
   // Games -> FPS & Source subcategory
-  g("FPS & Source", "Counter-Strike 2", "cs2.jpg", "Dedicated 128-tick / Source 2 competitive servers.", fps, "source-game-servers"),
-  g("FPS & Source", "Counter-Strike: Global Offensive", "cs.jpg", "Classic Source engine shooter server.", fps, "source-game-servers"),
-  g("FPS & Source", "Garry's Mod", "gmod.jpg", "Sandbox and roleplay servers.", fps, "source-game-servers"),
-  g("FPS & Source", "Team Fortress 2", "tf2.jpg", "Class-based team shooter.", fps, "source-game-servers"),
-  g("FPS & Source", "Left 4 Dead 2", "l4d2.jpg", "Co-op campaign and versus servers.", fps, "source-game-servers"),
-  g("FPS & Source", "Insurgency", "insurgency.jpg", "Tactical shooter server.", fps, "source-game-servers"),
+  g("FPS & Source", "Counter-Strike 2", "cs2.jpg", "Dedicated 128-tick / Source 2 competitive servers.", gh("cs2"), "source-game-servers"),
+  g("FPS & Source", "Counter-Strike: Global Offensive", "cs.jpg", "Classic Source engine shooter server.", gh("csgo"), "source-game-servers"),
+  g("FPS & Source", "Garry's Mod", "gmod.jpg", "Sandbox and roleplay servers.", gh("gmod"), "source-game-servers"),
+  g("FPS & Source", "Team Fortress 2", "tf2.jpg", "Class-based team shooter.", gh("tf2"), "source-game-servers"),
+  g("FPS & Source", "Left 4 Dead 2", "l4d2.jpg", "Co-op campaign and versus servers.", gh("l4d2"), "source-game-servers"),
+  g("FPS & Source", "Insurgency", "insurgency.jpg", "Tactical shooter server.", gh("insurgency"), "source-game-servers"),
 
   // Games -> Roleplay & Racing subcategory
-  g("Roleplay & Racing", "FiveM (GTA V RP)", "fivem.png", "Custom GTA V multiplayer roleplay frameworks.", rp, "source-game-servers"),
-  g("Roleplay & Racing", "BeamMP (BeamNG.drive)", "beammp.jpg", "Multiplayer soft-body physics driving servers.", rp, "source-game-servers"),
+  g("Roleplay & Racing", "FiveM (GTA V RP)", "fivem.png", "Custom GTA V multiplayer roleplay frameworks.", gh("fivem"), "source-game-servers"),
+  g("Roleplay & Racing", "BeamMP (BeamNG.drive)", "beammp.jpg", "Multiplayer soft-body physics driving servers.", gh("beammp"), "source-game-servers"),
 
   // Bots
   s("Bots", "Node.js", "nodedotjs.svg", "JavaScript and TypeScript bots.", bot, "host-discord-bot-24-7"),

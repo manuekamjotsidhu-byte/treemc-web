@@ -134,7 +134,7 @@ export default function HomePage() {
 
   const services = [
     { title: "Rust Hosting", icon: Gamepad2, href: "/rust-hosting", price: rust.price, text: "Rust servers with Oxide / uMod support.", specs: [["RAM", gb(rust.ram)], ["CPU", "200%"], ["NVMe", gb(rust.storage)]] },
-    { title: "FPS & Source Games", icon: Gamepad2, href: "/game-hosting#fps", price: fps.price, text: "CS:GO, Garry's Mod, TF2, ARK and Insurgency.", specs: [["RAM", gb(fps.ram)], ["CPU", "150%"], ["NVMe", gb(fps.storage)]] },
+    { title: "FPS & Source Games", icon: Gamepad2, href: "/game-hosting/cs2", price: fps.price, text: "CS2, CS:GO, Garry's Mod, TF2, ARK and Insurgency.", specs: [["RAM", gb(fps.ram)], ["CPU", "150%"], ["NVMe", gb(fps.storage)]] },
     { title: "Bot Hosting", icon: Bot, href: "/bot-hosting", price: bot.price, text: "Always-on Node.js, Python and Go bots.", specs: [["RAM", gb(bot.ram)], ["CPU", "50%"], ["NVMe", gb(bot.storage)]] },
     { title: "Web Hosting", icon: Globe, href: "/webhosting", price: web.price, text: "Websites and apps on the Pterodactyl panel.", specs: [["RAM", gb(web.ram)], ["CPU", "100%"], ["NVMe", gb(web.storage)]] },
     { title: "Cloud VPS", icon: Cloud, href: "/vps", price: vps.expectedSellingPrice, text: "Root KVM servers in five countries.", specs: [["RAM", vps.ram], ["vCores", String(vps.vCores)], ["NVMe", vps.storage]] },
