@@ -8,14 +8,7 @@ export default function Footer() {
       <div className="mx-auto grid max-w-6xl gap-8 px-4 pt-14 pb-8 sm:grid-cols-2 lg:grid-cols-5 sm:px-6">
         <div className="lg:col-span-1">
           <div className="flex items-center gap-2 text-[var(--ink)]">
-            <span className="relative inline-flex">
-              <img width="28" height="28" loading="lazy" decoding="async" src="/treemc-icon.png" alt="TreeMC" className="h-7 w-7 rounded-lg" />
-              <svg aria-hidden="true" viewBox="0 0 24 24" className="pointer-events-none absolute -top-2.5 -right-2 h-5 w-5 rotate-12 drop-shadow-sm">
-                <path d="M4 15 C6 7, 13 4, 19 8 L17 15 Z" fill="#dc2626" />
-                <rect x="3" y="14" width="16" height="3.5" rx="1.75" fill="#ffffff" />
-                <circle cx="19.5" cy="8.5" r="2.2" fill="#ffffff" />
-              </svg>
-            </span>
+            <img width="32" height="32" loading="lazy" decoding="async" src="/treemc-icon-xmas.png" alt="TreeMC" className="h-8 w-8 rounded-lg object-contain" />
             <span className="text-base font-extrabold tracking-tight">
               <span>Tree</span><span className="text-blue-600 dark:text-blue-400">MC</span>
             </span>
