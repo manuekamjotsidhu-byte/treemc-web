@@ -13,16 +13,6 @@ interface Flake {
   alpha: number;
 }
 
-const BULBS = Array.from({ length: 28 }, (_, i) => {
-  const colors = [
-    "bg-rose-500 shadow-rose-500/70",
-    "bg-emerald-400 shadow-emerald-400/70",
-    "bg-amber-400 shadow-amber-400/70",
-    "bg-sky-400 shadow-sky-400/70",
-  ];
-  return { id: i, cls: colors[i % colors.length], delay: `${(i % 4) * 0.45}s` };
-});
-
 export default function ChristmasEffects() {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const [enabled, setEnabled] = useState(true);
@@ -121,29 +111,11 @@ export default function ChristmasEffects() {
   return (
     <>
       {enabled && (
-        <>
-          <div
-            aria-hidden="true"
-            className="pointer-events-none fixed inset-x-0 top-0 z-[60] flex h-3 items-start justify-between overflow-hidden px-3"
-          >
-            <div className="pointer-events-none absolute inset-x-0 top-0 h-[1px] bg-slate-500/20" />
-            {BULBS.map((b, idx) => (
-              <span
-                key={b.id}
-                style={{ animationDelay: b.delay }}
-                className={`h-2 w-2 rounded-full shadow-[0_0_8px_1px] animate-pulse ${b.cls} ${
-                  idx % 2 === 1 ? "hidden sm:inline-block" : "inline-block"
-                }`}
-              />
-            ))}
-          </div>
-
-          <canvas
-            ref={canvasRef}
-            aria-hidden="true"
-            className="pointer-events-none fixed inset-0 z-40"
-          />
-        </>
+        <canvas
+          ref={canvasRef}
+          aria-hidden="true"
+          className="pointer-events-none fixed inset-0 z-40"
+        />
       )}
 
       <button
