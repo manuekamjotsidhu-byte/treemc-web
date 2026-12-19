@@ -3,37 +3,73 @@
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Bot, ChevronDown, Cloud, Cpu, Gamepad2, Globe, Menu, Monitor, Moon, Shield, Sun, X } from "lucide-react";
+import { Bot, ChevronDown, Cloud, Cpu, Gamepad2, Globe, LogIn, Menu, Monitor, Moon, Server, Shield, Sun, X } from "lucide-react";
 import { CurrencyCode, useCurrency } from "../context/CurrencyContext";
 
-const SERVICE_ITEMS = [
-  { href: "/game-hosting", label: "Game Hosting", desc: "Minecraft, Palworld, Rust, CS2, FiveM & more.", icon: Gamepad2 },
-  { href: "/game-hosting#minecraft", label: "Minecraft (Subcategory)", desc: "Java & Bedrock servers in India & Dubai.", icon: Gamepad2 },
-  { href: "/bot-hosting", label: "Bot Hosting", desc: "24/7 Discord bot runtimes & Lavalink.", icon: Bot },
-  { href: "/webhosting", label: "Web Hosting", desc: "Fast NVMe web hosting on Pterodactyl Panel.", icon: Globe },
-  { href: "/vps", label: "VPS Hosting", desc: "Intel Xeon, AMD EPYC & Ryzen across 5 countries.", icon: Cloud },
-  { href: "/vds-hosting", label: "VDS Hosting", desc: "Dedicated CPU cores in Noida & Delhi.", icon: Cpu },
-  { href: "/rdp-hosting", label: "Windows VPS (RDP)", desc: "Windows Remote Desktop with administrator access.", icon: Monitor },
-  { href: "/games", label: "Games & Software", desc: "Everything you can host.", icon: Gamepad2 },
-  { href: "/locations", label: "Locations", desc: "Where our servers are.", icon: Globe },
-  { href: "/support", label: "Support", desc: "Help center, tickets and Discord.", icon: Shield },
-];
+type NavItem = { href: string; label: string; desc: string; icon: React.ComponentType<{ className?: string }>; external?: boolean };
+type NavCategory = { id: "games" | "hosting" | "important" | "legal"; label: string; icon: React.ComponentType<{ className?: string }>; items: NavItem[] };
 
-const POLICY_ITEMS = [
-  { href: "/terms", label: "Terms of Service", desc: "Service agreement & billing rules" },
-  { href: "/privacy", label: "Privacy Policy", desc: "How we handle & secure your data" },
-  { href: "/refund-policy", label: "Refund Policy", desc: "Eligibility & refund conditions" },
-  { href: "/sla", label: "Uptime SLA", desc: "Uptime guarantee & credits" },
-  { href: "/aup", label: "Acceptable Use", desc: "Permitted workloads & rules" },
+const NAV_CATEGORIES: NavCategory[] = [
+  {
+    id: "games",
+    label: "Game Hosting",
+    icon: Gamepad2,
+    items: [
+      { href: "/game-hosting", label: "All Game Servers", desc: "Unified panel for every supported game.", icon: Gamepad2 },
+      { href: "/game-hosting#minecraft", label: "Minecraft", desc: "Java & Bedrock servers in India & Dubai.", icon: Gamepad2 },
+      { href: "/game-hosting#palworld", label: "Palworld", desc: "High-RAM SteamCMD survival servers.", icon: Gamepad2 },
+      { href: "/game-hosting#rust", label: "Rust", desc: "Oxide / uMod ready dedicated wipe nodes.", icon: Gamepad2 },
+      { href: "/game-hosting#fps", label: "CS2 & Source Games", desc: "CS2, CS:GO, GMod, TF2 & Left 4 Dead 2.", icon: Gamepad2 },
+      { href: "/game-hosting#survival", label: "Survival & Sandbox", desc: "Valheim, Terraria, Zomboid, V Rising & more.", icon: Gamepad2 },
+      { href: "/game-hosting#roleplay", label: "FiveM & Roleplay", desc: "GTA V FiveM RP and BeamMP servers.", icon: Gamepad2 },
+    ],
+  },
+  {
+    id: "hosting",
+    label: "Hosting Services",
+    icon: Server,
+    items: [
+      { href: "/vps", label: "Cloud VPS", desc: "Intel Xeon, AMD EPYC & Ryzen across 5 countries.", icon: Cloud },
+      { href: "/vds-hosting", label: "VDS Hosting", desc: "Dedicated CPU cores in Noida & Delhi.", icon: Cpu },
+      { href: "/rdp-hosting", label: "Windows VPS (RDP)", desc: "Windows Remote Desktop with admin access.", icon: Monitor },
+      { href: "/bot-hosting", label: "Bot Hosting", desc: "24/7 Discord bot runtimes & Lavalink.", icon: Bot },
+      { href: "/webhosting", label: "Web Hosting", desc: "Fast NVMe web hosting on Pterodactyl Panel.", icon: Globe },
+    ],
+  },
+  {
+    id: "important",
+    label: "Important",
+    icon: Globe,
+    items: [
+      { href: "/pricing", label: "Pricing", desc: "Compare plans across every category.", icon: Server },
+      { href: "/locations", label: "Locations", desc: "India, Dubai, Singapore, Germany, USA & Canada.", icon: Globe },
+      { href: "/games", label: "Games & Software", desc: "Browse all supported eggs and runtimes.", icon: Gamepad2 },
+      { href: "/guides", label: "Guides", desc: "Setup and optimization tutorials.", icon: Globe },
+      { href: "/blog", label: "Blog", desc: "Benchmarks, updates and hosting guides.", icon: Globe },
+      { href: "/support", label: "Support", desc: "Help center, tickets and Discord.", icon: Shield },
+      { href: "https://status.treemchost.pro", label: "Network Status", desc: "Live uptime and node monitoring.", icon: Server, external: true },
+    ],
+  },
+  {
+    id: "legal",
+    label: "Legal",
+    icon: Shield,
+    items: [
+      { href: "/terms", label: "Terms of Service", desc: "Service agreement & billing rules.", icon: Shield },
+      { href: "/privacy", label: "Privacy Policy", desc: "How we handle & secure your data.", icon: Shield },
+      { href: "/refund-policy", label: "Refund Policy", desc: "Eligibility & refund conditions.", icon: Shield },
+      { href: "/sla", label: "Uptime SLA", desc: "Uptime guarantee & credits.", icon: Shield },
+      { href: "/aup", label: "Acceptable Use", desc: "Permitted workloads & rules.", icon: Shield },
+    ],
+  },
 ];
 
 export default function Navbar() {
   const pathname = usePathname();
   const { currency, setCurrency, currencies, symbols } = useCurrency();
   const [open, setOpen] = useState(false);
-  const [mobServices, setMobServices] = useState(true);
-  const [mobPolicies, setMobPolicies] = useState(false);
-  const [activeDd, setActiveDd] = useState<"services" | "policies" | null>(null);
+  const [mobCat, setMobCat] = useState<NavCategory["id"] | null>("games");
+  const [activeDd, setActiveDd] = useState<NavCategory["id"] | null>(null);
   const [dark, setDark] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
@@ -76,88 +112,70 @@ export default function Navbar() {
         <nav className="hidden xl:flex items-center gap-0.5">
           <Link href="/" className={navLinkCls("/")}>Home</Link>
 
-          <div
-            className="relative"
-            onMouseEnter={() => setActiveDd("services")}
-            onMouseLeave={() => setActiveDd(null)}
-          >
-            <button
-              type="button"
-              onClick={() => setActiveDd((v) => (v === "services" ? null : "services"))}
-              className="inline-flex items-center gap-1 rounded-full px-3 py-1.5 text-sm font-medium text-[var(--muted)] transition hover:text-[var(--ink)]"
-            >
-              Services <ChevronDown className={`h-3.5 w-3.5 transition-transform ${activeDd === "services" ? "rotate-180" : ""}`} />
-            </button>
+          {NAV_CATEGORIES.map((cat) => {
+            const CatIcon = cat.icon;
+            const isOpen = activeDd === cat.id;
+            return (
+              <div
+                key={cat.id}
+                className="relative"
+                onMouseEnter={() => setActiveDd(cat.id)}
+                onMouseLeave={() => setActiveDd(null)}
+              >
+                <button
+                  type="button"
+                  onClick={() => setActiveDd((v) => (v === cat.id ? null : cat.id))}
+                  className="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-medium text-[var(--muted)] transition hover:text-[var(--ink)] whitespace-nowrap"
+                >
+                  <CatIcon className="h-3.5 w-3.5 text-blue-600 dark:text-blue-400" />
+                  {cat.label}
+                  <ChevronDown className={`h-3.5 w-3.5 transition-transform ${isOpen ? "rotate-180" : ""}`} />
+                </button>
 
-            {activeDd === "services" && (
-              <div className="absolute left-0 top-full pt-2.5 w-[540px] animate-[fadeDown_0.16s_ease-out]">
-                <div className="card-clean grid grid-cols-2 gap-1.5 rounded-3xl p-3 shadow-2xl">
-                  {SERVICE_ITEMS.map((item) => {
-                    const Icon = item.icon;
-                    return (
-                      <Link
-                        key={item.href}
-                        href={item.href}
-                        onClick={() => setActiveDd(null)}
-                        className="group flex items-start gap-3 rounded-2xl p-3 transition hover:bg-slate-900/5 dark:hover:bg-white/5"
-                      >
-                        <div className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-slate-900/5 text-blue-600 transition group-hover:bg-[var(--lime)] group-hover:text-[var(--lime-ink)] dark:bg-white/10 dark:text-blue-400">
-                          <Icon className="h-4 w-4" />
-                        </div>
-                        <div>
-                          <div className="text-xs font-bold text-[var(--ink)]">{item.label}</div>
-                          <div className="mt-0.5 text-[11px] leading-snug text-[var(--muted)]">{item.desc}</div>
-                        </div>
-                      </Link>
-                    );
-                  })}
-                </div>
+                {isOpen && (
+                  <div className={`absolute ${cat.id === "legal" ? "right-0" : "left-0"} top-full pt-2.5 ${cat.items.length > 5 ? "w-[540px]" : "w-80"} animate-[fadeDown_0.16s_ease-out]`}>
+                    <div className={`card-clean grid ${cat.items.length > 5 ? "grid-cols-2" : "grid-cols-1"} gap-1.5 rounded-3xl p-3 shadow-2xl`}>
+                      {cat.items.map((item) => {
+                        const Icon = item.icon;
+                        const inner = (
+                          <>
+                            <div className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-slate-900/5 text-blue-600 transition group-hover:bg-[var(--lime)] group-hover:text-[var(--lime-ink)] dark:bg-white/10 dark:text-blue-400">
+                              <Icon className="h-4 w-4" />
+                            </div>
+                            <div>
+                              <div className="text-xs font-bold text-[var(--ink)]">{item.label}</div>
+                              <div className="mt-0.5 text-[11px] leading-snug text-[var(--muted)]">{item.desc}</div>
+                            </div>
+                          </>
+                        );
+                        return item.external ? (
+                          <a
+                            key={item.href}
+                            href={item.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            onClick={() => setActiveDd(null)}
+                            className="group flex items-start gap-3 rounded-2xl p-2.5 transition hover:bg-slate-900/5 dark:hover:bg-white/5"
+                          >
+                            {inner}
+                          </a>
+                        ) : (
+                          <Link
+                            key={item.href}
+                            href={item.href}
+                            onClick={() => setActiveDd(null)}
+                            className="group flex items-start gap-3 rounded-2xl p-2.5 transition hover:bg-slate-900/5 dark:hover:bg-white/5"
+                          >
+                            {inner}
+                          </Link>
+                        );
+                      })}
+                    </div>
+                  </div>
+                )}
               </div>
-            )}
-          </div>
-
-          <Link href="/game-hosting" className={navLinkCls("/game-hosting")}>Games</Link>
-          <Link href="/vps" className={navLinkCls("/vps")}>VPS</Link>
-          <Link href="/pricing" className={navLinkCls("/pricing")}>Pricing</Link>
-          <Link href="/blog" className={navLinkCls("/blog")}>Blog</Link>
-          <Link href="/guides" className={navLinkCls("/guides")}>Guides</Link>
-
-          <div
-            className="relative"
-            onMouseEnter={() => setActiveDd("policies")}
-            onMouseLeave={() => setActiveDd(null)}
-          >
-            <button
-              type="button"
-              onClick={() => setActiveDd((v) => (v === "policies" ? null : "policies"))}
-              className="inline-flex items-center gap-1 rounded-full px-3 py-1.5 text-sm font-medium text-[var(--muted)] transition hover:text-[var(--ink)]"
-            >
-              Policies <ChevronDown className={`h-3.5 w-3.5 transition-transform ${activeDd === "policies" ? "rotate-180" : ""}`} />
-            </button>
-
-            {activeDd === "policies" && (
-              <div className="absolute right-0 top-full pt-2.5 w-72 animate-[fadeDown_0.16s_ease-out]">
-                <div className="card-clean space-y-1 rounded-3xl p-2.5 shadow-2xl">
-                  {POLICY_ITEMS.map((item) => (
-                    <Link
-                      key={item.href}
-                      href={item.href}
-                      onClick={() => setActiveDd(null)}
-                      className="group flex items-start gap-3 rounded-2xl p-2.5 transition hover:bg-slate-900/5 dark:hover:bg-white/5"
-                    >
-                      <div className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-slate-900/5 text-blue-600 transition group-hover:bg-[var(--lime)] group-hover:text-[var(--lime-ink)] dark:bg-white/10 dark:text-blue-400">
-                        <Shield className="h-3.5 w-3.5" />
-                      </div>
-                      <div>
-                        <div className="text-xs font-bold text-[var(--ink)]">{item.label}</div>
-                        <div className="text-[11px] text-[var(--muted)]">{item.desc}</div>
-                      </div>
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            )}
-          </div>
+            );
+          })}
         </nav>
 
         <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
@@ -189,18 +207,10 @@ export default function Navbar() {
             href="https://billing.treemchost.pro"
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden sm:inline-flex rounded-full px-3 py-1.5 text-xs font-semibold text-[var(--muted)] hover:text-[var(--ink)]"
+            className="hidden sm:inline-flex items-center gap-1.5 rounded-full bg-slate-900 px-4 py-1.5 text-xs font-semibold text-white transition hover:bg-slate-800 dark:bg-white dark:text-slate-950"
           >
-            Log in
-          </a>
-
-          <a
-            href="https://discord.gg/wbH8ZVAsYg"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hidden sm:inline-flex rounded-full bg-slate-900 px-4 py-1.5 text-xs font-semibold text-white transition hover:bg-slate-800 dark:bg-white dark:text-slate-950"
-          >
-            Join Discord
+            <LogIn className="h-3.5 w-3.5" />
+            Client Login
           </a>
 
           <button
@@ -216,76 +226,87 @@ export default function Navbar() {
       </header>
 
       {open && (
-        <div className="mx-auto mt-2 max-h-[78dvh] max-w-6xl overflow-y-auto rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-2xl xl:hidden animate-[fadeDown_0.16s_ease-out]">
-          <div className="space-y-2">
-            {/* Collapsible Services */}
-            <div className="rounded-2xl border border-[var(--border)] bg-[var(--bg)] p-2">
-              <button
-                type="button"
-                onClick={() => setMobServices((v) => !v)}
-                className="flex min-h-[44px] w-full items-center justify-between px-2 py-1.5 text-xs font-bold uppercase tracking-wider text-[var(--muted)]"
-              >
-                <span>Services</span>
-                <ChevronDown className={`h-4 w-4 transition-transform ${mobServices ? "rotate-180" : ""}`} />
-              </button>
-              {mobServices && (
-                <div className="mt-1.5 grid grid-cols-1 gap-1 sm:grid-cols-2">
-                  {SERVICE_ITEMS.map((l) => {
-                    const Icon = l.icon;
-                    return (
-                      <Link
-                        key={l.href}
-                        href={l.href}
-                        onClick={() => setOpen(false)}
-                        className="flex min-h-[44px] items-center gap-2.5 rounded-xl px-2.5 py-2 text-xs font-semibold hover:bg-slate-500/10"
-                      >
-                        <Icon className="h-3.5 w-3.5 text-blue-600 dark:text-blue-400" />
-                        <span>{l.label}</span>
-                      </Link>
-                    );
-                  })}
+        <div className="mx-auto mt-2 max-h-[82dvh] max-w-6xl overflow-y-auto rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-2xl xl:hidden animate-[fadeDown_0.16s_ease-out]">
+          <div className="divide-y divide-[var(--border)]">
+            {NAV_CATEGORIES.map((cat) => {
+              const CatIcon = cat.icon;
+              const isOpen = mobCat === cat.id;
+              return (
+                <div key={cat.id} className="py-1.5 first:pt-0 last:pb-0">
+                  <button
+                    type="button"
+                    onClick={() => setMobCat((v) => (v === cat.id ? null : cat.id))}
+                    className="flex min-h-[46px] w-full items-center justify-between px-2 py-2 text-xs font-bold uppercase tracking-wider text-[var(--ink)]"
+                  >
+                    <span className="flex items-center gap-3">
+                      <CatIcon className="h-4 w-4 text-blue-600 dark:text-blue-400" />
+                      {cat.label}
+                    </span>
+                    <ChevronDown className={`h-4 w-4 text-[var(--muted)] transition-transform ${isOpen ? "rotate-180" : ""}`} />
+                  </button>
+                  {isOpen && (
+                    <div className="mt-1 mb-2 grid grid-cols-1 gap-1 pl-2 sm:grid-cols-2">
+                      {cat.items.map((item) => {
+                        const Icon = item.icon;
+                        return item.external ? (
+                          <a
+                            key={item.href}
+                            href={item.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            onClick={() => setOpen(false)}
+                            className="flex min-h-[42px] items-center gap-2.5 rounded-xl px-2.5 py-2 text-xs font-semibold text-[var(--muted)] hover:bg-slate-500/10 hover:text-[var(--ink)]"
+                          >
+                            <Icon className="h-3.5 w-3.5 text-blue-600 dark:text-blue-400" />
+                            <span>{item.label}</span>
+                          </a>
+                        ) : (
+                          <Link
+                            key={item.href}
+                            href={item.href}
+                            onClick={() => setOpen(false)}
+                            className="flex min-h-[42px] items-center gap-2.5 rounded-xl px-2.5 py-2 text-xs font-semibold text-[var(--muted)] hover:bg-slate-500/10 hover:text-[var(--ink)]"
+                          >
+                            <Icon className="h-3.5 w-3.5 text-blue-600 dark:text-blue-400" />
+                            <span>{item.label}</span>
+                          </Link>
+                        );
+                      })}
+                    </div>
+                  )}
                 </div>
-              )}
-            </div>
+              );
+            })}
+          </div>
 
-            {/* Direct links */}
-            <div className="grid grid-cols-3 gap-1.5">
-              <Link href="/pricing" onClick={() => setOpen(false)} className="flex min-h-[44px] items-center justify-center rounded-xl border border-[var(--border)] bg-[var(--bg)] py-2 text-center text-xs font-semibold">Pricing</Link>
-              <Link href="/blog" onClick={() => setOpen(false)} className="flex min-h-[44px] items-center justify-center rounded-xl border border-[var(--border)] bg-[var(--bg)] py-2 text-center text-xs font-semibold">Blog</Link>
-              <Link href="/guides" onClick={() => setOpen(false)} className="flex min-h-[44px] items-center justify-center rounded-xl border border-[var(--border)] bg-[var(--bg)] py-2 text-center text-xs font-semibold">Guides</Link>
-            </div>
-
-            {/* Collapsible Policies */}
-            <div className="rounded-2xl border border-[var(--border)] bg-[var(--bg)] p-2">
+          <div className="mt-4 flex flex-wrap gap-2 border-t border-[var(--border)] pt-4">
+            {currencies.map((c) => (
               <button
+                key={c}
                 type="button"
-                onClick={() => setMobPolicies((v) => !v)}
-                className="flex min-h-[44px] w-full items-center justify-between px-2 py-1.5 text-xs font-bold uppercase tracking-wider text-[var(--muted)]"
+                onClick={() => setCurrency(c)}
+                className={`inline-flex min-h-[40px] items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-bold transition ${
+                  currency === c
+                    ? "bg-blue-600/15 text-blue-600 border border-blue-500/40 dark:text-blue-400"
+                    : "border border-[var(--border)] bg-[var(--bg)] text-[var(--muted)]"
+                }`}
               >
-                <span>Policies</span>
-                <ChevronDown className={`h-4 w-4 transition-transform ${mobPolicies ? "rotate-180" : ""}`} />
+                <span>{symbols[c].trim()}</span>
+                <span>{c}</span>
               </button>
-              {mobPolicies && (
-                <div className="mt-1.5 grid grid-cols-1 gap-1 sm:grid-cols-2">
-                  {POLICY_ITEMS.map((p) => (
-                    <Link
-                      key={p.href}
-                      href={p.href}
-                      onClick={() => setOpen(false)}
-                      className="flex min-h-[44px] items-center gap-2.5 rounded-xl px-2.5 py-2 text-xs font-semibold hover:bg-slate-500/10"
-                    >
-                      <Shield className="h-3.5 w-3.5 text-blue-600 dark:text-blue-400" />
-                      <span>{p.label}</span>
-                    </Link>
-                  ))}
-                </div>
-              )}
-            </div>
+            ))}
+          </div>
 
-            <div className="flex gap-2 pt-1">
-              <a href="https://billing.treemchost.pro" target="_blank" rel="noopener noreferrer" className="flex min-h-[44px] flex-1 items-center justify-center rounded-full border border-[var(--border)] py-2.5 text-center text-xs font-semibold">Log in</a>
-              <a href="https://discord.gg/wbH8ZVAsYg" target="_blank" rel="noopener noreferrer" className="btn-lime flex min-h-[44px] flex-1 items-center justify-center rounded-full py-2.5 text-center text-xs font-bold">Join Discord</a>
-            </div>
+          <div className="mt-4 flex gap-2">
+            <a
+              href="https://billing.treemchost.pro"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-lime flex min-h-[46px] flex-1 items-center justify-center gap-2 rounded-2xl py-2.5 text-xs font-bold"
+            >
+              <LogIn className="h-4 w-4" />
+              Client Login
+            </a>
           </div>
         </div>
       )}
