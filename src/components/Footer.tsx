@@ -13,9 +13,6 @@ export default function Footer() {
               <span>Tree</span><span className="text-blue-600 dark:text-blue-400">MC</span>
             </span>
           </div>
-          <p className="mt-2 inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-700 dark:text-emerald-300">
-            Happy Holidays · 15% off annual plans
-          </p>
           <p className="mt-3 text-xs leading-relaxed">
             Minecraft, game, bot and web hosting, Cloud VPS and Windows RDP across India, Singapore, Germany, USA, Canada, and Dubai.
           </p>
