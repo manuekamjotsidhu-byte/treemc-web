@@ -107,7 +107,7 @@ export default function GameDetailClient({ game }: { game: GameEntry }) {
                   ["cpu", "CPU", formatCpuSpec(p.cpu, p.cpuModel)],
                   ["storage", "Storage", p.storage],
                   p.backups !== undefined
-                    ? ["shield", "Backups", `${p.backups} Backups`]
+                    ? ["shield", "Backups", p.backups === 1 ? "1 Backup" : `${p.backups} Backups`]
                     : ["shield", "Protection", "DDoS Protection"],
                 ]}
               />

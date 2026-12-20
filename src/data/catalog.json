@@ -1478,7 +1478,7 @@
         "ram": "2 GB",
         "cpu": "100% vCPU",
         "nvme": "8 GB NVMe",
-        "backups": 3
+        "backups": 1
       },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-intel/mc-dubai-intel-mc-sprout"
     },
@@ -1489,12 +1489,12 @@
       "ram": "3 GB",
       "cpu": "100% vCPU",
       "nvme": "12 GB NVMe",
-      "backups": 1,
+      "backups": 2,
       "india": {
         "ram": "4 GB",
         "cpu": "150% vCPU",
         "nvme": "15 GB NVMe",
-        "backups": 3
+        "backups": 2
       },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-intel/mc-dubai-intel-mc-acorn"
     },
@@ -1505,7 +1505,7 @@
       "ram": "4 GB",
       "cpu": "150% vCPU",
       "nvme": "15 GB NVMe",
-      "backups": 1,
+      "backups": 3,
       "india": {
         "ram": "6 GB",
         "cpu": "200% vCPU",
@@ -1521,12 +1521,12 @@
       "ram": "5 GB",
       "cpu": "150% vCPU",
       "nvme": "20 GB NVMe",
-      "backups": 2,
+      "backups": 4,
       "india": {
         "ram": "8 GB",
         "cpu": "250% vCPU",
         "nvme": "30 GB NVMe",
-        "backups": 3
+        "backups": 4
       },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-intel/mc-dubai-intel-mc-shrub"
     },
@@ -1537,12 +1537,12 @@
       "ram": "6 GB",
       "cpu": "200% vCPU",
       "nvme": "25 GB NVMe",
-      "backups": 2,
+      "backups": 5,
       "india": {
         "ram": "10 GB",
         "cpu": "300% vCPU",
         "nvme": "40 GB NVMe",
-        "backups": 3
+        "backups": 5
       },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-intel/mc-dubai-intel-mc-birch"
     },
@@ -1553,13 +1553,13 @@
       "ram": "8 GB",
       "cpu": "250% vCPU",
       "nvme": "30 GB NVMe",
-      "backups": 2,
+      "backups": 6,
       "popular": true,
       "india": {
         "ram": "12 GB",
         "cpu": "350% vCPU",
         "nvme": "45 GB NVMe",
-        "backups": 3
+        "backups": 6
       },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-intel/mc-dubai-intel-mc-grove"
     },
@@ -1570,12 +1570,12 @@
       "ram": "12 GB",
       "cpu": "350% vCPU",
       "nvme": "45 GB NVMe",
-      "backups": 3,
+      "backups": 7,
       "india": {
         "ram": "16 GB",
         "cpu": "400% vCPU",
         "nvme": "60 GB NVMe",
-        "backups": 3
+        "backups": 7
       },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-intel/mc-dubai-intel-mc-forest"
     },
@@ -1586,12 +1586,12 @@
       "ram": "16 GB",
       "cpu": "400% vCPU",
       "nvme": "55 GB NVMe",
-      "backups": 4,
+      "backups": 8,
       "india": {
         "ram": "20 GB",
         "cpu": "500% vCPU",
         "nvme": "75 GB NVMe",
-        "backups": 4
+        "backups": 8
       },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-intel/mc-dubai-intel-mc-canopy"
     },
@@ -1602,12 +1602,12 @@
       "ram": "24 GB",
       "cpu": "600% vCPU",
       "nvme": "85 GB NVMe",
-      "backups": 5,
+      "backups": 9,
       "india": {
         "ram": "24 GB",
         "cpu": "600% vCPU",
         "nvme": "90 GB NVMe",
-        "backups": 5
+        "backups": 9
       },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-intel/mc-dubai-intel-mc-redwood"
     },
@@ -1618,12 +1618,12 @@
       "ram": "32 GB",
       "cpu": "800% vCPU",
       "nvme": "105 GB NVMe",
-      "backups": 6,
+      "backups": 10,
       "india": {
         "ram": "32 GB",
         "cpu": "800% vCPU",
         "nvme": "120 GB NVMe",
-        "backups": 6
+        "backups": 10
       },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-intel/mc-dubai-intel-mc-titan-oak"
     }
@@ -1636,12 +1636,12 @@
       "ram": "2 GB",
       "cpu": "100% vCPU",
       "nvme": "12 GB NVMe",
-      "backups": 2,
+      "backups": 1,
       "india": {
         "ram": "2 GB",
         "cpu": "100% vCPU",
         "nvme": "12 GB NVMe",
-        "backups": 3
+        "backups": 1
       },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-epyc/mc-dubai-epyc-mc-ember"
     },
@@ -1657,7 +1657,7 @@
         "ram": "4 GB",
         "cpu": "150% vCPU",
         "nvme": "15 GB NVMe",
-        "backups": 3
+        "backups": 2
       },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-epyc/mc-dubai-epyc-mc-flare"
     },
@@ -1668,7 +1668,7 @@
       "ram": "4 GB",
       "cpu": "150% vCPU",
       "nvme": "20 GB NVMe",
-      "backups": 2,
+      "backups": 3,
       "india": {
         "ram": "6 GB",
         "cpu": "200% vCPU",
@@ -1684,12 +1684,12 @@
       "ram": "6 GB",
       "cpu": "200% vCPU",
       "nvme": "25 GB NVMe",
-      "backups": 3,
+      "backups": 4,
       "india": {
         "ram": "8 GB",
         "cpu": "250% vCPU",
         "nvme": "30 GB NVMe",
-        "backups": 3
+        "backups": 4
       },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-epyc/mc-dubai-epyc-mc-pulse"
     },
@@ -1700,13 +1700,13 @@
       "ram": "8 GB",
       "cpu": "250% vCPU",
       "nvme": "35 GB NVMe",
-      "backups": 3,
+      "backups": 5,
       "popular": true,
       "india": {
         "ram": "12 GB",
         "cpu": "300% vCPU",
         "nvme": "45 GB NVMe",
-        "backups": 3
+        "backups": 5
       },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-epyc/mc-dubai-epyc-mc-surge"
     },
@@ -1717,12 +1717,12 @@
       "ram": "12 GB",
       "cpu": "350% vCPU",
       "nvme": "50 GB NVMe",
-      "backups": 4,
+      "backups": 6,
       "india": {
         "ram": "16 GB",
         "cpu": "400% vCPU",
         "nvme": "60 GB NVMe",
-        "backups": 4
+        "backups": 6
       },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-epyc/mc-dubai-epyc-mc-storm"
     },
@@ -1733,12 +1733,12 @@
       "ram": "16 GB",
       "cpu": "400% vCPU",
       "nvme": "65 GB NVMe",
-      "backups": 5,
+      "backups": 7,
       "india": {
         "ram": "24 GB",
         "cpu": "500% vCPU",
         "nvme": "75 GB NVMe",
-        "backups": 5
+        "backups": 7
       },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-epyc/mc-dubai-epyc-mc-blaze"
     },
@@ -1749,12 +1749,12 @@
       "ram": "24 GB",
       "cpu": "600% vCPU",
       "nvme": "95 GB NVMe",
-      "backups": 6,
+      "backups": 8,
       "india": {
         "ram": "32 GB",
         "cpu": "600% vCPU",
         "nvme": "95 GB NVMe",
-        "backups": 6
+        "backups": 8
       },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-epyc/mc-dubai-epyc-mc-supernova"
     },
@@ -1765,12 +1765,12 @@
       "ram": "32 GB",
       "cpu": "800% vCPU",
       "nvme": "120 GB NVMe",
-      "backups": 8,
+      "backups": 9,
       "india": {
         "ram": "48 GB",
         "cpu": "800% vCPU",
         "nvme": "120 GB NVMe",
-        "backups": 8
+        "backups": 9
       },
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-dubai-epyc/mc-dubai-epyc-mc-titan"
     }
@@ -2331,7 +2331,7 @@
       "ram": "2 GB",
       "cpu": "100% vCPU",
       "nvme": "12 GB NVMe",
-      "backups": 3,
+      "backups": 1,
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-india-ryzen/mc-delhi-ryzen-ember"
     },
     {
@@ -2341,7 +2341,7 @@
       "ram": "4 GB",
       "cpu": "150% vCPU",
       "nvme": "15 GB NVMe",
-      "backups": 3,
+      "backups": 2,
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-india-ryzen/mc-delhi-ryzen-flare"
     },
     {
@@ -2361,7 +2361,7 @@
       "ram": "8 GB",
       "cpu": "250% vCPU",
       "nvme": "30 GB NVMe",
-      "backups": 3,
+      "backups": 4,
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-india-ryzen/mc-delhi-ryzen-pulse"
     },
     {
@@ -2371,7 +2371,7 @@
       "ram": "12 GB",
       "cpu": "300% vCPU",
       "nvme": "45 GB NVMe",
-      "backups": 3,
+      "backups": 5,
       "popular": true,
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-india-ryzen/mc-delhi-ryzen-surge"
     },
@@ -2382,7 +2382,7 @@
       "ram": "16 GB",
       "cpu": "400% vCPU",
       "nvme": "60 GB NVMe",
-      "backups": 4,
+      "backups": 6,
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-india-ryzen/mc-delhi-ryzen-storm"
     },
     {
@@ -2392,7 +2392,7 @@
       "ram": "24 GB",
       "cpu": "500% vCPU",
       "nvme": "75 GB NVMe",
-      "backups": 5,
+      "backups": 7,
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-india-ryzen/mc-delhi-ryzen-blaze"
     },
     {
@@ -2402,7 +2402,7 @@
       "ram": "32 GB",
       "cpu": "600% vCPU",
       "nvme": "95 GB NVMe",
-      "backups": 6,
+      "backups": 8,
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-india-ryzen/mc-delhi-ryzen-supernova"
     },
     {
@@ -2412,7 +2412,7 @@
       "ram": "48 GB",
       "cpu": "800% vCPU",
       "nvme": "120 GB NVMe",
-      "backups": 8,
+      "backups": 9,
       "billingUrl": "https://billing.treemchost.pro/products/minecraft-india-ryzen/mc-delhi-ryzen-titan"
     }
   ],

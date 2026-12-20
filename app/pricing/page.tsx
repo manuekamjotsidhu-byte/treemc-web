@@ -117,7 +117,7 @@ const COMMON_PLANS: {
       { icon: "cpu", text: "100% vCPU (Intel® Xeon®)" },
       { icon: "ram", text: "2 GB RAM" },
       { icon: "storage", text: "8 GB NVMe SSD" },
-      { icon: "network", text: "3 Backups" },
+      { icon: "network", text: "1 Backup" },
       { icon: "shield", text: "DDoS Protection" },
       { icon: "runtime", text: "Pterodactyl Panel + SFTP" },
     ],
@@ -353,7 +353,7 @@ export default function PricingPage() {
                     { icon: "cpu", text: p.cpu },
                     { icon: "ram", text: `${p.ram} RAM` },
                     { icon: "storage", text: p.nvme },
-                    { icon: "network", text: `${p.backups} Backups` },
+                    { icon: "network", text: p.backups === 1 ? "1 Backup" : `${p.backups} Backups` },
                     { icon: "shield", text: "DDoS Protection" },
                   ]}
                 />
