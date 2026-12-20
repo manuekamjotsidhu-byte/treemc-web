@@ -1,6 +1,6 @@
 import catalog from "./catalog.json";
 import gamePlans from "./game-plans.json";
-import { orderUrl } from "../lib/order";
+import { inRegion, orderUrl } from "../lib/order";
 
 export type Platform = "PC" | "Mobile" | "Console";
 export type GameType = "minecraft" | "survival" | "fps" | "roleplay";
@@ -15,6 +15,8 @@ export interface GamePlanCard {
   cpu: string;
   cpuModel?: string;
   location?: string;
+  country?: string;
+  backups?: number;
   storage: string;
   extra?: string;
   url: string;
@@ -68,7 +70,25 @@ export const GAMES_CATALOG: GameEntry[] = [
     popularity: 100,
     guideSlug: "setup-geysermc-java-bedrock-crossplay",
     features: ["Paper, Purpur, Fabric, Forge, Velocity & Bedrock", "1-click plugin & modpack installer", "Automated backups & SFTP", "Sub-user permissions & DDoS protection"],
-    plans: [], // Rendered with full region + CPU selector on /game-hosting/minecraft
+    plans: [
+      ...(catalog.mcBudget as any[]).map((p) => {
+        const ind = inRegion(p, "India");
+        return { id: `${p.id}-in-xeon`, name: ind.name, badge: "Noida, India", subtitle: "Java & Bedrock", price: ind.price, ram: ind.ram, cpu: ind.cpu, cpuModel: "Intel Xeon", location: "Noida, India", country: "India", backups: ind.backups, storage: ind.nvme, url: orderUrl(p, "India") };
+      }),
+      ...(catalog.mcPerf as any[]).map((p) => {
+        const ind = inRegion(p, "India");
+        return { id: `${p.id}-in-epyc`, name: ind.name, badge: "Delhi, India", subtitle: "Java & Bedrock", price: ind.price, ram: ind.ram, cpu: ind.cpu, cpuModel: "AMD EPYC", location: "Delhi, India", country: "India", backups: ind.backups, storage: ind.nvme, url: orderUrl(p, "India") };
+      }),
+      ...(catalog.mcRyzen as any[]).map((p) => ({
+        id: `${p.id}-in-ryzen`, name: p.name, badge: "Delhi, India", subtitle: "Java & Bedrock", price: p.price, ram: p.ram, cpu: p.cpu, cpuModel: "Ryzen 9 9950X", location: "Delhi, India", country: "India", backups: p.backups, storage: p.nvme, url: orderUrl(p, "India"),
+      })),
+      ...(catalog.mcBudget as any[]).map((p) => ({
+        id: `${p.id}-ae-xeon`, name: p.name, badge: "Dubai, UAE", subtitle: "Java & Bedrock", price: p.price, ram: p.ram, cpu: p.cpu, cpuModel: "Intel Xeon", location: "Dubai, UAE", country: "Dubai", backups: p.backups, storage: p.nvme, url: orderUrl(p, "Dubai"),
+      })),
+      ...(catalog.mcPerf as any[]).map((p) => ({
+        id: `${p.id}-ae-epyc`, name: p.name, badge: "Dubai, UAE", subtitle: "Java & Bedrock", price: p.price, ram: p.ram, cpu: p.cpu, cpuModel: "AMD EPYC", location: "Dubai, UAE", country: "Dubai", backups: p.backups, storage: p.nvme, url: orderUrl(p, "Dubai"),
+      })),
+    ],
   },
   {
     id: "fivem",
