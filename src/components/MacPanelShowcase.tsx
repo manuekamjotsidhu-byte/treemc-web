@@ -207,7 +207,7 @@ export default function MacPanelShowcase() {
           <div className="mt-3 space-y-2.5 text-xs">
             {[
               { title: "L7 DDoS Shield", sub: "Always-on mitigation", time: "Active", icon: ShieldCheck },
-              { title: "Offsite Snapshot", sub: "NVMe Sync · 4.2 GB", time: "4m", icon: HardDrive },
+              { title: "Automated Snapshot", sub: "NVMe Sync · 4.2 GB", time: "4m", icon: HardDrive },
               { title: "Auto-Failover", sub: "Noida-02 · Healthy", time: "Live", icon: Activity },
             ].map((ev) => {
               const Icon = ev.icon;

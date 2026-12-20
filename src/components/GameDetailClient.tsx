@@ -126,7 +126,7 @@ export default function GameDetailClient({ game }: { game: GameEntry }) {
                 </div>
                 <p className="mt-0.5 text-xs text-[var(--muted)]">Java &amp; Bedrock</p>
                 <p className="mt-3 text-3xl font-extrabold">{formatPrice(p.price)}<span className="text-xs font-normal text-[var(--muted)]">/month</span></p>
-                <PlanSpecs specs={[["ram", "Memory", p.ram], ["cpu", "CPU", p.cpu], ["storage", "Storage", p.nvme], ["shield", "Backups", `${p.backups} Offsite Backups`]]} />
+                <PlanSpecs specs={[["ram", "Memory", p.ram], ["cpu", "CPU", p.cpu], ["storage", "Storage", p.nvme], ["shield", "Backups", `${p.backups} Backups`]]} />
                 <a href={orderUrl(p, mcRegion)} target="_blank" rel="noopener noreferrer" className="btn-lime mt-5 block rounded-xl py-2.5 text-center text-xs font-bold">Order Now ↗</a>
               </div>
             ))}

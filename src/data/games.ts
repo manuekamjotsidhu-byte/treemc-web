@@ -64,7 +64,7 @@ export const GAMES_CATALOG: GameEntry[] = [
     startingPrice: 89,
     popularity: 100,
     guideSlug: "setup-geysermc-java-bedrock-crossplay",
-    features: ["Paper, Purpur, Fabric, Forge, Velocity & Bedrock", "1-click plugin & modpack installer", "Automated offsite backups & SFTP", "Sub-user permissions & DDoS protection"],
+    features: ["Paper, Purpur, Fabric, Forge, Velocity & Bedrock", "1-click plugin & modpack installer", "Automated backups & SFTP", "Sub-user permissions & DDoS protection"],
     plans: [], // Rendered with full region + CPU selector on /game-hosting/minecraft
   },
   {
