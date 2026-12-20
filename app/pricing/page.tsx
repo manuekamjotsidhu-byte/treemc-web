@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { Check } from "lucide-react";
 import PlanSpecs from "../../src/components/PlanSpecs";
+import PlanSelectorGrid, { formatCpuSpec } from "../../src/components/PlanSelectorGrid";
 import { inRegion, orderUrl } from "../../src/lib/order";
 import catalog from "../../src/data/catalog.json";
 import { useCurrency } from "../../src/context/CurrencyContext";
@@ -361,8 +362,10 @@ export default function PricingPage() {
           )}
 
           {gameSub === "palworld" && (
-            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-              {(catalog.palworldPlans as any[]).map((p) => (
+            <PlanSelectorGrid
+              plans={catalog.palworldPlans as any[]}
+              gridClassName="grid gap-5 sm:grid-cols-2 lg:grid-cols-4"
+              renderCard={(p: any) => (
                 <PricingPlanCard
                   key={p.id}
                   name={p.name}
@@ -371,19 +374,21 @@ export default function PricingPage() {
                   href={orderUrl(p)}
                   price={p.price}
                   specs={[
-                    { icon: "cpu", text: p.cpu.includes(p.cpuModel) ? p.cpu : `${p.cpu} · ${p.cpuModel}` },
+                    { icon: "cpu", text: formatCpuSpec(p.cpu, p.cpuModel) },
                     { icon: "ram", text: p.ram },
                     { icon: "storage", text: p.storage },
                     { icon: "shield", text: "DDoS Protection" },
                   ]}
                 />
-              ))}
-            </div>
+              )}
+            />
           )}
 
           {gameSub === "rust" && (
-            <div className="grid gap-5 sm:grid-cols-2">
-              {(catalog.rustPlans as any[]).map((p) => (
+            <PlanSelectorGrid
+              plans={catalog.rustPlans as any[]}
+              gridClassName="grid gap-5 sm:grid-cols-2"
+              renderCard={(p: any) => (
                 <PricingPlanCard
                   key={p.id}
                   name={p.name}
@@ -392,19 +397,21 @@ export default function PricingPage() {
                   href={orderUrl(p)}
                   price={p.price}
                   specs={[
-                    { icon: "cpu", text: p.cpu.includes(p.cpuModel) ? p.cpu : `${p.cpu} · ${p.cpuModel}` },
+                    { icon: "cpu", text: formatCpuSpec(p.cpu, p.cpuModel) },
                     { icon: "ram", text: p.ram },
                     { icon: "storage", text: p.storage },
                     { icon: "shield", text: "DDoS Protection" },
                   ]}
                 />
-              ))}
-            </div>
+              )}
+            />
           )}
 
           {gameSub === "fps" && (
-            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-              {(catalog.fpsPlans as any[]).map((p) => (
+            <PlanSelectorGrid
+              plans={catalog.fpsPlans as any[]}
+              gridClassName="grid gap-5 sm:grid-cols-2 lg:grid-cols-3"
+              renderCard={(p: any) => (
                 <PricingPlanCard
                   key={p.id}
                   name={p.name}
@@ -413,19 +420,21 @@ export default function PricingPage() {
                   href={orderUrl(p)}
                   price={p.price}
                   specs={[
-                    { icon: "cpu", text: p.cpu.includes(p.cpuModel) ? p.cpu : `${p.cpu} · ${p.cpuModel}` },
+                    { icon: "cpu", text: formatCpuSpec(p.cpu, p.cpuModel) },
                     { icon: "ram", text: p.ram },
                     { icon: "storage", text: p.storage },
                     { icon: "shield", text: "DDoS Protection" },
                   ]}
                 />
-              ))}
-            </div>
+              )}
+            />
           )}
 
           {gameSub === "survival" && (
-            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-              {(catalog.survivalPlans as any[]).map((p) => (
+            <PlanSelectorGrid
+              plans={catalog.survivalPlans as any[]}
+              gridClassName="grid gap-5 sm:grid-cols-2 lg:grid-cols-3"
+              renderCard={(p: any) => (
                 <PricingPlanCard
                   key={p.id}
                   name={p.name}
@@ -434,19 +443,21 @@ export default function PricingPage() {
                   href={orderUrl(p)}
                   price={p.price}
                   specs={[
-                    { icon: "cpu", text: p.cpu.includes(p.cpuModel) ? p.cpu : `${p.cpu} · ${p.cpuModel}` },
+                    { icon: "cpu", text: formatCpuSpec(p.cpu, p.cpuModel) },
                     { icon: "ram", text: p.ram },
                     { icon: "storage", text: p.storage },
                     { icon: "shield", text: "DDoS Protection" },
                   ]}
                 />
-              ))}
-            </div>
+              )}
+            />
           )}
 
           {gameSub === "roleplay" && (
-            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-              {(catalog.roleplayPlans as any[]).map((p) => (
+            <PlanSelectorGrid
+              plans={catalog.roleplayPlans as any[]}
+              gridClassName="grid gap-5 sm:grid-cols-2 lg:grid-cols-4"
+              renderCard={(p: any) => (
                 <PricingPlanCard
                   key={p.id}
                   name={p.name}
@@ -455,14 +466,14 @@ export default function PricingPage() {
                   href={orderUrl(p)}
                   price={p.price}
                   specs={[
-                    { icon: "cpu", text: p.cpu.includes(p.cpuModel) ? p.cpu : `${p.cpu} · ${p.cpuModel}` },
+                    { icon: "cpu", text: formatCpuSpec(p.cpu, p.cpuModel) },
                     { icon: "ram", text: p.ram },
                     { icon: "storage", text: p.storage },
                     { icon: "shield", text: "DDoS Protection" },
                   ]}
                 />
-              ))}
-            </div>
+              )}
+            />
           )}
         </div>
       )}
@@ -490,8 +501,10 @@ export default function PricingPage() {
       )}
 
       {tab === "bot" && (
-        <div className="grid gap-5 sm:grid-cols-3">
-          {catalog.botPlans.map((p) => (
+        <PlanSelectorGrid
+          plans={catalog.botPlans}
+          gridClassName="grid gap-5 sm:grid-cols-3"
+          renderCard={(p) => (
             <PricingPlanCard
               key={p.id}
               name={p.name}
@@ -500,36 +513,40 @@ export default function PricingPage() {
               href={orderUrl(p)}
               price={p.price}
               specs={[
-                { icon: "cpu", text: `${p.cpu} · ${p.cpuModel}` },
+                { icon: "cpu", text: formatCpuSpec(p.cpu, p.cpuModel) },
                 { icon: "ram", text: p.ram },
                 { icon: "storage", text: p.storage },
                 { icon: "runtime", text: p.runtime },
                 { icon: "shield", text: "DDoS Protection" },
               ]}
             />
-          ))}
-        </div>
+          )}
+        />
       )}
 
       {tab === "web" && (
-        <div className="mx-auto grid max-w-3xl gap-5 sm:grid-cols-2">
-          {catalog.webPlans.map((p) => (
-            <PricingPlanCard
-              key={p.id}
-              name={p.name}
-              badge={p.location}
-              subtitle={`Pterodactyl Panel · ${p.cpuModel}`}
-              href={orderUrl(p)}
-              price={p.price}
-              specs={[
-                { icon: "cpu", text: `${p.cpu} · ${p.cpuModel}` },
-                { icon: "ram", text: p.ram },
-                { icon: "storage", text: p.storage },
-                { icon: "shield", text: p.databases + " · " + p.backups },
-                { icon: "runtime", text: p.panel },
-              ]}
-            />
-          ))}
+        <div className="mx-auto max-w-3xl">
+          <PlanSelectorGrid
+            plans={catalog.webPlans}
+            gridClassName="grid gap-5 sm:grid-cols-2"
+            renderCard={(p) => (
+              <PricingPlanCard
+                key={p.id}
+                name={p.name}
+                badge={p.location}
+                subtitle={`Pterodactyl Panel · ${p.cpuModel}`}
+                href={orderUrl(p)}
+                price={p.price}
+                specs={[
+                  { icon: "cpu", text: formatCpuSpec(p.cpu, p.cpuModel) },
+                  { icon: "ram", text: p.ram },
+                  { icon: "storage", text: p.storage },
+                  { icon: "shield", text: p.databases + " · " + p.backups },
+                  { icon: "runtime", text: p.panel },
+                ]}
+              />
+            )}
+          />
         </div>
       )}
 

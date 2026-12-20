@@ -7,6 +7,7 @@ import type { GameEntry } from "../data/games";
 import catalog from "../data/catalog.json";
 import { useCurrency } from "../context/CurrencyContext";
 import PlanSpecs from "./PlanSpecs";
+import PlanSelectorGrid, { formatCpuSpec } from "./PlanSelectorGrid";
 import { CtaBanner } from "./ServiceDetails";
 import { MC_CPUS, inRegion, orderUrl } from "../lib/order";
 
@@ -137,8 +138,10 @@ export default function GameDetailClient({ game }: { game: GameEntry }) {
             ))}
           </div>
         ) : (
-          <div className={`grid gap-5 sm:grid-cols-2 ${game.plans.length >= 3 ? "lg:grid-cols-3" : ""}`}>
-            {game.plans.map((p) => (
+          <PlanSelectorGrid
+            plans={game.plans}
+            gridClassName={`grid gap-5 sm:grid-cols-2 ${game.plans.length >= 3 ? "lg:grid-cols-3" : ""}`}
+            renderCard={(p) => (
               <div key={p.id} className="card-clean flex flex-col rounded-3xl p-6">
                 <div className="flex items-center justify-between gap-2">
                   <h3 className="text-lg font-bold">{p.name}</h3>
@@ -146,11 +149,11 @@ export default function GameDetailClient({ game }: { game: GameEntry }) {
                 </div>
                 <p className="mt-0.5 text-xs text-[var(--muted)]">{p.subtitle}</p>
                 <p className="mt-3 text-3xl font-extrabold">{formatPrice(p.price)}<span className="text-xs font-normal text-[var(--muted)]">/month</span></p>
-                <PlanSpecs specs={[["location", "Location", p.location || p.badge], ["ram", "Memory", p.ram], ["cpu", "CPU", p.cpuModel && !p.cpu.includes(p.cpuModel) ? `${p.cpu} · ${p.cpuModel}` : p.cpu], ["storage", "Storage", p.storage], ["shield", "Protection", "DDoS Protection"]]} />
+                <PlanSpecs specs={[["location", "Location", p.location || p.badge], ["ram", "Memory", p.ram], ["cpu", "CPU", formatCpuSpec(p.cpu, p.cpuModel)], ["storage", "Storage", p.storage], ["shield", "Protection", "DDoS Protection"]]} />
                 <a href={p.url} target="_blank" rel="noopener noreferrer" className="btn-lime mt-5 block rounded-xl py-2.5 text-center text-xs font-bold">Order Now ↗</a>
               </div>
-            ))}
-          </div>
+            )}
+          />
         )}
       </section>
 

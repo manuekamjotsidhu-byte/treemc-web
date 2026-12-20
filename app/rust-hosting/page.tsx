@@ -1,8 +1,7 @@
 import Link from "next/link";
 import catalog from "../../src/data/catalog.json";
 import JsonLd from "../../src/components/JsonLd";
-import Price from "../../src/components/Price";
-import PlanSpecs from "../../src/components/PlanSpecs";
+import RustPlansClient from "../../src/components/RustPlansClient";
 import PageIntro from "../../src/components/PageIntro";
 import { FaqSection, CtaBanner } from "../../src/components/ServiceDetails";
 import { orderUrl } from "../../src/lib/order";
@@ -34,15 +33,8 @@ export default function RustHostingPage() {
       />
       <PageIntro kicker="Rust hosting" title={<>Rust <span className="serif-it font-normal">server hosting</span></>} text="Dedicated Rust servers with NVMe storage, DDoS protection and a panel for console, files and backups." />
 
-      <div className="mx-auto grid max-w-4xl gap-5 px-4 pt-10 sm:grid-cols-2 sm:px-6">
-        {plans.map((p) => (
-          <div key={p.id} className="card-clean flex flex-col rounded-3xl p-6">
-            <h2 className="text-lg font-bold">{p.name}</h2>
-            <p className="mt-3 text-3xl font-extrabold"><Price inr={p.price} /><span className="text-xs font-normal text-[var(--muted)]">/month</span></p>
-            <PlanSpecs specs={[["location", "Location", p.location], ["ram", "Memory", p.ram], ["cpu", "CPU", p.cpu.includes(p.cpuModel) ? p.cpu : `${p.cpu} · ${p.cpuModel}`], ["storage", "Storage", p.storage], ["shield", "Protection", p.protection]]} />
-            <a href={orderUrl(p)} target="_blank" rel="noopener noreferrer" className="btn-lime mt-5 block rounded-xl py-2.5 text-center text-xs font-bold">Order Now ↗</a>
-          </div>
-        ))}
+      <div className="mx-auto max-w-4xl px-4 pt-10 sm:px-6">
+        <RustPlansClient />
       </div>
 
       <div className="mx-auto max-w-4xl space-y-8 px-4 pt-12 sm:px-6">
