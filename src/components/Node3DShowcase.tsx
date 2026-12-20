@@ -117,10 +117,9 @@ export default function Node3DShowcase() {
       <div className="overflow-hidden rounded-3xl border border-[var(--border)] bg-[var(--card)] shadow-xl shadow-slate-900/5">
         <div className="grid items-center gap-6 p-5 sm:p-8 lg:grid-cols-[1.02fr_1.08fr]">
           <div className="min-w-0">
-            <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.14em] text-emerald-700 dark:text-emerald-300">
-              <span className={`h-2 w-2 rounded-full ${attackSpike ? "bg-red-500 animate-ping" : "bg-emerald-500"}`} />
-              L3 / L4 / L7 DDoS Mitigation
-            </div>
+            <p className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">
+              DDoS Protection
+            </p>
             <h2 className="mt-3 text-2xl font-extrabold tracking-tight sm:text-3xl">
               Live attack filtering at line rate
             </h2>
