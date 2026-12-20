@@ -17,6 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: `${game.name} Server Hosting – India & Dubai | TreeMC Host`,
     description: game.longDesc,
     path: `/game-hosting/${game.id}`,
+    image: game.img,
   });
 }
 

@@ -34,8 +34,13 @@ export default function GameDetailClient({ game }: { game: GameEntry }) {
         <div className="card-clean mt-4 grid gap-6 overflow-hidden rounded-3xl p-6 md:grid-cols-[260px_1fr] md:items-center">
           <div className="relative h-44 w-full overflow-hidden rounded-2xl bg-slate-100 dark:bg-slate-900/70 md:h-48">
             <img
+              width={460}
+              height={215}
               src={game.img}
-              alt={game.name}
+              alt={`${game.name} server hosting`}
+              loading="eager"
+              decoding="async"
+              fetchPriority="high"
               className={`h-full w-full ${isPhoto ? "object-cover" : "object-contain p-6"}`}
             />
           </div>

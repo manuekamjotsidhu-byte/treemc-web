@@ -162,9 +162,12 @@ export default function GameHostingPage() {
                 <div key={g.id} className="card-clean flex flex-col overflow-hidden rounded-3xl p-4 sm:flex-row sm:items-stretch sm:gap-4 transition hover:-translate-y-0.5">
                   <div className="relative h-32 w-full shrink-0 overflow-hidden rounded-2xl bg-slate-100 dark:bg-slate-900/70 sm:h-auto sm:w-40">
                     <img
+                      width={400}
+                      height={240}
                       src={g.img}
-                      alt={g.name}
+                      alt={`${g.name} server hosting`}
                       loading="lazy"
+                      decoding="async"
                       className={`h-full w-full ${isPhoto ? "object-cover" : "object-contain p-5"}`}
                     />
                   </div>
