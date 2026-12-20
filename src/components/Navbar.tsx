@@ -184,7 +184,7 @@ export default function Navbar() {
             aria-label="Select currency"
             value={currency}
             onChange={(e) => setCurrency(e.target.value as CurrencyCode)}
-            className="rounded-full border border-[var(--border)] bg-[var(--bg)] px-2 py-1.5 text-[11px] sm:text-xs font-semibold outline-none cursor-pointer"
+            className="hidden sm:inline-block rounded-full border border-[var(--border)] bg-[var(--bg)] px-2.5 py-1.5 text-xs font-semibold outline-none cursor-pointer"
           >
             {currencies.map((c) => (
               <option key={c} value={c}>

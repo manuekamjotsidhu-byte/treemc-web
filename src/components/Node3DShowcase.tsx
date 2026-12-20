@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import { Activity, ArrowUpRight, Cpu, Flame, HardDrive, Network, ShieldCheck, Zap } from "lucide-react";
@@ -73,13 +73,35 @@ export default function Node3DShowcase() {
   const [profile, setProfile] = useState<(typeof ATTACK_PROFILES)[number]>(ATTACK_PROFILES[0]);
   const [attackSpike, setAttackSpike] = useState(false);
   const [jitter, setJitter] = useState(0);
+  const [inView, setInView] = useState(false);
+  const sectionRef = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
+    const el = sectionRef.current;
+    if (!el || typeof IntersectionObserver === "undefined") {
+      setInView(true);
+      return;
+    }
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          setInView(true);
+          io.disconnect();
+        }
+      },
+      { rootMargin: "200px 0px" }
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (!inView) return;
     const id = window.setInterval(() => {
       setJitter((Math.random() - 0.5) * 0.08);
     }, 900);
     return () => window.clearInterval(id);
-  }, []);
+  }, [inView]);
 
   const blockedVal = Math.max(
     1,
@@ -91,7 +113,7 @@ export default function Node3DShowcase() {
     : Math.min(100, Math.max(99.91, 99.96 + jitter * 0.8));
 
   return (
-    <section className="rv mx-auto max-w-6xl px-4 pb-14 sm:px-6">
+    <section ref={sectionRef} className="rv mx-auto max-w-6xl px-4 pb-14 sm:px-6">
       <div className="overflow-hidden rounded-3xl border border-[var(--border)] bg-[var(--card)] shadow-xl shadow-slate-900/5">
         <div className="grid items-center gap-6 p-5 sm:p-8 lg:grid-cols-[1.02fr_1.08fr]">
           <div className="min-w-0">
@@ -230,12 +252,18 @@ export default function Node3DShowcase() {
                 }`}
               />
 
-              <ServerNodeCanvas
-                accentHex={attackSpike ? "#ef4444" : selected.accent}
-                speed={selected.speed}
-                attackIntensity={attackSpike ? profile.intensity : 1}
-                label={`DDoS traffic filtering for ${selected.cpu} in ${selected.region}`}
-              />
+              {inView ? (
+                <ServerNodeCanvas
+                  accentHex={attackSpike ? "#ef4444" : selected.accent}
+                  speed={selected.speed}
+                  attackIntensity={attackSpike ? profile.intensity : 1}
+                  label={`DDoS traffic filtering for ${selected.cpu} in ${selected.region}`}
+                />
+              ) : (
+                <div className="flex h-full w-full items-center justify-center">
+                  <span className="text-xs font-medium text-[var(--muted)]">Scroll into view to load 3D scrubbing view</span>
+                </div>
+              )}
 
               <div className="pointer-events-none absolute top-3 left-3 right-3 flex flex-wrap items-center justify-between gap-2 text-[11px]">
                 <div className="flex items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--bg)]/85 px-2.5 py-1 backdrop-blur-md">
