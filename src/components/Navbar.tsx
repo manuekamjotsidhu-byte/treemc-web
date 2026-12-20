@@ -68,7 +68,7 @@ export default function Navbar() {
   const pathname = usePathname();
   const { currency, setCurrency, currencies, symbols } = useCurrency();
   const [open, setOpen] = useState(false);
-  const [mobCat, setMobCat] = useState<NavCategory["id"] | null>("games");
+  const [mobCat, setMobCat] = useState<NavCategory["id"] | null>(null);
   const [activeDd, setActiveDd] = useState<NavCategory["id"] | null>(null);
   const [dark, setDark] = useState(false);
   const [scrolled, setScrolled] = useState(false);
