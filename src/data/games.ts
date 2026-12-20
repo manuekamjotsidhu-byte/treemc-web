@@ -1,4 +1,5 @@
 import catalog from "./catalog.json";
+import gamePlans from "./game-plans.json";
 import { orderUrl } from "../lib/order";
 
 export type Platform = "PC" | "Mobile" | "Console";
@@ -36,10 +37,8 @@ export interface GameEntry {
 }
 
 const fpsAll = catalog.fpsPlans as any[];
-const survAll = catalog.survivalPlans as any[];
-const rpAll = catalog.roleplayPlans as any[];
-const palAll = catalog.palworldPlans as any[];
 const rustAll = catalog.rustPlans as any[];
+const gp = gamePlans as Record<string, GamePlanCard[]>;
 
 const toCard = (p: any, badge: string, subtitle: string): GamePlanCard => ({
   id: p.id,
@@ -84,7 +83,7 @@ export const GAMES_CATALOG: GameEntry[] = [
     popularity: 95,
     guideSlug: "source-game-servers",
     features: ["txAdmin web panel & console", "ESX / QBCore / vRP ready", "MariaDB database included", "Always-on DDoS mitigation"],
-    plans: rpAll.filter((p) => p.id.startsWith("fivem")).map((p) => toCard(p, p.region, "FiveM GTA V RP")),
+    plans: gp.fivem,
   },
   {
     id: "palworld",
@@ -99,7 +98,7 @@ export const GAMES_CATALOG: GameEntry[] = [
     popularity: 92,
     guideSlug: "rust-server-setup",
     features: ["Automated SteamCMD updates", "Full PalWorldSettings.ini editor", "Up to 32-player co-op worlds", "Scheduled world backups"],
-    plans: palAll.map((p) => toCard(p, p.region, "Palworld Dedicated")),
+    plans: gp.palworld,
   },
   {
     id: "rust",
@@ -129,7 +128,7 @@ export const GAMES_CATALOG: GameEntry[] = [
     popularity: 88,
     guideSlug: "source-game-servers",
     features: ["Source 2 dedicated SteamCMD egg", "Workshop map collection support", "CounterStrikeSharp / Metamod ready", "Low-ping India & Dubai routing"],
-    plans: fpsAll.filter((p) => p.id.startsWith("cs2")).map((p) => toCard(p, "CS2", "Counter-Strike 2")),
+    plans: gp.cs2,
   },
   {
     id: "valheim",
@@ -144,7 +143,7 @@ export const GAMES_CATALOG: GameEntry[] = [
     popularity: 84,
     guideSlug: "rust-server-setup",
     features: ["Steam & Xbox crossplay ready", "BepInEx / Valheim Plus compatible", "Automated world backups", "Instant SteamCMD updates"],
-    plans: survAll.filter((p) => p.id.startsWith("valheim")).map((p) => toCard(p, p.region, "Valheim Dedicated")),
+    plans: gp.valheim,
   },
   {
     id: "terraria",
@@ -159,7 +158,7 @@ export const GAMES_CATALOG: GameEntry[] = [
     popularity: 82,
     guideSlug: "rust-server-setup",
     features: ["TShock & tModLoader eggs available", "Custom world seed & difficulty", "24/7 persistent world hosting", "Full SFTP world upload"],
-    plans: survAll.filter((p) => p.id === "terraria-in" || p.id === "tmodloader-in").map((p) => toCard(p, p.region, p.game)),
+    plans: gp.terraria,
   },
   {
     id: "ark",
@@ -189,7 +188,7 @@ export const GAMES_CATALOG: GameEntry[] = [
     popularity: 78,
     guideSlug: "rust-server-setup",
     features: ["Automatic Steam Workshop mods", "Full SandboxVars.lua config", "Admin & whitelist management", "High-RAM NVMe stability"],
-    plans: survAll.filter((p) => p.id === "zomboid-in").map((p) => toCard(p, p.region, "Project Zomboid")),
+    plans: gp["project-zomboid"],
   },
   {
     id: "v-rising",
@@ -204,7 +203,7 @@ export const GAMES_CATALOG: GameEntry[] = [
     popularity: 76,
     guideSlug: "rust-server-setup",
     features: ["PvP / PvE & Brutal difficulty presets", "Custom clan & raid schedule config", "Automated world saves", "Low-latency India routing"],
-    plans: survAll.filter((p) => p.id === "vrising-in").map((p) => toCard(p, p.region, "V Rising")),
+    plans: gp["v-rising"],
   },
   {
     id: "satisfactory",
@@ -219,7 +218,7 @@ export const GAMES_CATALOG: GameEntry[] = [
     popularity: 74,
     guideSlug: "rust-server-setup",
     features: ["Satisfactory 1.0+ dedicated egg", "High-clock CPU for large factories", "SFTP save upload support", "24/7 persistent world"],
-    plans: survAll.filter((p) => p.id === "satisfactory-in").map((p) => toCard(p, p.region, "Satisfactory")),
+    plans: gp.satisfactory,
   },
   {
     id: "factorio",
@@ -234,7 +233,7 @@ export const GAMES_CATALOG: GameEntry[] = [
     popularity: 70,
     guideSlug: "rust-server-setup",
     features: ["Factorio Space Age compatible", "Full server-settings.json control", "Mod portal & save upload via SFTP", "60 UPS performance focus"],
-    plans: survAll.filter((p) => p.id === "factorio-in").map((p) => toCard(p, p.region, "Factorio")),
+    plans: gp.factorio,
   },
   {
     id: "unturned",
@@ -249,7 +248,7 @@ export const GAMES_CATALOG: GameEntry[] = [
     popularity: 68,
     guideSlug: "rust-server-setup",
     features: ["RocketMod & OpenMod ready", "WorkshopDownloadConfig.json support", "Custom Commands.dat configuration", "DDoS protected"],
-    plans: survAll.filter((p) => p.id === "unturned-in").map((p) => toCard(p, p.region, "Unturned")),
+    plans: gp.unturned,
   },
   {
     id: "gmod",
@@ -279,7 +278,7 @@ export const GAMES_CATALOG: GameEntry[] = [
     popularity: 64,
     guideSlug: "source-game-servers",
     features: ["Co-op, Realism & Versus modes", "SourceMod & MetaMod ready", "Custom campaign VPK upload", "Low-ping India node"],
-    plans: fpsAll.filter((p) => p.id === "l4d2-in").map((p) => toCard(p, "India", "Left 4 Dead 2")),
+    plans: gp.l4d2,
   },
   {
     id: "csgo",
@@ -339,6 +338,6 @@ export const GAMES_CATALOG: GameEntry[] = [
     popularity: 54,
     guideSlug: "source-game-servers",
     features: ["BeamMP official server egg", "Custom vehicle & map mods via SFTP", "ServerConfig.toml editor", "24/7 uptime & DDoS protection"],
-    plans: rpAll.filter((p) => p.id === "beammp-in").map((p) => toCard(p, p.region, "BeamMP")),
+    plans: gp.beammp,
   },
 ];
