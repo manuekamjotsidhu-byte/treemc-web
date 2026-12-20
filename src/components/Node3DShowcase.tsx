@@ -86,7 +86,9 @@ export default function Node3DShowcase() {
     Math.round((attackSpike ? profile.spikeDropped : profile.baseDropped) * (1 + jitter))
   );
   const cleanGbps = (attackSpike ? 0.84 : 0.72) + jitter * 0.25;
-  const scrubPct = attackSpike ? 99.94 : 100;
+  const scrubPct = attackSpike
+    ? Math.min(99.99, Math.max(99.91, 99.95 + jitter * 0.9))
+    : Math.min(100, Math.max(99.91, 99.96 + jitter * 0.8));
 
   return (
     <section className="rv mx-auto max-w-6xl px-4 pb-14 sm:px-6">
