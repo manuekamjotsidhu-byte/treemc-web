@@ -1863,7 +1863,9 @@
       "ram": "1 GB RAM",
       "storage": "5 GB NVMe",
       "runtime": "Node.js / Python / Go",
-      "billingUrl": "https://billing.treemchost.pro/products/bot-hosting/bot-bot-1"
+      "billingUrl": "https://billing.treemchost.pro/products/bot-hosting/bot-bot-1",
+      "location": "Kansas City, USA",
+      "cpuModel": "AMD Ryzen"
     },
     {
       "id": "bot-2",
@@ -1874,7 +1876,9 @@
       "storage": "15 GB NVMe",
       "runtime": "Node.js / Python / Java / Lavalink",
       "popular": true,
-      "billingUrl": "https://billing.treemchost.pro/products/bot-hosting/bot-bot-2"
+      "billingUrl": "https://billing.treemchost.pro/products/bot-hosting/bot-bot-2",
+      "location": "Kansas City, USA",
+      "cpuModel": "AMD Ryzen"
     },
     {
       "id": "bot-3",
@@ -1884,7 +1888,9 @@
       "ram": "4 GB RAM",
       "storage": "30 GB NVMe",
       "runtime": "Multi-Shard / Lavalink",
-      "billingUrl": "https://billing.treemchost.pro/products/bot-hosting/bot-bot-3"
+      "billingUrl": "https://billing.treemchost.pro/products/bot-hosting/bot-bot-3",
+      "location": "Kansas City, USA",
+      "cpuModel": "AMD Ryzen"
     }
   ],
   "webPlans": [
@@ -1898,7 +1904,9 @@
       "databases": "2 Databases",
       "backups": "2 Backups",
       "panel": "Pterodactyl Panel",
-      "billingUrl": "https://billing.treemchost.pro/products/web-hosting/web-web-starter"
+      "billingUrl": "https://billing.treemchost.pro/products/web-hosting/web-web-starter",
+      "location": "Kansas City, USA",
+      "cpuModel": "AMD Ryzen"
     },
     {
       "id": "web-pro",
@@ -1911,7 +1919,9 @@
       "databases": "2 Databases",
       "backups": "2 Backups",
       "panel": "Pterodactyl Panel",
-      "billingUrl": "https://billing.treemchost.pro/products/web-hosting/web-web-pro"
+      "billingUrl": "https://billing.treemchost.pro/products/web-hosting/web-web-pro",
+      "location": "Kansas City, USA",
+      "cpuModel": "AMD Ryzen"
     }
   ],
   "vdsPlans": [
@@ -2066,7 +2076,9 @@
       "cpu": "200% CPU",
       "storage": "40 GB NVMe",
       "protection": "DDoS Protection",
-      "billingUrl": "https://billing.treemchost.pro/products/rust-hosting/rust-starter"
+      "billingUrl": "https://billing.treemchost.pro/products/rust-hosting/rust-starter",
+      "location": "Dubai, UAE",
+      "cpuModel": "Intel Xeon / AMD EPYC"
     },
     {
       "id": "rust-pro",
@@ -2076,7 +2088,9 @@
       "cpu": "400% CPU",
       "storage": "80 GB NVMe",
       "protection": "DDoS Protection",
-      "billingUrl": "https://billing.treemchost.pro/products/rust-hosting/rust-pro"
+      "billingUrl": "https://billing.treemchost.pro/products/rust-hosting/rust-pro",
+      "location": "Dubai, UAE",
+      "cpuModel": "Intel Xeon / AMD EPYC"
     },
     {
       "id": "rust-starter-ryzen",
@@ -2086,7 +2100,9 @@
       "cpu": "200% CPU \u00b7 Ryzen 9 9950X",
       "storage": "40 GB NVMe",
       "protection": "DDoS Protection",
-      "billingUrl": "https://billing.treemchost.pro/products/rust-hosting/rust-starter-ryzen"
+      "billingUrl": "https://billing.treemchost.pro/products/rust-hosting/rust-starter-ryzen",
+      "location": "Delhi, India",
+      "cpuModel": "Ryzen 9 9950X"
     },
     {
       "id": "rust-pro-ryzen",
@@ -2096,7 +2112,9 @@
       "cpu": "400% CPU \u00b7 Ryzen 9 9950X",
       "storage": "80 GB NVMe",
       "protection": "DDoS Protection",
-      "billingUrl": "https://billing.treemchost.pro/products/rust-hosting/rust-pro-ryzen"
+      "billingUrl": "https://billing.treemchost.pro/products/rust-hosting/rust-pro-ryzen",
+      "location": "Delhi, India",
+      "cpuModel": "Ryzen 9 9950X"
     }
   ],
   "fpsPlans": [
@@ -2108,7 +2126,9 @@
       "cpu": "150% CPU",
       "storage": "30 GB NVMe",
       "games": "CS:GO, Garry's Mod, TF2, ARK, Insurgency",
-      "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/source-starter"
+      "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/source-starter",
+      "location": "Dubai, UAE",
+      "cpuModel": "Intel Xeon / AMD EPYC"
     },
     {
       "id": "source-pro",
@@ -2118,7 +2138,9 @@
       "cpu": "300% CPU",
       "storage": "60 GB NVMe",
       "games": "CS:GO, Garry's Mod, TF2, ARK, Insurgency",
-      "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/source-pro"
+      "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/source-pro",
+      "location": "Dubai, UAE",
+      "cpuModel": "Intel Xeon / AMD EPYC"
     },
     {
       "id": "source-starter-ryzen",
@@ -2128,7 +2150,9 @@
       "cpu": "150% CPU \u00b7 Ryzen 9 9950X",
       "storage": "30 GB NVMe",
       "games": "CS:GO, Garry's Mod, TF2, ARK, Insurgency",
-      "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/source-starter-ryzen"
+      "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/source-starter-ryzen",
+      "location": "Delhi, India",
+      "cpuModel": "Ryzen 9 9950X"
     },
     {
       "id": "source-pro-ryzen",
@@ -2138,7 +2162,9 @@
       "cpu": "300% CPU \u00b7 Ryzen 9 9950X",
       "storage": "60 GB NVMe",
       "games": "CS:GO, Garry's Mod, TF2, ARK, Insurgency",
-      "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/source-pro-ryzen"
+      "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/source-pro-ryzen",
+      "location": "Delhi, India",
+      "cpuModel": "Ryzen 9 9950X"
     },
     {
       "id": "cs2-starter-in",
@@ -2148,7 +2174,9 @@
       "storage": "45 GB NVMe",
       "games": "Counter-Strike 2",
       "price": 249,
-      "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/cs2-starter-india"
+      "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/cs2-starter-india",
+      "location": "Noida, India",
+      "cpuModel": "Intel Xeon"
     },
     {
       "id": "cs2-pro-in",
@@ -2158,7 +2186,9 @@
       "storage": "70 GB NVMe",
       "games": "Counter-Strike 2",
       "price": 549,
-      "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/cs2-pro-india"
+      "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/cs2-pro-india",
+      "location": "Delhi, India",
+      "cpuModel": "AMD EPYC"
     },
     {
       "id": "l4d2-in",
@@ -2168,7 +2198,9 @@
       "storage": "30 GB NVMe",
       "games": "Left 4 Dead 2",
       "price": 219,
-      "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/l4d2-india"
+      "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/l4d2-india",
+      "location": "Noida, India",
+      "cpuModel": "Intel Xeon"
     }
   ],
   "mcRyzen": [
@@ -2273,7 +2305,9 @@
       "storage": "40 GB NVMe",
       "price": 349,
       "region": "India",
-      "billingUrl": "https://billing.treemchost.pro/products/palworld-hosting/palworld-starter-india"
+      "billingUrl": "https://billing.treemchost.pro/products/palworld-hosting/palworld-starter-india",
+      "location": "Noida, India",
+      "cpuModel": "Intel Xeon"
     },
     {
       "id": "pal-starter-ae",
@@ -2283,7 +2317,9 @@
       "storage": "40 GB NVMe",
       "price": 399,
       "region": "Dubai",
-      "billingUrl": "https://billing.treemchost.pro/products/palworld-hosting/palworld-starter-dubai"
+      "billingUrl": "https://billing.treemchost.pro/products/palworld-hosting/palworld-starter-dubai",
+      "location": "Dubai, UAE",
+      "cpuModel": "Intel Xeon / AMD EPYC"
     },
     {
       "id": "pal-pro-ae",
@@ -2293,7 +2329,9 @@
       "storage": "80 GB NVMe",
       "price": 749,
       "region": "Dubai",
-      "billingUrl": "https://billing.treemchost.pro/products/palworld-hosting/palworld-pro-dubai"
+      "billingUrl": "https://billing.treemchost.pro/products/palworld-hosting/palworld-pro-dubai",
+      "location": "Dubai, UAE",
+      "cpuModel": "Intel Xeon / AMD EPYC"
     },
     {
       "id": "pal-pro-in",
@@ -2303,7 +2341,9 @@
       "storage": "80 GB NVMe",
       "price": 999,
       "region": "India",
-      "billingUrl": "https://billing.treemchost.pro/products/palworld-hosting/palworld-pro-india"
+      "billingUrl": "https://billing.treemchost.pro/products/palworld-hosting/palworld-pro-india",
+      "location": "Delhi, India",
+      "cpuModel": "Ryzen 9 9950X"
     }
   ],
   "survivalPlans": [
@@ -2316,7 +2356,9 @@
       "storage": "10 GB NVMe",
       "price": 119,
       "region": "India",
-      "billingUrl": "https://billing.treemchost.pro/products/survival-sandbox-hosting/terraria-tshock-india"
+      "billingUrl": "https://billing.treemchost.pro/products/survival-sandbox-hosting/terraria-tshock-india",
+      "location": "Noida, India",
+      "cpuModel": "Intel Xeon"
     },
     {
       "id": "tmodloader-in",
@@ -2327,7 +2369,9 @@
       "storage": "20 GB NVMe",
       "price": 219,
       "region": "India",
-      "billingUrl": "https://billing.treemchost.pro/products/survival-sandbox-hosting/terraria-tmodloader-india"
+      "billingUrl": "https://billing.treemchost.pro/products/survival-sandbox-hosting/terraria-tmodloader-india",
+      "location": "Noida, India",
+      "cpuModel": "Intel Xeon"
     },
     {
       "id": "valheim-in",
@@ -2338,7 +2382,9 @@
       "storage": "25 GB NVMe",
       "price": 219,
       "region": "India",
-      "billingUrl": "https://billing.treemchost.pro/products/survival-sandbox-hosting/valheim-india"
+      "billingUrl": "https://billing.treemchost.pro/products/survival-sandbox-hosting/valheim-india",
+      "location": "Noida, India",
+      "cpuModel": "Intel Xeon"
     },
     {
       "id": "valheim-ae",
@@ -2349,7 +2395,9 @@
       "storage": "25 GB NVMe",
       "price": 249,
       "region": "Dubai",
-      "billingUrl": "https://billing.treemchost.pro/products/survival-sandbox-hosting/valheim-dubai"
+      "billingUrl": "https://billing.treemchost.pro/products/survival-sandbox-hosting/valheim-dubai",
+      "location": "Dubai, UAE",
+      "cpuModel": "Intel Xeon / AMD EPYC"
     },
     {
       "id": "factorio-in",
@@ -2360,7 +2408,9 @@
       "storage": "20 GB NVMe",
       "price": 219,
       "region": "India",
-      "billingUrl": "https://billing.treemchost.pro/products/survival-sandbox-hosting/factorio-india"
+      "billingUrl": "https://billing.treemchost.pro/products/survival-sandbox-hosting/factorio-india",
+      "location": "Noida, India",
+      "cpuModel": "Intel Xeon"
     },
     {
       "id": "unturned-in",
@@ -2371,7 +2421,9 @@
       "storage": "25 GB NVMe",
       "price": 219,
       "region": "India",
-      "billingUrl": "https://billing.treemchost.pro/products/survival-sandbox-hosting/unturned-india"
+      "billingUrl": "https://billing.treemchost.pro/products/survival-sandbox-hosting/unturned-india",
+      "location": "Noida, India",
+      "cpuModel": "Intel Xeon"
     },
     {
       "id": "zomboid-in",
@@ -2382,7 +2434,9 @@
       "storage": "35 GB NVMe",
       "price": 349,
       "region": "India",
-      "billingUrl": "https://billing.treemchost.pro/products/survival-sandbox-hosting/project-zomboid-india"
+      "billingUrl": "https://billing.treemchost.pro/products/survival-sandbox-hosting/project-zomboid-india",
+      "location": "Noida, India",
+      "cpuModel": "Intel Xeon"
     },
     {
       "id": "vrising-in",
@@ -2393,7 +2447,9 @@
       "storage": "35 GB NVMe",
       "price": 379,
       "region": "India",
-      "billingUrl": "https://billing.treemchost.pro/products/survival-sandbox-hosting/v-rising-india"
+      "billingUrl": "https://billing.treemchost.pro/products/survival-sandbox-hosting/v-rising-india",
+      "location": "Delhi, India",
+      "cpuModel": "AMD EPYC"
     },
     {
       "id": "satisfactory-in",
@@ -2404,7 +2460,9 @@
       "storage": "40 GB NVMe",
       "price": 379,
       "region": "India",
-      "billingUrl": "https://billing.treemchost.pro/products/survival-sandbox-hosting/satisfactory-india"
+      "billingUrl": "https://billing.treemchost.pro/products/survival-sandbox-hosting/satisfactory-india",
+      "location": "Delhi, India",
+      "cpuModel": "AMD EPYC"
     }
   ],
   "roleplayPlans": [
@@ -2417,7 +2475,9 @@
       "storage": "35 GB NVMe",
       "price": 279,
       "region": "India",
-      "billingUrl": "https://billing.treemchost.pro/products/fivem-beammp-hosting/fivem-starter-india"
+      "billingUrl": "https://billing.treemchost.pro/products/fivem-beammp-hosting/fivem-starter-india",
+      "location": "Noida, India",
+      "cpuModel": "Intel Xeon"
     },
     {
       "id": "fivem-pro-ae",
@@ -2428,7 +2488,9 @@
       "storage": "60 GB NVMe",
       "price": 549,
       "region": "Dubai",
-      "billingUrl": "https://billing.treemchost.pro/products/fivem-beammp-hosting/fivem-pro-dubai"
+      "billingUrl": "https://billing.treemchost.pro/products/fivem-beammp-hosting/fivem-pro-dubai",
+      "location": "Dubai, UAE",
+      "cpuModel": "Intel Xeon / AMD EPYC"
     },
     {
       "id": "fivem-pro-in",
@@ -2439,7 +2501,9 @@
       "storage": "60 GB NVMe",
       "price": 599,
       "region": "India",
-      "billingUrl": "https://billing.treemchost.pro/products/fivem-beammp-hosting/fivem-pro-india"
+      "billingUrl": "https://billing.treemchost.pro/products/fivem-beammp-hosting/fivem-pro-india",
+      "location": "Delhi, India",
+      "cpuModel": "AMD EPYC"
     },
     {
       "id": "beammp-in",
@@ -2450,7 +2514,9 @@
       "storage": "25 GB NVMe",
       "price": 219,
       "region": "India",
-      "billingUrl": "https://billing.treemchost.pro/products/fivem-beammp-hosting/beammp-india"
+      "billingUrl": "https://billing.treemchost.pro/products/fivem-beammp-hosting/beammp-india",
+      "location": "Noida, India",
+      "cpuModel": "Intel Xeon"
     }
   ]
 }

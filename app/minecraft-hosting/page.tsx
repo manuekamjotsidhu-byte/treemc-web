@@ -107,7 +107,7 @@ export default function MinecraftPage() {
                 <span className="text-3xl font-extrabold">{formatPrice(p.price)}</span>
                 <span className="text-xs text-[var(--muted)]">/month</span>
               </div>
-              <PlanSpecs specs={[["ram", "Memory", p.ram], ["cpu", "CPU", `${p.cpu} ${cpuShort}`], ["storage", "Storage", p.nvme], ["backup", "Backups", `${p.backups} automated`], ["shield", "Protection", "DDoS Protection"]]} />
+              <PlanSpecs specs={[["location", "Location", cpuFamily === "ryzen" ? "Delhi, India" : region === "India" ? (cpuFamily === "epyc" ? "Delhi, India" : "Noida, India") : "Dubai, UAE"], ["ram", "Memory", p.ram], ["cpu", "CPU", `${p.cpu} · ${cpuShort}`], ["storage", "Storage", p.nvme], ["backup", "Backups", `${p.backups} automated`], ["shield", "Protection", "DDoS Protection"]]} />
             </div>
             <a href={orderUrl(p, region)} target="_blank" rel="noopener noreferrer" className="btn-lime mt-5 block w-full rounded-xl py-2.5 text-center text-xs font-bold">
               Order Now ↗

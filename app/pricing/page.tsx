@@ -366,12 +366,12 @@ export default function PricingPage() {
                 <PricingPlanCard
                   key={p.id}
                   name={p.name}
-                  badge={p.region}
+                  badge={p.location}
                   subtitle="Palworld Dedicated Server"
                   href={orderUrl(p)}
                   price={p.price}
                   specs={[
-                    { icon: "cpu", text: p.cpu },
+                    { icon: "cpu", text: p.cpu.includes(p.cpuModel) ? p.cpu : `${p.cpu} · ${p.cpuModel}` },
                     { icon: "ram", text: p.ram },
                     { icon: "storage", text: p.storage },
                     { icon: "shield", text: "DDoS Protection" },
@@ -387,12 +387,12 @@ export default function PricingPage() {
                 <PricingPlanCard
                   key={p.id}
                   name={p.name}
-                  badge="Rust"
+                  badge={p.location}
                   subtitle="Oxide / uMod Ready"
                   href={orderUrl(p)}
                   price={p.price}
                   specs={[
-                    { icon: "cpu", text: p.cpu },
+                    { icon: "cpu", text: p.cpu.includes(p.cpuModel) ? p.cpu : `${p.cpu} · ${p.cpuModel}` },
                     { icon: "ram", text: p.ram },
                     { icon: "storage", text: p.storage },
                     { icon: "shield", text: "DDoS Protection" },
@@ -408,12 +408,12 @@ export default function PricingPage() {
                 <PricingPlanCard
                   key={p.id}
                   name={p.name}
-                  badge="FPS / Source"
+                  badge={p.location}
                   subtitle={p.games}
                   href={orderUrl(p)}
                   price={p.price}
                   specs={[
-                    { icon: "cpu", text: p.cpu },
+                    { icon: "cpu", text: p.cpu.includes(p.cpuModel) ? p.cpu : `${p.cpu} · ${p.cpuModel}` },
                     { icon: "ram", text: p.ram },
                     { icon: "storage", text: p.storage },
                     { icon: "shield", text: "DDoS Protection" },
@@ -429,12 +429,12 @@ export default function PricingPage() {
                 <PricingPlanCard
                   key={p.id}
                   name={p.name}
-                  badge={p.region}
+                  badge={p.location}
                   subtitle={p.game}
                   href={orderUrl(p)}
                   price={p.price}
                   specs={[
-                    { icon: "cpu", text: p.cpu },
+                    { icon: "cpu", text: p.cpu.includes(p.cpuModel) ? p.cpu : `${p.cpu} · ${p.cpuModel}` },
                     { icon: "ram", text: p.ram },
                     { icon: "storage", text: p.storage },
                     { icon: "shield", text: "DDoS Protection" },
@@ -450,12 +450,12 @@ export default function PricingPage() {
                 <PricingPlanCard
                   key={p.id}
                   name={p.name}
-                  badge={p.region}
+                  badge={p.location}
                   subtitle={p.game}
                   href={orderUrl(p)}
                   price={p.price}
                   specs={[
-                    { icon: "cpu", text: p.cpu },
+                    { icon: "cpu", text: p.cpu.includes(p.cpuModel) ? p.cpu : `${p.cpu} · ${p.cpuModel}` },
                     { icon: "ram", text: p.ram },
                     { icon: "storage", text: p.storage },
                     { icon: "shield", text: "DDoS Protection" },
@@ -478,7 +478,7 @@ export default function PricingPage() {
               href={orderUrl(p)}
               price={p.price}
               specs={[
-                { icon: "cpu", text: `${p.vCores} vCores` },
+                { icon: "cpu", text: `${p.vCores} vCores · Intel Xeon` },
                 { icon: "ram", text: p.ram },
                 { icon: "storage", text: p.storage },
                 { icon: "network", text: p.bandwidth },
@@ -495,12 +495,12 @@ export default function PricingPage() {
             <PricingPlanCard
               key={p.id}
               name={p.name}
-              badge="24/7 Uptime"
-              subtitle="Pterodactyl Bot Runtime"
+              badge={p.location}
+              subtitle={`Pterodactyl Bot Runtime · ${p.cpuModel}`}
               href={orderUrl(p)}
               price={p.price}
               specs={[
-                { icon: "cpu", text: p.cpu },
+                { icon: "cpu", text: `${p.cpu} · ${p.cpuModel}` },
                 { icon: "ram", text: p.ram },
                 { icon: "storage", text: p.storage },
                 { icon: "runtime", text: p.runtime },
@@ -517,12 +517,12 @@ export default function PricingPage() {
             <PricingPlanCard
               key={p.id}
               name={p.name}
-              badge="Web Hosting"
-              subtitle="Pterodactyl Panel · NVMe"
+              badge={p.location}
+              subtitle={`Pterodactyl Panel · ${p.cpuModel}`}
               href={orderUrl(p)}
               price={p.price}
               specs={[
-                { icon: "cpu", text: p.cpu },
+                { icon: "cpu", text: `${p.cpu} · ${p.cpuModel}` },
                 { icon: "ram", text: p.ram },
                 { icon: "storage", text: p.storage },
                 { icon: "shield", text: p.databases + " · " + p.backups },

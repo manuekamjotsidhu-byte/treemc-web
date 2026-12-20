@@ -1,7 +1,7 @@
 import React from "react";
-import { Archive, Cpu, Database, HardDrive, MemoryStick, Network, ShieldCheck, Terminal } from "lucide-react";
+import { Archive, Cpu, Database, HardDrive, MapPin, MemoryStick, Network, ShieldCheck, Terminal } from "lucide-react";
 
-const ICONS = { cpu: Cpu, ram: MemoryStick, storage: HardDrive, network: Network, shield: ShieldCheck, runtime: Terminal, backup: Archive, database: Database };
+const ICONS = { cpu: Cpu, ram: MemoryStick, storage: HardDrive, network: Network, shield: ShieldCheck, runtime: Terminal, backup: Archive, database: Database, location: MapPin };
 
 export type Spec = [icon: keyof typeof ICONS, label: string, value: React.ReactNode];
 

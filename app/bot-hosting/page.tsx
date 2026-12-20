@@ -33,7 +33,7 @@ export default function BotHostingPage() {
                 <div className="mt-4 text-3xl font-extrabold">
                   {formatPrice(p.price)}<span className="text-xs font-normal text-[var(--muted)]">/month</span>
                 </div>
-                <PlanSpecs specs={[["cpu", "CPU", p.cpu], ["ram", "Memory", p.ram], ["storage", "Storage", p.storage]]} />
+                <PlanSpecs specs={[["location", "Location", p.location], ["cpu", "CPU", `${p.cpu} · ${p.cpuModel}`], ["ram", "Memory", p.ram], ["storage", "Storage", p.storage]]} />
                 <p className="mt-4 text-xs font-medium">{p.runtime}</p>
               </div>
               <a href={orderUrl(p)} target="_blank" rel="noopener noreferrer" className="btn-lime mt-6 block rounded-xl py-2.5 text-center text-xs font-bold">

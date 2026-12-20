@@ -12,6 +12,8 @@ export interface GamePlanCard {
   price: number;
   ram: string;
   cpu: string;
+  cpuModel?: string;
+  location?: string;
   storage: string;
   extra?: string;
   url: string;
@@ -42,11 +44,13 @@ const rustAll = catalog.rustPlans as any[];
 const toCard = (p: any, badge: string, subtitle: string): GamePlanCard => ({
   id: p.id,
   name: p.name,
-  badge,
+  badge: p.location || badge,
   subtitle,
   price: p.price,
   ram: p.ram,
   cpu: p.cpu,
+  cpuModel: p.cpuModel,
+  location: p.location || badge,
   storage: p.storage || p.nvme,
   url: orderUrl(p),
 });

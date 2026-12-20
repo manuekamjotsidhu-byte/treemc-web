@@ -39,7 +39,7 @@ export default function RustHostingPage() {
           <div key={p.id} className="card-clean flex flex-col rounded-3xl p-6">
             <h2 className="text-lg font-bold">{p.name}</h2>
             <p className="mt-3 text-3xl font-extrabold"><Price inr={p.price} /><span className="text-xs font-normal text-[var(--muted)]">/month</span></p>
-            <PlanSpecs specs={[["ram", "Memory", p.ram], ["cpu", "CPU", p.cpu], ["storage", "Storage", p.storage], ["shield", "Protection", p.protection]]} />
+            <PlanSpecs specs={[["location", "Location", p.location], ["ram", "Memory", p.ram], ["cpu", "CPU", p.cpu.includes(p.cpuModel) ? p.cpu : `${p.cpu} · ${p.cpuModel}`], ["storage", "Storage", p.storage], ["shield", "Protection", p.protection]]} />
             <a href={orderUrl(p)} target="_blank" rel="noopener noreferrer" className="btn-lime mt-5 block rounded-xl py-2.5 text-center text-xs font-bold">Order Now ↗</a>
           </div>
         ))}

@@ -131,7 +131,7 @@ export default function GameDetailClient({ game }: { game: GameEntry }) {
                 </div>
                 <p className="mt-0.5 text-xs text-[var(--muted)]">Java &amp; Bedrock</p>
                 <p className="mt-3 text-3xl font-extrabold">{formatPrice(p.price)}<span className="text-xs font-normal text-[var(--muted)]">/month</span></p>
-                <PlanSpecs specs={[["ram", "Memory", p.ram], ["cpu", "CPU", p.cpu], ["storage", "Storage", p.nvme], ["shield", "Backups", `${p.backups} Backups`]]} />
+                <PlanSpecs specs={[["location", "Location", mcCpu === "ryzen" ? "Delhi, India" : mcRegion === "India" ? (mcCpu === "epyc" ? "Delhi, India" : "Noida, India") : "Dubai, UAE"], ["ram", "Memory", p.ram], ["cpu", "CPU", `${p.cpu} · ${mcCpu === "xeon" ? "Intel Xeon" : mcCpu === "epyc" ? "AMD EPYC" : "Ryzen 9 9950X"}`], ["storage", "Storage", p.nvme], ["shield", "Backups", `${p.backups} Backups`]]} />
                 <a href={orderUrl(p, mcRegion)} target="_blank" rel="noopener noreferrer" className="btn-lime mt-5 block rounded-xl py-2.5 text-center text-xs font-bold">Order Now ↗</a>
               </div>
             ))}
@@ -142,11 +142,11 @@ export default function GameDetailClient({ game }: { game: GameEntry }) {
               <div key={p.id} className="card-clean flex flex-col rounded-3xl p-6">
                 <div className="flex items-center justify-between gap-2">
                   <h3 className="text-lg font-bold">{p.name}</h3>
-                  <span className="rounded-full border border-[var(--border)] px-2.5 py-0.5 text-[11px] font-semibold text-[var(--muted)]">{p.badge}</span>
+                  <span className="rounded-full border border-[var(--border)] px-2.5 py-0.5 text-[11px] font-semibold text-[var(--muted)]">{p.location || p.badge}</span>
                 </div>
                 <p className="mt-0.5 text-xs text-[var(--muted)]">{p.subtitle}</p>
                 <p className="mt-3 text-3xl font-extrabold">{formatPrice(p.price)}<span className="text-xs font-normal text-[var(--muted)]">/month</span></p>
-                <PlanSpecs specs={[["ram", "Memory", p.ram], ["cpu", "CPU", p.cpu], ["storage", "Storage", p.storage], ["shield", "Protection", "DDoS Protection"]]} />
+                <PlanSpecs specs={[["location", "Location", p.location || p.badge], ["ram", "Memory", p.ram], ["cpu", "CPU", p.cpuModel && !p.cpu.includes(p.cpuModel) ? `${p.cpu} · ${p.cpuModel}` : p.cpu], ["storage", "Storage", p.storage], ["shield", "Protection", "DDoS Protection"]]} />
                 <a href={p.url} target="_blank" rel="noopener noreferrer" className="btn-lime mt-5 block rounded-xl py-2.5 text-center text-xs font-bold">Order Now ↗</a>
               </div>
             ))}

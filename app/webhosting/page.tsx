@@ -33,7 +33,7 @@ export default function WebHostingPage() {
                 <div className="mt-4 text-3xl font-extrabold">
                   {formatPrice(p.price)}<span className="text-xs font-normal text-[var(--muted)]">/month</span>
                 </div>
-                <PlanSpecs specs={[["cpu", "CPU", p.cpu], ["ram", "Memory", p.ram], ["storage", "Storage", p.storage], ["database", "Databases", p.databases], ["backup", "Backups", p.backups], ["runtime", "Panel", p.panel]]} />
+                <PlanSpecs specs={[["location", "Location", p.location], ["cpu", "CPU", `${p.cpu} · ${p.cpuModel}`], ["ram", "Memory", p.ram], ["storage", "Storage", p.storage], ["database", "Databases", p.databases], ["backup", "Backups", p.backups], ["runtime", "Panel", p.panel]]} />
               </div>
               <a href={orderUrl(p)} target="_blank" rel="noopener noreferrer" className="btn-lime mt-6 block rounded-xl py-2.5 text-center text-xs font-bold">
                 Order Now ↗
