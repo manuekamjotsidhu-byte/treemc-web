@@ -1,7 +1,7 @@
 {
   "termsOfService": {
     "title": "Terms of Service",
-    "lastUpdated": "October 2026",
+    "lastUpdated": "December 20, 2026",
     "companyName": "TreeMC Host",
     "websiteUrl": "https://www.treemchost.pro",
     "contactEmail": "support@treemchost.pro",
@@ -48,7 +48,7 @@
       },
       {
         "title": "11. Prohibited Activities",
-        "content": "Strictly prohibited: malware hosting, phishing, hacking tools, botnets, DDoS-for-hire services, spam campaigns, copyright infringement, terror-related content, carding, or fraud. Violations result in immediate termination and reporting to relevant authorities."
+        "content": "Strictly prohibited: malware hosting, phishing, hacking tools, botnets, DDoS-for-hire services, spam campaigns, copyright infringement, terror-related content, carding, or fraud. Violations result in immediate termination and reporting to relevant authorities.\nAutomated messaging spam, Telegram or Discord spam bots, mass-DM/userbot fleets, raid bots, and bulk unsolicited messaging are strictly prohibited across all services (including Bot Hosting, Game Hosting, VPS, VDS, and Windows RDP).\nHosting, storing, trading, or operating compromised, hijacked, or stolen accounts, session files, authentication tokens, credential dumps, or account-takeover tooling is a zero-tolerance violation.\nViolations involving spam bots or compromised accounts result in immediate suspension or permanent termination without prior warning or refund, and TreeMC Host may report abuse details to affected platforms or upstream providers."
       },
       {
         "title": "12. Abuse Complaints",
@@ -110,7 +110,7 @@
   },
   "acceptableUsePolicy": {
     "title": "Acceptable Use Policy",
-    "lastUpdated": "October 2026",
+    "lastUpdated": "December 20, 2026",
     "companyName": "TreeMC Host",
     "websiteUrl": "https://www.treemchost.pro",
     "contactEmail": "support@treemchost.pro",
@@ -162,7 +162,7 @@
       },
       {
         "title": "12. Email & Spam Policy",
-        "content": "Strictly prohibited: Sending unsolicited bulk emails, purchased email lists, email spoofing, and SMTP relay abuse. IP blacklisting due to spam may result in permanent service removal."
+        "content": "Strictly prohibited: Sending unsolicited bulk emails, purchased email lists, email spoofing, and SMTP relay abuse. IP blacklisting due to spam may result in permanent service removal.\nAutomated messaging spam, Telegram or Discord spam bots, mass-DM/userbot fleets, raid bots, and bulk unsolicited messaging are strictly prohibited across all services (including Bot Hosting, Game Hosting, VPS, VDS, and Windows RDP)."
       },
       {
         "title": "13. Security Violations",
@@ -170,7 +170,7 @@
       },
       {
         "title": "14. Zero Tolerance Violations",
-        "content": "Immediate termination without refund applies to: Child exploitation content, terror-related content, active fraud operations, large-scale network attacks, and staff harassment."
+        "content": "Immediate termination without refund applies to: Child exploitation content, terror-related content, active fraud operations, large-scale network attacks, and staff harassment.\nHosting, storing, trading, or operating compromised, hijacked, or stolen accounts, session files, authentication tokens, credential dumps, or account-takeover tooling is a zero-tolerance violation.\nViolations involving spam bots or compromised accounts result in immediate suspension or permanent termination without prior warning or refund, and TreeMC Host may report abuse details to affected platforms or upstream providers."
       },
       {
         "title": "15. Enforcement Rights",
