@@ -1,7 +1,6 @@
 "use client";
 
-import React, { useEffect, useRef, useState } from "react";
-import { Snowflake } from "lucide-react";
+import React, { useEffect, useRef } from "react";
 
 interface Flake {
   x: number;
@@ -18,19 +17,8 @@ interface Flake {
 
 export default function ChristmasEffects() {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
-  const [enabled, setEnabled] = useState(true);
 
   useEffect(() => {
-    try {
-      const saved = localStorage.getItem("treemc_xmas");
-      if (saved === "off") setEnabled(false);
-    } catch {
-      // ignore storage errors
-    }
-  }, []);
-
-  useEffect(() => {
-    if (!enabled) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
     const canvas = canvasRef.current;
@@ -126,39 +114,13 @@ export default function ChristmasEffects() {
       cancelAnimationFrame(raf);
       window.removeEventListener("resize", resize);
     };
-  }, [enabled]);
-
-  const toggle = () => {
-    const next = !enabled;
-    setEnabled(next);
-    try {
-      localStorage.setItem("treemc_xmas", next ? "on" : "off");
-    } catch {
-      // ignore
-    }
-  };
+  }, []);
 
   return (
-    <>
-      {enabled && (
-        <canvas
-          ref={canvasRef}
-          aria-hidden="true"
-          className="pointer-events-none fixed inset-0 z-40"
-        />
-      )}
-
-      <button
-        type="button"
-        onClick={toggle}
-        aria-label={enabled ? "Disable snowfall effect" : "Enable snowfall effect"}
-        title={enabled ? "Holiday Snow: On" : "Holiday Snow: Off"}
-        className={`fixed bottom-4 left-4 z-50 inline-flex h-10 w-10 items-center justify-center rounded-full border border-[var(--border)] bg-[var(--surface)]/90 shadow-lg backdrop-blur-md transition hover:scale-105 ${
-          enabled ? "text-sky-500 dark:text-sky-400" : "text-[var(--muted)] opacity-70"
-        }`}
-      >
-        <Snowflake className="h-4 w-4" />
-      </button>
-    </>
+    <canvas
+      ref={canvasRef}
+      aria-hidden="true"
+      className="pointer-events-none fixed inset-0 z-40"
+    />
   );
 }
