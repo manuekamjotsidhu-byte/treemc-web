@@ -19,23 +19,18 @@ interface Flake {
 export default function ChristmasEffects() {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const [enabled, setEnabled] = useState(true);
-  const [isMobile, setIsMobile] = useState(true);
 
   useEffect(() => {
-    const check = () => setIsMobile(window.innerWidth < 768);
-    check();
-    window.addEventListener("resize", check);
     try {
       const saved = localStorage.getItem("treemc_xmas");
       if (saved === "off") setEnabled(false);
     } catch {
       // ignore storage errors
     }
-    return () => window.removeEventListener("resize", check);
   }, []);
 
   useEffect(() => {
-    if (!enabled || isMobile) return;
+    if (!enabled) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
     const canvas = canvasRef.current;
@@ -131,7 +126,7 @@ export default function ChristmasEffects() {
       cancelAnimationFrame(raf);
       window.removeEventListener("resize", resize);
     };
-  }, [enabled, isMobile]);
+  }, [enabled]);
 
   const toggle = () => {
     const next = !enabled;
@@ -142,8 +137,6 @@ export default function ChristmasEffects() {
       // ignore
     }
   };
-
-  if (isMobile) return null;
 
   return (
     <>
@@ -160,7 +153,7 @@ export default function ChristmasEffects() {
         onClick={toggle}
         aria-label={enabled ? "Disable snowfall effect" : "Enable snowfall effect"}
         title={enabled ? "Holiday Snow: On" : "Holiday Snow: Off"}
-        className={`fixed bottom-4 left-4 z-50 hidden h-10 w-10 items-center justify-center rounded-full border border-[var(--border)] bg-[var(--surface)]/90 shadow-lg backdrop-blur-md transition hover:scale-105 sm:inline-flex ${
+        className={`fixed bottom-4 left-4 z-50 inline-flex h-10 w-10 items-center justify-center rounded-full border border-[var(--border)] bg-[var(--surface)]/90 shadow-lg backdrop-blur-md transition hover:scale-105 ${
           enabled ? "text-sky-500 dark:text-sky-400" : "text-[var(--muted)] opacity-70"
         }`}
       >
