@@ -4,47 +4,83 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { SOFTWARE, type GameSubGroup, type Software } from "../data/software";
 
-const GROUPS: Software["group"][] = ["Games", "Bots", "Web"];
-const SUBGROUPS: ("All games" | GameSubGroup)[] = ["All games", "Minecraft", "Survival & Sandbox", "FPS & Source", "Roleplay & Racing"];
+const GROUPS = ["Games", "Bots", "Web"] as const;
+const GAME_SUBGROUPS: ("All Games" | GameSubGroup)[] = [
+  "All Games",
+  "Minecraft",
+  "Survival & Sandbox",
+  "FPS & Source",
+  "Roleplay & Racing",
+];
 
-export default function SoftwareLibrary() {
+export default function SoftwareLibrary({ heading = true }: { heading?: boolean }) {
   const [group, setGroup] = useState<Software["group"]>("Games");
-  const [sub, setSub] = useState<(typeof SUBGROUPS)[number]>("All games");
-  const items = SOFTWARE.filter((x) => x.group === group && (group !== "Games" || sub === "All games" || x.subGroup === sub));
+  const [subGroup, setSubGroup] = useState<"All Games" | GameSubGroup>("All Games");
+
+  const items = SOFTWARE.filter((x) => {
+    if (x.group !== group) return false;
+    if (group === "Games" && subGroup !== "All Games" && x.subGroup !== subGroup) return false;
+    return true;
+  });
 
   return (
-    <section className="section">
-      <div role="group" aria-label="Kind" className="flex flex-wrap gap-2">
+    <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+      {heading && (
+        <div className="mb-6 text-center">
+          <span className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--muted)]">Game &amp; software library</span>
+          <h2 className="mt-1 text-3xl font-semibold sm:text-4xl">Pick what you want to <span className="serif-it font-normal">host</span></h2>
+        </div>
+      )}
+      <div className="mb-4 flex flex-wrap justify-center gap-2">
         {GROUPS.map((g) => (
-          <button key={g} type="button" aria-pressed={g === group} onClick={() => setGroup(g)} className="choice">{g === "Web" ? "Websites" : g}</button>
+          <button key={g} type="button" aria-pressed={g === group} onClick={() => setGroup(g)} className={`rounded-full px-4 py-2 text-sm font-semibold ${g === group ? "btn-lime" : "card-clean"}`}>{g}</button>
         ))}
       </div>
       {group === "Games" && (
-        <label className="mt-4 inline-flex items-center gap-3 text-sm font-medium">
-          Type
-          <select value={sub} onChange={(e) => setSub(e.target.value as (typeof SUBGROUPS)[number])} className="field font-normal">
-            {SUBGROUPS.map((s) => <option key={s} value={s}>{s.replace("&", "and")}</option>)}
-          </select>
-        </label>
+        <div className="mb-8 flex flex-wrap justify-center gap-1.5">
+          {GAME_SUBGROUPS.map((sg) => (
+            <button
+              key={sg}
+              type="button"
+              aria-pressed={sg === subGroup}
+              onClick={() => setSubGroup(sg)}
+              className={`rounded-full px-3 py-1 text-xs font-semibold transition ${
+                sg === subGroup
+                  ? "bg-slate-900 text-white dark:bg-white dark:text-slate-950"
+                  : "border border-[var(--border)] bg-[var(--surface)] text-[var(--muted)] hover:text-[var(--ink)]"
+              }`}
+            >
+              {sg}
+            </button>
+          ))}
+        </div>
       )}
-      <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      {group !== "Games" && <div className="mb-8" />}
+      <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4">
         {items.map((x) => {
-          const photo = /\.(jpg|webp)$/.test(x.img);
+          const photo = x.img.endsWith(".jpg") || x.img.endsWith(".webp");
           return (
-            <li key={x.name} className="card-clean flex flex-col overflow-hidden rounded-xl">
-              <img width={400} height={200} src={x.img} alt="" loading="lazy" className={`aspect-[2/1] w-full border-b border-[var(--border)] bg-[var(--surface)] ${photo ? "object-cover" : "object-contain p-6"}`} />
-              <div className="flex grow flex-col p-5">
-                <h2 className="text-lg tracking-tight">{x.name}</h2>
-                <p className="mt-1.5 text-sm leading-relaxed text-[var(--muted)]">{x.text}</p>
-                <div className="mt-auto flex gap-6 pt-3 text-sm">
-                  <Link href={x.href} aria-label={`Plans for ${x.name}`} className="link inline-flex min-h-[44px] items-center">Plans</Link>
-                  <Link href={`/guides/${x.guide}`} aria-label={`Guide for ${x.name}`} className="link inline-flex min-h-[44px] items-center">Guide</Link>
+            <div key={x.name} className="card-clean flex flex-col overflow-hidden rounded-3xl transition hover:-translate-y-0.5">
+              <div className="relative h-28 bg-slate-100 dark:bg-slate-900/60">
+                <img width="400" height="300" src={x.img} alt={x.name} loading="lazy" className={`absolute h-full w-full ${photo ? "inset-0 object-cover" : "inset-0 object-contain p-5"}`} />
+              </div>
+              <div className="flex grow flex-col p-4">
+                {x.subGroup && (
+                  <span className="mb-1 text-[10px] font-bold uppercase tracking-wider text-lime-700 dark:text-[var(--lime)]">
+                    {x.subGroup}
+                  </span>
+                )}
+                <h3 className="text-sm font-bold">{x.name}</h3>
+                <p className="mt-1 text-xs text-[var(--muted)]">{x.text}</p>
+                <div className="mt-auto flex flex-wrap gap-x-4 gap-y-1 pt-3 text-xs font-bold">
+                  <Link href={x.href} className="hover:underline">Plans →</Link>
+                  <Link href={`/guides/${x.guide}`} className="text-[var(--muted)] hover:underline">Guide</Link>
                 </div>
               </div>
-            </li>
+            </div>
           );
         })}
-      </ul>
+      </div>
     </section>
   );
 }

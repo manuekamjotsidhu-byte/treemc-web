@@ -4,7 +4,7 @@ import { pageMeta, breadcrumbLd, productLd } from "../../src/lib/seo";
 
 export const metadata = pageMeta({
   title: "Windows RDP Hosting India – Windows Server from ₹685/mo",
-  description: "Windows RDP hosting in India: Windows Server remote desktop with ECC RAM and NVMe SSD, 1 Gbps port and DDoS protection. Plans from ₹685 per month.",
+  description: "Windows RDP hosting in India (Noida): Windows Server remote desktop with ECC RAM and NVMe SSD, 1 Gbps port and DDoS protection. Plans from ₹685 per month.",
   path: "/rdp-hosting",
 });
 

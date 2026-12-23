@@ -1,20 +1,11 @@
 import React from "react";
 
-/** The one page header used on every page except the homepage. */
-export default function PageIntro({ title, text, image, imageAlt = "", children }: { title: React.ReactNode; text: React.ReactNode; image?: string; imageAlt?: string; children?: React.ReactNode }) {
-  const photo = image && /\.(jpg|webp)$/.test(image);
+export default function PageIntro({ kicker, title, text }: { kicker: string; title: React.ReactNode; text: string }) {
   return (
-    <header className="border-b border-[var(--border)]">
-      <div className={`mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20 ${image ? "grid items-center gap-10 lg:grid-cols-[1.35fr_1fr]" : ""}`}>
-        <div>
-          <h1 className="h1 max-w-3xl">{title}</h1>
-          <p className="lead mt-5 sm:text-lg">{text}</p>
-          {children && <div className="mt-8">{children}</div>}
-        </div>
-        {image && (
-          <img src={image} alt={imageAlt} width={640} height={360} fetchPriority="high" className={`aspect-video w-full rounded-xl border border-[var(--border)] bg-[var(--surface)] ${photo ? "object-cover" : "object-contain p-10"}`} />
-        )}
-      </div>
-    </header>
+    <div className="mx-auto max-w-3xl px-4 pt-14 text-center sm:px-6">
+      <span className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--muted)]">{kicker}</span>
+      <h1 className="mt-2 text-3xl font-semibold sm:text-5xl">{title}</h1>
+      <p className="mt-3 text-sm text-[var(--muted)] sm:text-base">{text}</p>
+    </div>
   );
 }

@@ -73,20 +73,20 @@ export const GAMES_CATALOG: GameEntry[] = [
     plans: [
       ...(catalog.mcBudget as any[]).map((p) => {
         const ind = inRegion(p, "India");
-        return { id: `${p.id}-in-xeon`, name: ind.name, badge: "India", subtitle: "Java & Bedrock", price: ind.price, ram: ind.ram, cpu: ind.cpu, cpuModel: "Intel Xeon", location: "India", country: "India", backups: ind.backups, storage: ind.nvme, url: orderUrl(p, "India") };
+        return { id: `${p.id}-in-xeon`, name: ind.name, badge: "Noida, India", subtitle: "Java & Bedrock", price: ind.price, ram: ind.ram, cpu: ind.cpu, cpuModel: "Intel Xeon", location: "Noida, India", country: "India", backups: ind.backups, storage: ind.nvme, url: orderUrl(p, "India") };
       }),
       ...(catalog.mcPerf as any[]).map((p) => {
         const ind = inRegion(p, "India");
-        return { id: `${p.id}-in-epyc`, name: ind.name, badge: "India", subtitle: "Java & Bedrock", price: ind.price, ram: ind.ram, cpu: ind.cpu, cpuModel: "AMD EPYC", location: "India", country: "India", backups: ind.backups, storage: ind.nvme, url: orderUrl(p, "India") };
+        return { id: `${p.id}-in-epyc`, name: ind.name, badge: "Delhi, India", subtitle: "Java & Bedrock", price: ind.price, ram: ind.ram, cpu: ind.cpu, cpuModel: "AMD EPYC", location: "Delhi, India", country: "India", backups: ind.backups, storage: ind.nvme, url: orderUrl(p, "India") };
       }),
       ...(catalog.mcRyzen as any[]).map((p) => ({
-        id: `${p.id}-in-ryzen`, name: p.name, badge: "India", subtitle: "Java & Bedrock", price: p.price, ram: p.ram, cpu: p.cpu, cpuModel: "Ryzen 9 9950X", location: "India", country: "India", backups: p.backups, storage: p.nvme, url: orderUrl(p, "India"),
+        id: `${p.id}-in-ryzen`, name: p.name, badge: "Delhi, India", subtitle: "Java & Bedrock", price: p.price, ram: p.ram, cpu: p.cpu, cpuModel: "Ryzen 9 9950X", location: "Delhi, India", country: "India", backups: p.backups, storage: p.nvme, url: orderUrl(p, "India"),
       })),
       ...(catalog.mcBudget as any[]).map((p) => ({
-        id: `${p.id}-ae-xeon`, name: p.name, badge: "Dubai", subtitle: "Java & Bedrock", price: p.price, ram: p.ram, cpu: p.cpu, cpuModel: "Intel Xeon", location: "Dubai", country: "Dubai", backups: p.backups, storage: p.nvme, url: orderUrl(p, "Dubai"),
+        id: `${p.id}-ae-xeon`, name: p.name, badge: "Dubai, UAE", subtitle: "Java & Bedrock", price: p.price, ram: p.ram, cpu: p.cpu, cpuModel: "Intel Xeon", location: "Dubai, UAE", country: "Dubai", backups: p.backups, storage: p.nvme, url: orderUrl(p, "Dubai"),
       })),
       ...(catalog.mcPerf as any[]).map((p) => ({
-        id: `${p.id}-ae-epyc`, name: p.name, badge: "Dubai", subtitle: "Java & Bedrock", price: p.price, ram: p.ram, cpu: p.cpu, cpuModel: "AMD EPYC", location: "Dubai", country: "Dubai", backups: p.backups, storage: p.nvme, url: orderUrl(p, "Dubai"),
+        id: `${p.id}-ae-epyc`, name: p.name, badge: "Dubai, UAE", subtitle: "Java & Bedrock", price: p.price, ram: p.ram, cpu: p.cpu, cpuModel: "AMD EPYC", location: "Dubai, UAE", country: "Dubai", backups: p.backups, storage: p.nvme, url: orderUrl(p, "Dubai"),
       })),
     ],
   },
@@ -109,7 +109,7 @@ export const GAMES_CATALOG: GameEntry[] = [
     id: "palworld",
     name: "Palworld",
     desc: "High-RAM capacity tuned for 32-player co-op worlds and automated SteamCMD updates.",
-    longDesc: "Palworld dedicated servers with 8 GB or 16 GB of memory, for co-op worlds with up to 32 players.",
+    longDesc: "High-memory Palworld dedicated servers built to prevent memory-leak crashes during large base raids and 32-player sessions.",
     img: "/software/palworld.jpg",
     type: "survival",
     typeLabel: "Survival & Sandbox",
@@ -168,7 +168,7 @@ export const GAMES_CATALOG: GameEntry[] = [
   {
     id: "terraria",
     name: "Terraria / tModLoader",
-    desc: "2D sandbox adventure with TShock & tModLoader support, and instant setup.",
+    desc: "2D sandbox adventure with TShock & tModLoader support, instant setup, and 24/7 uptime.",
     longDesc: "Choose between lightweight TShock servers for vanilla/plugin play or tModLoader servers for Calamity, Thorium, and modded worlds.",
     img: "/software/terraria.jpg",
     type: "survival",
@@ -229,7 +229,7 @@ export const GAMES_CATALOG: GameEntry[] = [
     id: "satisfactory",
     name: "Satisfactory",
     desc: "Co-op 3D factory building optimization with dedicated high-clock cores and auto-saves.",
-    longDesc: "Dedicated Satisfactory 1.0+ servers engineered for massive late-game factories with fast auto-saves.",
+    longDesc: "Dedicated Satisfactory 1.0+ servers engineered for massive late-game factories with fast auto-save performance and 24/7 uptime.",
     img: "/software/satisfactory.jpg",
     type: "survival",
     typeLabel: "Survival & Sandbox",
@@ -357,7 +357,7 @@ export const GAMES_CATALOG: GameEntry[] = [
     startingPrice: 219,
     popularity: 54,
     guideSlug: "source-game-servers",
-    features: ["BeamMP official server egg", "Custom vehicle & map mods via SFTP", "ServerConfig.toml editor", "DDoS protection"],
+    features: ["BeamMP official server egg", "Custom vehicle & map mods via SFTP", "ServerConfig.toml editor", "24/7 uptime & DDoS protection"],
     plans: gp.beammp,
   },
 ];

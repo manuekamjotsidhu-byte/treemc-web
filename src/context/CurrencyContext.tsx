@@ -18,14 +18,14 @@ const SYMS: Record<CurrencyCode, string> = {
 
 const DEFAULT_RATES: Record<CurrencyCode, number> = {
   INR: 1,
-  USD: 0.0108,
-  EUR: 0.0101,
-  GBP: 0.00843,
-  PKR: 2.98,
-  AED: 0.0396,
-  SGD: 0.014,
-  CAD: 0.0155,
-  AUD: 0.0166,
+  USD: 0.0118,
+  EUR: 0.0112,
+  GBP: 0.0094,
+  PKR: 3.3,
+  AED: 0.0435,
+  SGD: 0.0159,
+  CAD: 0.0166,
+  AUD: 0.0182,
 };
 
 interface CurrencyCtx {

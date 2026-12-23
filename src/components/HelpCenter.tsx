@@ -2,42 +2,55 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import { ChevronDown } from "lucide-react";
+import { BookOpen, Mail, MessageSquare, Search, Ticket } from "lucide-react";
+import catalog from "../data/catalog.json";
 
-const FAQ: { topic: string; q: string; a: string; guide?: string }[] = [
-  { topic: "Ordering", q: "How do I order a server?", a: "Press Order now on a plan, choose any options, check out and pay the invoice.", guide: "order-your-first-server" },
-  { topic: "Billing", q: "How can I pay?", a: "Pay in rupees by UPI or FamPay. For other ways to pay, choose the Discord option on the invoice.", guide: "pay-invoices-and-renew" },
-  { topic: "Billing", q: "My payment is still pending. What now?", a: "Do not pay twice. Open a ticket with the invoice number and payment reference.", guide: "pay-invoices-and-renew" },
-  { topic: "Billing", q: "Can I get a refund?", a: "The refund policy sets out what qualifies and how long you have to ask." },
-  { topic: "Panel", q: "Where do I manage my game server?", a: "At panel.treemchost.pro, where you have the console, files, backups and more.", guide: "game-panel-basics" },
-  { topic: "Panel", q: "How do I upload large files?", a: "Use SFTP with the details shown in your server's Settings page.", guide: "upload-files-with-sftp" },
-  { topic: "Minecraft", q: "How do I change the Minecraft version?", a: "Back up first, then use the version changer on supported servers.", guide: "change-minecraft-version" },
-  { topic: "Minecraft", q: "Can Bedrock players join my Java server?", a: "Yes, with GeyserMC and Floodgate.", guide: "setup-geysermc-java-bedrock-crossplay" },
-  { topic: "VPS and RDP", q: "How do I connect to my VPS?", a: "Use the login details from your service page and connect with SSH.", guide: "connect-to-linux-vps" },
-  { topic: "VPS and RDP", q: "How do I connect to Windows RDP?", a: "Use Remote Desktop Connection, or Microsoft's remote desktop app on other devices.", guide: "connect-to-windows-rdp" },
+const FAQ = [
+  ["Ordering", "How do I order a server?", "Press Order Now on a plan, choose any options, check out and pay the invoice.", "order-your-first-server"],
+  ["Billing", "How can I pay?", "UPI and FamPay for INR. For other methods choose the Discord option on the invoice.", "pay-invoices-and-renew"],
+  ["Billing", "My payment is still pending. What now?", "Do not pay twice. Open a ticket with the invoice number and payment reference.", "pay-invoices-and-renew"],
+  ["Billing", "Can I get a refund?", "Eligibility and conditions are set out in the refund policy.", ""],
+  ["Panel", "Where do I manage my game server?", "At panel.treemchost.pro, where you have the console, files, backups and more.", "game-panel-basics"],
+  ["Panel", "How do I upload large files?", "Use SFTP with the details shown in your server's Settings page.", "upload-files-with-sftp"],
+  ["Minecraft", "How do I change the Minecraft version?", "Back up, then use the Version tab on supported servers.", "change-minecraft-version"],
+  ["Minecraft", "Can Bedrock players join my Java server?", "Yes, with GeyserMC and Floodgate.", "setup-geysermc-java-bedrock-crossplay"],
+  ["VPS & RDP", "How do I connect to my VPS?", "Use the login details from your service page and connect with SSH.", "connect-to-linux-vps"],
+  ["VPS & RDP", "How do I connect to Windows RDP?", "Use Remote Desktop Connection, or Microsoft's remote desktop app on other devices.", "connect-to-windows-rdp"],
 ];
 
 export default function HelpCenter() {
-  const [query, setQuery] = useState("");
-  const shown = FAQ.filter((f) => `${f.topic} ${f.q} ${f.a}`.toLowerCase().includes(query.trim().toLowerCase()));
+  const [q, setQ] = useState("");
+  const shown = FAQ.filter((f) => f.join(" ").toLowerCase().includes(q.trim().toLowerCase()));
+  const contacts = [
+    { icon: Ticket, title: "Open a ticket", text: "Best for billing and service problems.", href: `${catalog.billingUrl}/tickets/create` },
+    { icon: MessageSquare, title: "Discord", text: "Chat with the team and community.", href: catalog.discordUrl },
+    { icon: Mail, title: "Email", text: catalog.email, href: `mailto:${catalog.email}` },
+    { icon: BookOpen, title: "Guides", text: "Step-by-step instructions.", href: "/guides" },
+  ];
   return (
-    <div>
-      <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search questions" aria-label="Search questions" className="field w-full" />
-      <div className="mt-6 divide-y divide-[var(--border)] border-y border-[var(--border)]" data-faq>
-        {shown.map((f) => (
-          <details key={f.q} className="group">
-            <summary className="flex min-h-[60px] cursor-pointer list-none items-center gap-6 py-4 font-medium [&::-webkit-details-marker]:hidden">
-              <span className="flex-1">{f.q}</span>
-              <span className="hidden text-sm font-normal text-[var(--muted)] sm:block">{f.topic}</span>
-              <ChevronDown className="h-5 w-5 shrink-0 text-[var(--muted)] transition-transform group-open:rotate-180" aria-hidden="true" />
-            </summary>
-            <div className="max-w-2xl pb-5 leading-relaxed text-[var(--muted)]">
-              <p>{f.a}</p>
-              <Link href={f.guide ? `/guides/${f.guide}` : "/refund-policy"} className="link inline-flex min-h-[44px] items-center">{f.guide ? "Read the guide" : "Read the refund policy"}</Link>
-            </div>
+    <div className="mx-auto max-w-4xl px-4 py-12 sm:px-6">
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {contacts.map((c) => (
+          <a key={c.title} href={c.href} className="card-clean rounded-3xl p-5 transition hover:-translate-y-0.5">
+            <c.icon className="h-6 w-6 text-emerald-500" />
+            <h2 className="mt-3 text-base font-semibold">{c.title}</h2>
+            <p className="mt-1 break-words text-xs text-[var(--muted)]">{c.text}</p>
+          </a>
+        ))}
+      </div>
+      <label className="card-clean mt-10 flex items-center gap-2 rounded-2xl px-4 py-3">
+        <Search className="h-4 w-4 shrink-0 text-[var(--muted)]" />
+        <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search questions" aria-label="Search questions" className="w-full bg-transparent text-sm outline-none" />
+      </label>
+      <div className="mt-4 space-y-3">
+        {shown.map(([topic, question, answer, guide]) => (
+          <details key={question} className="card-clean rounded-2xl p-4">
+            <summary className="cursor-pointer text-sm font-bold">{question} <span className="ml-1 text-xs font-medium text-[var(--muted)]">{topic}</span></summary>
+            <p className="mt-2 text-sm text-[var(--muted)]">{answer}</p>
+            <Link href={guide ? `/guides/${guide}` : "/refund-policy"} className="mt-2 inline-block text-xs font-bold hover:underline">{guide ? "Read the guide →" : "Read the refund policy →"}</Link>
           </details>
         ))}
-        {shown.length === 0 && <p className="py-6 text-[var(--muted)]">No question matches that search. Try another word, or contact us below.</p>}
+        {shown.length === 0 && <p className="text-center text-sm text-[var(--muted)]">No match. Open a ticket or ask on Discord.</p>}
       </div>
     </div>
   );

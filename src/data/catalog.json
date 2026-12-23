@@ -7,24 +7,24 @@
       "id": "in-xeon-xs",
       "name": "Xeon Standard XS",
       "category": "xeon-standard",
-      "location": "India",
+      "location": "India (Noida)",
       "processorFamily": "Intel\u00ae Xeon\u00ae Standard",
       "cpuModels": [
         {
           "id": "e5-2673",
-          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz) (Noida)"
         },
         {
           "id": "e5-2682",
-          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz) (Noida)"
         },
         {
           "id": "plat-8168",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz) (Noida)"
         },
         {
           "id": "plat-8269cy",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz) (Noida)"
         }
       ],
       "vCores": 2,
@@ -42,24 +42,24 @@
       "id": "in-xeon-s",
       "name": "Xeon Standard S",
       "category": "xeon-standard",
-      "location": "India",
+      "location": "India (Noida)",
       "processorFamily": "Intel\u00ae Xeon\u00ae Standard",
       "cpuModels": [
         {
           "id": "e5-2673",
-          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz) (Noida)"
         },
         {
           "id": "e5-2682",
-          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz) (Noida)"
         },
         {
           "id": "plat-8168",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz) (Noida)"
         },
         {
           "id": "plat-8269cy",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz) (Noida)"
         }
       ],
       "vCores": 2,
@@ -77,24 +77,24 @@
       "id": "in-xeon-m",
       "name": "Xeon Standard M",
       "category": "xeon-standard",
-      "location": "India",
+      "location": "India (Noida)",
       "processorFamily": "Intel\u00ae Xeon\u00ae Standard",
       "cpuModels": [
         {
           "id": "e5-2673",
-          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz) (Noida)"
         },
         {
           "id": "e5-2682",
-          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz) (Noida)"
         },
         {
           "id": "plat-8168",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz) (Noida)"
         },
         {
           "id": "plat-8269cy",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz) (Noida)"
         }
       ],
       "vCores": 4,
@@ -112,24 +112,24 @@
       "id": "in-xeon-l",
       "name": "Xeon Standard L",
       "category": "xeon-standard",
-      "location": "India",
+      "location": "India (Noida)",
       "processorFamily": "Intel\u00ae Xeon\u00ae Standard",
       "cpuModels": [
         {
           "id": "e5-2673",
-          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz) (Noida)"
         },
         {
           "id": "e5-2682",
-          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz) (Noida)"
         },
         {
           "id": "plat-8168",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz) (Noida)"
         },
         {
           "id": "plat-8269cy",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz) (Noida)"
         }
       ],
       "vCores": 6,
@@ -147,24 +147,24 @@
       "id": "in-xeon-xl",
       "name": "Xeon Standard XL",
       "category": "xeon-standard",
-      "location": "India",
+      "location": "India (Noida)",
       "processorFamily": "Intel\u00ae Xeon\u00ae Standard",
       "cpuModels": [
         {
           "id": "e5-2673",
-          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz) (Noida)"
         },
         {
           "id": "e5-2682",
-          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz) (Noida)"
         },
         {
           "id": "plat-8168",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz) (Noida)"
         },
         {
           "id": "plat-8269cy",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz) (Noida)"
         }
       ],
       "vCores": 6,
@@ -183,24 +183,24 @@
       "id": "in-xeon-xxl",
       "name": "Xeon Standard XXL",
       "category": "xeon-standard",
-      "location": "India",
+      "location": "India (Noida)",
       "processorFamily": "Intel\u00ae Xeon\u00ae Standard",
       "cpuModels": [
         {
           "id": "e5-2673",
-          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz) (Noida)"
         },
         {
           "id": "e5-2682",
-          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz) (Noida)"
         },
         {
           "id": "plat-8168",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz) (Noida)"
         },
         {
           "id": "plat-8269cy",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz) (Noida)"
         }
       ],
       "vCores": 8,
@@ -218,24 +218,24 @@
       "id": "in-xeon-2xl",
       "name": "Xeon Standard 2XL",
       "category": "xeon-standard",
-      "location": "India",
+      "location": "India (Noida)",
       "processorFamily": "Intel\u00ae Xeon\u00ae Standard",
       "cpuModels": [
         {
           "id": "e5-2673",
-          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz) (Noida)"
         },
         {
           "id": "e5-2682",
-          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz) (Noida)"
         },
         {
           "id": "plat-8168",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz) (Noida)"
         },
         {
           "id": "plat-8269cy",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz) (Noida)"
         }
       ],
       "vCores": 10,
@@ -253,24 +253,24 @@
       "id": "in-xeon-3xl",
       "name": "Xeon Standard 3XL",
       "category": "xeon-standard",
-      "location": "India",
+      "location": "India (Noida)",
       "processorFamily": "Intel\u00ae Xeon\u00ae Standard",
       "cpuModels": [
         {
           "id": "e5-2673",
-          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2673 v4 (2.30 GHz) (Noida)"
         },
         {
           "id": "e5-2682",
-          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae E5-2682 v4 (2.50 GHz) (Noida)"
         },
         {
           "id": "plat-8168",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8168 (2.70 GHz) (Noida)"
         },
         {
           "id": "plat-8269cy",
-          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz)"
+          "name": "Intel\u00ae Xeon\u00ae Platinum 8269CY (2.50 GHz) (Noida)"
         }
       ],
       "vCores": 12,
@@ -293,11 +293,11 @@
       "cpuModels": [
         {
           "id": "epyc-7f72",
-          "name": "EPYC 7F72 (3.20 GHz)"
+          "name": "EPYC 7F72 (3.20 GHz) (Delhi)"
         },
         {
           "id": "epyc-7k62",
-          "name": "EPYC 7K62 (2.60 GHz)"
+          "name": "EPYC 7K62 (2.60 GHz) (Mumbai / Noida)"
         }
       ],
       "vCores": 2,
@@ -320,11 +320,11 @@
       "cpuModels": [
         {
           "id": "epyc-7f72",
-          "name": "EPYC 7F72 (3.20 GHz)"
+          "name": "EPYC 7F72 (3.20 GHz) (Delhi)"
         },
         {
           "id": "epyc-7k62",
-          "name": "EPYC 7K62 (2.60 GHz)"
+          "name": "EPYC 7K62 (2.60 GHz) (Mumbai / Noida)"
         }
       ],
       "vCores": 2,
@@ -347,11 +347,11 @@
       "cpuModels": [
         {
           "id": "epyc-7f72",
-          "name": "EPYC 7F72 (3.20 GHz)"
+          "name": "EPYC 7F72 (3.20 GHz) (Delhi)"
         },
         {
           "id": "epyc-7k62",
-          "name": "EPYC 7K62 (2.60 GHz)"
+          "name": "EPYC 7K62 (2.60 GHz) (Mumbai / Noida)"
         }
       ],
       "vCores": 4,
@@ -374,11 +374,11 @@
       "cpuModels": [
         {
           "id": "epyc-7f72",
-          "name": "EPYC 7F72 (3.20 GHz)"
+          "name": "EPYC 7F72 (3.20 GHz) (Delhi)"
         },
         {
           "id": "epyc-7k62",
-          "name": "EPYC 7K62 (2.60 GHz)"
+          "name": "EPYC 7K62 (2.60 GHz) (Mumbai / Noida)"
         }
       ],
       "vCores": 6,
@@ -401,11 +401,11 @@
       "cpuModels": [
         {
           "id": "epyc-7f72",
-          "name": "EPYC 7F72 (3.20 GHz)"
+          "name": "EPYC 7F72 (3.20 GHz) (Delhi)"
         },
         {
           "id": "epyc-7k62",
-          "name": "EPYC 7K62 (2.60 GHz)"
+          "name": "EPYC 7K62 (2.60 GHz) (Mumbai / Noida)"
         }
       ],
       "vCores": 6,
@@ -429,11 +429,11 @@
       "cpuModels": [
         {
           "id": "epyc-7f72",
-          "name": "EPYC 7F72 (3.20 GHz)"
+          "name": "EPYC 7F72 (3.20 GHz) (Delhi)"
         },
         {
           "id": "epyc-7k62",
-          "name": "EPYC 7K62 (2.60 GHz)"
+          "name": "EPYC 7K62 (2.60 GHz) (Mumbai / Noida)"
         }
       ],
       "vCores": 8,
@@ -456,11 +456,11 @@
       "cpuModels": [
         {
           "id": "epyc-7f72",
-          "name": "EPYC 7F72 (3.20 GHz)"
+          "name": "EPYC 7F72 (3.20 GHz) (Delhi)"
         },
         {
           "id": "epyc-7k62",
-          "name": "EPYC 7K62 (2.60 GHz)"
+          "name": "EPYC 7K62 (2.60 GHz) (Mumbai / Noida)"
         }
       ],
       "vCores": 10,
@@ -483,11 +483,11 @@
       "cpuModels": [
         {
           "id": "epyc-7f72",
-          "name": "EPYC 7F72 (3.20 GHz)"
+          "name": "EPYC 7F72 (3.20 GHz) (Delhi)"
         },
         {
           "id": "epyc-7k62",
-          "name": "EPYC 7K62 (2.60 GHz)"
+          "name": "EPYC 7K62 (2.60 GHz) (Mumbai / Noida)"
         }
       ],
       "vCores": 12,
@@ -510,12 +510,12 @@
       "cpuModels": [
         {
           "id": "ryzen-9950x",
-          "name": "Ryzen 9 9950X",
+          "name": "Ryzen 9 9950X (Delhi)",
           "ddos": "up to 100 Gbps DDoS Protection"
         },
         {
           "id": "ryzen-5900x",
-          "name": "Ryzen 9 5900X",
+          "name": "Ryzen 9 5900X (Mumbai)",
           "ddos": "OVH VAC up to 17 Tbps"
         }
       ],
@@ -539,12 +539,12 @@
       "cpuModels": [
         {
           "id": "ryzen-9950x",
-          "name": "Ryzen 9 9950X",
+          "name": "Ryzen 9 9950X (Delhi)",
           "ddos": "up to 100 Gbps DDoS Protection"
         },
         {
           "id": "ryzen-5900x",
-          "name": "Ryzen 9 5900X",
+          "name": "Ryzen 9 5900X (Mumbai)",
           "ddos": "OVH VAC up to 17 Tbps"
         }
       ],
@@ -568,12 +568,12 @@
       "cpuModels": [
         {
           "id": "ryzen-9950x",
-          "name": "Ryzen 9 9950X",
+          "name": "Ryzen 9 9950X (Delhi)",
           "ddos": "up to 100 Gbps DDoS Protection"
         },
         {
           "id": "ryzen-5900x",
-          "name": "Ryzen 9 5900X",
+          "name": "Ryzen 9 5900X (Mumbai)",
           "ddos": "OVH VAC up to 17 Tbps"
         }
       ],
@@ -597,12 +597,12 @@
       "cpuModels": [
         {
           "id": "ryzen-9950x",
-          "name": "Ryzen 9 9950X",
+          "name": "Ryzen 9 9950X (Delhi)",
           "ddos": "up to 100 Gbps DDoS Protection"
         },
         {
           "id": "ryzen-5900x",
-          "name": "Ryzen 9 5900X",
+          "name": "Ryzen 9 5900X (Mumbai)",
           "ddos": "OVH VAC up to 17 Tbps"
         }
       ],
@@ -627,12 +627,12 @@
       "cpuModels": [
         {
           "id": "ryzen-9950x",
-          "name": "Ryzen 9 9950X",
+          "name": "Ryzen 9 9950X (Delhi)",
           "ddos": "up to 100 Gbps DDoS Protection"
         },
         {
           "id": "ryzen-5900x",
-          "name": "Ryzen 9 5900X",
+          "name": "Ryzen 9 5900X (Mumbai)",
           "ddos": "OVH VAC up to 17 Tbps"
         }
       ],
@@ -656,12 +656,12 @@
       "cpuModels": [
         {
           "id": "ryzen-9950x",
-          "name": "Ryzen 9 9950X",
+          "name": "Ryzen 9 9950X (Delhi)",
           "ddos": "up to 100 Gbps DDoS Protection"
         },
         {
           "id": "ryzen-5900x",
-          "name": "Ryzen 9 5900X",
+          "name": "Ryzen 9 5900X (Mumbai)",
           "ddos": "OVH VAC up to 17 Tbps"
         }
       ],
@@ -1784,7 +1784,7 @@
       "ram": "8 GB ECC RAM",
       "storage": "80 GB NVMe",
       "bandwidth": "Unmetered 1 Gbps",
-      "location": "India",
+      "location": "India (Noida)",
       "billingUrl": "https://billing.treemchost.pro/products/windows-rdp/rdp-rdp-xs"
     },
     {
@@ -1795,7 +1795,7 @@
       "ram": "12 GB ECC RAM",
       "storage": "100 GB NVMe",
       "bandwidth": "Unmetered 1 Gbps",
-      "location": "India",
+      "location": "India (Noida)",
       "billingUrl": "https://billing.treemchost.pro/products/windows-rdp/rdp-rdp-s"
     },
     {
@@ -1806,7 +1806,7 @@
       "ram": "16 GB ECC RAM",
       "storage": "150 GB NVMe",
       "bandwidth": "Unmetered 1 Gbps",
-      "location": "India",
+      "location": "India (Noida)",
       "billingUrl": "https://billing.treemchost.pro/products/windows-rdp/rdp-rdp-m"
     },
     {
@@ -1817,7 +1817,7 @@
       "ram": "24 GB ECC RAM",
       "storage": "200 GB NVMe",
       "bandwidth": "Unmetered 1 Gbps",
-      "location": "India",
+      "location": "India (Noida)",
       "billingUrl": "https://billing.treemchost.pro/products/windows-rdp/rdp-rdp-l"
     },
     {
@@ -1828,7 +1828,7 @@
       "ram": "32 GB ECC RAM",
       "storage": "300 GB NVMe",
       "bandwidth": "Unmetered 1 Gbps",
-      "location": "India",
+      "location": "India (Noida)",
       "billingUrl": "https://billing.treemchost.pro/products/windows-rdp/rdp-rdp-xl"
     },
     {
@@ -1839,7 +1839,7 @@
       "ram": "48 GB ECC RAM",
       "storage": "350 GB NVMe",
       "bandwidth": "Unmetered 1 Gbps",
-      "location": "India",
+      "location": "India (Noida)",
       "billingUrl": "https://billing.treemchost.pro/products/windows-rdp/rdp-rdp-xxl"
     },
     {
@@ -1850,7 +1850,7 @@
       "ram": "64 GB ECC RAM",
       "storage": "400 GB NVMe",
       "bandwidth": "Unmetered 1 Gbps",
-      "location": "India",
+      "location": "India (Noida)",
       "billingUrl": "https://billing.treemchost.pro/products/windows-rdp/india-rdp-2xl"
     }
   ],
@@ -1864,7 +1864,7 @@
       "storage": "5 GB NVMe",
       "runtime": "Node.js / Python / Go",
       "billingUrl": "https://billing.treemchost.pro/products/bot-hosting/bot-bot-1",
-      "location": "USA",
+      "location": "Kansas City, USA",
       "cpuModel": "AMD Ryzen",
       "country": "USA"
     },
@@ -1878,7 +1878,7 @@
       "runtime": "Node.js / Python / Java / Lavalink",
       "popular": true,
       "billingUrl": "https://billing.treemchost.pro/products/bot-hosting/bot-bot-2",
-      "location": "USA",
+      "location": "Kansas City, USA",
       "cpuModel": "AMD Ryzen",
       "country": "USA"
     },
@@ -1891,7 +1891,7 @@
       "storage": "30 GB NVMe",
       "runtime": "Multi-Shard / Lavalink",
       "billingUrl": "https://billing.treemchost.pro/products/bot-hosting/bot-bot-3",
-      "location": "USA",
+      "location": "Kansas City, USA",
       "cpuModel": "AMD Ryzen",
       "country": "USA"
     }
@@ -1908,7 +1908,7 @@
       "backups": "2 Backups",
       "panel": "Pterodactyl Panel",
       "billingUrl": "https://billing.treemchost.pro/products/web-hosting/web-web-starter",
-      "location": "USA",
+      "location": "Kansas City, USA",
       "cpuModel": "AMD Ryzen",
       "country": "USA"
     },
@@ -1924,7 +1924,7 @@
       "backups": "2 Backups",
       "panel": "Pterodactyl Panel",
       "billingUrl": "https://billing.treemchost.pro/products/web-hosting/web-web-pro",
-      "location": "USA",
+      "location": "Kansas City, USA",
       "cpuModel": "AMD Ryzen",
       "country": "USA"
     }
@@ -1934,13 +1934,13 @@
       "id": "vds-xeon-l",
       "family": "xeon-vds",
       "familyLabel": "Intel\u00ae Xeon\u00ae VDS",
-      "name": "Intel\u00ae Xeon\u00ae VDS L",
+      "name": "Intel\u00ae Xeon\u00ae VDS \u2014 L",
       "price": 1699,
       "vCores": "6 Dedicated vCores",
       "ram": "16 GB",
       "storage": "150 GB",
       "bandwidth": "1 Gbps Premium",
-      "location": "India",
+      "location": "India (Noida)",
       "popular": false,
       "billingUrl": "https://billing.treemchost.pro/products/vds-india-xeon/vds-vds-xeon-l"
     },
@@ -1948,13 +1948,13 @@
       "id": "vds-xeon-xl",
       "family": "xeon-vds",
       "familyLabel": "Intel\u00ae Xeon\u00ae VDS",
-      "name": "Intel\u00ae Xeon\u00ae VDS XL",
+      "name": "Intel\u00ae Xeon\u00ae VDS \u2014 XL",
       "price": 2499,
       "vCores": "6 Dedicated vCores",
       "ram": "24 GB",
       "storage": "200 GB",
       "bandwidth": "1 Gbps Premium",
-      "location": "India",
+      "location": "India (Noida)",
       "popular": false,
       "billingUrl": "https://billing.treemchost.pro/products/vds-india-xeon/vds-vds-xeon-xl"
     },
@@ -1962,13 +1962,13 @@
       "id": "vds-xeon-xxl",
       "family": "xeon-vds",
       "familyLabel": "Intel\u00ae Xeon\u00ae VDS",
-      "name": "Intel\u00ae Xeon\u00ae VDS XXL",
+      "name": "Intel\u00ae Xeon\u00ae VDS \u2014 XXL",
       "price": 3199,
       "vCores": "8 Dedicated vCores",
       "ram": "32 GB",
       "storage": "300 GB",
       "bandwidth": "1 Gbps Premium",
-      "location": "India",
+      "location": "India (Noida)",
       "popular": false,
       "billingUrl": "https://billing.treemchost.pro/products/vds-india-xeon/vds-vds-xeon-xxl"
     },
@@ -1976,13 +1976,13 @@
       "id": "vds-xeon-2xl",
       "family": "xeon-vds",
       "familyLabel": "Intel\u00ae Xeon\u00ae VDS",
-      "name": "Intel\u00ae Xeon\u00ae VDS 2XL",
+      "name": "Intel\u00ae Xeon\u00ae VDS \u2014 2XL",
       "price": 4899,
       "vCores": "10 Dedicated vCores",
       "ram": "48 GB",
       "storage": "350 GB",
       "bandwidth": "1 Gbps Premium",
-      "location": "India",
+      "location": "India (Noida)",
       "popular": false,
       "billingUrl": "https://billing.treemchost.pro/products/vds-india-xeon/vds-vds-xeon-2xl"
     },
@@ -1990,13 +1990,13 @@
       "id": "vds-xeon-3xl",
       "family": "xeon-vds",
       "familyLabel": "Intel\u00ae Xeon\u00ae VDS",
-      "name": "Intel\u00ae Xeon\u00ae VDS 3XL",
+      "name": "Intel\u00ae Xeon\u00ae VDS \u2014 3XL",
       "price": 6199,
       "vCores": "12 Dedicated vCores",
       "ram": "64 GB",
       "storage": "400 GB",
       "bandwidth": "1 Gbps Premium",
-      "location": "India",
+      "location": "India (Noida)",
       "popular": false,
       "billingUrl": "https://billing.treemchost.pro/products/vds-india-xeon/vds-vds-xeon-3xl"
     },
@@ -2004,13 +2004,13 @@
       "id": "vds-epyc-l",
       "family": "epyc-vds",
       "familyLabel": "AMD EPYC\u2122 VDS",
-      "name": "AMD EPYC\u2122 VDS L",
+      "name": "AMD EPYC\u2122 VDS \u2014 L",
       "price": 1999,
       "vCores": "6 Dedicated vCores",
       "ram": "16 GB",
       "storage": "150 GB",
       "bandwidth": "1 Gbps Premium",
-      "location": "India",
+      "location": "India (Noida / Delhi)",
       "popular": false,
       "billingUrl": "https://billing.treemchost.pro/products/vds-india-epyc/vds-vds-epyc-l"
     },
@@ -2018,13 +2018,13 @@
       "id": "vds-epyc-xl",
       "family": "epyc-vds",
       "familyLabel": "AMD EPYC\u2122 VDS",
-      "name": "AMD EPYC\u2122 VDS XL",
+      "name": "AMD EPYC\u2122 VDS \u2014 XL",
       "price": 2899,
       "vCores": "6 Dedicated vCores",
       "ram": "24 GB",
       "storage": "200 GB",
       "bandwidth": "1 Gbps Premium",
-      "location": "India",
+      "location": "India (Noida / Delhi)",
       "popular": false,
       "billingUrl": "https://billing.treemchost.pro/products/vds-india-epyc/vds-vds-epyc-xl"
     },
@@ -2032,13 +2032,13 @@
       "id": "vds-epyc-xxl",
       "family": "epyc-vds",
       "familyLabel": "AMD EPYC\u2122 VDS",
-      "name": "AMD EPYC\u2122 VDS XXL",
+      "name": "AMD EPYC\u2122 VDS \u2014 XXL",
       "price": 3699,
       "vCores": "8 Dedicated vCores",
       "ram": "32 GB",
       "storage": "300 GB",
       "bandwidth": "1 Gbps Premium",
-      "location": "India",
+      "location": "India (Noida / Delhi)",
       "popular": false,
       "billingUrl": "https://billing.treemchost.pro/products/vds-india-epyc/vds-vds-epyc-xxl"
     },
@@ -2046,13 +2046,13 @@
       "id": "vds-epyc-2xl",
       "family": "epyc-vds",
       "familyLabel": "AMD EPYC\u2122 VDS",
-      "name": "AMD EPYC\u2122 VDS 2XL",
+      "name": "AMD EPYC\u2122 VDS \u2014 2XL",
       "price": 5499,
       "vCores": "10 Dedicated vCores",
       "ram": "48 GB",
       "storage": "350 GB",
       "bandwidth": "1 Gbps Premium",
-      "location": "India",
+      "location": "India (Noida / Delhi)",
       "popular": false,
       "billingUrl": "https://billing.treemchost.pro/products/vds-india-epyc/vds-vds-epyc-2xl"
     },
@@ -2060,13 +2060,13 @@
       "id": "vds-epyc-3xl",
       "family": "epyc-vds",
       "familyLabel": "AMD EPYC\u2122 VDS",
-      "name": "AMD EPYC\u2122 VDS 3XL",
+      "name": "AMD EPYC\u2122 VDS \u2014 3XL",
       "price": 6999,
       "vCores": "12 Dedicated vCores",
       "ram": "64 GB",
       "storage": "400 GB",
       "bandwidth": "1 Gbps Premium",
-      "location": "India",
+      "location": "India (Noida / Delhi)",
       "popular": false,
       "billingUrl": "https://billing.treemchost.pro/products/vds-india-epyc/vds-vds-epyc-3xl"
     }
@@ -2082,7 +2082,7 @@
       "storage": "40 GB NVMe",
       "protection": "DDoS Protection",
       "billingUrl": "https://billing.treemchost.pro/products/rust-hosting/rust-starter",
-      "location": "Dubai",
+      "location": "Dubai, UAE",
       "cpuModel": "Intel Xeon / AMD EPYC",
       "country": "Dubai"
     },
@@ -2095,7 +2095,7 @@
       "storage": "80 GB NVMe",
       "protection": "DDoS Protection",
       "billingUrl": "https://billing.treemchost.pro/products/rust-hosting/rust-pro",
-      "location": "Dubai",
+      "location": "Dubai, UAE",
       "cpuModel": "Intel Xeon / AMD EPYC",
       "country": "Dubai"
     },
@@ -2108,7 +2108,7 @@
       "storage": "40 GB NVMe",
       "protection": "DDoS Protection",
       "billingUrl": "https://billing.treemchost.pro/products/rust-hosting/rust-starter-ryzen",
-      "location": "India",
+      "location": "Delhi, India",
       "cpuModel": "Ryzen 9 9950X",
       "country": "India"
     },
@@ -2121,7 +2121,7 @@
       "storage": "80 GB NVMe",
       "protection": "DDoS Protection",
       "billingUrl": "https://billing.treemchost.pro/products/rust-hosting/rust-pro-ryzen",
-      "location": "India",
+      "location": "Delhi, India",
       "cpuModel": "Ryzen 9 9950X",
       "country": "India"
     },
@@ -2133,7 +2133,7 @@
       "cpu": "200% CPU",
       "storage": "40 GB NVMe",
       "protection": "DDoS Protection",
-      "location": "India",
+      "location": "Noida, India",
       "cpuModel": "Intel Xeon",
       "billingUrl": "https://billing.treemchost.pro/products/rust-hosting/rust-starter-india-intel",
       "country": "India"
@@ -2146,7 +2146,7 @@
       "cpu": "200% CPU",
       "storage": "40 GB NVMe",
       "protection": "DDoS Protection",
-      "location": "India",
+      "location": "Delhi, India",
       "cpuModel": "AMD EPYC",
       "billingUrl": "https://billing.treemchost.pro/products/rust-hosting/rust-starter-india-epyc",
       "country": "India"
@@ -2159,7 +2159,7 @@
       "cpu": "400% CPU",
       "storage": "80 GB NVMe",
       "protection": "DDoS Protection",
-      "location": "India",
+      "location": "Noida, India",
       "cpuModel": "Intel Xeon",
       "billingUrl": "https://billing.treemchost.pro/products/rust-hosting/rust-pro-india-intel",
       "country": "India"
@@ -2172,7 +2172,7 @@
       "cpu": "400% CPU",
       "storage": "80 GB NVMe",
       "protection": "DDoS Protection",
-      "location": "India",
+      "location": "Delhi, India",
       "cpuModel": "AMD EPYC",
       "billingUrl": "https://billing.treemchost.pro/products/rust-hosting/rust-pro-india-epyc",
       "country": "India"
@@ -2188,7 +2188,7 @@
       "storage": "30 GB NVMe",
       "games": "CS:GO, Garry's Mod, TF2, ARK, Insurgency",
       "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/source-starter",
-      "location": "Dubai",
+      "location": "Dubai, UAE",
       "cpuModel": "Intel Xeon / AMD EPYC",
       "country": "Dubai"
     },
@@ -2201,7 +2201,7 @@
       "storage": "60 GB NVMe",
       "games": "CS:GO, Garry's Mod, TF2, ARK, Insurgency",
       "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/source-pro",
-      "location": "Dubai",
+      "location": "Dubai, UAE",
       "cpuModel": "Intel Xeon / AMD EPYC",
       "country": "Dubai"
     },
@@ -2214,7 +2214,7 @@
       "storage": "30 GB NVMe",
       "games": "CS:GO, Garry's Mod, TF2, ARK, Insurgency",
       "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/source-starter-ryzen",
-      "location": "India",
+      "location": "Delhi, India",
       "cpuModel": "Ryzen 9 9950X",
       "country": "India"
     },
@@ -2227,7 +2227,7 @@
       "storage": "60 GB NVMe",
       "games": "CS:GO, Garry's Mod, TF2, ARK, Insurgency",
       "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/source-pro-ryzen",
-      "location": "India",
+      "location": "Delhi, India",
       "cpuModel": "Ryzen 9 9950X",
       "country": "India"
     },
@@ -2239,7 +2239,7 @@
       "cpu": "150% CPU",
       "storage": "30 GB NVMe",
       "games": "CS:GO, Garry's Mod, TF2, ARK, Insurgency",
-      "location": "India",
+      "location": "Noida, India",
       "cpuModel": "Intel Xeon",
       "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/source-starter-india-intel",
       "country": "India"
@@ -2252,7 +2252,7 @@
       "cpu": "150% CPU",
       "storage": "30 GB NVMe",
       "games": "CS:GO, Garry's Mod, TF2, ARK, Insurgency",
-      "location": "India",
+      "location": "Delhi, India",
       "cpuModel": "AMD EPYC",
       "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/source-starter-india-epyc",
       "country": "India"
@@ -2265,7 +2265,7 @@
       "cpu": "300% CPU",
       "storage": "60 GB NVMe",
       "games": "CS:GO, Garry's Mod, TF2, ARK, Insurgency",
-      "location": "India",
+      "location": "Noida, India",
       "cpuModel": "Intel Xeon",
       "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/source-pro-india-intel",
       "country": "India"
@@ -2278,7 +2278,7 @@
       "cpu": "300% CPU",
       "storage": "60 GB NVMe",
       "games": "CS:GO, Garry's Mod, TF2, ARK, Insurgency",
-      "location": "India",
+      "location": "Delhi, India",
       "cpuModel": "AMD EPYC",
       "billingUrl": "https://billing.treemchost.pro/products/fps-source-games/source-pro-india-epyc",
       "country": "India"
