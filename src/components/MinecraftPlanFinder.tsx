@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useMemo, useState } from "react";
-import { Check, Cpu, HardDrive, ShieldCheck, Sliders, Users } from "lucide-react";
+import { Sliders, Users } from "lucide-react";
 import PlanSpecs from "./PlanSpecs";
 import { MC_CPUS, inRegion, orderUrl } from "../lib/order";
 import catalog from "../data/catalog.json";
@@ -15,12 +15,29 @@ const WORKLOADS: { id: Workload; label: string; desc: string }[] = [
   { id: "mods", label: "Modpacks & Mods", desc: "Forge / Fabric & heavy packs" },
 ];
 
+type CpuId = (typeof MC_CPUS)[keyof typeof MC_CPUS][number];
+type McPlan = { id: string; name: string; price: number; ram: string; cpu: string; nvme: string; backups: number; billingUrl: string };
+
+const FAMILIES: Record<CpuId, { tier: string; img: string; city: string; why: string; plans: McPlan[] }> = {
+  xeon: { tier: "Intel® Xeon®", img: "/cpu/intel.png", city: "Noida, India", why: "Lowest price for the memory", plans: catalog.mcBudget },
+  epyc: { tier: "AMD EPYC™", img: "/cpu/epyc.png", city: "Delhi, India", why: "Middle option for plugin servers", plans: catalog.mcPerf },
+  ryzen: { tier: "AMD Ryzen™ 9 9950X", img: "/cpu/ryzen9.png", city: "Delhi, India", why: "Best for modpacks and busy servers", plans: catalog.mcRyzen },
+};
+
+/** Heavier servers need faster cores. Dubai EPYC is sold out in billing, so it is never suggested first. */
+function bestCpu(region: "India" | "Dubai", workload: Workload, players: number): CpuId {
+  if (region === "Dubai") return "xeon";
+  if (workload === "mods") return "ryzen";
+  if (workload === "plugins") return players >= 20 ? "ryzen" : "epyc";
+  return players >= 40 ? "ryzen" : "xeon";
+}
+
 function parseRamGB(ramStr: string): number {
   const m = ramStr.match(/(\d+)/);
   return m ? parseInt(m[1], 10) : 2;
 }
 
-export default function MinecraftPlanFinder({ region = "India" }: { region?: "India" | "Dubai" }) {
+export default function MinecraftPlanFinder({ region = "India", className = "mt-14" }: { region?: "India" | "Dubai"; className?: string }) {
   const { formatPrice } = useCurrency();
   const [players, setPlayers] = useState(10);
   const [workload, setWorkload] = useState<Workload>("vanilla");
@@ -37,37 +54,16 @@ export default function MinecraftPlanFinder({ region = "India" }: { region?: "In
     return Math.min(32, Math.max(4, Math.ceil(3.5 + players * 0.55)));
   }, [players, workload]);
 
-  const xeonMatch = useMemo(() => {
-    const sorted = catalog.mcBudget.map((p) => inRegion(p, selectedRegion)).sort((a, b) => parseRamGB(a.ram) - parseRamGB(b.ram));
-    return sorted.find((p) => parseRamGB(p.ram) >= recommendedRam) || sorted[sorted.length - 1];
-  }, [recommendedRam, selectedRegion]);
-
-  const epycMatch = useMemo(() => {
-    const sorted = catalog.mcPerf.map((p) => inRegion(p, selectedRegion)).sort((a, b) => parseRamGB(a.ram) - parseRamGB(b.ram));
-    return sorted.find((p) => parseRamGB(p.ram) >= recommendedRam) || sorted[sorted.length - 1];
-  }, [recommendedRam, selectedRegion]);
-
-  const options = [
-    {
-      cpu: "xeon",
-      tier: "Intel® Xeon®",
-      img: "/cpu/intel.png",
-      subtitle: `${selectedRegion} · Java & Bedrock`,
-      plan: xeonMatch,
-      recommended: workload !== "mods" || selectedRegion === "Dubai",
-    },
-    {
-      cpu: "epyc",
-      tier: "AMD EPYC™",
-      img: "/cpu/epyc.png",
-      subtitle: `${selectedRegion} · High-Clock`,
-      plan: epycMatch,
-      recommended: workload === "mods",
-    },
-  ].filter((o) => (MC_CPUS[selectedRegion] as readonly string[]).includes(o.cpu));
+  const best = bestCpu(selectedRegion, workload, players);
+  const options = MC_CPUS[selectedRegion]
+    .map((cpu) => {
+      const plans = FAMILIES[cpu].plans.map((p) => inRegion(p, selectedRegion)).sort((a, b) => parseRamGB(a.ram) - parseRamGB(b.ram));
+      return { cpu, ...FAMILIES[cpu], plan: plans.find((p) => parseRamGB(p.ram) >= recommendedRam) ?? plans[plans.length - 1] };
+    })
+    .sort((a, b) => Number(b.cpu === best) - Number(a.cpu === best));
 
   return (
-    <div className="rv card-clean mt-14 rounded-3xl p-6 sm:p-8">
+    <div className={`rv card-clean ${className} rounded-3xl p-6 sm:p-8`}>
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
         <div>
           <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">
@@ -86,6 +82,7 @@ export default function MinecraftPlanFinder({ region = "India" }: { region?: "In
             <button
               key={r}
               type="button"
+              aria-pressed={selectedRegion === r}
               onClick={() => setSelectedRegion(r)}
               className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-semibold transition ${
                 selectedRegion === r
@@ -102,7 +99,7 @@ export default function MinecraftPlanFinder({ region = "India" }: { region?: "In
 
       <div className="grid gap-8 lg:grid-cols-12">
         {/* Controls */}
-        <div className="space-y-6 lg:col-span-5">
+        <div className="space-y-6 lg:col-span-4">
           <div>
             <div className="mb-2 flex items-center justify-between text-sm font-medium">
               <span className="inline-flex items-center gap-1.5 text-[var(--muted)]">
@@ -142,6 +139,7 @@ export default function MinecraftPlanFinder({ region = "India" }: { region?: "In
                   <button
                     key={w.id}
                     type="button"
+                    aria-pressed={active}
                     onClick={() => setWorkload(w.id)}
                     className={`flex w-full items-center justify-between rounded-2xl border p-3.5 text-left transition ${
                       active
@@ -169,42 +167,44 @@ export default function MinecraftPlanFinder({ region = "India" }: { region?: "In
           <div className="rounded-2xl border border-[var(--border)] bg-[var(--bg)] px-4 py-3 text-xs text-[var(--muted)]">
             Estimated memory needed:{" "}
             <span className="font-extrabold text-[var(--ink)]">{recommendedRam} GB+ RAM</span>
+            <p className="mt-1">This is an estimate. View distance, plugins and mods change it, and you can upgrade later.</p>
           </div>
         </div>
 
         {/* Matched Plans */}
-        <div className={`grid gap-4 lg:col-span-7 ${options.length > 1 ? "sm:grid-cols-2" : ""}`}>
+        <div className={`grid gap-4 lg:col-span-8 ${options.length > 2 ? "md:grid-cols-3" : "sm:grid-cols-2"}`}>
           {options.map((opt) => (
             <div
-              key={opt.tier}
-              className={`flex flex-col justify-between rounded-2xl border p-5 transition ${
-                opt.recommended
+              key={opt.cpu}
+              className={`relative flex flex-col justify-between rounded-2xl border p-5 transition ${
+                opt.cpu === best
                   ? "border-emerald-500/50 bg-[var(--bg)] shadow-sm"
                   : "border-[var(--border)] bg-[var(--bg)]"
               }`}
             >
               <div>
-                <div className="flex items-center justify-between gap-2">
+                <div className="flex min-h-10 flex-wrap items-center justify-between gap-2">
                   <span className="inline-flex items-center gap-2 text-xs font-bold">
                     <img width="16" height="16" loading="lazy" decoding="async" src={opt.img} alt={opt.tier} className="h-4 w-4 rounded-sm object-contain" />
                     {opt.tier}
                   </span>
-                  {opt.recommended && (
-                    <span className="btn-lime rounded-full px-2.5 py-0.5 text-[10px] font-bold">
+                  {opt.cpu === best && (
+                    <span className="btn-lime absolute -top-2.5 left-5 rounded-full px-2.5 py-0.5 text-[10px] font-bold">
                       Best Match
                     </span>
                   )}
                 </div>
 
                 <h3 className="mt-3 text-xl font-extrabold">{opt.plan.name}</h3>
-                <p className="text-xs text-[var(--muted)]">{opt.subtitle}</p>
+                <p className="text-xs text-[var(--muted)]">{selectedRegion === "India" ? opt.city : "Dubai, UAE"}</p>
+                <p className="mt-2 text-xs font-semibold">{opt.why}</p>
 
                 <div className="mt-4 flex items-baseline gap-1">
                   <span className="text-3xl font-extrabold">{formatPrice(opt.plan.price)}</span>
                   <span className="text-xs text-[var(--muted)]">/month</span>
                 </div>
 
-                <PlanSpecs specs={[["ram", "Memory", opt.plan.ram], ["cpu", "CPU", opt.plan.cpu], ["storage", "Storage", opt.plan.nvme], ["backup", "Backups", `${opt.plan.backups} automated`], ["shield", "Protection", "DDoS Protection"]]} />
+                <PlanSpecs specs={[["ram", "Memory", opt.plan.ram], ["cpu", "CPU", opt.plan.cpu], ["storage", "Storage", opt.plan.nvme], ["backup", "Backups", String(opt.plan.backups)], ["shield", "DDoS", "Protected"]]} />
               </div>
 
               <a

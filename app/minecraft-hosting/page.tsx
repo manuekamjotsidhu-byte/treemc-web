@@ -10,6 +10,7 @@ import catalog from "../../src/data/catalog.json";
 import { useCurrency } from "../../src/context/CurrencyContext";
 import { CtaBanner, FaqSection, InfrastructureGrid } from "../../src/components/ServiceDetails";
 import ServiceHeroBanner from "../../src/components/ServiceHeroBanner";
+import BuyWithConfidence from "../../src/components/BuyWithConfidence";
 import MinecraftPlanFinder from "../../src/components/MinecraftPlanFinder";
 
 const MC_FAQ = [
@@ -31,7 +32,7 @@ export default function MinecraftPage() {
   return (
     <div>
       <ServiceHeroBanner
-        badge="Game Hosting Subcategory · Java & Bedrock"
+        badge="Java & Bedrock"
         title={<><span className="font-pixel tracking-normal">Minecraft</span> hosting <span className="serif-it font-normal">worldwide</span></>}
         subtitle="Low-latency Java & Bedrock servers: Intel® Xeon® and AMD EPYC™ in India and Dubai, plus AMD Ryzen™ 9 9950X in Delhi, with NVMe SSDs and DDoS protection."
         image="/images/minecraft-banner.webp"
@@ -121,6 +122,7 @@ export default function MinecraftPage() {
 
       <InfrastructureGrid variant="minecraft" />
       <MinecraftExtras />
+      <BuyWithConfidence />
       <FaqSection items={MC_FAQ} title="Minecraft Hosting FAQ" />
       <CtaBanner />
     </div>

@@ -10,6 +10,21 @@ import catalog from "../../src/data/catalog.json";
 import { useCurrency } from "../../src/context/CurrencyContext";
 import VpsExplorer, { VpsConfigurator } from "../../src/components/VpsExplorer";
 import MinecraftPlanFinder from "../../src/components/MinecraftPlanFinder";
+import gamePlans from "../../src/data/game-plans.json";
+
+// game-plans.json holds the products that exist in billing, one list per game.
+const games = gamePlans as Record<string, any[]>;
+const withGame = (key: string, game: string) => games[key].map((p) => ({ ...p, game }));
+const FPS_PLANS = [
+  ...withGame("cs2", "Counter-Strike 2"),
+  ...withGame("l4d2", "Left 4 Dead 2"),
+  ...(catalog.fpsPlans as any[]).map((p) => ({ ...p, game: p.games, url: orderUrl(p) })),
+];
+const SURVIVAL_PLANS = [
+  ...withGame("valheim", "Valheim"), ...withGame("terraria", "Terraria"), ...withGame("project-zomboid", "Project Zomboid"),
+  ...withGame("v-rising", "V Rising"), ...withGame("satisfactory", "Satisfactory"), ...withGame("factorio", "Factorio"), ...withGame("unturned", "Unturned"),
+];
+const ROLEPLAY_PLANS = [...withGame("fivem", "FiveM GTA RP"), ...withGame("beammp", "BeamNG.drive MP")];
 
 type Tab = "common" | "vps" | "games" | "rdp" | "bot" | "web" | "vds" | "calculator";
 type GameSub = "minecraft" | "palworld" | "rust" | "fps" | "survival" | "roleplay";
@@ -363,7 +378,7 @@ export default function PricingPage() {
 
           {gameSub === "palworld" && (
             <PlanSelectorGrid
-              plans={catalog.palworldPlans as any[]}
+              plans={games.palworld}
               gridClassName="grid gap-5 sm:grid-cols-2 lg:grid-cols-4"
               renderCard={(p: any) => (
                 <PricingPlanCard
@@ -371,7 +386,7 @@ export default function PricingPage() {
                   name={p.name}
                   badge={p.location}
                   subtitle="Palworld Dedicated Server"
-                  href={orderUrl(p)}
+                  href={p.url}
                   price={p.price}
                   specs={[
                     { icon: "cpu", text: formatCpuSpec(p.cpu, p.cpuModel) },
@@ -409,15 +424,15 @@ export default function PricingPage() {
 
           {gameSub === "fps" && (
             <PlanSelectorGrid
-              plans={catalog.fpsPlans as any[]}
+              plans={FPS_PLANS}
               gridClassName="grid gap-5 sm:grid-cols-2 lg:grid-cols-3"
               renderCard={(p: any) => (
                 <PricingPlanCard
                   key={p.id}
                   name={p.name}
                   badge={p.location}
-                  subtitle={p.games}
-                  href={orderUrl(p)}
+                  subtitle={p.game}
+                  href={p.url}
                   price={p.price}
                   specs={[
                     { icon: "cpu", text: formatCpuSpec(p.cpu, p.cpuModel) },
@@ -432,7 +447,7 @@ export default function PricingPage() {
 
           {gameSub === "survival" && (
             <PlanSelectorGrid
-              plans={catalog.survivalPlans as any[]}
+              plans={SURVIVAL_PLANS}
               gridClassName="grid gap-5 sm:grid-cols-2 lg:grid-cols-3"
               renderCard={(p: any) => (
                 <PricingPlanCard
@@ -440,7 +455,7 @@ export default function PricingPage() {
                   name={p.name}
                   badge={p.location}
                   subtitle={p.game}
-                  href={orderUrl(p)}
+                  href={p.url}
                   price={p.price}
                   specs={[
                     { icon: "cpu", text: formatCpuSpec(p.cpu, p.cpuModel) },
@@ -455,7 +470,7 @@ export default function PricingPage() {
 
           {gameSub === "roleplay" && (
             <PlanSelectorGrid
-              plans={catalog.roleplayPlans as any[]}
+              plans={ROLEPLAY_PLANS}
               gridClassName="grid gap-5 sm:grid-cols-2 lg:grid-cols-4"
               renderCard={(p: any) => (
                 <PricingPlanCard
@@ -463,7 +478,7 @@ export default function PricingPage() {
                   name={p.name}
                   badge={p.location}
                   subtitle={p.game}
-                  href={orderUrl(p)}
+                  href={p.url}
                   price={p.price}
                   specs={[
                     { icon: "cpu", text: formatCpuSpec(p.cpu, p.cpuModel) },

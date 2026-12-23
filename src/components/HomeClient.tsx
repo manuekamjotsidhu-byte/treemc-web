@@ -15,6 +15,7 @@ import PanelFeatures from "./PanelFeatures";
 import { HelpAndCommunity, LatestPosts } from "./HomeExtras";
 import MinecraftPlanFinder from "./MinecraftPlanFinder";
 import EntryPlans from "./EntryPlans";
+import BuyWithConfidence from "./BuyWithConfidence";
 import TrustpilotCard from "./TrustpilotCard";
 import WorkloadMarquee from "./WorkloadMarquee";
 import Node3DShowcase from "./Node3DShowcase";
@@ -296,6 +297,8 @@ export default function HomePage() {
         </div>
       </section>
 
+      <div className="mx-auto max-w-6xl px-4 pb-16 sm:px-6"><MinecraftPlanFinder className="" /></div>
+
       {/* Entry plans as a table */}
       <section className="rv mx-auto max-w-6xl px-4 pb-16 sm:px-6">
         <div className="mb-8 max-w-2xl">
@@ -307,10 +310,10 @@ export default function HomePage() {
       </section>
 
       <div className="cv-auto">
-        <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6"><MinecraftPlanFinder /></div>
         <PanelFeatures />
         <LocationsMapSection />
         <LandingHighlights />
+        <BuyWithConfidence />
         <CreatorsSection />
         <TrustpilotCard />
         <HelpAndCommunity />

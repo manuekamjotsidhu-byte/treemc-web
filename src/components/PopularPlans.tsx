@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import catalog from "../data/catalog.json";
+import gamePlans from "../data/game-plans.json";
 import { useCurrency } from "../context/CurrencyContext";
 import { inRegion, orderUrl } from "../lib/order";
 import PlanSpecs, { type Spec } from "./PlanSpecs";
@@ -11,13 +12,12 @@ type Card = { name: string; note: string; price: number; url: string; specs: Spe
 const find = <T extends { id: string }>(list: T[], id: string) => list.find((p) => p.id === id) as T;
 
 const mc = (id: string): Card => { const p = inRegion(find(catalog.mcBudget, id), "India"); return { name: p.name, note: "Games · Minecraft · Noida, India", price: p.price, url: orderUrl(p, "India"), specs: [["location", "Location", "Noida, India"], ["ram", "Memory", p.ram], ["cpu", "CPU", `${p.cpu} · Intel Xeon`], ["storage", "Storage", p.nvme], ["shield", "Protection", "DDoS Protection"]] }; };
-const pal = (id: string): Card => { const p = find(catalog.palworldPlans, id); return { name: p.name, note: `Games · Palworld · ${p.location}`, price: p.price, url: orderUrl(p), specs: [["location", "Location", p.location], ["ram", "Memory", p.ram], ["cpu", "CPU", p.cpu.includes(p.cpuModel) ? p.cpu : `${p.cpu} · ${p.cpuModel}`], ["storage", "Storage", p.storage], ["shield", "Protection", "DDoS Protection"]] }; };
-const fivem = (id: string): Card => { const p = find(catalog.roleplayPlans, id); return { name: p.name, note: `Games · ${p.game} · ${p.location}`, price: p.price, url: orderUrl(p), specs: [["location", "Location", p.location], ["ram", "Memory", p.ram], ["cpu", "CPU", p.cpu.includes(p.cpuModel) ? p.cpu : `${p.cpu} · ${p.cpuModel}`], ["storage", "Storage", p.storage], ["shield", "Protection", "DDoS Protection"]] }; };
+const game = (list: typeof gamePlans.palworld, label: string): Card => { const p = list[0]; return { name: p.name, note: `Games · ${label} · ${p.location}`, price: p.price, url: p.url, specs: [["location", "Location", p.location], ["ram", "Memory", p.ram], ["cpu", "CPU", `${p.cpu} · ${p.cpuModel}`], ["storage", "Storage", p.storage], ["shield", "Protection", "DDoS Protection"]] }; };
 const bot = (id: string): Card => { const p = find(catalog.botPlans, id); return { name: p.name, note: `Bot hosting · ${p.location}`, price: p.price, url: orderUrl(p), specs: [["location", "Location", p.location], ["ram", "Memory", p.ram], ["cpu", "CPU", `${p.cpu} · ${p.cpuModel}`], ["storage", "Storage", p.storage]] }; };
 const rdp = (id: string): Card => { const p = find(catalog.rdpPlans, id); return { name: p.name, note: p.location, price: p.price, url: orderUrl(p), specs: [["location", "Location", p.location], ["ram", "Memory", p.ram], ["cpu", "CPU", `${p.vCores} vCores · Intel Xeon`], ["storage", "Storage", p.storage]] }; };
 
 const TABS: { label: string; more: string; cards: Card[] }[] = [
-  { label: "Games", more: "/game-hosting", cards: [mc("mc-sprout"), pal("pal-starter-in"), fivem("fivem-starter-in")] },
+  { label: "Games", more: "/game-hosting", cards: [mc("mc-sprout"), game(gamePlans.palworld, "Palworld"), game(gamePlans.fivem, "FiveM")] },
   { label: "Bots", more: "/bot-hosting", cards: [bot("bot-1"), bot("bot-2"), bot("bot-3")] },
   { label: "Windows RDP", more: "/rdp-hosting", cards: [rdp("rdp-xs"), rdp("rdp-s"), rdp("rdp-m")] },
 ];

@@ -1,3 +1,4 @@
+import gamePlans from "../../src/data/game-plans.json";
 import catalog from "../../src/data/catalog.json";
 import JsonLd from "../../src/components/JsonLd";
 import { pageMeta, breadcrumbLd, productLd } from "../../src/lib/seo";
@@ -18,7 +19,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             name: "Game server hosting",
             description: "Minecraft, Palworld, Rust, CS2, FiveM, Valheim, Terraria and Source-engine game servers with DDoS protection, NVMe storage and the Pterodactyl panel.",
             path: "/game-hosting",
-            prices: [...catalog.mcBudget, ...catalog.palworldPlans, ...catalog.rustPlans, ...catalog.fpsPlans, ...catalog.survivalPlans, ...catalog.roleplayPlans].map((p) => p.price),
+            prices: [...catalog.mcBudget, ...Object.values(gamePlans).flat(), ...catalog.rustPlans, ...catalog.fpsPlans].map((p) => p.price),
             image: "/images/rust-banner.webp",
           }),
         ]}
