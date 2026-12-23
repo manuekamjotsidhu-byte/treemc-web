@@ -7,7 +7,7 @@ import catalog from "../data/catalog.json";
 const REASONS = [
   { icon: Rocket, title: "Order and go", text: "Choose a plan, pick your software and manage it from the panel." },
   { icon: ShieldCheck, title: "DDoS protection", text: "Protection is included with our hosting plans." },
-  { icon: Wallet, title: "Pay your way", text: "UPI and FamPay for INR, with other options through Discord." },
+  { icon: Wallet, title: "Pay your way", text: "UPI and FamPay for INR, with PKR and other options through Discord." },
   { icon: ReceiptText, title: "Clear billing", text: "Invoices, renewals and services in one client area." },
   { icon: Headset, title: "Real support", text: "Open a ticket or ask the team on Discord." },
   { icon: BookOpen, title: "Guides for each service", text: "Step-by-step help for games, bots, web, VPS and RDP." },
@@ -83,7 +83,7 @@ export function PaymentStrip() {
       <div className="card-clean flex flex-col items-center gap-4 rounded-3xl p-6 text-center md:flex-row md:justify-between md:text-left">
         <div><h2 className="text-lg font-semibold">Easy payments</h2><p className="text-sm text-[var(--muted)]">Pay invoices from your client area.</p></div>
         <div className="flex flex-wrap justify-center gap-2 text-sm font-bold">
-          {["UPI", "FamPay", "Other methods via Discord"].map((m) => <span key={m} className="rounded-xl border border-[var(--border)] bg-[var(--bg)] px-4 py-2">{m}</span>)}
+          {["UPI", "FamPay", "PKR", "Other methods via Discord"].map((m) => <span key={m} className="rounded-xl border border-[var(--border)] bg-[var(--bg)] px-4 py-2">{m}</span>)}
         </div>
         <a href={catalog.billingUrl} target="_blank" rel="noopener noreferrer" className="btn-lime rounded-xl px-5 py-3 text-sm font-bold">Open client area ↗</a>
       </div>

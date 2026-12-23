@@ -60,6 +60,15 @@ function PaymentBrandBadge({ id }: { id: string }) {
           <path d="M10.2 21H7.7l1.6-10h4.5c2.1 0 3.4 1.1 3.1 3.1-.3 2.2-2 3.3-4.2 3.3h-1.8L10.2 21z" fill="#0079C1" />
         </svg>
       );
+    case "pkr":
+      return (
+        <svg viewBox="0 0 24 16" className="h-3.5 w-5 shrink-0 rounded-[2px]" aria-hidden="true">
+          <path d="M0 0h24v16H0z" fill="#01411C" />
+          <path d="M0 0h6v16H0z" fill="#e8ece9" />
+          <path d="M17.6 11.300A4.600 4.600 0 1 1 14.300 3.500a3.800 3.800 0 1 0 3.300 7.800z" fill="#fff" />
+          <path d="M18 4l.5 1.300 1.400.1-1.100.9.4 1.300-1.200-.8-1.200.8.4-1.300-1.100-.9 1.400-.1z" fill="#fff" />
+        </svg>
+      );
     case "netbanking":
       return <Landmark className="h-4 w-4 shrink-0 text-slate-600 dark:text-slate-300" />;
     case "usdt":
@@ -89,6 +98,7 @@ export function LandingHighlights() {
     { id: "bhim", label: "BHIM" },
     { id: "rupay", label: "RuPay" },
     { id: "visa", label: "Visa" },
+    { id: "pkr", label: "PKR (Pakistan)" },
     { id: "paypal", label: "PayPal" },
     { id: "netbanking", label: "Net Banking" },
     { id: "usdt", label: "USDT" },
@@ -166,7 +176,7 @@ export function LandingHighlights() {
                 Instant INR <span className="serif-it font-normal">&amp; global payments</span>
               </h2>
               <p className="mt-2 text-xs text-[var(--muted)]">
-                Pay seamlessly in INR via UPI / FamPay Instant, or use international payment methods via Discord Manual.
+                Pay seamlessly in INR via UPI / FamPay Instant, or pay in PKR and other currencies through Discord.
               </p>
 
               <div className="mt-6 flex flex-wrap gap-2.5">
