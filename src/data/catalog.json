@@ -1864,8 +1864,7 @@
       "storage": "5 GB NVMe",
       "runtime": "Node.js / Python / Go",
       "billingUrl": "https://billing.treemchost.pro/products/bot-hosting/bot-bot-1",
-      "location": "Kansas City, USA",
-      "cpuModel": "AMD Ryzen",
+      "location": "USA",
       "country": "USA"
     },
     {
@@ -1878,8 +1877,7 @@
       "runtime": "Node.js / Python / Java / Lavalink",
       "popular": true,
       "billingUrl": "https://billing.treemchost.pro/products/bot-hosting/bot-bot-2",
-      "location": "Kansas City, USA",
-      "cpuModel": "AMD Ryzen",
+      "location": "USA",
       "country": "USA"
     },
     {
@@ -1891,8 +1889,7 @@
       "storage": "30 GB NVMe",
       "runtime": "Multi-Shard / Lavalink",
       "billingUrl": "https://billing.treemchost.pro/products/bot-hosting/bot-bot-3",
-      "location": "Kansas City, USA",
-      "cpuModel": "AMD Ryzen",
+      "location": "USA",
       "country": "USA"
     }
   ],
@@ -1908,8 +1905,7 @@
       "backups": "2 Backups",
       "panel": "Pterodactyl Panel",
       "billingUrl": "https://billing.treemchost.pro/products/web-hosting/web-web-starter",
-      "location": "Kansas City, USA",
-      "cpuModel": "AMD Ryzen",
+      "location": "USA",
       "country": "USA"
     },
     {
@@ -1924,8 +1920,7 @@
       "backups": "2 Backups",
       "panel": "Pterodactyl Panel",
       "billingUrl": "https://billing.treemchost.pro/products/web-hosting/web-web-pro",
-      "location": "Kansas City, USA",
-      "cpuModel": "AMD Ryzen",
+      "location": "USA",
       "country": "USA"
     }
   ],

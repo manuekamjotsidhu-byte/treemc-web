@@ -524,11 +524,11 @@ export default function PricingPage() {
               key={p.id}
               name={p.name}
               badge={p.location}
-              subtitle={`Pterodactyl Bot Runtime · ${p.cpuModel}`}
+              subtitle="Pterodactyl Bot Runtime"
               href={orderUrl(p)}
               price={p.price}
               specs={[
-                { icon: "cpu", text: formatCpuSpec(p.cpu, p.cpuModel) },
+                { icon: "cpu", text: p.cpu },
                 { icon: "ram", text: p.ram },
                 { icon: "storage", text: p.storage },
                 { icon: "runtime", text: p.runtime },
@@ -549,11 +549,11 @@ export default function PricingPage() {
                 key={p.id}
                 name={p.name}
                 badge={p.location}
-                subtitle={`Pterodactyl Panel · ${p.cpuModel}`}
+                subtitle="Pterodactyl Panel"
                 href={orderUrl(p)}
                 price={p.price}
                 specs={[
-                  { icon: "cpu", text: formatCpuSpec(p.cpu, p.cpuModel) },
+                  { icon: "cpu", text: p.cpu },
                   { icon: "ram", text: p.ram },
                   { icon: "storage", text: p.storage },
                   { icon: "shield", text: p.databases + " · " + p.backups },

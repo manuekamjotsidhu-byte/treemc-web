@@ -12,7 +12,7 @@ export interface SelectablePlan {
 const COUNTRY_META: Record<string, { label: string; flag?: string }> = {
   India: { label: "India (Noida / Delhi)", flag: "/flags/india.png" },
   Dubai: { label: "Dubai (UAE)", flag: "/flags/dubai.png" },
-  USA: { label: "USA (Kansas City)", flag: "/flags/usa.webp" },
+  USA: { label: "USA", flag: "/flags/usa.webp" },
 };
 
 const CPU_ICON = (cpu: string): string | null => {
@@ -122,6 +122,7 @@ export default function PlanSelectorGrid<T extends SelectablePlan>({
           })}
         </div>
 
+        {countryPlans.some((p) => p.cpuModel) && (
         <div className="card-clean inline-flex flex-wrap justify-center rounded-2xl p-1" role="group" aria-label="Select CPU model">
           {cpus.map((m) => {
             const icon = CPU_ICON(m);
@@ -144,6 +145,7 @@ export default function PlanSelectorGrid<T extends SelectablePlan>({
             );
           })}
         </div>
+        )}
       </div>
 
       <div className={gridClassName}>{filtered.map(renderCard)}</div>
