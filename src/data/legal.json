@@ -188,7 +188,7 @@
   },
   "slaPolicy": {
     "title": "Service Level Agreement (SLA)",
-    "lastUpdated": "December 2026",
+    "lastUpdated": "December 23, 2026",
     "companyName": "TreeMC Host",
     "websiteUrl": "https://www.treemchost.pro",
     "contactEmail": "support@treemchost.pro",
@@ -196,33 +196,33 @@
     "downtimeTable": [
       {
         "period": "5 Hours of Downtime",
-        "credit": "12 Hours Service Extension"
+        "credit": "6 Hours Service Extension"
       },
       {
         "period": "6 Hours of Downtime",
-        "credit": "1 Day Service Extension"
+        "credit": "12 Hours Service Extension"
       },
       {
         "period": "7 Hours of Downtime",
-        "credit": "2 Days Service Extension"
+        "credit": "1 Day Service Extension"
       },
       {
         "period": "8 Hours of Downtime",
-        "credit": "3 Days Service Extension"
+        "credit": "36 Hours Service Extension"
       },
       {
         "period": "9 Hours of Downtime",
-        "credit": "4 Days Service Extension"
+        "credit": "2 Days Service Extension"
       },
       {
         "period": "10+ Hours of Downtime",
-        "credit": "7 Days Service Extension"
+        "credit": "3 Days Service Extension"
       }
     ],
     "sections": [
       {
         "title": "1. Uptime Guarantee",
-        "content": "We guarantee 95% uptime across our paid services. Credits start at 5 hours of continuous downtime; shorter outages do not earn a credit. The extension for each outage is shown in the table above, with a maximum of 7 days per incident."
+        "content": "We guarantee 95% uptime across our paid services. Credits start at 5 hours of continuous downtime; shorter outages do not earn a credit. The extension for each outage is shown in the table above, with a maximum of 3 days per incident."
       },
       {
         "title": "2. How to Claim",
