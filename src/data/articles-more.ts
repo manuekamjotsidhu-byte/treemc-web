@@ -782,11 +782,11 @@ export const MORE_ARTICLES: Article[] = [
     "readTime": "2 min read",
     "sections": [
       {
-        "heading": "Rust Starter — ₹399",
+        "heading": "Rust Starter — from ₹349",
         "body": "8 GB RAM, 200% CPU and 40 GB NVMe, suited to smaller communities and maps."
       },
       {
-        "heading": "Rust Pro — ₹749",
+        "heading": "Rust Pro — from ₹649",
         "body": "16 GB RAM and 400% CPU for bigger maps, more players and more plugins."
       },
       {

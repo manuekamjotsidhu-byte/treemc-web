@@ -8,8 +8,8 @@ import { orderUrl } from "../../src/lib/order";
 import { pageMeta, breadcrumbLd, productLd } from "../../src/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Rust Server Hosting – DDoS-Protected Rust Servers from ₹399",
-  description: "Rust server hosting with 8 GB or 16 GB of RAM, NVMe storage, DDoS protection and an instant panel. From ₹399 per month, with a setup and wipe guide.",
+  title: "Rust Server Hosting – DDoS-Protected Rust Servers from ₹349",
+  description: "Rust server hosting with 8 GB or 16 GB of RAM, NVMe storage, DDoS protection and an instant panel. From ₹349 per month, with a setup and wipe guide.",
   path: "/rust-hosting",
   image: "/images/rust-banner.webp",
 });

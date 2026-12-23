@@ -13,7 +13,7 @@ const securityHeaders = [
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
       "font-src 'self' https://fonts.gstatic.com data:",
       "img-src 'self' data: blob: https:",
-      "connect-src 'self' https://billing.treemchost.pro https://status.treemchost.pro https://api.treemchost.pro",
+      "connect-src 'self' https://billing.treemchost.pro https://status.treemchost.pro https://api.treemchost.pro https://open.er-api.com",
       "frame-ancestors 'none'",
       "base-uri 'self'",
       "form-action 'self' https://billing.treemchost.pro",

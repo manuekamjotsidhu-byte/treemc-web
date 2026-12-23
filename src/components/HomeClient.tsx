@@ -131,7 +131,7 @@ export default function HomePage() {
   const bot = catalog.botPlans[0];
   const web = catalog.webPlans[0];
   const vds = catalog.vdsPlans[0];
-  const rust = catalog.rustPlans[0];
+  const rust = catalog.rustPlans.reduce((a, b) => (b.price < a.price ? b : a));
   const fps = catalog.fpsPlans[0];
   const gb = (v: string) => v.replace(/ (ECC )?RAM| NVMe( SSD)?/g, "");
 
