@@ -2,7 +2,7 @@
 
 import { MinecraftExtras } from "../../src/components/MinecraftExtras";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { Check, Cpu, HardDrive, ShieldCheck } from "lucide-react";
 import PlanSpecs from "../../src/components/PlanSpecs";
 import { MC_CPUS, inRegion, orderUrl } from "../../src/lib/order";
@@ -15,7 +15,7 @@ import MinecraftPlanFinder from "../../src/components/MinecraftPlanFinder";
 
 const MC_FAQ = [
   { q: "Does TreeMC support both Java Edition and Bedrock / GeyserMC?", a: "Yes! You can run Paper, Purpur, Spigot, Fabric, Forge, Velocity, Bedrock Dedicated Server, or Java + Bedrock crossplay via GeyserMC & Floodgate." },
-  { q: "What is the difference between Intel® Xeon® and AMD EPYC™ plans?", a: "Intel® Xeon® plans (Sprout–Titan Oak) deliver reliable multi-core performance for smooth survival SMPs, while AMD EPYC™ plans (Ember–Titan) provide high-clock performance for heavy modpacks and large player counts." },
+  { q: "Which processor should I pick?", a: "Intel® Xeon® plans (Sprout–Titan Oak) cost the least for the memory and suit survival servers. AMD EPYC™ plans (Ember–Titan) are the middle option for plugin servers. AMD Ryzen™ 9 9950X plans in Delhi are the best fit for modpacks and busy servers." },
   { q: "Where are the Ryzen 9 plans?", a: "The AMD Ryzen™ 9 9950X plans run in Delhi, India. They have the same memory, storage and backup sizes as the AMD EPYC™ plans and cost more." },
   { q: "Are automated backups and SFTP included?", a: "Yes, every plan includes automated backups, full SFTP access, sub-user permissions, and one-click modpack/plugin installation in our Pterodactyl panel." },
 ];
@@ -24,6 +24,11 @@ export default function MinecraftPage() {
   const { formatPrice } = useCurrency();
   const [region, setRegion] = useState<"India" | "Dubai">("India");
   const [cpuFamily, setCpuFamily] = useState<"xeon" | "epyc" | "ryzen">("xeon");
+
+  // /minecraft-hosting?cpu=ryzen opens on the Ryzen plans
+  useEffect(() => {
+    if (new URLSearchParams(window.location.search).get("cpu") === "ryzen") setCpuFamily("ryzen");
+  }, []);
 
   const plans = (cpuFamily === "xeon" ? catalog.mcBudget : cpuFamily === "epyc" ? catalog.mcPerf : catalog.mcRyzen).map((p) => inRegion(p, region));
   const cpuLabel = cpuFamily === "xeon" ? "Intel® Xeon®" : cpuFamily === "epyc" ? "AMD EPYC™" : "AMD Ryzen™ 9 9950X";

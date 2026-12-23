@@ -39,15 +39,15 @@ export default function RustHostingPage() {
 
       <div className="mx-auto max-w-4xl space-y-8 px-4 pt-12 sm:px-6">
         <section>
-          <h2 className="text-xl font-extrabold">Choosing between Starter and Pro</h2>
+          <h2 className="text-xl font-semibold">Choosing between Starter and Pro</h2>
           <p className="mt-2 text-sm leading-relaxed text-[var(--muted)]">Rust is memory-hungry, and the map is rebuilt at every wipe. Start with Rust Starter (8 GB) for a small community or a trial, and choose Rust Pro (16 GB) for larger maps, more players or more plugins. Both sizes are also offered on AMD Ryzen™ 9 9950X in Delhi at a higher price. Watch the memory and CPU graphs in the panel during your first busy evening: a server that sits at the limit needs the bigger plan, one that stays far below it does not.</p>
         </section>
         <section>
-          <h2 className="text-xl font-extrabold">What the panel gives you</h2>
+          <h2 className="text-xl font-semibold">What the panel gives you</h2>
           <p className="mt-2 text-sm leading-relaxed text-[var(--muted)]">You manage the server in the TreeMC panel: live console, startup settings (name, description, map size and seed), a file manager and SFTP, backups and scheduled tasks. Sub-user accounts let your admins help without sharing your password.</p>
         </section>
         <section>
-          <h2 className="text-xl font-extrabold">Set up and run it well</h2>
+          <h2 className="text-xl font-semibold">Set up and run it well</h2>
           <p className="mt-2 text-sm leading-relaxed text-[var(--muted)]">Our <Link href="/guides/rust-server-setup" className="font-bold hover:underline">Rust server setup guide</Link> covers first start, settings, plugins and wipes, and the <Link href="/blog/rust-hosting-guide" className="font-bold hover:underline">Rust plan guide</Link> helps you size a plan. Other games, including Counter-Strike: GO, Garry&apos;s Mod, Team Fortress 2 and ARK, are on the <Link href="/game-hosting" className="font-bold hover:underline">game server hosting page</Link>.</p>
         </section>
       </div>

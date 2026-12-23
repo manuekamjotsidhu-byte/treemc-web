@@ -13,7 +13,7 @@ const FACTS = [
 export default function BuyWithConfidence() {
   return (
     <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6" aria-labelledby="buy-with-confidence">
-      <h2 id="buy-with-confidence" className="text-3xl font-extrabold tracking-tight sm:text-4xl">
+      <h2 id="buy-with-confidence" className="text-3xl font-semibold tracking-tight sm:text-4xl">
         Check us <span className="serif-it font-normal">before you pay</span>
       </h2>
       <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">

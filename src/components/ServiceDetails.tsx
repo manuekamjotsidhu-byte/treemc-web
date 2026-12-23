@@ -75,8 +75,8 @@ export function InfrastructureGrid({ variant = "general" }: { variant?: ServiceV
   return (
     <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
       <div className="mb-10 text-center">
-        <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">Included Features</span>
-        <h2 className="mt-1 text-3xl font-extrabold sm:text-4xl">
+        <span className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--muted)]">Included Features</span>
+        <h2 className="mt-1 text-3xl font-semibold sm:text-4xl">
           Built for <span className="serif-it font-normal">reliable</span> performance
         </h2>
       </div>
@@ -111,8 +111,8 @@ export function OsAndPanelShowcase() {
     <section className="border-y border-[var(--border)] bg-[var(--surface)] py-14">
       <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-2">
         <div>
-          <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">OS &amp; Control</span>
-          <h2 className="mt-1 text-3xl font-extrabold sm:text-4xl">
+          <span className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--muted)]">OS &amp; Control</span>
+          <h2 className="mt-1 text-3xl font-semibold sm:text-4xl">
             Deploy any OS <span className="serif-it font-normal">in minutes</span>
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-[var(--muted)]">
@@ -137,10 +137,10 @@ export function OsAndPanelShowcase() {
           </div>
           <div className="space-y-2 leading-relaxed">
             <p className="text-[var(--muted)]"># Example first commands on a Debian or Ubuntu VPS</p>
-            <p><span className="text-emerald-600 dark:text-emerald-400">$</span> ssh root@your-server-ip</p>
-            <p><span className="text-emerald-600 dark:text-emerald-400">$</span> apt update &amp;&amp; apt upgrade -y</p>
-            <p><span className="text-emerald-600 dark:text-emerald-400">$</span> apt install docker.io</p>
-            <p><span className="text-emerald-600 dark:text-emerald-400">$</span> systemctl enable --now docker</p>
+            <p><span className="text-lime-700 dark:text-[var(--lime)]">$</span> ssh root@your-server-ip</p>
+            <p><span className="text-lime-700 dark:text-[var(--lime)]">$</span> apt update &amp;&amp; apt upgrade -y</p>
+            <p><span className="text-lime-700 dark:text-[var(--lime)]">$</span> apt install docker.io</p>
+            <p><span className="text-lime-700 dark:text-[var(--lime)]">$</span> systemctl enable --now docker</p>
           </div>
         </div>
       </div>
@@ -161,8 +161,8 @@ export function ComparisonMatrix() {
   return (
     <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
       <div className="mb-8 text-center">
-        <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">Comparison</span>
-        <h2 className="mt-1 text-3xl font-extrabold sm:text-4xl">
+        <span className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--muted)]">Comparison</span>
+        <h2 className="mt-1 text-3xl font-semibold sm:text-4xl">
           Pick the right <span className="serif-it font-normal">architecture</span>
         </h2>
       </div>
@@ -170,7 +170,7 @@ export function ComparisonMatrix() {
       <div className="rv card-clean overflow-x-auto rounded-3xl">
         <table className="w-full min-w-[640px] text-left text-sm">
           <thead>
-            <tr className="border-b border-[var(--border)] bg-[var(--bg)] text-xs font-bold uppercase tracking-wider text-[var(--muted)]">
+            <tr className="border-b border-[var(--border)] bg-[var(--bg)] text-xs font-bold uppercase tracking-[0.18em] text-[var(--muted)]">
               <th className="px-5 py-4">Feature</th>
               <th className="px-5 py-4">Cloud VPS</th>
               <th className="px-5 py-4">India VDS</th>
@@ -200,8 +200,8 @@ export function FaqSection({ items, title = "Frequently asked questions" }: { it
   return (
     <section className="mx-auto max-w-3xl px-4 py-14 sm:px-6">
       <div className="mb-8 text-center">
-        <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">FAQ</span>
-        <h2 className="mt-1 text-3xl font-extrabold sm:text-4xl">{title}</h2>
+        <span className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--muted)]">FAQ</span>
+        <h2 className="mt-1 text-3xl font-semibold sm:text-4xl">{title}</h2>
       </div>
       <div className="space-y-3">
         {items.map((it, idx) => {
@@ -230,10 +230,10 @@ export function CtaBanner() {
     <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
       <div className="rv card-clean flex flex-col items-center justify-between gap-6 rounded-3xl p-8 text-center sm:flex-row sm:text-left">
         <div>
-          <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
+          <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.18em] text-lime-700 dark:text-[var(--lime)]">
             <Lock className="h-3.5 w-3.5" /> Ready in minutes
           </span>
-          <h2 className="mt-1 text-2xl font-extrabold sm:text-3xl">
+          <h2 className="mt-1 text-2xl font-semibold sm:text-3xl">
             Launch your server with <span className="serif-it font-normal">TreeMC</span>
           </h2>
           <p className="mt-1 text-sm text-[var(--muted)]">

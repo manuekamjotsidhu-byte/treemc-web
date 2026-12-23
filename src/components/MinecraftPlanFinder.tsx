@@ -66,10 +66,10 @@ export default function MinecraftPlanFinder({ region = "India", className = "mt-
     <div className={`rv card-clean ${className} rounded-3xl p-6 sm:p-8`}>
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
         <div>
-          <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">
+          <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.18em] text-lime-700 dark:text-[var(--lime)]">
             <Sliders className="h-3.5 w-3.5" /> Minecraft Plan Finder
           </span>
-          <h2 className="mt-1 text-2xl font-extrabold sm:text-3xl">
+          <h2 className="mt-1 text-2xl font-semibold sm:text-3xl">
             How many <span className="serif-it font-normal text-3xl sm:text-4xl">players</span> are joining?
           </h2>
           <p className="mt-1 text-xs text-[var(--muted)]">
@@ -129,7 +129,7 @@ export default function MinecraftPlanFinder({ region = "India", className = "mt-
           </div>
 
           <div>
-            <label className="mb-2.5 block text-xs font-bold uppercase tracking-wider text-[var(--muted)]">
+            <label className="mb-2.5 block text-xs font-bold uppercase tracking-[0.18em] text-[var(--muted)]">
               Server Workload
             </label>
             <div className="space-y-2.5">
@@ -178,7 +178,7 @@ export default function MinecraftPlanFinder({ region = "India", className = "mt-
               key={opt.cpu}
               className={`relative flex flex-col justify-between rounded-2xl border p-5 transition ${
                 opt.cpu === best
-                  ? "border-emerald-500/50 bg-[var(--bg)] shadow-sm"
+                  ? "border-lime-600/60 bg-[var(--bg)] shadow-sm dark:border-[var(--lime)]/60"
                   : "border-[var(--border)] bg-[var(--bg)]"
               }`}
             >
@@ -197,7 +197,7 @@ export default function MinecraftPlanFinder({ region = "India", className = "mt-
 
                 <h3 className="mt-3 text-xl font-extrabold">{opt.plan.name}</h3>
                 <p className="text-xs text-[var(--muted)]">{selectedRegion === "India" ? opt.city : "Dubai, UAE"}</p>
-                <p className="mt-2 text-xs font-semibold">{opt.why}</p>
+                <p className="mt-2 min-h-8 text-xs font-semibold">{opt.why}</p>
 
                 <div className="mt-4 flex items-baseline gap-1">
                   <span className="text-3xl font-extrabold">{formatPrice(opt.plan.price)}</span>

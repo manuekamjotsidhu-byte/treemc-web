@@ -15,7 +15,8 @@ interface Flake {
   alpha: number;
 }
 
-export default function ChristmasEffects() {
+/** Snow sits behind the page content. `contained` draws it inside a positioned parent, such as the hero. */
+export default function ChristmasEffects({ contained = false }: { contained?: boolean }) {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
 
   useEffect(() => {
@@ -43,7 +44,7 @@ export default function ChristmasEffects() {
     resize();
     window.addEventListener("resize", resize);
 
-    const count = w < 640 ? 36 : 72;
+    const count = w < 640 ? 22 : 48;
     const flakes: Flake[] = Array.from({ length: count }, (_, i) => ({
       x: Math.random() * w,
       y: Math.random() * h,
@@ -54,7 +55,7 @@ export default function ChristmasEffects() {
       rot: Math.random() * Math.PI,
       vrot: (Math.random() - 0.5) * 0.02,
       crystal: i % 5 === 0,
-      alpha: 0.38 + Math.random() * 0.52,
+      alpha: 0.2 + Math.random() * 0.4,
     }));
 
     const drawCrystal = (x: number, y: number, r: number, rot: number, color: string) => {
@@ -120,7 +121,7 @@ export default function ChristmasEffects() {
     <canvas
       ref={canvasRef}
       aria-hidden="true"
-      className="pointer-events-none fixed inset-0 z-40"
+      className={`pointer-events-none inset-0 ${contained ? "absolute -z-10" : "fixed z-0"}`}
     />
   );
 }

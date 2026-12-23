@@ -12,8 +12,8 @@ export default function TrustpilotCard() {
             <Star className="h-6 w-6 fill-white text-white" />
           </span>
           <div>
-            <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">Customer reviews</span>
-            <h2 className="mt-0.5 text-xl font-extrabold sm:text-2xl">TreeMC on Trustpilot</h2>
+            <span className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--muted)]">Customer reviews</span>
+            <h2 className="mt-0.5 text-xl font-semibold sm:text-2xl">TreeMC on Trustpilot</h2>
             <p className="mt-1 text-sm text-[var(--muted)]">Read verified customer feedback or leave a review.</p>
           </div>
         </div>

@@ -11,9 +11,9 @@ const CREATORS = [
 export default function CreatorsSection() {
   return (
     <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
-      <div className="mb-10 text-center">
-        <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">Our community</span>
-        <h2 className="mt-1 text-3xl font-extrabold tracking-tight sm:text-4xl">Creators running on TreeMC</h2>
+      <div className="mb-8">
+        <span className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--muted)]">Our community</span>
+        <h2 className="mt-1 text-3xl font-semibold tracking-tight sm:text-4xl">Creators running on TreeMC</h2>
       </div>
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {CREATORS.map((c) => (

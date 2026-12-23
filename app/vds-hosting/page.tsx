@@ -82,7 +82,7 @@ export default function VdsHostingPage() {
           <div key={p.id} className="rv card-clean flex flex-col justify-between rounded-3xl p-6">
             <div>
               <div className="flex items-center justify-between">
-                <h2 className="text-xl font-bold">{p.name}</h2>
+                <h2 className="text-xl font-semibold">{p.name}</h2>
                 {p.popular && <span className="btn-lime rounded-full px-2.5 py-0.5 text-[11px] font-bold">Popular</span>}
               </div>
               <p className="text-xs text-[var(--muted)]">{p.location}</p>

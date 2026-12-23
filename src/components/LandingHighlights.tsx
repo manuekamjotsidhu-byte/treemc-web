@@ -98,9 +98,9 @@ export function LandingHighlights() {
   return (
     <div className="space-y-20 py-12">
       <section className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="mb-8 text-center">
-          <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">How to order</span>
-          <h2 className="mt-1 text-3xl sm:text-4xl font-extrabold tracking-tight">
+        <div className="mb-8">
+          <span className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--muted)]">How to order</span>
+          <h2 className="mt-1 text-3xl sm:text-4xl font-semibold tracking-tight">
             Online in <span className="serif-it font-normal">three steps</span>
           </h2>
         </div>
@@ -124,12 +124,10 @@ export function LandingHighlights() {
         <div className="grid gap-8 lg:grid-cols-2">
           {/* Why TreeMC */}
           <div className="card-clean rounded-3xl p-6 sm:p-8">
-            <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">Why TreeMC</span>
-            <h2 className="mt-1 text-3xl font-extrabold tracking-tight">
+            <span className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--muted)]">Why TreeMC</span>
+            <h2 className="mt-1 text-3xl font-semibold tracking-tight">
               Fast, protected <span className="serif-it font-normal">and always there</span>
             </h2>
-            <div className="mt-2 h-0.5 w-24 bg-[#c3e840]" />
-
             <div className="mt-6 space-y-5">
               {[
                 { icon: Zap, title: "Fast and low latency", desc: "Choose a region near your players: India, Dubai, Singapore, Germany, USA, or Canada." },
@@ -140,7 +138,7 @@ export function LandingHighlights() {
                 return (
                   <div key={item.title} className="flex gap-3.5">
                     <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-[var(--border)] bg-[var(--surface)]">
-                      <Icon className="h-4 w-4 text-blue-500" />
+                      <Icon className="h-4 w-4 text-lime-700 dark:text-[var(--lime)]" />
                     </div>
                     <div>
                       <div className="text-sm font-bold">{item.title}</div>
@@ -154,7 +152,7 @@ export function LandingHighlights() {
             <div className="mt-6 flex flex-wrap gap-2 text-xs font-medium">
               {["Scalable", "Quick setup", "Easy to manage", "Cloud Backups", "Egg Selector"].map((tag) => (
                 <span key={tag} className="inline-flex items-center gap-1 rounded-full border border-[var(--border)] bg-[var(--surface)] px-3 py-1">
-                  <Check className="h-3 w-3 text-blue-500" /> {tag}
+                  <Check className="h-3 w-3 text-lime-700 dark:text-[var(--lime)]" /> {tag}
                 </span>
               ))}
             </div>
@@ -163,8 +161,8 @@ export function LandingHighlights() {
           {/* We Accept Payment Methods */}
           <div className="card-clean rounded-3xl p-6 sm:p-8 flex flex-col justify-between">
             <div>
-              <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">We accept</span>
-              <h2 className="mt-1 text-3xl font-extrabold tracking-tight">
+              <span className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--muted)]">We accept</span>
+              <h2 className="mt-1 text-3xl font-semibold tracking-tight">
                 Instant INR <span className="serif-it font-normal">&amp; global payments</span>
               </h2>
               <p className="mt-2 text-xs text-[var(--muted)]">

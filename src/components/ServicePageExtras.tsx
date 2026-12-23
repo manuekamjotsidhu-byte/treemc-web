@@ -37,7 +37,7 @@ export function ServicePageExtras({ variant }: { variant: "vps" | "vds" | "rdp" 
           <span className="inline-block rounded-lg bg-[#d4f45a] px-3 py-1 text-xs font-bold text-[#18240a]">
             How to start
           </span>
-          <h2 className="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight">
+          <h2 className="mt-2 text-2xl sm:text-3xl font-semibold tracking-tight">
             Online in <span className="serif-it font-normal">three steps</span>
           </h2>
         </div>

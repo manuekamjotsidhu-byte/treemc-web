@@ -271,7 +271,7 @@ export default function PricingPage() {
         <span className="inline-block rounded-full border border-[var(--border)] bg-[var(--surface)] px-3.5 py-1 text-xs font-semibold text-[var(--muted)]">
           Entry plans
         </span>
-        <h1 className="mt-3 text-3xl font-extrabold sm:text-5xl">
+        <h1 className="mt-3 text-3xl font-semibold sm:text-5xl">
           Start small, <span className="serif-it font-normal">scale when ready</span>
         </h1>
         <p className="mx-auto mt-2 max-w-xl text-sm text-[var(--muted)]">

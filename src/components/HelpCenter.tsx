@@ -33,7 +33,7 @@ export default function HelpCenter() {
         {contacts.map((c) => (
           <a key={c.title} href={c.href} className="card-clean rounded-3xl p-5 transition hover:-translate-y-0.5">
             <c.icon className="h-6 w-6 text-emerald-500" />
-            <h2 className="mt-3 text-base font-bold">{c.title}</h2>
+            <h2 className="mt-3 text-base font-semibold">{c.title}</h2>
             <p className="mt-1 break-words text-xs text-[var(--muted)]">{c.text}</p>
           </a>
         ))}

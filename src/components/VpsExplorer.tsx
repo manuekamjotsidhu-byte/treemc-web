@@ -68,8 +68,8 @@ export function VpsConfigurator() {
   return (
     <div className="rv card-clean rounded-3xl p-6 sm:p-8">
       <div className="mb-6">
-        <span className="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Configurator</span>
-        <h2 className="mt-1 text-2xl font-extrabold">
+        <span className="text-xs font-bold uppercase tracking-[0.18em] text-lime-700 dark:text-[var(--lime)]">Configurator</span>
+        <h2 className="mt-1 text-2xl font-semibold">
           Find your <span className="serif-it text-3xl">VPS</span>
         </h2>
       </div>
@@ -93,7 +93,7 @@ export function VpsConfigurator() {
           </div>
 
           <div>
-            <label className="mb-2 block text-xs font-bold uppercase tracking-wider text-[var(--muted)]">Location</label>
+            <label className="mb-2 block text-xs font-bold uppercase tracking-[0.18em] text-[var(--muted)]">Location</label>
             <div className="rv card-clean flex items-center gap-3 rounded-2xl px-3.5 py-2.5">
               <img width="24" height="16" loading="lazy" decoding="async" src={calcFlag} alt={`${calcLoc} flag`} className="h-4 w-6 rounded object-cover shrink-0" />
               <select
@@ -112,7 +112,7 @@ export function VpsConfigurator() {
           </div>
 
           <div>
-            <label className="mb-2 block text-xs font-bold uppercase tracking-wider text-[var(--muted)]">Processor</label>
+            <label className="mb-2 block text-xs font-bold uppercase tracking-[0.18em] text-[var(--muted)]">Processor</label>
             <div className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap">
               {calcAvailableCpus.map((c) => {
                 const active = c === activeCalcCpu;

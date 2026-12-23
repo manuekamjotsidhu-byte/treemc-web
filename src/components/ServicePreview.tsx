@@ -59,11 +59,11 @@ export function ServicePreview({ kind }: { kind: "minecraft" | "rust" | "fps" | 
           <span className="inline-flex items-center gap-1.5 rounded-lg bg-slate-900 px-2 py-1 text-[10px] font-bold text-white">
             <Bot className="h-3 w-3 text-lime-400" /> Bot Runtime
           </span>
-          <span className="text-[10px] font-semibold text-emerald-700 dark:text-emerald-400">Auto-Restart</span>
+          <span className="text-[10px] font-semibold text-lime-700 dark:text-[var(--lime)]">Auto-Restart</span>
         </div>
         <div className="rounded-xl border border-emerald-500/15 bg-white/85 p-2.5 font-mono text-[10px] text-slate-700 dark:bg-slate-950/70 dark:text-slate-200">
           <div className="flex items-center gap-1"><Terminal className="h-3 w-3" /> node index.js</div>
-          <div className="text-emerald-600 dark:text-emerald-400">✓ Connected to Discord Gateway</div>
+          <div className="text-lime-700 dark:text-[var(--lime)]">✓ Connected to Discord Gateway</div>
         </div>
       </div>
     );
@@ -90,7 +90,7 @@ export function ServicePreview({ kind }: { kind: "minecraft" | "rust" | "fps" | 
         <div className="flex items-center gap-1.5"><img width="24" height="24" loading="lazy" decoding="async" src="/cpu/intel.png" alt="Intel Xeon" className="h-6 w-6 rounded object-contain" /><img width="24" height="24" loading="lazy" decoding="async" src="/cpu/epyc.png" alt="AMD EPYC" className="h-6 w-6 rounded object-contain" /></div>
       </div>
       <div className="flex items-center gap-2 rounded-xl border border-[var(--border)] bg-white/90 p-2.5 text-[10px] font-semibold text-slate-800 dark:bg-slate-950/80 dark:text-slate-200">
-        <Cpu className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" /> 100% Dedicated Xeon & EPYC Cores · Noida
+        <Cpu className="h-3.5 w-3.5 text-lime-700 dark:text-[var(--lime)]" /> 100% Dedicated Xeon & EPYC Cores · Noida
       </div>
     </div>
   );

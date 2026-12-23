@@ -48,13 +48,13 @@ export default function ArticleView({ article }: { article: Article }) {
         <span className="rounded-full border border-[var(--border)] bg-[var(--surface)] px-3 py-1 font-semibold">{article.category}</span>
         <span>{article.readTime}</span>
       </div>
-      <h1 className="mt-4 text-3xl font-extrabold sm:text-4xl">{article.title}</h1>
+      <h1 className="mt-4 text-3xl font-semibold sm:text-4xl">{article.title}</h1>
       <p className="mt-3 text-base text-[var(--muted)]">{article.summary}</p>
       <hr className="my-8 border-[var(--border)]" />
       <div className="space-y-8">
         {article.sections.map((s) => (
           <section key={s.heading}>
-            <h2 className="text-xl font-bold">{s.heading}</h2>
+            <h2 className="text-xl font-semibold">{s.heading}</h2>
             <p className="mt-2 whitespace-pre-line break-words text-sm leading-relaxed text-[var(--muted)]">{s.body}</p>
           </section>
         ))}
@@ -68,7 +68,7 @@ export default function ArticleView({ article }: { article: Article }) {
           )}
           {related.length > 0 && (
             <>
-              <h2 className="mt-6 text-base font-bold">Keep reading</h2>
+              <h2 className="mt-6 text-base font-semibold">Keep reading</h2>
               <ul className="mt-3 space-y-2 text-sm">
                 {related.map((r) => (
                   <li key={r.slug}>

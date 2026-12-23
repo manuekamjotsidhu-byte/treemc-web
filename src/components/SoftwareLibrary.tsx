@@ -27,8 +27,8 @@ export default function SoftwareLibrary({ heading = true }: { heading?: boolean 
     <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
       {heading && (
         <div className="mb-6 text-center">
-          <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">Game &amp; software library</span>
-          <h2 className="mt-1 text-3xl font-extrabold sm:text-4xl">Pick what you want to <span className="serif-it font-normal">host</span></h2>
+          <span className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--muted)]">Game &amp; software library</span>
+          <h2 className="mt-1 text-3xl font-semibold sm:text-4xl">Pick what you want to <span className="serif-it font-normal">host</span></h2>
         </div>
       )}
       <div className="mb-4 flex flex-wrap justify-center gap-2">
@@ -66,7 +66,7 @@ export default function SoftwareLibrary({ heading = true }: { heading?: boolean 
               </div>
               <div className="flex grow flex-col p-4">
                 {x.subGroup && (
-                  <span className="mb-1 text-[10px] font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400">
+                  <span className="mb-1 text-[10px] font-bold uppercase tracking-wider text-lime-700 dark:text-[var(--lime)]">
                     {x.subGroup}
                   </span>
                 )}

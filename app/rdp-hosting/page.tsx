@@ -39,7 +39,7 @@ export default function RdpPage() {
           {catalog.rdpPlans.map((p) => (
             <div key={p.id} className="rv card-clean flex flex-col justify-between rounded-3xl p-6">
               <div>
-                <h2 className="text-lg font-bold">{p.name}</h2>
+                <h2 className="text-lg font-semibold">{p.name}</h2>
                 <p className="text-xs text-[var(--muted)]">{p.location}</p>
                 <div className="mt-4 text-3xl font-extrabold">
                   {formatPrice(p.price)}<span className="text-xs font-normal text-[var(--muted)]">/month</span>
@@ -54,7 +54,7 @@ export default function RdpPage() {
         </div>
         <div className="mt-12 grid gap-4 md:grid-cols-2">
           <div className="card-clean rounded-2xl p-6">
-            <h2 className="text-lg font-bold tracking-tight">Available Operating Systems</h2>
+            <h2 className="text-lg font-semibold tracking-tight">Available Operating Systems</h2>
             <p className="mt-1 text-xs text-[var(--muted)]">Choose from Windows OS templates pre-installed with full Administrator access.</p>
             <div className="mt-4 flex flex-wrap gap-2">
               {["Windows Server 2025", "Windows Server 2022", "Windows Server 2019", "Windows 11", "Windows 10"].map((os) => (
@@ -63,7 +63,7 @@ export default function RdpPage() {
             </div>
           </div>
           <div className="card-clean rounded-2xl p-6">
-            <h2 className="text-lg font-bold tracking-tight">Included with Every RDP</h2>
+            <h2 className="text-lg font-semibold tracking-tight">Included with Every RDP</h2>
             <p className="mt-1 text-xs text-[var(--muted)]">Dedicated Noida resources with no overselling.</p>
             <div className="mt-4 grid grid-cols-2 gap-2 text-xs text-[var(--muted)]">
               {["Dedicated India IPv4", "Full Admin Access", "MetaTrader 4/5 Ready", "Unmetered 1 Gbps", "Advance DDoS Mitigation", "Upgrade Anytime"].map((feat) => (

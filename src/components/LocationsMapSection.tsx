@@ -32,12 +32,12 @@ export default function LocationsMapSection() {
   return (
     <section className="border-t border-[var(--border)] bg-[var(--surface)] py-16">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="rv mb-10 text-center">
-          <span className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">Global Network</span>
-          <h2 className="mt-1 text-3xl font-extrabold tracking-tight sm:text-4xl">
+        <div className="rv mb-8">
+          <span className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--muted)]">Global Network</span>
+          <h2 className="mt-1 text-3xl font-semibold tracking-tight sm:text-4xl">
             6 Locations worldwide
           </h2>
-          <p className="mx-auto mt-2 max-w-xl text-sm text-[var(--muted)]">
+          <p className="mt-2 max-w-xl text-sm text-[var(--muted)]">
             Click a country on the map or selector to inspect available processors and services.
           </p>
         </div>
@@ -78,7 +78,7 @@ export default function LocationsMapSection() {
                   <p className="text-xs text-[var(--muted)]">{active.city}</p>
                 </div>
               </div>
-              <p className="mt-3 text-xs font-semibold text-emerald-700 dark:text-emerald-400">{active.services}</p>
+              <p className="mt-3 text-xs font-semibold text-lime-700 dark:text-[var(--lime)]">{active.services}</p>
               <p className="mt-1 text-xs text-[var(--muted)]">CPUs: {active.cpus}</p>
               <Link
                 href={active.href}

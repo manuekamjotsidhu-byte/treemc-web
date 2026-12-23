@@ -22,7 +22,7 @@ export default function AboutPage() {
         {[["Abdullah", "Founder & CEO"], ["Ekamjot Singh", "CEO & CTO"]].map(([name, role]) => (
           <div key={name} className="card-clean rounded-3xl p-6 text-center">
             <div className="btn-lime mx-auto flex h-16 w-16 items-center justify-center rounded-full text-2xl font-extrabold">{name[0]}</div>
-            <h2 className="mt-3 text-lg font-bold">{name}</h2>
+            <h2 className="mt-3 text-lg font-semibold">{name}</h2>
             <p className="text-sm text-[var(--muted)]">{role}</p>
           </div>
         ))}
@@ -30,7 +30,7 @@ export default function AboutPage() {
       <WhyTreeMC />
       <CreatorsSection />
       <div className="mx-auto max-w-3xl space-y-3 px-4 pb-12 text-sm leading-relaxed text-[var(--muted)] sm:px-6">
-        <h2 className="text-xl font-extrabold text-[var(--ink)]">What we host and where</h2>
+        <h2 className="text-xl font-semibold text-[var(--ink)]">What we host and where</h2>
         <p>
           Minecraft hosting runs in <Link href="/locations" className="font-bold hover:underline">India (Noida / Delhi) and Dubai</Link>. Cloud VPS is available in India, Germany, Singapore, the USA and Canada on{" "}
           <Link href="/vps/intel-xeon" className="font-bold hover:underline">Intel Xeon</Link> and <Link href="/vps/amd-epyc" className="font-bold hover:underline">AMD EPYC</Link> processors. We also offer{" "}

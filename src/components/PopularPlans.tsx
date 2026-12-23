@@ -28,7 +28,7 @@ export default function PopularPlans() {
   return (
     <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
       <div className="mb-6 text-center">
-        <h2 className="text-3xl font-extrabold sm:text-4xl">Order in <span className="serif-it font-normal">one click</span></h2>
+        <h2 className="text-3xl font-semibold sm:text-4xl">Order in <span className="serif-it font-normal">one click</span></h2>
       </div>
       <div className="mb-8 flex flex-wrap justify-center gap-2">
         {TABS.map((t, i) => (

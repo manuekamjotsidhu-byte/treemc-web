@@ -39,7 +39,7 @@ export default function VpsFamilyPage(props: {
       <PageIntro kicker={props.kicker} title={props.title} text={props.lead} />
 
       <div className="mx-auto max-w-5xl px-4 pt-10 sm:px-6">
-        <h2 className="text-2xl font-extrabold">Plans and prices</h2>
+        <h2 className="text-2xl font-semibold">Plans and prices</h2>
         <p className="mt-2 text-sm text-[var(--muted)]">Prices are per month. Every row links to the exact plan in our billing portal.</p>
         {[...groups.entries()].map(([key, list]) => {
           const [location, family] = key.split("|");
@@ -87,7 +87,7 @@ export default function VpsFamilyPage(props: {
       <div className="mx-auto max-w-4xl space-y-8 px-4 pt-12 sm:px-6">
         {props.sections.map((s) => (
           <section key={s.heading}>
-            <h2 className="text-xl font-extrabold">{s.heading}</h2>
+            <h2 className="text-xl font-semibold">{s.heading}</h2>
             <p className="mt-2 whitespace-pre-line text-sm leading-relaxed text-[var(--muted)]">{s.body}</p>
           </section>
         ))}

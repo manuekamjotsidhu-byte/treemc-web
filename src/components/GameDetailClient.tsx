@@ -39,14 +39,14 @@ export default function GameDetailClient({ game }: { game: GameEntry }) {
 
           <div>
             <div className="flex flex-wrap items-center gap-2">
-              <span className="rounded-full bg-blue-600/10 px-3 py-0.5 text-[11px] font-bold text-blue-600 dark:text-blue-400">
+              <span className="rounded-full bg-blue-600/10 px-3 py-0.5 text-[11px] font-bold text-lime-700 dark:text-[var(--lime)]">
                 {game.typeLabel}
               </span>
               <span className="rounded-full border border-[var(--border)] px-2.5 py-0.5 text-[11px] font-semibold text-[var(--muted)]">
                 {game.platforms.join(" · ")}
               </span>
             </div>
-            <h1 className="mt-2 text-3xl font-extrabold sm:text-4xl">{game.name} Hosting</h1>
+            <h1 className="mt-2 text-3xl font-semibold sm:text-4xl">{game.name} Hosting</h1>
             <p className="mt-2 max-w-2xl text-sm leading-relaxed text-[var(--muted)]">{game.longDesc}</p>
 
             <div className="mt-4 grid gap-2 sm:grid-cols-2">
@@ -78,7 +78,7 @@ export default function GameDetailClient({ game }: { game: GameEntry }) {
       {/* Unified Location & CPU Selector for Every Game (including Minecraft) */}
       <section className="mx-auto max-w-6xl px-4 pt-10 sm:px-6">
         <div className="mb-6 text-center">
-          <h2 className="text-2xl font-extrabold sm:text-3xl">{game.name} Server Plans</h2>
+          <h2 className="text-2xl font-semibold sm:text-3xl">{game.name} Server Plans</h2>
           <p className="mt-1 text-xs text-[var(--muted)]">
             Instant deployment on Pterodactyl Panel · Save up to 15% on annual billing.
           </p>

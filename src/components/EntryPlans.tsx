@@ -110,12 +110,12 @@ function PlanRow({ row, first }: { row: Row; first: boolean }) {
   const hasChoice = row.locations.length > 1 || cpus.length > 1;
 
   return (
-    <div className={`grid items-center gap-4 p-5 md:grid-cols-[1.25fr_1.3fr_auto_auto] ${first ? "" : "border-t border-[var(--border)]"}`}>
+    <div className={`grid items-center gap-4 p-5 md:grid-cols-[1.35fr_1.2fr_9rem_8rem] ${first ? "" : "border-t border-[var(--border)]"}`}>
       <div className="min-w-0">
         <Link href={row.more} className="rounded-md bg-slate-900/[0.06] px-2 py-0.5 text-[11px] font-semibold hover:underline dark:bg-white/10">{row.tag}</Link>
         <h3 className="mt-1.5 text-base font-semibold">{shown.name}</h3>
         {hasChoice && (
-          <div className="mt-3 flex max-w-xs flex-col gap-2">
+          <div className="mt-3 flex max-w-sm gap-2">
             <Pick label="Location" value={loc} choices={row.locations} onChange={setLoc} />
             <Pick label="CPU" value={cpu} choices={cpus} onChange={setCpuPick} />
           </div>
@@ -133,7 +133,7 @@ function PlanRow({ row, first }: { row: Row; first: boolean }) {
 export default function EntryPlans() {
   const rows = useMemo(buildRows, []);
   return (
-    <div className="overflow-hidden rounded-3xl border border-[var(--border)]">
+    <div className="overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--card)]">
       {rows.map((r, i) => (<PlanRow key={r.tag} row={r} first={i === 0} />))}
     </div>
   );

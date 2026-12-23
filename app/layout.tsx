@@ -41,7 +41,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <AnimationController />
           <ChristmasEffects />
           <Navbar />
-          <main className="flex-1">{children}</main>
+          <main className="relative z-[1] flex-1">{children}</main>
           <Footer />
         </CurrencyProvider>
       </body>

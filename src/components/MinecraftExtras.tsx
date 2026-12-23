@@ -10,7 +10,7 @@ export function MinecraftExtras() {
           <span className="inline-block rounded-lg bg-[#d4f45a] px-3 py-1 text-xs font-bold text-[#18240a]">
             How to start
           </span>
-          <h2 className="font-pixel mt-3 text-2xl sm:text-3xl font-bold tracking-tight">
+          <h2 className="font-pixel mt-3 text-2xl sm:text-3xl font-semibold tracking-tight">
             Three steps to play
           </h2>
         </div>
@@ -28,7 +28,7 @@ export function MinecraftExtras() {
                   {step.num}
                 </span>
                 <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-[var(--border)] bg-[var(--surface)] mb-4">
-                  <Icon className="h-5 w-5 text-blue-500" />
+                  <Icon className="h-5 w-5 text-lime-700 dark:text-[var(--lime)]" />
                 </div>
                 <h3 className="text-base font-bold">{step.title}</h3>
                 <p className="mt-1.5 text-xs text-[var(--muted)] leading-relaxed">{step.desc}</p>

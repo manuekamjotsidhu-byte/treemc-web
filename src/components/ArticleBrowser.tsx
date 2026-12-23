@@ -37,7 +37,7 @@ export default function ArticleBrowser({ articles, base, action }: { articles: A
                 <span className="rounded-full border border-[var(--border)] bg-[var(--bg)] px-2.5 py-0.5 font-semibold">{a.category}</span>
                 <span>{a.readTime}</span>
               </div>
-              <h2 className="mt-4 text-lg font-bold group-hover:underline">{a.title}</h2>
+              <h2 className="mt-4 text-lg font-semibold group-hover:underline">{a.title}</h2>
               <p className="mt-2 text-sm text-[var(--muted)]">{a.summary}</p>
             </div>
             <div className="mt-5 inline-flex items-center gap-1 text-xs font-bold">

@@ -19,6 +19,8 @@ import BuyWithConfidence from "./BuyWithConfidence";
 import TrustpilotCard from "./TrustpilotCard";
 import WorkloadMarquee from "./WorkloadMarquee";
 import Node3DShowcase from "./Node3DShowcase";
+import RyzenFlagship from "./RyzenFlagship";
+import ChristmasEffects from "./ChristmasEffects";
 
 const HOME_FAQ = [
   { q: "Where are TreeMC servers located?", a: "We operate Cloud VPS in India, Germany, Singapore, USA, and Canada; Minecraft & Game servers in India (Noida / Delhi) and Dubai (UAE); and Windows RDP / VDS in India." },
@@ -165,6 +167,7 @@ export default function HomePage() {
       <section className="relative isolate -mt-20 overflow-hidden bg-slate-100 pt-32 text-slate-900 sm:pt-36 dark:bg-[#050a14] dark:text-white">
         <HeroBackdrop />
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-white/92 via-white/62 to-white/10 lg:via-white/48 lg:to-transparent dark:from-slate-950/90 dark:via-slate-950/55 dark:to-slate-950/10" />
+        <ChristmasEffects contained />
         <div className="mx-auto grid max-w-6xl gap-10 px-4 pb-16 sm:px-6 lg:grid-cols-[1.15fr_1fr] lg:items-start lg:pb-24">
           <div className="lg:pt-6">
             <p className="hero-stagger text-xs font-bold uppercase tracking-[0.18em] text-lime-700 dark:text-[var(--lime)]" style={{ "--d": "0ms" } as React.CSSProperties}>TreeMC Host</p>
@@ -222,7 +225,7 @@ export default function HomePage() {
 
       {/* Facts strip */}
       <section className="rv mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
-        <div className="grid divide-y divide-[var(--border)] overflow-hidden rounded-2xl border border-[var(--border)] sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4 lg:divide-x">
+        <div className="grid divide-y divide-[var(--border)] overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--card)] sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4 lg:divide-x">
           {facts.map((f) => (
             <div key={f.small} className="p-6">
               {f.big === "6" ? (
@@ -248,15 +251,17 @@ export default function HomePage() {
 
       <WorkloadMarquee />
 
+      <RyzenFlagship />
+
       <Node3DShowcase />
 
       {/* Services as rows */}
       <section className="rv mx-auto max-w-6xl px-4 pb-16 sm:px-6">
         <div className="mb-8 max-w-2xl">
           <p className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--muted)]">Services</p>
-          <h2 className="mt-2 text-3xl font-semibold tracking-tight sm:text-4xl">Everything we host, with the starting specs</h2>
+          <h2 className="mt-2 text-3xl font-semibold tracking-tight sm:text-4xl">Everything we host</h2>
         </div>
-        <div className="overflow-hidden rounded-2xl border border-[var(--border)]">
+        <div className="overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--card)]">
           <Link href="/minecraft-hosting" className="relative flex flex-col gap-4 overflow-hidden bg-slate-100 p-6 text-slate-900 sm:flex-row dark:bg-slate-900 dark:text-white sm:items-center sm:justify-between">
             <img src="/images/minecraft-banner.webp" alt="" width={1280} height={715} loading="lazy" className="absolute inset-0 h-full w-full object-cover opacity-85 dark:opacity-45" />
             <span className="absolute inset-0 bg-gradient-to-r from-white/92 via-white/70 to-white/15 dark:from-slate-950/90 dark:via-slate-950/60 dark:to-slate-950/25" />
@@ -272,7 +277,7 @@ export default function HomePage() {
           {services.map((s) => {
             const Icon = s.icon;
             return (
-              <Link key={s.href} href={s.href} className="group grid items-center gap-3 border-t border-[var(--border)] p-5 transition hover:bg-slate-900/[0.03] dark:hover:bg-white/[0.04] md:grid-cols-[1.1fr_1.4fr_1.2fr_auto]">
+              <Link key={s.href} href={s.href} className="group grid items-center gap-3 border-t border-[var(--border)] p-5 transition hover:bg-slate-900/[0.03] dark:hover:bg-white/[0.04] md:grid-cols-[1.1fr_1.4fr_1.2fr_10rem]">
                 <span className="flex items-center gap-3">
                   <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-slate-900/[0.05] dark:bg-white/10"><Icon className="h-4 w-4" /></span>
                   <span className="text-base font-semibold">{s.title}</span>
@@ -303,8 +308,8 @@ export default function HomePage() {
       <section className="rv mx-auto max-w-6xl px-4 pb-16 sm:px-6">
         <div className="mb-8 max-w-2xl">
           <p className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--muted)]">Starting plans</p>
-          <h2 className="mt-2 text-3xl font-semibold tracking-tight sm:text-4xl">The smallest plan of each service, for the location and CPU you pick</h2>
-          <p className="mt-2 text-sm text-[var(--muted)]">Every tier is on the <Link href="/pricing" className="font-semibold underline">pricing page</Link>.</p>
+          <h2 className="mt-2 text-3xl font-semibold tracking-tight sm:text-4xl">Start small, upgrade when you need to</h2>
+          <p className="mt-2 text-sm text-[var(--muted)]">The smallest plan of each service. Pick a location and CPU; every tier is on the <Link href="/pricing" className="font-semibold underline">pricing page</Link>.</p>
         </div>
         <EntryPlans />
       </section>
@@ -325,7 +330,7 @@ export default function HomePage() {
           <div className="relative isolate overflow-hidden rounded-2xl border border-[var(--border)] px-6 py-16 text-center text-slate-900 dark:border-transparent dark:text-white">
             <img src="/images/minecraft-banner.webp" alt="" width={1280} height={715} loading="lazy" className="absolute inset-0 -z-10 h-full w-full object-cover opacity-90 dark:opacity-80" />
             <div className="absolute inset-0 -z-10 bg-gradient-to-b from-white/80 via-white/65 to-white/82 dark:from-slate-950/55 dark:via-slate-950/50 dark:to-slate-950/65" />
-            <h2 className="text-3xl font-medium tracking-tight sm:text-4xl">Ready to start your <span className="serif-it font-normal">server?</span></h2>
+            <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">Ready to start your <span className="serif-it font-normal">server?</span></h2>
             <p className="mt-2 text-sm text-slate-700 dark:text-white/85">Order in billing, or ask our team on Discord which plan fits.</p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
               <a href={catalog.billingUrl} target="_blank" rel="noopener noreferrer" className="btn-lime inline-flex items-center gap-2 rounded-2xl px-6 py-3 text-sm font-bold">Order in billing <ArrowUpRight className="h-4 w-4" /></a>

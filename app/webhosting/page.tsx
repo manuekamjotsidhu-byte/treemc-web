@@ -31,7 +31,7 @@ export default function WebHostingPage() {
               <div key={p.id} className="rv card-clean flex flex-col justify-between rounded-3xl p-6">
                 <div>
                   <div className="flex items-center justify-between">
-                    <h2 className="text-xl font-bold">{p.name}</h2>
+                    <h2 className="text-xl font-semibold">{p.name}</h2>
                     {p.popular && <span className="btn-lime rounded-full px-2.5 py-0.5 text-[11px] font-bold">Popular</span>}
                   </div>
                   <p className="mt-1 text-xs text-[var(--muted)]">{p.location} · {p.cpuModel}</p>
@@ -48,7 +48,7 @@ export default function WebHostingPage() {
           />
         </div>
         <div className="mt-12 card-clean rounded-2xl p-6">
-          <h2 className="text-lg font-bold tracking-tight">Supported Web Stacks</h2>
+          <h2 className="text-lg font-semibold tracking-tight">Supported Web Stacks</h2>
           <p className="mt-1 text-xs text-[var(--muted)]">Pick your preferred web runtime at checkout, deployed directly on Pterodactyl Panel with SFTP &amp; AutoSSL.</p>
           <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {[

@@ -4,7 +4,7 @@ import { ArrowUpRight, Mail, MessageSquare, Terminal } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer className="overflow-hidden border-t border-[var(--border)] bg-[var(--surface)] text-[var(--muted)]">
+    <footer className="relative z-[1] overflow-hidden border-t border-[var(--border)] bg-[var(--surface)] text-[var(--muted)]">
       <div className="mx-auto grid max-w-6xl gap-8 px-4 pt-14 pb-8 sm:grid-cols-2 lg:grid-cols-5 sm:px-6">
         <div className="lg:col-span-1">
           <div className="flex items-center gap-2 text-[var(--ink)]">
@@ -38,7 +38,7 @@ export default function Footer() {
         </div>
 
         <div>
-          <h3 className="text-xs font-bold uppercase tracking-wider text-[var(--ink)]">Hosting</h3>
+          <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--ink)]">Hosting</h3>
           <ul className="mt-3 space-y-2 text-xs">
             <li><Link href="/game-hosting" className="hover:text-[var(--ink)]">Game Hosting</Link></li>
             <li><Link href="/game-hosting/minecraft" className="hover:text-[var(--ink)]">Minecraft Hosting</Link></li>
@@ -50,7 +50,7 @@ export default function Footer() {
         </div>
 
         <div>
-          <h3 className="text-xs font-bold uppercase tracking-wider text-[var(--ink)]">Servers</h3>
+          <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--ink)]">Servers</h3>
           <ul className="mt-3 space-y-2 text-xs">
             <li><Link href="/vps" className="hover:text-[var(--ink)]">Cloud VPS (5 Countries)</Link></li>
             <li><Link href="/vps/amd-epyc" className="hover:text-[var(--ink)]">AMD EPYC VPS</Link></li>
@@ -61,7 +61,7 @@ export default function Footer() {
         </div>
 
         <div>
-          <h3 className="text-xs font-bold uppercase tracking-wider text-[var(--ink)]">Guides</h3>
+          <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--ink)]">Guides</h3>
           <ul className="mt-3 space-y-2 text-xs">
             <li><Link href="/guides/setup-geysermc-java-bedrock-crossplay" className="hover:text-[var(--ink)]">Bedrock crossplay (Geyser)</Link></li>
             <li><Link href="/guides/optimize-papermc-tps" className="hover:text-[var(--ink)]">Optimize PaperMC TPS</Link></li>
@@ -72,7 +72,7 @@ export default function Footer() {
         </div>
 
         <div>
-          <h3 className="text-xs font-bold uppercase tracking-wider text-[var(--ink)]">Legal &amp; Company</h3>
+          <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--ink)]">Legal &amp; Company</h3>
           <ul className="mt-3 space-y-2 text-xs">
             <li><Link href="/about" className="hover:text-[var(--ink)]">About us</Link></li>
             <li><Link href="/support" className="hover:text-[var(--ink)]">Support</Link></li>

@@ -117,20 +117,20 @@ export default function Node3DShowcase() {
       <div className="overflow-hidden rounded-3xl border border-[var(--border)] bg-[var(--card)] shadow-xl shadow-slate-900/5">
         <div className="grid items-center gap-6 p-5 sm:p-8 lg:grid-cols-[1.02fr_1.08fr]">
           <div className="min-w-0">
-            <p className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--muted)]">
               DDoS Protection
             </p>
-            <h2 className="mt-3 text-2xl font-extrabold tracking-tight sm:text-3xl">
-              Live attack filtering at line rate
+            <h2 className="mt-3 text-2xl font-semibold tracking-tight sm:text-3xl">
+              See how attack filtering works
             </h2>
             <p className="mt-2 text-sm text-[var(--muted)]">
-              Red attack floods are scrubbed at the edge shield before reaching your container, while clean green player and app traffic passes straight through with sub-millisecond overhead.
+              Red is attack traffic, dropped before it reaches your server. Green is real players and apps, let through. This is an animated demo, not live traffic.
             </p>
 
             {/* Attack vector selector */}
             <div className="mt-5">
               <span className="mb-2 block text-[11px] font-bold uppercase tracking-wider text-[var(--muted)]">
-                Simulated attack vector
+                Pick an attack type
               </span>
               <div className="flex flex-wrap gap-1.5">
                 {ATTACK_PROFILES.map((ap) => {
@@ -303,7 +303,7 @@ export default function Node3DShowcase() {
             <div className="grid grid-cols-3 gap-2.5">
               <div className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] px-3 py-2.5">
                 <div className="flex items-center gap-1 text-[10px] font-semibold uppercase tracking-wider text-[var(--muted)]">
-                  <Flame className="h-3 w-3 text-red-500" /> Blocked
+                  <Flame className="h-3 w-3 text-red-500" /> Demo: blocked
                 </div>
                 <div className="mt-1 font-mono text-sm font-extrabold tabular-nums text-red-500 sm:text-base">
                   {blockedVal.toLocaleString()}
@@ -313,7 +313,7 @@ export default function Node3DShowcase() {
 
               <div className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] px-3 py-2.5">
                 <div className="flex items-center gap-1 text-[10px] font-semibold uppercase tracking-wider text-[var(--muted)]">
-                  <Activity className="h-3 w-3 text-emerald-500" /> Passed
+                  <Activity className="h-3 w-3 text-emerald-500" /> Demo: passed
                 </div>
                 <div className="mt-1 font-mono text-sm font-extrabold tabular-nums text-emerald-600 dark:text-emerald-400 sm:text-base">
                   {cleanGbps.toFixed(2)}
@@ -323,11 +323,10 @@ export default function Node3DShowcase() {
 
               <div className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] px-3 py-2.5">
                 <div className="flex items-center gap-1 text-[10px] font-semibold uppercase tracking-wider text-[var(--muted)]">
-                  <ShieldCheck className="h-3 w-3 text-blue-500" /> Scrubbed
+                  <ShieldCheck className="h-3 w-3 text-lime-700 dark:text-[var(--lime)]" /> Demo: filtered
                 </div>
                 <div className="mt-1 font-mono text-sm font-extrabold tabular-nums text-[var(--ink)] sm:text-base">
                   {scrubPct.toFixed(2)}%
-                  <span className="ml-1 hidden text-[10px] font-medium text-[var(--muted)] sm:inline">&lt;1ms</span>
                 </div>
               </div>
             </div>

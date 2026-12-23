@@ -16,11 +16,11 @@ const REASONS = [
 export function WhyTreeMC() {
   return (
     <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
-      <h2 className="mb-8 text-center text-3xl font-extrabold sm:text-4xl">Why <span className="serif-it font-normal">TreeMC</span></h2>
+      <h2 className="mb-8 text-center text-3xl font-semibold sm:text-4xl">Why <span className="serif-it font-normal">TreeMC</span></h2>
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {REASONS.map((r) => (
           <div key={r.title} className="card-clean rounded-3xl p-6">
-            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400"><r.icon className="h-5 w-5" /></span>
+            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-500/10 text-lime-700 dark:text-[var(--lime)]"><r.icon className="h-5 w-5" /></span>
             <h3 className="mt-4 text-base font-bold">{r.title}</h3>
             <p className="mt-1 text-sm text-[var(--muted)]">{r.text}</p>
           </div>
@@ -36,7 +36,7 @@ export function HelpAndCommunity() {
   return (
     <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
       <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
-        <h2 className="text-2xl font-extrabold tracking-tight sm:text-3xl">Start with a guide</h2>
+        <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">Start with a guide</h2>
         <Link href="/guides" className="inline-flex min-h-[44px] items-center text-sm font-bold hover:underline">All guides</Link>
       </div>
       <div className="grid gap-4 md:grid-cols-3">
@@ -61,7 +61,7 @@ export function LatestPosts() {
   return (
     <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
       <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
-        <h2 className="text-2xl font-extrabold tracking-tight sm:text-3xl">From the blog</h2>
+        <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">From the blog</h2>
         <Link href="/blog" className="inline-flex min-h-[44px] items-center text-sm font-bold hover:underline">All posts</Link>
       </div>
       <div className="grid gap-4 md:grid-cols-3">
@@ -81,7 +81,7 @@ export function PaymentStrip() {
   return (
     <section className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
       <div className="card-clean flex flex-col items-center gap-4 rounded-3xl p-6 text-center md:flex-row md:justify-between md:text-left">
-        <div><h2 className="text-lg font-extrabold">Easy payments</h2><p className="text-sm text-[var(--muted)]">Pay invoices from your client area.</p></div>
+        <div><h2 className="text-lg font-semibold">Easy payments</h2><p className="text-sm text-[var(--muted)]">Pay invoices from your client area.</p></div>
         <div className="flex flex-wrap justify-center gap-2 text-sm font-bold">
           {["UPI", "FamPay", "Other methods via Discord"].map((m) => <span key={m} className="rounded-xl border border-[var(--border)] bg-[var(--bg)] px-4 py-2">{m}</span>)}
         </div>
