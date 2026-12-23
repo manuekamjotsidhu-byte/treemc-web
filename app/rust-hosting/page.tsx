@@ -1,15 +1,19 @@
+import React from "react";
 import Link from "next/link";
 import catalog from "../../src/data/catalog.json";
 import JsonLd from "../../src/components/JsonLd";
-import RustPlansClient from "../../src/components/RustPlansClient";
 import PageIntro from "../../src/components/PageIntro";
-import { FaqSection, CtaBanner } from "../../src/components/ServiceDetails";
-import { orderUrl } from "../../src/lib/order";
+import PlanPicker from "../../src/components/PlanPicker";
+import Features from "../../src/components/Features";
+import Faq from "../../src/components/Faq";
+import CtaBanner from "../../src/components/CtaBanner";
+import Price from "../../src/components/Price";
+import { STARTING } from "../../src/lib/starting";
 import { pageMeta, breadcrumbLd, productLd } from "../../src/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Rust Server Hosting – DDoS-Protected Rust Servers from ₹399",
-  description: "Rust server hosting with 8 GB or 16 GB of RAM, NVMe storage, DDoS protection and an instant panel. From ₹399 per month, with a setup and wipe guide.",
+  title: `Rust Server Hosting – DDoS-Protected Rust Servers from ₹${STARTING.rust}`,
+  description: `Rust server hosting with 8 GB or 16 GB of RAM, NVMe storage, DDoS protection and an instant panel. From ₹${STARTING.rust} per month, with a setup and wipe guide.`,
   path: "/rust-hosting",
   image: "/images/rust-banner.webp",
 });
@@ -24,35 +28,27 @@ const FAQ = [
 export default function RustHostingPage() {
   const plans = catalog.rustPlans;
   return (
-    <div>
+    <>
       <JsonLd
         data={[
           breadcrumbLd([{ name: "Game Hosting", path: "/game-hosting" }, { name: "Rust Hosting", path: "/rust-hosting" }]),
           productLd({ name: "Rust server hosting", description: "Rust game servers with NVMe storage, DDoS protection and the Pterodactyl panel.", path: "/rust-hosting", prices: plans.map((p) => p.price), image: "/images/rust-banner.webp" }),
         ]}
       />
-      <PageIntro kicker="Rust hosting" title={<>Rust <span className="serif-it font-normal">server hosting</span></>} text="Dedicated Rust servers with NVMe storage, DDoS protection and a panel for console, files and backups." />
-
-      <div className="mx-auto max-w-4xl px-4 pt-10 sm:px-6">
-        <RustPlansClient />
-      </div>
-
-      <div className="mx-auto max-w-4xl space-y-8 px-4 pt-12 sm:px-6">
-        <section>
-          <h2 className="text-xl font-semibold">Choosing between Starter and Pro</h2>
-          <p className="mt-2 text-sm leading-relaxed text-[var(--muted)]">Rust is memory-hungry, and the map is rebuilt at every wipe. Start with Rust Starter (8 GB) for a small community or a trial, and choose Rust Pro (16 GB) for larger maps, more players or more plugins. Both sizes are also offered on AMD Ryzen™ 9 9950X in Delhi at a higher price. Watch the memory and CPU graphs in the panel during your first busy evening: a server that sits at the limit needs the bigger plan, one that stays far below it does not.</p>
-        </section>
-        <section>
-          <h2 className="text-xl font-semibold">What the panel gives you</h2>
-          <p className="mt-2 text-sm leading-relaxed text-[var(--muted)]">You manage the server in the TreeMC panel: live console, startup settings (name, description, map size and seed), a file manager and SFTP, backups and scheduled tasks. Sub-user accounts let your admins help without sharing your password.</p>
-        </section>
-        <section>
-          <h2 className="text-xl font-semibold">Set up and run it well</h2>
-          <p className="mt-2 text-sm leading-relaxed text-[var(--muted)]">Our <Link href="/guides/rust-server-setup" className="font-bold hover:underline">Rust server setup guide</Link> covers first start, settings, plugins and wipes, and the <Link href="/blog/rust-hosting-guide" className="font-bold hover:underline">Rust plan guide</Link> helps you size a plan. Other games, including Counter-Strike: GO, Garry&apos;s Mod, Team Fortress 2 and ARK, are on the <Link href="/game-hosting" className="font-bold hover:underline">game server hosting page</Link>.</p>
-        </section>
-      </div>
-      <FaqSection items={FAQ} title="Rust hosting FAQ" />
+      <PageIntro title="Rust server hosting" text={<>Rust servers in India and Dubai, from <Price inr={STARTING.rust} /> a month, with NVMe storage and DDoS protection.</>} image="/images/rust-banner.webp" imageAlt="Rust artwork" />
+      <section className="section">
+        <PlanPicker plans={plans} />
+      </section>
+      <Features
+        title="Choosing and running a Rust server"
+        items={[
+          ["Starter or Pro", "Start with Starter (8 GB) for a small community or a trial. Choose Pro (16 GB) for larger maps, more players or more plugins. Watch the memory and CPU graphs on your first busy evening: a server that sits at the limit needs the bigger plan."],
+          ["What the panel gives you", "Live console, startup settings such as name, map size and seed, a file manager, SFTP, backups and scheduled tasks. Your admins get their own accounts, so you never share a password."],
+          ["Guides", <>The <Link href="/guides/rust-server-setup" className="link">setup guide</Link> covers first start, plugins and wipes. The <Link href="/blog/rust-hosting-guide" className="link">plan guide</Link> helps you size a server. More games are on the <Link href="/game-hosting" className="link">games page</Link>.</>],
+        ]}
+      />
+      <Faq items={FAQ} />
       <CtaBanner />
-    </div>
+    </>
   );
 }

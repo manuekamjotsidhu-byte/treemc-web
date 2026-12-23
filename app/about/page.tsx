@@ -1,9 +1,10 @@
 import React from "react";
 import Link from "next/link";
 import PageIntro from "../../src/components/PageIntro";
+import SectionHead from "../../src/components/SectionHead";
 import CreatorsSection from "../../src/components/CreatorsSection";
-import { WhyTreeMC } from "../../src/components/HomeExtras";
-
+import BuyWithConfidence from "../../src/components/BuyWithConfidence";
+import CtaBanner from "../../src/components/CtaBanner";
 import { pageMeta, breadcrumbLd } from "../../src/lib/seo";
 import JsonLd from "../../src/components/JsonLd";
 
@@ -13,35 +14,30 @@ export const metadata = pageMeta({
   path: "/about",
 });
 
+const PEOPLE = [["Abdullah", "Founder and CEO"], ["Ekamjot Singh", "CEO and CTO"]];
+
 export default function AboutPage() {
   return (
-    <div>
+    <>
       <JsonLd data={breadcrumbLd([{ name: "About", path: "/about" }])} />
-      <PageIntro kicker="About us" title={<>Meet <span className="serif-it font-normal">TreeMC</span></>} text="TreeMC Host provides Minecraft and game hosting, bots, web hosting, VPS, VDS and Windows RDP." />
-      <div className="mx-auto grid max-w-3xl gap-4 px-4 pt-10 sm:grid-cols-2 sm:px-6">
-        {[["Abdullah", "Founder & CEO"], ["Ekamjot Singh", "CEO & CTO"]].map(([name, role]) => (
-          <div key={name} className="card-clean rounded-3xl p-6 text-center">
-            <div className="btn-lime mx-auto flex h-16 w-16 items-center justify-center rounded-full text-2xl font-extrabold">{name[0]}</div>
-            <h2 className="mt-3 text-lg font-semibold">{name}</h2>
-            <p className="text-sm text-[var(--muted)]">{role}</p>
-          </div>
-        ))}
-      </div>
-      <WhyTreeMC />
+      <PageIntro title="About TreeMC Host" text="We host Minecraft and game servers, bots, websites, VPS, VDS and Windows RDP in six countries." />
+      <section className="section">
+        <SectionHead title="Who runs it" />
+        <dl className="grid gap-10 sm:grid-cols-2">
+          {PEOPLE.map(([name, role]) => (
+            <div key={name} className="border-t border-[var(--border-strong)] pt-5">
+              <dt className="text-2xl font-semibold tracking-tight">{name}</dt>
+              <dd className="mt-1 text-[var(--muted)]">{role}</dd>
+            </div>
+          ))}
+        </dl>
+        <p className="lead mt-12">
+          Minecraft runs in India and Dubai. Cloud VPS runs in India, Germany, Singapore, the USA and Canada. The <Link href="/locations" className="link">locations page</Link> shows what you can order in each country.
+        </p>
+      </section>
       <CreatorsSection />
-      <div className="mx-auto max-w-3xl space-y-3 px-4 pb-12 text-sm leading-relaxed text-[var(--muted)] sm:px-6">
-        <h2 className="text-xl font-semibold text-[var(--ink)]">What we host and where</h2>
-        <p>
-          Minecraft hosting runs in <Link href="/locations" className="font-bold hover:underline">India (Noida / Delhi) and Dubai</Link>. Cloud VPS is available in India, Germany, Singapore, the USA and Canada on{" "}
-          <Link href="/vps/intel-xeon" className="font-bold hover:underline">Intel Xeon</Link> and <Link href="/vps/amd-epyc" className="font-bold hover:underline">AMD EPYC</Link> processors. We also offer{" "}
-          <Link href="/rdp-hosting" className="font-bold hover:underline">Windows RDP</Link>, <Link href="/bot-hosting" className="font-bold hover:underline">bot hosting</Link>, <Link href="/webhosting" className="font-bold hover:underline">web hosting</Link>,{" "}
-          <Link href="/vds-hosting" className="font-bold hover:underline">VDS</Link> and <Link href="/game-hosting" className="font-bold hover:underline">game servers</Link>.
-        </p>
-        <p>
-          How we run the service is written down in our <Link href="/terms" className="font-bold hover:underline">Terms</Link>, <Link href="/sla" className="font-bold hover:underline">SLA</Link>, <Link href="/refund-policy" className="font-bold hover:underline">Refund Policy</Link> and <Link href="/privacy" className="font-bold hover:underline">Privacy Policy</Link>.
-        </p>
-      </div>
-      <p className="pb-16 text-center text-sm"><Link href="/contact" className="font-bold hover:underline">Contact us →</Link></p>
-    </div>
+      <BuyWithConfidence />
+      <CtaBanner title="Have a question for us?" href="/contact" action="Contact us" />
+    </>
   );
 }

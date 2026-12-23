@@ -43,36 +43,33 @@ export default function ArticleView({ article }: { article: Article }) {
           },
         ]}
       />
-      <Link href={section.path} className="text-xs font-semibold text-[var(--muted)] hover:text-[var(--ink)]">← Back to {section.name}</Link>
-      <div className="mt-4 flex items-center gap-3 text-xs text-[var(--muted)]">
-        <span className="rounded-full border border-[var(--border)] bg-[var(--surface)] px-3 py-1 font-semibold">{article.category}</span>
-        <span>{article.readTime}</span>
-      </div>
-      <h1 className="mt-4 text-3xl font-semibold sm:text-4xl">{article.title}</h1>
-      <p className="mt-3 text-base text-[var(--muted)]">{article.summary}</p>
-      <hr className="my-8 border-[var(--border)]" />
-      <div className="space-y-8">
+      <Link href={section.path} className="link inline-flex min-h-[44px] items-center text-sm">All {section.name.toLowerCase()}</Link>
+      <h1 className="h2 mt-4 sm:text-[2.75rem]">{article.title}</h1>
+      <p className="mt-5 text-lg leading-relaxed text-[var(--muted)]">{article.summary}</p>
+      <p className="mt-4 text-sm text-[var(--muted)]">{article.category}, {article.readTime}</p>
+      <hr className="my-10 border-[var(--border)]" />
+      <div className="space-y-10">
         {article.sections.map((s) => (
           <section key={s.heading}>
-            <h2 className="text-xl font-semibold">{s.heading}</h2>
-            <p className="mt-2 whitespace-pre-line break-words text-sm leading-relaxed text-[var(--muted)]">{s.body}</p>
+            <h2 className="text-2xl">{s.heading}</h2>
+            <p className="mt-3 whitespace-pre-line break-words leading-[1.75]">{s.body}</p>
           </section>
         ))}
       </div>
       {(product || related.length > 0) && (
         <aside className="mt-12 border-t border-[var(--border)] pt-8">
           {product && (
-            <p className="text-sm">
-              Related service: <Link href={product.href} className="font-bold hover:underline">{product.label} →</Link>
+            <p>
+              Related service: <Link href={product.href} className="link">{product.label}</Link>
             </p>
           )}
           {related.length > 0 && (
             <>
-              <h2 className="mt-6 text-base font-semibold">Keep reading</h2>
-              <ul className="mt-3 space-y-2 text-sm">
+              <h2 className="mt-8 text-xl">Keep reading</h2>
+              <ul className="mt-2">
                 {related.map((r) => (
                   <li key={r.slug}>
-                    <Link href={articlePath(r)} className="font-semibold hover:underline">{r.title}</Link>
+                    <Link href={articlePath(r)} className="link inline-flex min-h-[44px] items-center">{r.title}</Link>
                   </li>
                 ))}
               </ul>

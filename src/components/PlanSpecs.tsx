@@ -7,18 +7,16 @@ export type Spec = [icon: keyof typeof ICONS, label: string, value: React.ReactN
 
 export default function PlanSpecs({ specs }: { specs: Spec[] }) {
   return (
-    <dl className="mt-4 divide-y divide-[var(--border)] border-y border-[var(--border)]">
+    <dl className="mt-5 space-y-3 border-t border-[var(--border)] pt-5 text-sm">
       {specs.map(([icon, label, value]) => {
         const Icon = ICONS[icon];
         return (
-          <div key={label} className="flex items-center gap-3 py-2.5">
-            <dt className="flex shrink-0 items-center gap-2 text-xs text-[var(--muted)]">
-              <span aria-hidden="true" className="shrink-0 text-[var(--accent-text)]">
-                <Icon className="h-3.5 w-3.5" />
-              </span>
+          <div key={label} className="flex items-start gap-3">
+            <dt className="flex shrink-0 items-center gap-2 text-[var(--muted)]">
+              <Icon className="h-4 w-4 shrink-0" aria-hidden="true" />
               {label}
             </dt>
-            <dd className="ml-auto min-w-0 text-right text-xs font-semibold leading-snug">{value}</dd>
+            <dd className="ml-auto min-w-0 text-right font-medium leading-snug">{value}</dd>
           </div>
         );
       })}

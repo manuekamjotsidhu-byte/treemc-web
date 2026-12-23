@@ -2,50 +2,36 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import { ArrowRight, Search } from "lucide-react";
 import type { Article } from "../data/articles";
 
 const topic = (category: string) => category.replace(/ Guide$/, "");
 
-export default function ArticleBrowser({ articles, base, action }: { articles: Article[]; base: string; action: string }) {
+export default function ArticleBrowser({ articles, base }: { articles: Article[]; base: string }) {
   const [active, setActive] = useState("All");
   const [query, setQuery] = useState("");
   const topics = ["All", ...Array.from(new Set(articles.map((a) => topic(a.category))))];
-  const shown = articles.filter(
-    (a) => (active === "All" || topic(a.category) === active) && `${a.title} ${a.summary}`.toLowerCase().includes(query.trim().toLowerCase())
-  );
+  const shown = articles.filter((a) => (active === "All" || topic(a.category) === active) && `${a.title} ${a.summary}`.toLowerCase().includes(query.trim().toLowerCase()));
 
   return (
-    <div>
-      <label className="card-clean mx-auto mb-4 flex max-w-md items-center gap-2 rounded-2xl px-4 py-2.5">
-        <Search className="h-4 w-4 shrink-0 text-[var(--muted)]" />
-        <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search" aria-label="Search articles" className="w-full bg-transparent text-sm outline-none" />
-      </label>
-      <div className="mb-8 flex flex-wrap justify-center gap-2">
+    <section className="section">
+      <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search by title or topic" aria-label="Search articles" className="field w-full sm:max-w-md" />
+      <div role="group" aria-label="Topic" className="mt-4 flex flex-wrap gap-2">
         {topics.map((t) => (
-          <button key={t} type="button" onClick={() => setActive(t)} className={`min-h-[44px] rounded-full px-4 py-2 text-xs font-semibold ${active === t ? "bg-slate-900 text-white dark:bg-white dark:text-slate-950" : "border border-[var(--border)] bg-[var(--surface)] text-[var(--muted)]"}`}>
-            {t}
-          </button>
+          <button key={t} type="button" aria-pressed={active === t} onClick={() => setActive(t)} className="choice">{t}</button>
         ))}
       </div>
-      {shown.length === 0 && <p className="text-center text-sm text-[var(--muted)]">Nothing matches that search.</p>}
-      <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      {shown.length === 0 && <p className="mt-10 text-[var(--muted)]">Nothing matches that search. Try another word or topic.</p>}
+      <ul className="mt-10 grid gap-x-12 md:grid-cols-2">
         {shown.map((a) => (
-          <Link key={a.slug} href={`${base}/${a.slug}`} className="card-clean group flex flex-col justify-between rounded-2xl p-6 transition hover:-translate-y-0.5">
-            <div>
-              <div className="flex items-center justify-between text-xs text-[var(--muted)]">
-                <span className="rounded-full border border-[var(--border)] bg-[var(--bg)] px-2.5 py-0.5 font-semibold">{a.category}</span>
-                <span>{a.readTime}</span>
-              </div>
-              <h2 className="mt-4 text-lg font-semibold group-hover:underline">{a.title}</h2>
-              <p className="mt-2 text-sm text-[var(--muted)]">{a.summary}</p>
-            </div>
-            <div className="mt-5 inline-flex items-center gap-1 text-xs font-bold">
-              {action} <ArrowRight className="h-3.5 w-3.5" />
-            </div>
-          </Link>
+          <li key={a.slug} className="border-t border-[var(--border)]">
+            <Link href={`${base}/${a.slug}`} className="group block h-full py-6">
+              <h2 className="text-xl tracking-tight group-hover:text-[var(--accent)]">{a.title}</h2>
+              <p className="mt-2 leading-relaxed text-[var(--muted)]">{a.summary}</p>
+              <p className="mt-3 text-sm text-[var(--muted)]">{topic(a.category)}, {a.readTime}</p>
+            </Link>
+          </li>
         ))}
-      </div>
-    </div>
+      </ul>
+    </section>
   );
 }
