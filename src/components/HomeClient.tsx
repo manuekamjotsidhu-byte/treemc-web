@@ -101,7 +101,7 @@ function HeroBackdrop() {
         ) : null,
       )}
       {loaded.length > 1 && (
-        <div className="absolute bottom-14 right-4 z-10 flex items-center gap-1 sm:bottom-14 sm:right-8" role="group" aria-label="Background scene">
+        <div className="absolute bottom-28 right-4 z-10 flex items-center gap-1 sm:bottom-14 sm:right-8" role="group" aria-label="Background scene">
           {HERO_SLIDES.map((s, i) =>
             loaded.includes(i) ? (
               <button
