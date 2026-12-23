@@ -12,6 +12,7 @@ import Price from "../src/components/Price";
 import SectionHead from "../src/components/SectionHead";
 import PlanCard from "../src/components/PlanCard";
 import MinecraftPlanFinder from "../src/components/MinecraftPlanFinder";
+import WorkloadMarquee from "../src/components/WorkloadMarquee";
 import TrustpilotCard from "../src/components/TrustpilotCard";
 import Faq from "../src/components/Faq";
 import CtaBanner from "../src/components/CtaBanner";
@@ -140,6 +141,8 @@ export default function HomePage() {
           ))}
         </ul>
       </section>
+
+      <WorkloadMarquee />
 
       {/* 4. Minecraft plans */}
       <section className="border-y border-[var(--border)] bg-[var(--surface)]">

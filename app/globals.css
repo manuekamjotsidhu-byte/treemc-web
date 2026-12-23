@@ -209,6 +209,24 @@ html.dark {
   animation: settle 0.6s ease-out both;
 }
 
+/* Moving strip on the homepage. Pauses under the pointer. */
+@keyframes marquee {
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 55s linear infinite;
+}
+.marquee-track.is-reverse {
+  animation-direction: reverse;
+}
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -218,5 +236,16 @@ html.dark {
   *::after {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
+  }
+  .marquee-track {
+    width: auto;
+    animation: none !important;
+  }
+  .marquee-track ul {
+    flex-wrap: wrap;
+    padding-inline: 1rem;
+  }
+  .marquee-clone {
+    display: none;
   }
 }
