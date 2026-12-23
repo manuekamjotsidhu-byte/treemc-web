@@ -192,7 +192,7 @@ export default function MacPanelShowcase() {
                 onRestart={handleRestart}
               />
             </div>
-            <div className="mx-auto -ml-[1%] h-3 w-[102%] rounded-b-2xl bg-gradient-to-b from-slate-300 to-slate-400 shadow-lg dark:from-slate-700 dark:to-slate-800">
+            <div className="mx-auto -ml-[1%] h-3 w-[102%] rounded-b-2xl bg-slate-300 shadow-lg dark:bg-slate-700">
               <div className="mx-auto h-1 w-20 rounded-b-md bg-slate-500/40" />
             </div>
           </div>

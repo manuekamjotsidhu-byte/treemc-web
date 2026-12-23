@@ -105,7 +105,7 @@ export default function Navbar() {
         <Link href="/" className="flex items-center gap-2 shrink-0 pl-1">
           <img width="32" height="32" src="/treemc-icon-xmas.png" alt="TreeMC" className="h-8 w-8 rounded-lg object-contain" />
           <span className="text-base font-extrabold tracking-tight">
-            <span>Tree</span><span className="text-blue-600 dark:text-blue-400">MC</span>
+            <span>Tree</span><span className="text-lime-700 dark:text-[var(--lime)]">MC</span>
           </span>
         </Link>
 

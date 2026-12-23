@@ -246,8 +246,8 @@ export default function Node3DShowcase() {
                 aria-hidden="true"
                 className={`pointer-events-none absolute inset-0 transition-opacity duration-500 ${
                   attackSpike
-                    ? "bg-[radial-gradient(circle_at_35%_50%,rgba(239,68,68,0.22),transparent_55%),radial-gradient(circle_at_78%_50%,rgba(16,185,129,0.18),transparent_50%)] opacity-100"
-                    : "bg-[radial-gradient(circle_at_50%_50%,rgba(16,185,129,0.10),transparent_60%)] opacity-80"
+                    ? "bg-red-500/10 opacity-100"
+                    : "bg-emerald-500/5 opacity-80"
                 }`}
               />
 
@@ -291,7 +291,7 @@ export default function Node3DShowcase() {
                 <div className="h-1.5 w-full overflow-hidden rounded-full bg-slate-500/20">
                   <div
                     className={`h-full rounded-full transition-all duration-500 ${
-                      attackSpike ? "bg-gradient-to-r from-red-500 via-amber-400 to-emerald-500" : "bg-emerald-500"
+                      attackSpike ? "bg-red-500" : "bg-emerald-500"
                     }`}
                     style={{ width: `${attackSpike ? 92 : 24}%` }}
                   />

@@ -13,9 +13,6 @@ const PICKS = [
   { id: "mc-ryzen-blaze", fits: "Large modpacks and busy servers" },
 ];
 
-// AMD's published figures for the Ryzen 9 9950X.
-const CHIP = [["16", "cores"], ["5.7 GHz", "max boost"], ["Zen 5", "architecture"]];
-
 export default function RyzenFlagship() {
   const { formatPrice } = useCurrency();
   const plans = PICKS.flatMap((x) => {
@@ -39,15 +36,6 @@ export default function RyzenFlagship() {
           <p className="mt-3 max-w-md text-sm leading-relaxed text-white/75">
             Our fastest Minecraft plans. Minecraft leans on one fast core for most of its work, so a high clock speed helps most with modpacks and full servers.
           </p>
-          <dl className="mt-7 flex flex-wrap gap-x-8 gap-y-4">
-            {CHIP.map(([value, label]) => (
-              <div key={label} className="flex flex-col-reverse">
-                <dt className="text-xs text-white/60">{label}</dt>
-                <dd className="text-2xl font-semibold tracking-tight">{value}</dd>
-              </div>
-            ))}
-          </dl>
-          <p className="mt-3 text-xs text-white/50">AMD specifications for the processor. Your plan gets the CPU share listed.</p>
         </div>
 
         <div>

@@ -35,7 +35,7 @@ export default function PanelDemo({ name, ram }: { name: string; ram: string }) 
   const info = INFO[state];
 
   return (
-    <div className="mx-auto w-full max-w-md rounded-t-[2.5rem] border-[10px] border-b-0 border-slate-950 bg-gradient-to-b from-emerald-700 to-emerald-900 text-white shadow-2xl">
+    <div className="mx-auto w-full max-w-md rounded-t-[2.5rem] border-[10px] border-b-0 border-slate-950 bg-emerald-800 text-white shadow-2xl">
       <div className="mx-auto mt-2 h-5 w-28 rounded-full bg-slate-950" />
       <div className="p-5 pb-0">
         <div className="flex items-start justify-between gap-3">

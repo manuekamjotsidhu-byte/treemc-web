@@ -166,7 +166,7 @@ export default function HomePage() {
       {/* Hero: left-aligned, crisp scene visibility in both light & dark themes */}
       <section className="relative isolate -mt-20 overflow-hidden bg-slate-100 pt-32 text-slate-900 sm:pt-36 dark:bg-[#050a14] dark:text-white">
         <HeroBackdrop />
-        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-white/92 via-white/62 to-white/10 lg:via-white/48 lg:to-transparent dark:from-slate-950/90 dark:via-slate-950/55 dark:to-slate-950/10" />
+        <div className="absolute inset-0 -z-10 bg-white/85 dark:bg-slate-950/65" />
         <ChristmasEffects contained />
         <div className="mx-auto grid max-w-6xl gap-10 px-4 pb-16 sm:px-6 lg:grid-cols-[1.15fr_1fr] lg:items-start lg:pb-24">
           <div className="lg:pt-6">
@@ -264,7 +264,7 @@ export default function HomePage() {
         <div className="overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--card)]">
           <Link href="/minecraft-hosting" className="relative flex flex-col gap-4 overflow-hidden bg-slate-100 p-6 text-slate-900 sm:flex-row dark:bg-slate-900 dark:text-white sm:items-center sm:justify-between">
             <img src="/images/minecraft-banner.webp" alt="" width={1280} height={715} loading="lazy" className="absolute inset-0 h-full w-full object-cover opacity-85 dark:opacity-45" />
-            <span className="absolute inset-0 bg-gradient-to-r from-white/92 via-white/70 to-white/15 dark:from-slate-950/90 dark:via-slate-950/60 dark:to-slate-950/25" />
+            <span className="absolute inset-0 bg-white/80 dark:bg-slate-950/75" />
             <span className="relative">
               <span className="text-xl font-semibold">Minecraft Hosting</span>
               <span className="mt-1 block text-sm text-slate-700 dark:text-white/80">Java &amp; Bedrock servers in India and Dubai. Example: {grove.name} · {grove.ram} RAM · {grove.cpu.replace(" vCPU", "")} CPU · {grove.nvme}.</span>
@@ -329,7 +329,7 @@ export default function HomePage() {
         <section className="rv mx-auto max-w-6xl px-4 pb-16 sm:px-6">
           <div className="relative isolate overflow-hidden rounded-2xl border border-[var(--border)] px-6 py-16 text-center text-slate-900 dark:border-transparent dark:text-white">
             <img src="/images/minecraft-banner.webp" alt="" width={1280} height={715} loading="lazy" className="absolute inset-0 -z-10 h-full w-full object-cover opacity-90 dark:opacity-80" />
-            <div className="absolute inset-0 -z-10 bg-gradient-to-b from-white/80 via-white/65 to-white/82 dark:from-slate-950/55 dark:via-slate-950/50 dark:to-slate-950/65" />
+            <div className="absolute inset-0 -z-10 bg-white/80 dark:bg-slate-950/65" />
             <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">Ready to start your <span className="serif-it font-normal">server?</span></h2>
             <p className="mt-2 text-sm text-slate-700 dark:text-white/85">Order in billing, or ask our team on Discord which plan fits.</p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">

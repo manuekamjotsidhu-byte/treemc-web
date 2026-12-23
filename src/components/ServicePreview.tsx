@@ -54,7 +54,7 @@ export function ServicePreview({ kind }: { kind: "minecraft" | "rust" | "fps" | 
   }
   if (kind === "bot") {
     return (
-      <div className="flex h-36 w-full flex-col justify-between rounded-2xl border border-emerald-500/20 bg-gradient-to-br from-emerald-50 to-lime-100 p-4 dark:from-slate-800 dark:to-slate-900">
+      <div className="flex h-36 w-full flex-col justify-between rounded-2xl border border-emerald-500/20 bg-emerald-50 p-4 dark:bg-slate-800">
         <div className="flex items-center justify-between">
           <span className="inline-flex items-center gap-1.5 rounded-lg bg-slate-900 px-2 py-1 text-[10px] font-bold text-white">
             <Bot className="h-3 w-3 text-lime-400" /> Bot Runtime
@@ -70,7 +70,7 @@ export function ServicePreview({ kind }: { kind: "minecraft" | "rust" | "fps" | 
   }
   if (kind === "web") {
     return (
-      <div className="flex h-36 w-full flex-col justify-between rounded-2xl border border-slate-500/15 bg-gradient-to-br from-slate-50 to-slate-200 p-4 dark:from-slate-800 dark:to-slate-900">
+      <div className="flex h-36 w-full flex-col justify-between rounded-2xl border border-slate-500/15 bg-slate-100 p-4 dark:bg-slate-800">
         <div className="flex items-center gap-1.5 rounded-lg bg-white/90 px-2.5 py-1.5 text-[10px] font-semibold text-slate-700 dark:bg-slate-950/70 dark:text-slate-200">
           <Lock className="h-3 w-3 text-emerald-600" /> https://www.treemchost.pro
         </div>
@@ -82,7 +82,7 @@ export function ServicePreview({ kind }: { kind: "minecraft" | "rust" | "fps" | 
     );
   }
   return (
-    <div className="flex h-36 w-full flex-col justify-between rounded-2xl border border-[var(--border)] bg-gradient-to-br from-slate-100 to-slate-200 p-4 dark:from-slate-800 dark:to-slate-900">
+    <div className="flex h-36 w-full flex-col justify-between rounded-2xl border border-[var(--border)] bg-slate-100 p-4 dark:bg-slate-800">
       <div className="flex items-center justify-between">
         <span className="inline-flex items-center gap-1.5 rounded-lg bg-slate-900 px-2.5 py-1 text-[10px] font-bold text-white dark:bg-white dark:text-slate-950">
           <Server className="h-3 w-3" /> Dedicated Slices
