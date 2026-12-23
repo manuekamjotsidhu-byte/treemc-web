@@ -1,188 +1,524 @@
 {
   "termsOfService": {
     "title": "Terms of Service",
-    "lastUpdated": "December 20, 2026",
+    "lastUpdated": "December 23, 2026",
     "companyName": "TreeMC Host",
     "websiteUrl": "https://www.treemchost.pro",
     "contactEmail": "support@treemchost.pro",
     "sections": [
       {
-        "title": "1. Eligibility",
-        "content": "You must be at least 14 years old or the legal age in your jurisdiction. If acting on behalf of a business, you confirm you have authority to bind that entity. We may request identity verification at any time. Services may not be used in restricted jurisdictions."
+        "title": "1. Words Used in These Terms",
+        "items": [
+          "\"Service\" means any product we provide, paid or free, including game hosting, web hosting, bot hosting, VPS, VDS, Windows RDP, dedicated servers, dedicated IPs and colocation.",
+          "\"Account\" means your login for our billing area and any control panel linked to it.",
+          "\"Customer data\" means the files, databases, worlds, settings and other content you or your users put on a service.",
+          "\"Billing area\" means billing.treemchost.pro, where you order, pay and open tickets.",
+          "\"Due date\" means the renewal date shown on your service and invoice."
+        ],
+        "id": "s1"
       },
       {
-        "title": "2. Account Registration",
-        "content": "You must provide accurate, complete, and current information. False identities or misleading details are prohibited. Multiple accounts created to bypass limits may be terminated. We reserve the right to suspend accounts pending verification. You are responsible for maintaining account security."
+        "title": "2. Eligibility",
+        "paragraphs": [
+          "You must be at least 14 years old, or the minimum legal age where you live if that is higher. If you are under 18, you need permission from a parent or guardian, who is responsible for your purchases and use of the service.",
+          "If you order for a business, team or community, you confirm that you have authority to accept these Terms for it. We may ask for identity verification at any time. You may not use our services where the law or applicable sanctions forbid it."
+        ],
+        "id": "s2"
       },
       {
-        "title": "3. Services Provided",
-        "content": "TreeMC Host, founded by Abdullah (Founder & CEO) and Ekamjot Singh (CEO & CTO), provides shared web hosting, Minecraft and game hosting, VPS hosting, dedicated servers and IP services, and related cloud infrastructure. All services are provided on an 'as-is' and 'as-available' basis."
+        "title": "3. Your Account",
+        "items": [
+          "Give accurate, complete and current details, and keep your email address working. We send invoices and important notices there.",
+          "Keep your password private and use two-factor authentication where it is offered.",
+          "You are responsible for everything done through your account, including by staff, friends or sub-users you invite.",
+          "Do not create extra accounts to get around limits, bans, free plan rules or offers.",
+          "Tell us straight away if you think someone else has accessed your account.",
+          "Do not sell or transfer an account or service to someone else without our written approval."
+        ],
+        "id": "s3"
       },
       {
-        "title": "4. Free Hosting Terms",
-        "content": "Free hosting is provided at our discretion. No uptime or backup guarantee applies. Resources may be limited or modified at any time. Accounts may be removed for inactivity. Free plans strictly prohibit crypto mining, file storage abuse, proxy/VPN services, pirated software, adult content, high CPU scripts, and automated bots. Accounts may be suspended without notice."
+        "title": "4. Account Ownership",
+        "paragraphs": [
+          "The account belongs to the person or business named on it in the billing area. If two people disagree about who owns a service, we go by the account details and payment records. We may lock the service until the dispute is settled, and we do not decide private disputes between customers, partners or staff teams."
+        ],
+        "id": "s4"
       },
       {
-        "title": "5. Paid Services",
-        "content": "All paid services are billed in advance. Service begins after confirmed payment. Resource limits must be respected. Pricing may change with prior notice. Paid services do not grant ownership of infrastructure."
+        "title": "5. Our Services",
+        "paragraphs": [
+          "TreeMC Host, founded by Abdullah (Founder & CEO) and Ekamjot Singh (CEO & CTO), provides web hosting, Minecraft and other game hosting, bot hosting, VPS, VDS, Windows RDP, dedicated servers, IP services and related infrastructure.",
+          "Each plan includes the resources and features listed on its order page when you buy it. Locations, hardware models and stock can change. If we need to replace hardware or move your service, we aim to give you equal or better resources. Services are provided \"as is\" and \"as available\", apart from the commitments in our Uptime SLA and rights the law gives you."
+        ],
+        "id": "s5"
       },
       {
-        "title": "6. VPS & Root Access Responsibility",
-        "content": "If your service includes root or administrative access: You are solely responsible for server security. You must maintain firewall and system updates. Misconfigured servers causing abuse may be suspended. We do not provide system administration unless purchased separately."
+        "title": "6. Orders and Activation",
+        "items": [
+          "An order is accepted when payment is confirmed and the service is activated.",
+          "Most services are set up automatically. Some, such as custom or manually delivered servers, take longer.",
+          "We may delay, refuse or cancel an order that looks fraudulent, contains false details, breaks these Terms or cannot be supplied. If we cancel an order you paid for because we cannot supply it, we refund it.",
+          "New orders that stay unpaid are cancelled automatically, currently after 7 days.",
+          "If a price or specification is clearly a mistake, we may correct it or cancel the order and refund you."
+        ],
+        "id": "s6"
       },
       {
-        "title": "7. Payments & Billing",
-        "content": "All services are prepaid. Invoices must be paid before the due date. Unpaid invoices may result in suspension. Suspended services may incur reactivation fees. Taxes may apply. Chargebacks result in immediate suspension and permanent termination."
+        "title": "7. Free Hosting",
+        "items": [
+          "Free plans are offered at our discretion and may be limited, changed or ended at any time.",
+          "They have no uptime, support or backup guarantee and are not covered by the SLA.",
+          "Inactive free services may be removed together with their data.",
+          "Free plans may not be used for crypto mining, file storage, proxies or VPNs, pirated software, adult content, automated bots or scripts that use high CPU.",
+          "We may suspend or remove a free service without notice."
+        ],
+        "id": "s7"
       },
       {
-        "title": "8. User Responsibility for Billing and Account Management",
-        "content": "You are solely responsible for managing and monitoring your account, including active services, renewal dates, unpaid invoices, and credit balance. You agree to log in regularly to review active services and outstanding invoices. TreeMC Host is not liable for suspension, termination, or data loss caused by failure to check or pay invoices on time. Data may be permanently deleted after suspension due to non-payment."
+        "title": "8. Prices and Payment",
+        "items": [
+          "All paid services are prepaid for the billing period you choose.",
+          "You can pay with the methods shown at checkout. Never pay someone who contacts you privately; if you are unsure, ask us in a ticket first.",
+          "Prices shown in other currencies are estimates unless your invoice is in that currency. Your invoice shows the amount to pay.",
+          "Pay the exact amount and use your own payment account. Payments with a wrong amount or reference may need a manual check.",
+          "Taxes, bank charges and payment fees may apply.",
+          "We may change prices. A change applies from your next renewal, never to a period you have already paid for, and we give notice before it applies.",
+          "Account credit can be used for our services. It cannot be withdrawn as cash, except where the law requires it."
+        ],
+        "id": "s8"
       },
       {
-        "title": "9. Refund Policy",
-        "content": "Refund requests for a new service must be made within 24 hours of the first payment. VPS and VDS services are not refundable once delivered, and dedicated IPs, domains, setup fees, add-ons and abuse-related suspensions are not refundable. See the Refund Policy for the full conditions."
+        "title": "9. Renewals, Late Payment and Deletion",
+        "paragraphs": [
+          "It is your responsibility to check your renewal dates, invoices and credit balance. The current timeline is:"
+        ],
+        "items": [
+          "7 days before the due date: a renewal invoice is created.",
+          "On the due date: payment must have been received.",
+          "2 days after the due date: an unpaid service is suspended and stops working.",
+          "14 days after the due date: a service that is still unpaid is terminated and its data is permanently deleted, including backups we hold.",
+          "Reminder emails are a courtesy. Not receiving one does not extend these dates.",
+          "We may charge a reactivation fee for a suspended service. Deleted data cannot be recovered."
+        ],
+        "id": "s9"
       },
       {
-        "title": "10. Resource Usage & Fair Use",
-        "content": "Excessive CPU, RAM, bandwidth, or disk I/O usage may result in throttling or suspension. Infinite loops or background abuse processes are prohibited. Public file-sharing platforms are not allowed without approval. Crypto mining is prohibited unless explicitly permitted."
+        "title": "10. Upgrades, Downgrades and Cancellation",
+        "items": [
+          "You can upgrade when your plan and stock allow it. You pay the difference for the time left in the period.",
+          "A downgrade may not be possible if you use more than the smaller plan allows. Reduce your usage first.",
+          "You can cancel in the billing area, either immediately or at the end of the paid period. An immediate cancellation ends the service and deletes its data.",
+          "Cancelling stops future renewals. It does not refund time already paid for.",
+          "Download your files before you cancel."
+        ],
+        "id": "s10"
       },
       {
-        "title": "11. Prohibited Activities",
-        "content": "Strictly prohibited: malware hosting, phishing, hacking tools, botnets, DDoS-for-hire services, spam campaigns, copyright infringement, terror-related content, carding, or fraud. Violations result in immediate termination and reporting to relevant authorities.\nAutomated messaging spam, Telegram or Discord spam bots, mass-DM/userbot fleets, raid bots, and bulk unsolicited messaging are strictly prohibited across all services (including Bot Hosting, Game Hosting, VPS, VDS, and Windows RDP).\nHosting, storing, trading, or operating compromised, hijacked, or stolen accounts, session files, authentication tokens, credential dumps, or account-takeover tooling is a zero-tolerance violation.\nViolations involving spam bots or compromised accounts result in immediate suspension or permanent termination without prior warning or refund, and TreeMC Host may report abuse details to affected platforms or upstream providers."
+        "title": "11. Refunds and Chargebacks",
+        "paragraphs": [
+          "A refund for a new service must be requested within 24 hours of the first payment and must meet the conditions in our Refund Policy. VPS and VDS services are not refundable once delivered. Dedicated IPs, domains, setup fees, add-ons and services suspended for abuse are not refundable.",
+          "Contact support before you dispute a payment with your bank or payment provider. A chargeback leads to immediate suspension and may lead to permanent termination of your account."
+        ],
+        "id": "s11"
       },
       {
-        "title": "12. Abuse Complaints",
-        "content": "Abuse reports must be addressed within 24 hours. Failure to respond may result in suspension. Repeat violations lead to permanent termination."
+        "title": "12. Game Hosting",
+        "items": [
+          "You are responsible for your worlds, plugins, mods, scripts, player rules and staff.",
+          "Install plugins and mods only from sources you trust. Pirated (\"cracked\" or \"leaked\") plugins often contain malware and are not allowed.",
+          "You must follow the rules of the game publisher, such as the Minecraft EULA.",
+          "Player slots shown on a plan are a guide. Real performance depends on your version, plugins, view distance and player activity.",
+          "If your server is infected or harms others, we may stop it, isolate files or suspend it."
+        ],
+        "id": "s12"
       },
       {
-        "title": "13. Staff Harassment Policy",
-        "content": "Harassment, threats, insults, slurs, or abusive language toward TreeMC Host staff via tickets, chat, or Discord will result in immediate termination without refund. We maintain zero tolerance."
+        "title": "13. VPS, VDS, RDP and Root Access",
+        "items": [
+          "You manage the server: updates, firewall, passwords, software and backups are your responsibility.",
+          "We look after the hardware, network and virtualisation. System administration is not included unless you buy it separately.",
+          "Reinstalling the operating system erases the disk.",
+          "You must hold a valid licence for software you install, including Windows software that is not part of your plan.",
+          "If your server is compromised or causes abuse, we may suspend it until it is fixed or reinstalled."
+        ],
+        "id": "s13"
       },
       {
-        "title": "14. Data & Backups",
-        "content": "You are responsible for maintaining backups. We do not guarantee data restoration. We are not liable for data loss due to hardware failure, cyberattacks, or user error."
+        "title": "14. Web and Bot Hosting",
+        "items": [
+          "Web plans are for websites and applications, not for storing or sharing files unrelated to them.",
+          "Bot plans are for bots that follow the rules of the platform they run on. Spam bots, self-bots and raid bots are not allowed.",
+          "Keep your scripts, themes, libraries and bot tokens updated and secure."
+        ],
+        "id": "s14"
       },
       {
-        "title": "15. Service-Level Agreement (SLA)",
-        "content": "Paid plans carry a 95% uptime guarantee. Qualifying outages of 5 hours or more earn a service extension, claimed by support ticket within 72 hours. See the Uptime SLA for the full conditions."
+        "title": "15. Dedicated Servers and Colocation",
+        "items": [
+          "You are responsible for the software and data on a dedicated server. Hardware faults are repaired or replaced with equal or similar parts.",
+          "Setup and replacement times depend on stock and the data centre.",
+          "Colocated equipment stays your property, must be safe and lawful, and must follow data centre rules. Insuring it is your responsibility.",
+          "We may keep colocated equipment disconnected until overdue invoices are paid."
+        ],
+        "id": "s15"
       },
       {
-        "title": "16. Dedicated IP Policy",
-        "content": "IP addresses remain our property or that of upstream providers. IP misuse results in revocation without refund. You are responsible for maintaining IP reputation."
+        "title": "16. IP Addresses and Domains",
+        "items": [
+          "IP addresses remain our property or that of our providers. You may use them only while the service is active, and we may need to change them.",
+          "You must protect the reputation of your IP. We may withdraw an IP that is misused, without refund.",
+          "Domains follow the rules of the registry and registrar. Registrations and renewals are final, and you are responsible for correct details and renewing on time."
+        ],
+        "id": "s16"
       },
       {
-        "title": "17. Affiliate Program",
-        "content": "Self-referrals and fraudulent referrals are prohibited. Commission may be reversed if the referred user refunds. We may terminate affiliate accounts at any time."
+        "title": "17. Fair Use",
+        "paragraphs": [
+          "Plans share hardware, network and storage with other customers unless they are sold as dedicated. We may limit, move or suspend a service whose CPU, memory, disk, network or file use harms others. \"Unlimited\" or \"unmetered\" means no fixed cap, within normal use for that type of plan. Where we can, we contact you first."
+        ],
+        "id": "s17"
       },
       {
-        "title": "18. Reseller Policy",
-        "content": "VPS reselling requires written approval. Unauthorized reselling may result in termination."
+        "title": "18. Prohibited Use",
+        "paragraphs": [
+          "You must follow our Acceptable Use Policy, which is part of these Terms. In short, you may not use our services for malware, phishing, attacks, DDoS-for-hire, spam, fraud, stolen accounts, pirated content, crypto mining without permission, content that harms children, terrorism or anything else unlawful. Serious violations lead to immediate termination without refund."
+        ],
+        "id": "s18"
       },
       {
-        "title": "19. Intellectual Property",
-        "content": "All TreeMC Host branding, software, and systems remain our property. Unauthorized reproduction is prohibited."
+        "title": "19. Backups and Your Data",
+        "paragraphs": [
+          "Your customer data belongs to you. You give us only the permission needed to store, copy, move and process it to run, secure and support the service.",
+          "You are responsible for keeping your own backups somewhere else. Backup tools or copies we provide are a help, not a guarantee: a backup can fail, be incomplete or be out of date. Test that yours can be restored. We are not liable for data loss caused by hardware failure, attacks, software faults, late payment or user error."
+        ],
+        "id": "s19"
       },
       {
-        "title": "20. Limitation of Liability",
-        "content": "To the maximum extent permitted by law: We are not liable for indirect or consequential damages. Total liability is limited to the amount paid in the previous 30 days. We are not responsible for third-party failures."
+        "title": "20. Access by Our Team",
+        "paragraphs": [
+          "We do not look through your files for no reason. Our staff may access a service or its files when it is needed to answer your ticket, fix a fault, carry out a move, investigate abuse or malware, protect other customers or follow the law."
+        ],
+        "id": "s20"
       },
       {
-        "title": "21. Indemnification",
-        "content": "You agree to indemnify and hold TreeMC Host harmless from claims, damages, losses, and legal expenses arising from your use of our services."
+        "title": "21. Support",
+        "items": [
+          "Support is available by ticket, email and our Discord server.",
+          "We help with our hardware, network, panels and billing. Help with your plugins, code, configuration or third-party software is given when possible and is not guaranteed.",
+          "Reply times vary. A ticket with no answer from you is closed automatically, currently after 7 days, and you can open a new one.",
+          "Be respectful. Threats, slurs, harassment or abuse towards our staff can lead to termination without refund."
+        ],
+        "id": "s21"
       },
       {
-        "title": "22. Force Majeure",
-        "content": "We are not liable for delays or failures caused by events beyond our control, including natural disasters, war, power failures, government actions, or infrastructure outages."
+        "title": "22. Maintenance and Service Changes",
+        "paragraphs": [
+          "We may carry out maintenance, updates and moves. We announce planned work in advance when we can, but urgent security or hardware work may happen without notice. We may add, change or retire features and plans. If we permanently stop a service you have paid for, we offer a similar one or refund the unused time."
+        ],
+        "id": "s22"
       },
       {
-        "title": "23. Suspension & Termination",
-        "content": "We may suspend or terminate services without notice for Terms violations, non-payment, fraud, security threats, or legal compliance. No refunds are issued for accounts terminated due to violations."
+        "title": "23. Uptime",
+        "paragraphs": [
+          "Paid plans have a 95% uptime guarantee. A qualifying outage of 5 hours or more without interruption earns a service extension, claimed by ticket within 72 hours. The Uptime SLA has the full conditions and is the only compensation for downtime."
+        ],
+        "id": "s23"
       },
       {
-        "title": "24. Severability",
-        "content": "If any provision is deemed unenforceable, the remaining provisions remain valid and enforceable."
+        "title": "24. DDoS Protection",
+        "paragraphs": [
+          "DDoS protection filters many common attacks, but no protection stops every attack. During a large attack we may filter, limit or temporarily block traffic to an IP to protect the network. Outages caused by DDoS attacks are not covered by the SLA."
+        ],
+        "id": "s24"
       },
       {
-        "title": "25. Entire Agreement",
-        "content": "These Terms, along with our Privacy Policy, Acceptable Use Policy, and Refund Policy, constitute the entire agreement between you and TreeMC Host."
+        "title": "25. Reselling, Affiliates and Offers",
+        "items": [
+          "Reselling VPS services needs our written approval. As a reseller you are responsible for your customers, their support and their behaviour.",
+          "Affiliates may not refer themselves, use fake accounts, send spam or advertise misleadingly. Commission is reversed if the referred payment is refunded or disputed.",
+          "Coupons, giveaways and offers have no cash value, cannot be combined unless stated, and may be withdrawn if misused."
+        ],
+        "id": "s25"
+      },
+      {
+        "title": "26. Third-Party Services",
+        "paragraphs": [
+          "Some features depend on others, such as data centres, network providers, payment providers, game publishers, Discord, Google Drive or software makers. Their own terms apply to them, and we are not responsible for their faults or changes. If you connect an outside app, API key or AI assistant to your account, you are responsible for what it does."
+        ],
+        "id": "s26"
+      },
+      {
+        "title": "27. Intellectual Property and Copyright",
+        "paragraphs": [
+          "The TreeMC Host name, logo, website and systems belong to us or our licensors and may not be copied without permission. Game names and other trademarks belong to their owners.",
+          "If content on our network infringes your copyright, email support@treemchost.pro with the exact location, proof that you own the work, your contact details and a statement that your report is accurate. We may remove the content and pass your report to the customer."
+        ],
+        "id": "s27"
+      },
+      {
+        "title": "28. Suspension and Termination",
+        "paragraphs": [
+          "We may limit, suspend or terminate a service for non-payment, a breach of these Terms, fraud, a security risk, a chargeback or a legal requirement. For less serious problems we normally contact you first. For urgent or serious ones we may act without notice.",
+          "No refund is given when a service is terminated for a violation. After termination, your data may be deleted immediately. You can appeal by replying to the ticket or email about the decision."
+        ],
+        "id": "s28"
+      },
+      {
+        "title": "29. Limitation of Liability",
+        "paragraphs": [
+          "As far as the law allows, we are not liable for indirect or consequential losses, such as lost profit, players, revenue, reputation or data. Our total liability for a claim is limited to what you paid for the affected service in the 30 days before it. Nothing in these Terms removes rights or liability that cannot be removed by law."
+        ],
+        "id": "s29"
+      },
+      {
+        "title": "30. Indemnification",
+        "paragraphs": [
+          "You agree to cover claims, damages, losses and legal costs that others bring against us because of your content, your use of the service, your users or your breach of these Terms."
+        ],
+        "id": "s30"
+      },
+      {
+        "title": "31. Events Beyond Our Control",
+        "paragraphs": [
+          "We are not liable for delays or failures caused by events outside our reasonable control, such as natural disasters, war, strikes, power or internet failures, attacks, provider outages or government action."
+        ],
+        "id": "s31"
+      },
+      {
+        "title": "32. Complaints and Disputes",
+        "paragraphs": [
+          "If something goes wrong, open a ticket first and explain what happened and what you would like us to do. Ask for it to be passed to management if you are not satisfied. Both sides agree to try to settle a dispute this way before taking other steps. This does not limit any right the law gives you."
+        ],
+        "id": "s32"
+      },
+      {
+        "title": "33. Changes to These Terms",
+        "paragraphs": [
+          "We may update these Terms. The current version and its date are always on this page, and we announce important changes by email, in the billing area or on Discord. If you keep using a service after a change takes effect, you accept it. If you do not accept it, you can cancel before your next renewal."
+        ],
+        "id": "s33"
+      },
+      {
+        "title": "34. General",
+        "items": [
+          "These Terms, together with the Acceptable Use Policy, Refund Policy, Privacy Policy and Uptime SLA, are the whole agreement between us.",
+          "If one part cannot be enforced, the rest still applies.",
+          "If we do not enforce a rule once, we can still enforce it later.",
+          "You may not transfer this agreement without our approval. We may transfer it as part of a business sale or restructuring.",
+          "Contact: support@treemchost.pro or a ticket in the billing area."
+        ],
+        "id": "s34"
       }
-    ]
+    ],
+    "intro": "These Terms are the agreement between you and TreeMC Host (\"we\", \"us\", \"our\") for everything we provide: our website, billing area, control panels, servers and support. By creating an account, placing an order or using a service, you accept them. If you do not agree, please do not use our services."
   },
   "acceptableUsePolicy": {
     "title": "Acceptable Use Policy",
-    "lastUpdated": "December 20, 2026",
+    "lastUpdated": "December 23, 2026",
     "companyName": "TreeMC Host",
     "websiteUrl": "https://www.treemchost.pro",
     "contactEmail": "support@treemchost.pro",
-    "intro": "This Acceptable Use Policy (\"AUP\") governs the use of all services provided by TreeMC Host (\"Company\", \"we\", \"our\", \"us\"). This policy applies to all customers using web hosting, game hosting, VPS, VDS, dedicated servers, dedicated IPs, network services, and colocation services. Violation of this policy may result in immediate suspension or permanent termination without refund.",
+    "intro": "This policy sets out what you may not do with our services. It protects you, other customers and our network. It applies to everyone using a TreeMC Host service, paid or free, including your staff, players, users and customers. It is part of our Terms of Service.",
     "sections": [
       {
-        "title": "1. General Principles",
-        "content": "You agree to use TreeMC Host services lawfully, responsibly, without harming infrastructure, network stability, or other users, and in compliance with our Terms of Service. You are fully responsible for all content and activities under your account."
+        "title": "1. The Basic Rule",
+        "paragraphs": [
+          "Use our services lawfully and in a way that does not harm other people, other customers or our network. You are responsible for everything that happens on your service, even if one of your users did it or your server was hacked. The examples below do not cover every case. We may act on similar behaviour that is not listed."
+        ],
+        "id": "s1"
       },
       {
-        "title": "2. Prohibited Content (All Services)",
-        "content": "The following content is strictly prohibited: Malware, ransomware, spyware, trojans; Phishing pages or fake login portals; Carding operations or financial fraud tools; Copyright-infringing material; Pirated software, cracked scripts, warez; Terror-related or extremist content; Child exploitation material (reported immediately to authorities); Deepfake scam content; Identity theft tools; Illegal gambling operations (where prohibited by law)."
+        "title": "2. Prohibited Content",
+        "paragraphs": [
+          "You may not host, store, share or link to:"
+        ],
+        "items": [
+          "Child sexual abuse material or anything that sexualises or exploits minors. We remove it and report it to the authorities.",
+          "Terrorist or violent extremist content, or content that encourages violence or self-harm.",
+          "Malware, ransomware, spyware, trojans, infected plugins or tools that control them.",
+          "Phishing pages, fake login pages, fake shops or websites that imitate others.",
+          "Stolen cards, bank details, identity documents or tools for fraud.",
+          "Pirated games, software, films, music, cracked or leaked plugins, licence bypasses and other copyright-infringing material.",
+          "Intimate images shared without consent, scam deepfakes or private personal data published to harm someone.",
+          "Harassment, threats, or hate against people because of who they are.",
+          "Illegal drugs, weapons sales, illegal gambling or marketplaces for unlawful goods.",
+          "Adult content on free, shared web or game hosting. On other services it must be lawful and involve only consenting adults."
+        ],
+        "id": "s2"
       },
       {
-        "title": "3. Web Hosting Abuse",
-        "content": "For shared and reseller web hosting, you may NOT: Host large file storage platforms unrelated to websites; Run crypto mining scripts; Use hosting for public download mirrors; Operate torrent trackers or seedboxes; Run automated bots causing high CPU load; Abuse PHP mail functions; Send bulk unsolicited emails. Excessive CPU, RAM, or disk I/O usage may result in throttling or suspension."
+        "title": "3. Attacks and Network Abuse",
+        "items": [
+          "Launching, ordering or helping DDoS attacks, or running stressers and booters.",
+          "Botnets, command servers, brute-force tools or credential stuffing.",
+          "Scanning ports or testing the security of systems without the owner’s written permission.",
+          "IP or ARP spoofing, BGP hijacking, traffic sniffing or amplification services.",
+          "Open proxies, open DNS resolvers, open mail relays and public VPN services used for abuse.",
+          "Trying to escape your container or virtual machine, get around limits, or access other customers’ data."
+        ],
+        "id": "s3"
       },
       {
-        "title": "4. Game Hosting Abuse",
-        "content": "For game servers (e.g., Minecraft and others), you may NOT: Use crash clients or exploit tools; Run DDoS tools from game servers; Host modified servers that distribute pirated assets; Overload node resources intentionally; Coordinate attacks against other servers. Mass alt-account farming and bot-based abuse are strictly prohibited."
+        "title": "4. Stolen Accounts and Credentials",
+        "paragraphs": [
+          "Hosting, storing, trading or using stolen or hijacked accounts, session files, tokens, password dumps or account-takeover tools is a zero-tolerance violation. This applies to accounts on any platform."
+        ],
+        "id": "s4"
       },
       {
-        "title": "5. VPS / VDS Hosting Abuse",
-        "content": "With root or administrative access, you are fully responsible for server security, firewall configuration, system updates, and installed software. You may NOT use VPS/VDS for: Botnets, DDoS-for-hire services, spam relays, crypto mining farms (unless explicitly allowed), proxy networks for abuse, brute-force attack tools, or mass scanning external networks. Misconfigured servers affecting network stability may be suspended immediately."
+        "title": "5. Spam and Bulk Messaging",
+        "items": [
+          "Unsolicited bulk email, purchased or scraped lists, forged senders and mail relay abuse.",
+          "Telegram or Discord spam bots, self-bots, mass-DM tools, userbot fleets and raid bots.",
+          "Fake reviews, votes, followers, views, clicks or sign-ups.",
+          "Mailing lists must have consent from each recipient and a working way to unsubscribe."
+        ],
+        "id": "s5"
       },
       {
-        "title": "6. Dedicated Server Policy",
-        "content": "Dedicated servers must not be used for high-volume spam operations, network flooding, unauthorized penetration testing, hosting illegal marketplaces, blackhat SEO networks, or IP reputation abuse. Customers are responsible for securing dedicated hardware. Repeated abuse may result in immediate termination."
+        "title": "6. Crypto Mining and Heavy Workloads",
+        "paragraphs": [
+          "Crypto mining, including mining hidden in a game server, website or bot, is not allowed on any service unless we have agreed to it in writing. The same applies to plotting, bandwidth-sharing apps, and other programs whose purpose is to use up hardware."
+        ],
+        "id": "s6"
       },
       {
-        "title": "7. Dedicated IP Usage Policy",
-        "content": "Dedicated IPs must NOT be used for email spam campaigns, blackhat SEO, botnets, open proxies, public VPN abuse, or reputation manipulation. IPs remain the property of TreeMC Host or upstream providers. IP reputation damage may result in IP revocation without refund."
+        "title": "7. Fair Use of Resources",
+        "items": [
+          "Do not run shared services at constant full CPU, or with continuous heavy disk or network use.",
+          "Do not use web, bot or game hosting as general file storage, a download mirror or a media server.",
+          "Do not store large numbers of old backups or unrelated files on a game or web plan.",
+          "We may slow down, move, stop or suspend a service that affects others. Where we can, we contact you first and suggest a better plan."
+        ],
+        "id": "s7"
       },
       {
-        "title": "8. Network Abuse & Security",
-        "content": "Strictly prohibited: DDoS attacks, running stressers or booters, port scanning external networks, BGP hijacking attempts, packet sniffing without authorization, ARP spoofing, and exploiting network vulnerabilities. We monitor network traffic continuously for abuse prevention."
+        "title": "8. Game Hosting",
+        "items": [
+          "Do not run other kinds of software on a game server, such as proxies, miners, bots or web scrapers.",
+          "Do not host crash clients, exploit tools or bot attacks, or coordinate attacks on other servers.",
+          "Do not use pirated or modified plugins and mods. If we find malware in one, we may stop the server and isolate the files.",
+          "Do not mislead players with fake payments, fake ranks or gambling aimed at children.",
+          "Follow the game publisher’s licence and rules."
+        ],
+        "id": "s8"
       },
       {
-        "title": "9. Colocation Policy",
-        "content": "For colocation customers: You must NOT install illegal hardware, connect unauthorized networking equipment, tamper with shared infrastructure, bypass data center security procedures, or interfere with cooling or power systems. Physical access is strictly controlled. All colocated equipment must comply with datacenter regulations."
+        "title": "9. Web Hosting",
+        "items": [
+          "No torrent trackers, seedboxes, public file sharing or streaming sites.",
+          "No scripts that send bulk mail or keep the CPU busy.",
+          "Keep your CMS, themes and plugins up to date. Hacked sites may be taken offline until they are cleaned."
+        ],
+        "id": "s9"
       },
       {
-        "title": "10. Resource Abuse & Fair Usage",
-        "content": "We enforce fair usage to protect infrastructure: Excessive CPU usage, constant 100% load, continuous high I/O operations, or network saturation may result in throttling, temporary suspension, or permanent termination."
+        "title": "10. Bot Hosting",
+        "items": [
+          "Bots must follow the rules of Discord, Telegram or whichever platform they use.",
+          "No token grabbers, nukers, raiders, self-bots or bots that collect personal data without permission.",
+          "Do not use a bot plan for websites, proxies or other software."
+        ],
+        "id": "s10"
       },
       {
-        "title": "11. Abuse Complaints",
-        "content": "Abuse notices must be addressed within 24 hours. Failure to respond may result in suspension. Repeat violations may lead to permanent termination. Investigation fees may apply for severe cases."
+        "title": "11. VPS, VDS and Windows RDP",
+        "items": [
+          "Secure your server: use strong passwords or keys, a firewall and regular updates.",
+          "Do not run botnets, spam relays, brute-force tools, mass scanners or proxy networks used for abuse.",
+          "Do not use Windows RDP for account farming, fraud, carding or bulk automation.",
+          "You must have a licence for the software you run.",
+          "A compromised server may be suspended immediately until it is cleaned or reinstalled."
+        ],
+        "id": "s11"
       },
       {
-        "title": "12. Email & Spam Policy",
-        "content": "Strictly prohibited: Sending unsolicited bulk emails, purchased email lists, email spoofing, and SMTP relay abuse. IP blacklisting due to spam may result in permanent service removal.\nAutomated messaging spam, Telegram or Discord spam bots, mass-DM/userbot fleets, raid bots, and bulk unsolicited messaging are strictly prohibited across all services (including Bot Hosting, Game Hosting, VPS, VDS, and Windows RDP)."
+        "title": "12. Dedicated Servers and Colocation",
+        "items": [
+          "The same rules apply as for a VPS. You are responsible for securing the hardware we assign to you.",
+          "Do not tamper with shared equipment, power, cooling or cabling.",
+          "Do not connect equipment that has not been approved or get around data centre security.",
+          "Colocated hardware must be lawful, safe and meet data centre rules."
+        ],
+        "id": "s12"
       },
       {
-        "title": "13. Security Violations",
-        "content": "We may immediately suspend services for active malware detection, network compromise, zero-day exploit distribution, or large-scale scanning activity. No prior notice may be provided in critical security cases."
+        "title": "13. Dedicated IP Addresses",
+        "paragraphs": [
+          "Do not use our IPs for spam, open proxies, blackhat SEO, botnets or getting around bans on other platforms. If an IP is blacklisted because of your use, you must fix the cause. We may withdraw the IP without refund."
+        ],
+        "id": "s13"
       },
       {
-        "title": "14. Zero Tolerance Violations",
-        "content": "Immediate termination without refund applies to: Child exploitation content, terror-related content, active fraud operations, large-scale network attacks, and staff harassment.\nHosting, storing, trading, or operating compromised, hijacked, or stolen accounts, session files, authentication tokens, credential dumps, or account-takeover tooling is a zero-tolerance violation.\nViolations involving spam bots or compromised accounts result in immediate suspension or permanent termination without prior warning or refund, and TreeMC Host may report abuse details to affected platforms or upstream providers."
+        "title": "14. Security Research",
+        "paragraphs": [
+          "Testing your own service is fine when it does not affect others. Load tests that produce attack-like traffic, and any test of our own systems, need our written permission first. If you find a weakness in our systems, email support@treemchost.pro, give us time to fix it and do not access or share other people’s data."
+        ],
+        "id": "s14"
       },
       {
-        "title": "15. Enforcement Rights",
-        "content": "TreeMC Host reserves the right to suspend services without notice, remove harmful content, restrict bandwidth, revoke IP addresses, terminate accounts permanently, and report illegal activity to authorities. We cooperate fully with law enforcement agencies."
+        "title": "15. How to Report Abuse",
+        "paragraphs": [
+          "Email support@treemchost.pro or open a ticket. Please include the IP address, domain or server address, the date and time with time zone, what happened, and logs, screenshots or full email headers. For copyright reports, add proof that you own the work. False reports made on purpose may lead to action against the reporter."
+        ],
+        "id": "s15"
       },
       {
-        "title": "16. Customer Responsibility",
-        "content": "You are responsible for securing your services, monitoring your applications, preventing abuse from your users, keeping your software updated, and maintaining backups. TreeMC Host is not responsible for abuse originating from your misconfigured systems."
+        "title": "16. If We Receive a Complaint About You",
+        "paragraphs": [
+          "We forward or describe the complaint in a ticket or email. You must reply and fix the problem within 24 hours, or sooner if we say it is urgent. If you do not, we may suspend the service. Repeated complaints can lead to permanent termination."
+        ],
+        "id": "s16"
       },
       {
-        "title": "17. Policy Updates",
-        "content": "We may update this AUP at any time. Continued use of services constitutes acceptance of the revised policy."
+        "title": "17. What We May Do",
+        "items": [
+          "Warn you, or ask you to remove content.",
+          "Limit CPU, network or features.",
+          "Stop a process or server, or isolate infected files.",
+          "Suspend or terminate the service or account.",
+          "Withdraw an IP address.",
+          "Charge the reasonable costs of cleaning up serious abuse.",
+          "Report unlawful activity to the authorities, affected platforms or network providers."
+        ],
+        "id": "s17"
+      },
+      {
+        "title": "18. Zero-Tolerance Violations",
+        "paragraphs": [
+          "We terminate immediately, without warning or refund, for:"
+        ],
+        "items": [
+          "Content that exploits children.",
+          "Terrorist content.",
+          "Fraud, phishing or carding.",
+          "Launching network attacks or running DDoS-for-hire.",
+          "Stolen accounts, credentials or account-takeover tools.",
+          "Spam bot operations.",
+          "Threats or serious harassment of our staff."
+        ],
+        "id": "s18"
+      },
+      {
+        "title": "19. Monitoring",
+        "paragraphs": [
+          "We watch resource use, network traffic patterns and security alerts to keep the platform working. We do not read private content for no reason. We may inspect files when investigating abuse, malware, a fault or a legal request, as the Privacy Policy explains."
+        ],
+        "id": "s19"
+      },
+      {
+        "title": "20. Appeals",
+        "paragraphs": [
+          "If you think we made a mistake, reply to the ticket or email about the action within a reasonable time and explain why, with evidence. A team member will review it. Data on a terminated service may already have been deleted."
+        ],
+        "id": "s20"
+      },
+      {
+        "title": "21. Changes to This Policy",
+        "paragraphs": [
+          "We may update this policy when new kinds of abuse appear. The current version is always on this page. Using our services after a change means you accept it."
+        ],
+        "id": "s21"
       }
     ]
   },
@@ -192,7 +528,7 @@
     "companyName": "TreeMC Host",
     "websiteUrl": "https://www.treemchost.pro",
     "contactEmail": "support@treemchost.pro",
-    "intro": "We guarantee 95% uptime across our paid services. If a qualifying outage lasts 5 hours or more without interruption, you can claim a service extension as shown below.",
+    "intro": "We guarantee 95% uptime across our paid services. If a qualifying outage lasts 5 hours or more without interruption, you can claim a service extension. The table shows how much time is added to your renewal date.",
     "downtimeTable": [
       {
         "period": "5 Hours of Downtime",
@@ -221,172 +557,512 @@
     ],
     "sections": [
       {
-        "title": "1. Uptime Guarantee",
-        "content": "We guarantee 95% uptime across our paid services. Credits start at 5 hours of continuous downtime; shorter outages do not earn a credit. The extension for each outage is shown in the table above, with a maximum of 3 days per incident."
+        "title": "1. What Is Covered",
+        "paragraphs": [
+          "This SLA covers active, paid TreeMC Host services. Free plans, trials and test services are not covered. The guarantee is 95%. Higher figures shown elsewhere on our website are targets, not guarantees."
+        ],
+        "id": "s1"
       },
       {
-        "title": "2. How to Claim",
-        "content": "Open a support ticket within 72 hours of the incident and include the affected service and the approximate start and end time. Approved credits are added to the renewal date of the affected service."
+        "title": "2. What Counts as Downtime",
+        "paragraphs": [
+          "Downtime is a continuous period when your service cannot be reached or cannot run because of a fault in infrastructure we are responsible for. It starts when our monitoring detects the fault or when you report it, whichever is first, and ends when service is restored.",
+          "We use our own monitoring and logs to confirm the length of an outage. We also look at evidence you send."
+        ],
+        "id": "s2"
       },
       {
-        "title": "3. Qualifying Incidents",
-        "content": "• Network outages\n• Power outages\n• Datacenter failures\n• Host node failures or issues\n• Infrastructure-level service disruptions"
+        "title": "3. Service Extensions",
+        "items": [
+          "Credits start at 5 hours of continuous downtime. Shorter outages do not earn one.",
+          "The table above shows the extension for each length. The maximum is 3 days per incident.",
+          "Part hours are rounded down. For example, 6 hours 40 minutes counts as 6 hours.",
+          "Approved time is added to the renewal date of the affected service."
+        ],
+        "id": "s3"
       },
       {
-        "title": "4. Not Eligible",
-        "content": "• Network packet loss\n• Network throughput limitations\n• Issues caused by customer configuration or actions\n• Failures affecting only an individual VPS\n• Performance-related issues\n• Scheduled maintenance\n• VPS cancellation or suspension\n• DDoS attacks\n• Free plans"
+        "title": "4. Qualifying Incidents",
+        "items": [
+          "Network outages in our infrastructure.",
+          "Power outages.",
+          "Data centre failures.",
+          "Failures of the host node your service runs on.",
+          "Other infrastructure-level faults that stop your service."
+        ],
+        "id": "s4"
       },
       {
-        "title": "5. Eligibility Requirements",
-        "content": "• The account must be active and in good standing.\n• No chargeback or payment dispute has been filed.\n• The claim ticket is opened within 72 hours of the incident.\n• The affected service is still active, not cancelled or suspended.\n• Each incident can be claimed once."
+        "title": "5. What Is Not Covered",
+        "items": [
+          "Scheduled or announced maintenance and urgent security updates.",
+          "DDoS attacks and steps taken to protect the network from them.",
+          "Packet loss, high ping, slow speeds or other performance problems when the service is still reachable.",
+          "Problems with your internet provider, or with routes outside our network.",
+          "Faults caused by your plugins, mods, code, configuration, operating system, full disk or lack of memory.",
+          "A failure that affects only one individual VPS and is not caused by the host node.",
+          "Suspension for non-payment or a policy violation, and cancelled services.",
+          "Faults at third parties, such as game login servers, Discord, DNS providers or licence servers.",
+          "A control panel, website or billing outage while your service itself keeps running.",
+          "Events beyond our control, as described in the Terms of Service."
+        ],
+        "id": "s5"
       },
       {
-        "title": "6. Incident Handling",
-        "content": "Several outages with the same root cause count as one incident. For example, if a host node goes offline, recovers and then fails again because of the same hardware fault, only one claim applies. We review every claim and may decline those that do not qualify."
+        "title": "6. Scheduled Maintenance",
+        "paragraphs": [
+          "We announce planned maintenance on Discord, on our status page or by email when we can, and try to choose quiet hours. Urgent repairs may start without notice."
+        ],
+        "id": "s6"
       },
       {
-        "title": "7. Limits",
-        "content": "Service extensions are the only compensation under this policy. They cannot be exchanged for cash or transferred to another account."
+        "title": "7. How to Claim",
+        "items": [
+          "Open a support ticket in the billing area within 72 hours of the incident.",
+          "Name the affected service.",
+          "Give the approximate start and end time, with your time zone.",
+          "Add screenshots or error messages if you have them.",
+          "We check the claim against our records and reply in the ticket."
+        ],
+        "id": "s7"
       },
       {
-        "title": "8. Policy Changes",
-        "content": "We may update this policy. Important changes are announced through our official channels."
+        "title": "8. Conditions",
+        "items": [
+          "Your account is active and in good standing, with no overdue invoice.",
+          "No chargeback or payment dispute has been filed.",
+          "The affected service is still active.",
+          "Each incident can be claimed once per affected service.",
+          "Claims with false information are refused."
+        ],
+        "id": "s8"
+      },
+      {
+        "title": "9. Repeated Outages",
+        "paragraphs": [
+          "Several outages with the same root cause count as one incident. For example, if a host node fails, recovers and fails again because of the same hardware fault, one claim applies."
+        ],
+        "id": "s9"
+      },
+      {
+        "title": "10. Data Loss",
+        "paragraphs": [
+          "This SLA covers availability, not data. We work to protect and restore data after a failure, but you are responsible for keeping your own backups."
+        ],
+        "id": "s10"
+      },
+      {
+        "title": "11. Limits",
+        "paragraphs": [
+          "Service extensions are the only compensation for downtime. They cannot be exchanged for cash, moved to another service or account, or used on an unpaid invoice."
+        ],
+        "id": "s11"
+      },
+      {
+        "title": "12. Live Status and Changes",
+        "paragraphs": [
+          "You can see the current status at status.treemchost.pro. We may update this policy and announce important changes on our official channels. An incident is handled under the version in force when it started."
+        ],
+        "id": "s12"
       }
     ]
   },
   "refundPolicy": {
     "title": "Refund Policy",
-    "lastUpdated": "December 2026",
+    "lastUpdated": "December 23, 2026",
     "companyName": "TreeMC Host",
     "websiteUrl": "https://www.treemchost.pro",
     "contactEmail": "support@treemchost.pro",
-    "intro": "This policy explains when TreeMC Host refunds a payment, what cannot be refunded and how to ask. By buying a service you agree to it.",
+    "intro": "This policy explains when TreeMC Host refunds a payment, what cannot be refunded and how to ask. By buying a service you agree to it. It is part of our Terms of Service.",
     "sections": [
       {
         "title": "1. Refund Window",
-        "content": "Refund requests for a new service must be made within 24 hours of the first payment. Renewal payments are not refundable once the new billing period has started, except as listed in section 2."
+        "paragraphs": [
+          "A refund for a new service must be requested within 24 hours of the first payment. Renewal payments are not refundable once the new billing period has started, except for the cases in section 2 that involve a duplicate payment or a service we cannot deliver."
+        ],
+        "id": "s1"
       },
       {
         "title": "2. When You Can Get a Refund",
-        "content": "• A fault in our infrastructure stops the service from working as described, and our team cannot fix it within a reasonable time.\n• We cannot deliver the service you paid for.\n• You were charged twice, or paid the same invoice twice. The extra payment is refunded."
+        "items": [
+          "A fault in our infrastructure stops the service from working as described, and our team cannot fix it within a reasonable time.",
+          "We cannot deliver the service you paid for.",
+          "You were charged twice, or paid the same invoice twice. The extra payment is refunded.",
+          "We permanently stop a service you have paid for and cannot offer a similar one. The unused time is refunded."
+        ],
+        "id": "s2"
       },
       {
-        "title": "3. What Is Not Refundable",
-        "content": "• VPS and VDS services once they have been delivered.\n• Dedicated IP addresses, domain registrations and renewals, setup fees, custom configurations, add-ons and extra resources.\n• Services suspended or terminated for abuse or a breach of our Terms.\n• Change of mind, or no longer wanting a service you have already been using.\n• Problems caused by your own configuration, plugins, mods or software compatibility."
+        "title": "3. Refunds by Type of Service",
+        "subsections": [
+          {
+            "title": "Game, web and bot hosting",
+            "content": "Can be refunded within 24 hours of the first payment if a condition in section 2 is met."
+          },
+          {
+            "title": "VPS, VDS and Windows RDP",
+            "content": "Not refundable once delivered. Before delivery, you can ask for a refund if we cannot supply the server."
+          },
+          {
+            "title": "Dedicated servers and colocation",
+            "content": "Not refundable once setup has started or hardware has been assigned, unless we cannot deliver it."
+          },
+          {
+            "title": "Dedicated IPs, domains and licences",
+            "content": "Not refundable, because we pay the supplier as soon as you order."
+          },
+          {
+            "title": "Add-ons, extra resources and upgrades",
+            "content": "Not refundable once applied."
+          },
+          {
+            "title": "Account credit",
+            "content": "Can be used for any of our services. It cannot be withdrawn as cash, except where the law requires it."
+          }
+        ],
+        "id": "s3"
       },
       {
-        "title": "4. When a Request May Be Declined",
-        "content": "• The service was used for abusive or illegal activity, or resource abuse was detected.\n• A chargeback or payment dispute has been filed.\n• The request is made after the refund window.\n• The reason cannot be verified."
+        "title": "4. What Is Not Refundable",
+        "items": [
+          "Services suspended or terminated for abuse or a breach of our Terms.",
+          "Change of mind, or a service you no longer need.",
+          "Unused time after you cancel.",
+          "Problems caused by your own configuration, plugins, mods, code or software compatibility.",
+          "Ping, performance or features that depend on your location, internet provider or a third party.",
+          "A plan that was too small or the wrong type for your project. Ask us before you buy, or ask about an upgrade.",
+          "Setup fees and custom work.",
+          "Renewals you forgot to cancel."
+        ],
+        "id": "s4"
       },
       {
-        "title": "5. How to Request a Refund",
-        "content": "Open a support ticket from the billing area with your invoice number, the affected service and a description of the problem. Our billing team reviews usage and the reported issue, then replies with a decision."
+        "title": "5. When a Request May Be Declined",
+        "items": [
+          "The service was used for abuse or illegal activity.",
+          "A chargeback or payment dispute has been filed.",
+          "The request was made after the refund window.",
+          "The problem cannot be confirmed, or you did not let us try to fix it.",
+          "You have repeatedly ordered and asked for refunds."
+        ],
+        "id": "s5"
       },
       {
-        "title": "6. Refund Method",
-        "content": "Approved refunds go back to the original payment method, minus any transaction fees where applicable. Banks and payment providers may add their own processing time."
+        "title": "6. How to Ask",
+        "items": [
+          "Open a support ticket in the billing area from the account that paid.",
+          "Include the invoice number, the affected service, the payment reference and what went wrong.",
+          "Add screenshots or error messages if you have them.",
+          "Keep a copy of your files. The service and its data are deleted once a refund is approved.",
+          "Our billing team checks the request and replies in the ticket."
+        ],
+        "id": "s6"
       },
       {
-        "title": "7. Cancellations",
-        "content": "Cancel from the client area before the renewal date. Cancelling stops future renewals but does not refund earlier payments."
+        "title": "7. How Refunds Are Paid",
+        "paragraphs": [
+          "An approved refund goes back to the original payment method, minus transaction fees where they apply. If that is not possible, we agree on another way with you in the ticket, or add account credit if you prefer. We refund only the person who paid.",
+          "The refund is for the amount we received, in the currency of the payment. Exchange rate differences and bank charges are not covered. Banks and payment providers may add their own processing time."
+        ],
+        "id": "s7"
       },
       {
-        "title": "8. Outages and SLA Credits",
-        "content": "Downtime is compensated with a service extension under our Uptime SLA, not with cash. Claims must be made within 72 hours of the incident. Free plans are not eligible."
+        "title": "8. Wrong or Missing Payments",
+        "paragraphs": [
+          "If you paid the wrong amount, used the wrong reference or your payment does not show as paid, open a ticket with the payment reference and a screenshot. We match it to your invoice, or return what cannot be matched."
+        ],
+        "id": "s8"
       },
       {
-        "title": "9. Chargebacks and Disputes",
-        "content": "Please contact support first. Filing a chargeback or payment dispute without doing so leads to immediate suspension, account termination and a ban on future purchases. We may contest fraudulent chargebacks with supporting evidence."
+        "title": "9. Cancellations",
+        "paragraphs": [
+          "Cancel in the billing area before the renewal date. You can end the service immediately or at the end of the paid period. Cancelling stops future renewals but does not refund earlier payments. An immediate cancellation deletes the service and its data."
+        ],
+        "id": "s9"
       },
       {
-        "title": "10. Fraud Prevention and Changes",
-        "content": "We may request identity verification, delay activation or cancel suspicious orders. We may update this policy; the current version is always on this page."
+        "title": "10. Outages",
+        "paragraphs": [
+          "Downtime is compensated with a service extension under our Uptime SLA, not with cash. Claims must be made within 72 hours of the incident. Free plans are not eligible."
+        ],
+        "id": "s10"
+      },
+      {
+        "title": "11. Chargebacks and Disputes",
+        "paragraphs": [
+          "Please contact support first, because most billing problems can be solved in a ticket. A chargeback or payment dispute filed without doing so leads to immediate suspension, account termination and a ban on future purchases. We may send evidence, such as invoices, login records and usage, to the payment provider."
+        ],
+        "id": "s11"
+      },
+      {
+        "title": "12. Fraud Prevention",
+        "paragraphs": [
+          "We may ask for proof of identity or payment, delay activation or cancel a suspicious order. If you see a payment to us that you did not make, contact us straight away so we can look into it."
+        ],
+        "id": "s12"
+      },
+      {
+        "title": "13. Offers, Gifts and Free Services",
+        "paragraphs": [
+          "For an order with a coupon, only the amount you paid can be refunded. Free services, giveaways and SLA extensions have no cash value. If someone else paid for your service, only that person can ask for the refund."
+        ],
+        "id": "s13"
+      },
+      {
+        "title": "14. Your Legal Rights and Changes",
+        "paragraphs": [
+          "Nothing here removes refund or consumer rights that the law gives you. We may update this policy. The current version is always on this page, and the version in force on the day you paid applies to that payment."
+        ],
+        "id": "s14"
       }
     ]
   },
   "privacyPolicy": {
     "title": "Privacy Policy",
-    "lastUpdated": "October 2026",
+    "lastUpdated": "December 23, 2026",
     "companyName": "TreeMC Host",
     "websiteUrl": "https://www.treemchost.pro",
     "contactEmail": "support@treemchost.pro",
-    "intro": "TreeMC Host (\"Company\", \"we\", \"our\", \"us\") is committed to protecting your privacy and handling your personal data in a transparent and secure manner. This Privacy Policy explains how we collect, use, store, disclose, and safeguard your information when you access our website (https://www.treemchost.pro), client portal, control panels, servers, APIs, and related services. By registering an account or using our services, you agree to the practices described in this Privacy Policy.",
+    "intro": "This policy explains what personal data TreeMC Host (\"we\", \"us\", \"our\") collects, why we need it, who we share it with and what choices you have. It covers our website, billing area, control panels, servers, APIs and support. We do not sell your personal data.",
     "sections": [
       {
-        "title": "1. Scope of This Policy",
-        "content": "This Privacy Policy applies to visitors of our website, registered customers, users of free and paid hosting services, affiliates and partners, and individuals contacting us for support. This policy does not apply to third-party websites or services not owned or controlled by TreeMC Host."
+        "title": "1. Who This Policy Covers",
+        "paragraphs": [
+          "It applies to website visitors, customers, sub-users invited to a service, affiliates and people who contact us. We decide how the account, billing and support data described here is used.",
+          "If you run a server, website or bot that collects data about your own players or users, you are responsible for that data and for telling them about it. We only store it for you."
+        ],
+        "id": "s1"
       },
       {
-        "title": "2. Information We Collect",
-        "content": "We collect information necessary to provide secure, reliable hosting services: (2.1 Directly Provided) Full legal name, email address, phone number, billing address, company name (if applicable), government ID (if required for verification), payment details, support tickets, and Discord communications. (2.2 Automatically Collected) IP address, login timestamps, browser type and version, device type, OS, referring URLs, pages visited, bandwidth usage, and server access logs. (2.3 Service-Related) CPU, RAM, storage, network logs, abuse activity logs, and firewall alerts. We do not monitor private content unless required for abuse investigation or legal compliance."
+        "title": "2. What We Collect",
+        "subsections": [
+          {
+            "title": "Details you give us",
+            "items": [
+              "Name, email address, phone number and billing address.",
+              "Company name, if you add one.",
+              "Your password, stored only in hashed form, and your two-factor setting.",
+              "Tickets, emails, attachments and messages you send us, including on Discord.",
+              "Proof of identity, only if we need it to check an order or account."
+            ]
+          },
+          {
+            "title": "Payment details",
+            "items": [
+              "Invoices, amounts, dates, payment method and transaction reference.",
+              "For UPI and FamPay payments, the details shown in the payment confirmation, such as the payer name.",
+              "Screenshots or proof of payment you send us.",
+              "We never ask for your UPI PIN, card PIN, one-time code or bank password."
+            ]
+          },
+          {
+            "title": "Details collected automatically",
+            "items": [
+              "IP address, browser and device type, and login and activity times.",
+              "Records of important actions in your account and panel.",
+              "Error logs and requests made to our website and panels."
+            ]
+          },
+          {
+            "title": "Details about your services",
+            "items": [
+              "CPU, memory, storage and network use.",
+              "Server logs, security alerts and abuse reports.",
+              "Files, databases and backups you store with us."
+            ]
+          }
+        ],
+        "id": "s2"
       },
       {
-        "title": "3. Legal Basis for Processing",
-        "content": "We process personal data based on: Performance of a contract (providing hosting services), legal obligations (tax, fraud prevention, law enforcement requests), legitimate business interests (security, system stability, fraud detection), and your consent where required by law."
+        "title": "3. Why We Use It",
+        "items": [
+          "To create your account and deliver, renew and support your services.",
+          "To take payments, send invoices and keep accounts.",
+          "To send service messages, such as invoices, suspension warnings, security alerts and maintenance notices.",
+          "To prevent fraud, abuse, attacks and malware.",
+          "To find faults and improve our services.",
+          "To enforce our Terms and meet legal duties."
+        ],
+        "id": "s3"
       },
       {
-        "title": "4. How We Use Your Information",
-        "content": "We use your information to: Create and manage your account, process payments and invoices, deliver hosting services, provide technical support, detect and prevent fraud or abuse, enforce our Terms of Service, maintain infrastructure stability, send important service notifications, and improve platform performance. We do not sell, rent, or trade your personal information."
+        "title": "4. Our Legal Reasons",
+        "paragraphs": [
+          "Depending on where you live, we rely on one or more of these:"
+        ],
+        "items": [
+          "Contract: we need the data to provide what you ordered.",
+          "Legal duty: for example, keeping billing records.",
+          "Legitimate interests: keeping our network secure, preventing fraud and improving our services.",
+          "Consent: where the law requires it. You can withdraw it at any time."
+        ],
+        "id": "s4"
       },
       {
-        "title": "5. Payment Processing",
-        "content": "All payments are processed through trusted third-party providers such as Stripe and PayPal. TreeMC Host does not store complete credit card numbers on its servers. Payment providers handle sensitive financial information under their own privacy and security standards."
+        "title": "5. Your Files and Server Content",
+        "paragraphs": [
+          "We do not read your private content for no reason. Our staff may access it only when needed to answer your request, fix or move a service, investigate abuse or malware, protect other customers or follow the law. Automated checks may scan for malware, mining or unusual resource use."
+        ],
+        "id": "s5"
       },
       {
-        "title": "6. Data Retention Policy",
-        "content": "We retain data only as long as necessary: Active accounts retain data while services remain active; Inactive accounts may be deleted after extended inactivity; Billing records are retained as required by tax laws; Abuse and fraud records may be retained indefinitely for security purposes; Suspended accounts are retained to prevent repeat violations. After retention periods expire, data is securely deleted."
+        "title": "6. Payments",
+        "paragraphs": [
+          "You pay by UPI or FamPay, or through our team on Discord for other currencies, or with other methods shown at checkout. Your bank or payment app handles the payment under its own privacy policy. We receive the confirmation we need to mark your invoice as paid. We do not store card numbers."
+        ],
+        "id": "s6"
       },
       {
-        "title": "7. Data Sharing and Disclosure",
-        "content": "We may share limited data with payment processors, infrastructure providers, control panel vendors, legal authorities when required by law, and professional advisors. We only share information necessary for service delivery or legal compliance. We do not share personal data for advertising resale."
+        "title": "7. Who We Share It With",
+        "paragraphs": [
+          "We share only what each one needs:"
+        ],
+        "items": [
+          "Data centre, server and network providers that run the hardware.",
+          "Website, DNS and security providers, such as Vercel and Cloudflare, which process visitor IP addresses.",
+          "Email delivery providers that send our messages.",
+          "Banks and payment providers, to confirm payments and handle disputes.",
+          "Backup storage providers, such as Google Drive, where that type of backup is used.",
+          "Discord, if you contact us or pay there.",
+          "Domain registries and software licence providers, when you order those products.",
+          "Authorities, courts or advisers, when the law requires it or to protect legal rights."
+        ],
+        "id": "s7"
       },
       {
-        "title": "8. Law Enforcement Requests",
-        "content": "We may disclose information if required by court orders, government authorities, law enforcement investigations, or legal obligations under applicable law. We reserve the right to comply with valid legal requests."
+        "title": "8. Legal Requests",
+        "paragraphs": [
+          "We may give information to police, courts or government bodies when a valid legal request requires it, or in an emergency where someone’s safety is at risk. We share only what is needed and tell the customer when we are allowed to and it is sensible."
+        ],
+        "id": "s8"
       },
       {
-        "title": "9. Data Security Measures",
-        "content": "We implement industry-standard security practices including SSL/TLS encryption, firewalls, intrusion detection systems, access control restrictions, role-based staff permissions, security monitoring, and DDoS protection systems. Despite these measures, no system can guarantee absolute security."
+        "title": "9. Where Your Data Is Stored",
+        "paragraphs": [
+          "Our servers and providers are in several countries, including India, the United Arab Emirates, Germany, Singapore and the United States. Your data may be stored or processed outside your own country. The files on your service are kept mainly in the location you choose, but account data and some backups may be stored elsewhere."
+        ],
+        "id": "s9"
       },
       {
-        "title": "10. User Responsibilities",
-        "content": "You are responsible for securing your login credentials, enabling strong passwords, maintaining backups of your hosted data, keeping your registered email active and monitored, and implementing security measures on VPS servers. TreeMC Host is not responsible for account compromise caused by weak passwords or user negligence."
+        "title": "10. How Long We Keep It",
+        "items": [
+          "Account data: while your account is open, and afterwards for as long as needed for the reasons below.",
+          "Files on a service: until you delete them or the service ends. Unpaid services are currently deleted 14 days after the due date.",
+          "Billing records: as long as tax and accounting rules require.",
+          "Copies of emails we sent you: currently 90 days.",
+          "Tickets: while they are useful for support and disputes.",
+          "Abuse, fraud and ban records: as long as needed to stop repeat abuse.",
+          "Deleted data may stay in backups for a short time until they are replaced."
+        ],
+        "id": "s10"
       },
       {
-        "title": "11. Cookies and Tracking Technologies",
-        "content": "We use cookies to maintain login sessions, store user preferences, improve website performance, and analyze traffic patterns. You may disable cookies via browser settings; however, certain features may not function correctly."
+        "title": "11. Cookies and Browser Storage",
+        "paragraphs": [
+          "We use only what our websites need to work:"
+        ],
+        "items": [
+          "Main website: your theme, currency choice and recent exchange rates are saved in your browser, not in advertising cookies.",
+          "Billing area and panels: cookies keep you signed in, protect forms and remember your settings.",
+          "Cloudflare may set a security cookie to tell people from bots.",
+          "We do not use advertising cookies.",
+          "You can clear or block cookies in your browser, but you may not be able to sign in without them."
+        ],
+        "id": "s11"
       },
       {
-        "title": "12. International Data Transfers",
-        "content": "Your data may be stored or processed in data centers located outside your country of residence (including India, Germany, Singapore, US, and Canada). By using our services, you consent to such international transfers. We take reasonable steps to ensure data protection regardless of location."
+        "title": "12. How We Protect It",
+        "items": [
+          "Encrypted connections (HTTPS) on our websites and panels.",
+          "Hashed passwords and optional two-factor authentication.",
+          "Staff access limited to what each role needs.",
+          "Firewalls, attack filtering and security updates."
+        ],
+        "id": "s12"
       },
       {
-        "title": "13. Your Data Rights",
-        "content": "Depending on your jurisdiction, you may have the right to access, correct, delete, restrict processing, or request portability of your personal data. Requests must be submitted via the official support ticket system. We may verify identity before fulfilling requests."
+        "title": "13. If There Is a Data Breach",
+        "paragraphs": [
+          "No system is completely secure. If a breach affects your personal data, we investigate, act to limit the damage, and tell you and the authorities where the law requires it. We also tell you what you can do to protect yourself."
+        ],
+        "id": "s13"
       },
       {
-        "title": "14. Account Deletion",
-        "content": "If you request account deletion, active services will be terminated, hosted data may be permanently removed, billing records may be retained for legal compliance, and abuse records retained for security reasons. Deletion requests cannot reverse billing obligations."
+        "title": "14. What You Can Do",
+        "items": [
+          "Use a strong, different password for each account and turn on two-factor authentication.",
+          "Do not share your login. Invite sub-users with limited permissions instead.",
+          "Never send passwords or tokens in public Discord channels.",
+          "Check that messages asking for payment or passwords really come from us.",
+          "Keep your own backups and update your server software."
+        ],
+        "id": "s14"
       },
       {
-        "title": "15. Third-Party Services",
-        "content": "Our platform integrates third-party software such as billing systems, Pterodactyl Panel, Stripe, and PayPal. We are not responsible for the privacy practices of third-party platforms. Users should review their policies separately."
+        "title": "15. Your Rights",
+        "paragraphs": [
+          "Depending on where you live, you may have the right to:"
+        ],
+        "items": [
+          "Get a copy of the personal data we hold about you.",
+          "Correct details that are wrong. You can change most of them in the billing area.",
+          "Ask us to delete data or limit how we use it.",
+          "Receive your data in a form you can move elsewhere.",
+          "Object to some uses, or withdraw consent.",
+          "Complain to your data protection authority.",
+          "To use a right, open a ticket or email support@treemchost.pro from your account email. We may check your identity first."
+        ],
+        "id": "s15"
       },
       {
-        "title": "16. Children's Privacy",
-        "content": "Our services are not intended for individuals under 14 years of age. We do not knowingly collect personal data from minors. If we become aware of such collection, we will take appropriate steps to delete the data."
+        "title": "16. Deleting Your Account",
+        "paragraphs": [
+          "Open a ticket to ask for deletion. Your services are ended and their files permanently removed, so download what you need first. We keep billing records, and records of fraud or abuse, where we have a legal or security reason. Deletion does not cancel money you owe."
+        ],
+        "id": "s16"
       },
       {
-        "title": "17. Business Transfers",
-        "content": "In the event of a merger, acquisition, restructuring, or asset sale, user data may be transferred as part of business operations. Any successor entity will be required to honor this Privacy Policy."
+        "title": "17. Emails and Messages",
+        "paragraphs": [
+          "Service messages about invoices, security and your account are part of the service, so you cannot turn off all of them while you have one. You can opt out of promotional messages at any time."
+        ],
+        "id": "s17"
       },
       {
-        "title": "18. Limitation of Liability",
-        "content": "While we take reasonable measures to protect personal information, TreeMC Host is not liable for unauthorized access beyond our control, cyberattacks targeting user-managed servers, data loss caused by user misconfiguration, or third-party service failures."
+        "title": "18. Automated Decisions",
+        "paragraphs": [
+          "Some actions are automatic, such as suspending an unpaid service or limiting one that shows signs of attack or mining. If you think an automatic action was wrong, open a ticket and a person will review it."
+        ],
+        "id": "s18"
       },
       {
-        "title": "19. Changes to This Privacy Policy",
-        "content": "We may update this Privacy Policy periodically to reflect operational, legal, or regulatory changes. The updated version will be published on our website with a revised \"Last Updated\" date. Continued use of services constitutes acceptance of the updated policy."
+        "title": "19. Children",
+        "paragraphs": [
+          "Our services are not for anyone under 14. If you are under 18, use them only with permission from a parent or guardian. If you believe a child under 14 has given us personal data, contact us and we will delete it."
+        ],
+        "id": "s19"
+      },
+      {
+        "title": "20. Other Websites and Connected Apps",
+        "paragraphs": [
+          "Our websites link to services run by others, such as Discord and payment apps, which have their own privacy policies. If you connect an API key, outside app or AI assistant to your account, it can see the data you allow it to access."
+        ],
+        "id": "s20"
+      },
+      {
+        "title": "21. Business Changes",
+        "paragraphs": [
+          "If TreeMC Host is sold, merged or restructured, customer data may move to the new owner so that services can continue. The new owner must respect this policy or tell you about changes."
+        ],
+        "id": "s21"
+      },
+      {
+        "title": "22. Changes and Contact",
+        "paragraphs": [
+          "We may update this policy. The current version and its date are always on this page, and we announce important changes. For any privacy question, email support@treemchost.pro or open a ticket."
+        ],
+        "id": "s22"
       }
     ]
   }

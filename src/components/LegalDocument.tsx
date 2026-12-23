@@ -58,9 +58,20 @@ export default function LegalDocument({ data }: { data: PolicyData }) {
           </div>
         )}
 
+        {data.sections.length > 6 && (
+          <details className="mt-8 rounded-2xl border border-[var(--border)] bg-[var(--bg)] p-4">
+            <summary className="cursor-pointer text-sm font-bold">Contents</summary>
+            <ul className="mt-3 grid gap-x-6 text-sm sm:grid-cols-2">
+              {data.sections.map((sec, idx) => (
+                <li key={idx}><a href={`#${sec.id || `s${idx + 1}`}`} className="block py-1.5 text-[var(--muted)] hover:underline">{sec.title}</a></li>
+              ))}
+            </ul>
+          </details>
+        )}
+
         <div className="mt-8 space-y-8">
           {data.sections.map((sec, idx) => (
-            <section key={sec.id || idx} className="space-y-3">
+            <section key={sec.id || idx} id={sec.id || `s${idx + 1}`} className="scroll-mt-28 space-y-3">
               <h2 className="text-lg font-semibold">{sec.title}</h2>
               {sec.content && <p className="whitespace-pre-line text-sm leading-relaxed text-[var(--muted)]">{sec.content}</p>}
               {sec.paragraphs?.map((p, i) => (
