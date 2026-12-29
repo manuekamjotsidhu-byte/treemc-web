@@ -155,7 +155,7 @@ export default function GameHostingPage() {
             No games matched your filter. Try clearing the search or switching platform.
           </div>
         ) : (
-          <div className="grid gap-4 md:grid-cols-2">
+          <div key={`${platform}-${gameType}-${sortBy}`} className="swap-kids grid gap-4 md:grid-cols-2">
             {filteredGames.map((g) => {
               const isPhoto = g.img.endsWith(".jpg") || g.img.endsWith(".webp");
               return (

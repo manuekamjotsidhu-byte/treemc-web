@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import SlidingTabs from "./SlidingTabs";
 import Link from "next/link";
 import { PANEL_SHOTS } from "../data/panel-shots";
 import { Archive, ArrowRight, CalendarClock, Check, FolderOpen, Puzzle, RefreshCw, Terminal } from "lucide-react";
@@ -24,14 +25,19 @@ export default function PanelFeatures() {
         <h2 className="mt-1 text-3xl font-semibold tracking-tight sm:text-4xl">Everything you need to run your server</h2>
       </div>
       <div className="grid gap-5 lg:grid-cols-[15rem_1fr]">
-        <div className="grid grid-cols-2 gap-2 lg:flex lg:flex-col">
-          {FEATURES.map((x) => (
-            <button key={x.id} type="button" aria-pressed={x.id === active} onClick={() => setActive(x.id)} className={`flex min-h-[44px] items-center gap-2.5 rounded-xl px-3.5 py-2.5 text-left text-sm font-semibold transition ${x.id === active ? "btn-lime" : "card-clean"}`}>
-              <x.icon className="h-4 w-4 shrink-0" /> {x.label}
-            </button>
-          ))}
-        </div>
-        <div className="card-clean grid min-w-0 gap-6 rounded-2xl p-5 sm:p-6">
+        <SlidingTabs
+          label="Panel feature"
+          tabs={FEATURES.map((x) => ({ id: x.id, label: x.label, iconNode: <x.icon className="h-4 w-4 shrink-0" /> }))}
+          active={f.id}
+          onChange={(id) => setActive(id as typeof active)}
+          className="grid grid-cols-2 gap-2 lg:flex lg:flex-col"
+          tabClass="min-h-[44px] rounded-xl border px-3.5 py-2.5 text-left"
+          activeText="border-transparent text-[var(--lime-ink)]"
+          idleClass="border-[var(--border)] bg-[var(--card)]"
+          markerClass="rounded-xl bg-[var(--lime)]"
+        />
+        <div className="card-clean min-w-0 rounded-2xl p-5 sm:p-6">
+          <div key={f.id} className="swap-kids grid gap-6">
           <div className="flex flex-col">
             <h3 className="text-xl font-extrabold">{f.label}</h3>
             <p className="mt-2 text-sm text-[var(--muted)]">{f.text}</p>
@@ -47,6 +53,7 @@ export default function PanelFeatures() {
               <img src={PANEL_SHOTS[f.id]} alt={`TreeMC panel: ${f.label}`} width={1440} height={900} loading="lazy" className="h-auto w-full rounded-xl border border-[var(--border)]" />
             </a>
           )}
+          </div>
         </div>
       </div>
     </section>

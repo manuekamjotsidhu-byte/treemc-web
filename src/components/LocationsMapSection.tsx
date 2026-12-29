@@ -71,6 +71,7 @@ export default function LocationsMapSection() {
             </div>
 
             <div className="rounded-2xl border border-[var(--border)] bg-[var(--bg)] p-5">
+              <div key={active.id} className="swap-in">
               <div className="flex items-center gap-3">
                 <img width="36" height="24" loading="lazy" decoding="async" src={active.flag} alt={active.name} className="h-6 w-9 rounded object-cover" />
                 <div>
@@ -86,6 +87,7 @@ export default function LocationsMapSection() {
               >
                 View {active.name} plans
               </Link>
+              </div>
             </div>
           </div>
 

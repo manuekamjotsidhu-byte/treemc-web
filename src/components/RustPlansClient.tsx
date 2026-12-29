@@ -13,7 +13,7 @@ export default function RustPlansClient() {
       plans={catalog.rustPlans}
       gridClassName="grid gap-5 sm:grid-cols-2"
       renderCard={(p) => (
-        <div key={p.id} className="card-clean flex flex-col rounded-3xl p-6">
+        <div key={p.id} className="card-clean card-lift flex flex-col rounded-3xl p-6">
           <h2 className="text-lg font-semibold">{p.name}</h2>
           <p className="mt-1 text-xs text-[var(--muted)]">{p.location} · {p.cpuModel}</p>
           <p className="mt-3 text-3xl font-extrabold">

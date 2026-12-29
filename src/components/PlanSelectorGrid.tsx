@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useMemo, useState } from "react";
+import SlidingTabs from "./SlidingTabs";
 
 export interface SelectablePlan {
   id: string;
@@ -93,62 +94,40 @@ export default function PlanSelectorGrid<T extends SelectablePlan>({
   return (
     <div>
       <div className="mb-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
-        <div className="card-clean inline-flex flex-wrap justify-center rounded-2xl p-1" role="group" aria-label="Select location">
-          {countries.map((c) => {
-            const meta = COUNTRY_META[c] || { label: c };
-            const active = activeCountry === c;
-            return (
-              <button
-                key={c}
-                type="button"
-                aria-pressed={active}
-                onClick={() => {
-                  setCountry(c);
-                  const nextCpus = Array.from(
-                    new Set(plans.filter((p) => inferCountry(p) === c).map((p) => p.cpuModel || "Standard"))
-                  );
-                  if (!nextCpus.includes(activeCpu) && nextCpus[0]) setCpu(nextCpus[0]);
-                }}
-                className={`inline-flex min-h-[44px] items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition ${
-                  active ? "bg-slate-900 text-white dark:bg-white dark:text-slate-950" : "text-[var(--muted)]"
-                }`}
-              >
-                {meta.flag && (
-                  <img width="24" height="16" loading="lazy" decoding="async" src={meta.flag} alt={c} className="h-4 w-6 rounded object-cover" />
-                )}
-                {meta.label}
-              </button>
+        <SlidingTabs
+          label="Select location"
+          tabs={countries.map((c) => ({ id: c, label: COUNTRY_META[c]?.label ?? c, flag: COUNTRY_META[c]?.flag }))}
+          active={activeCountry}
+          onChange={(c) => {
+            setCountry(c);
+            const nextCpus = Array.from(
+              new Set(plans.filter((p) => inferCountry(p) === c).map((p) => p.cpuModel || "Standard"))
             );
-          })}
-        </div>
+            if (!nextCpus.includes(activeCpu) && nextCpus[0]) setCpu(nextCpus[0]);
+          }}
+          className="card-clean inline-flex flex-wrap justify-center rounded-2xl p-1"
+          tabClass="min-h-[44px] rounded-xl px-4 py-2"
+          activeText="text-white dark:text-slate-950"
+          idleClass="text-[var(--muted)] hover:text-[var(--ink)]"
+          markerClass="rounded-xl bg-slate-900 dark:bg-white"
+        />
 
         {countryPlans.some((p) => p.cpuModel) && (
-        <div className="card-clean inline-flex flex-wrap justify-center rounded-2xl p-1" role="group" aria-label="Select CPU model">
-          {cpus.map((m) => {
-            const icon = CPU_ICON(m);
-            const active = activeCpu === m;
-            return (
-              <button
-                key={m}
-                type="button"
-                aria-pressed={active}
-                onClick={() => setCpu(m)}
-                className={`inline-flex min-h-[44px] items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition ${
-                  active ? "btn-lime" : "text-[var(--muted)]"
-                }`}
-              >
-                {icon && (
-                  <img width="16" height="16" loading="lazy" decoding="async" src={icon} alt={m} className="h-4 w-4 rounded-sm object-contain" />
-                )}
-                {CPU_LABEL(m)}
-              </button>
-            );
-          })}
-        </div>
+          <SlidingTabs
+            label="Select CPU model"
+            tabs={cpus.map((m) => ({ id: m, label: CPU_LABEL(m), icon: CPU_ICON(m) || undefined }))}
+            active={activeCpu}
+            onChange={setCpu}
+            className="card-clean inline-flex flex-wrap justify-center rounded-2xl p-1"
+            tabClass="min-h-[44px] rounded-xl px-4 py-2"
+            activeText="text-[var(--lime-ink)]"
+            idleClass="text-[var(--muted)] hover:text-[var(--ink)]"
+            markerClass="rounded-xl bg-[var(--lime)]"
+          />
         )}
       </div>
 
-      <div className={gridClassName}>{filtered.map(renderCard)}</div>
+      <div key={`${activeCountry}-${activeCpu}`} className={`swap-kids ${gridClassName}`}>{filtered.map(renderCard)}</div>
     </div>
   );
 }

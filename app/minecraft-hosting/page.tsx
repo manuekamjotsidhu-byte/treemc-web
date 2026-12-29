@@ -3,6 +3,7 @@
 import { MinecraftExtras } from "../../src/components/MinecraftExtras";
 
 import React, { useEffect, useState } from "react";
+import SlidingTabs from "../../src/components/SlidingTabs";
 import { Check, Cpu, HardDrive, ShieldCheck } from "lucide-react";
 import PlanSpecs from "../../src/components/PlanSpecs";
 import { MC_CPUS, inRegion, orderUrl } from "../../src/lib/order";
@@ -45,64 +46,42 @@ export default function MinecraftPage() {
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
 
       <div className="rv mb-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
-        <div className="card-clean inline-flex rounded-2xl p-1">
-          {(["India", "Dubai"] as const).map((r) => (
-            <button
-              key={r}
-              type="button"
-              onClick={() => {
-                setRegion(r);
-                if (!(MC_CPUS[r] as readonly string[]).includes(cpuFamily)) setCpuFamily("xeon");
-              }}
-              className={`inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition ${
-                region === r ? "bg-slate-900 text-white dark:bg-white dark:text-slate-950" : "text-[var(--muted)]"
-              }`}
-            >
-              <img width="24" height="16" loading="lazy" decoding="async" src={r === "India" ? "/flags/india.png" : "/flags/dubai.png"} alt={r} className="h-4 w-6 rounded object-cover" />
-              {r === "India" ? "India (Noida / Delhi)" : "Dubai (UAE)"}
-            </button>
-          ))}
-        </div>
+        <SlidingTabs
+          label="Server location"
+          tabs={[{ id: "India", label: "India (Noida / Delhi)", flag: "/flags/india.png" }, { id: "Dubai", label: "Dubai (UAE)", flag: "/flags/dubai.png" }]}
+          active={region}
+          onChange={(id) => {
+            const r = id as typeof region;
+            setRegion(r);
+            if (!(MC_CPUS[r] as readonly string[]).includes(cpuFamily)) setCpuFamily("xeon");
+          }}
+          className="card-clean inline-flex rounded-2xl p-1"
+          tabClass="rounded-xl px-4 py-2"
+          activeText="text-white dark:text-slate-950"
+          idleClass="text-[var(--muted)] hover:text-[var(--ink)]"
+          markerClass="rounded-xl bg-slate-900 dark:bg-white"
+        />
 
-        <div className="card-clean inline-flex flex-wrap justify-center rounded-2xl p-1">
-          <button
-            type="button"
-            onClick={() => setCpuFamily("xeon")}
-            className={`inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition ${
-              cpuFamily === "xeon" ? "btn-lime" : "text-[var(--muted)]"
-            }`}
-          >
-            <img width="16" height="16" loading="lazy" decoding="async" src="/cpu/intel.png" alt="Intel Xeon" className="h-4 w-4 rounded-sm object-contain" />
-            Intel® Xeon®
-          </button>
-          <button
-            type="button"
-            onClick={() => setCpuFamily("epyc")}
-            className={`inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition ${
-              cpuFamily === "epyc" ? "btn-lime" : "text-[var(--muted)]"
-            }`}
-          >
-            <img width="16" height="16" loading="lazy" decoding="async" src="/cpu/epyc.png" alt="AMD EPYC" className="h-4 w-4 rounded-sm object-contain" />
-            AMD EPYC™
-          </button>
-          {region === "India" && (
-          <button
-            type="button"
-            onClick={() => setCpuFamily("ryzen")}
-            className={`inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition ${
-              cpuFamily === "ryzen" ? "btn-lime" : "text-[var(--muted)]"
-            }`}
-          >
-            <img width="16" height="16" loading="lazy" decoding="async" src="/cpu/ryzen9.png" alt="AMD Ryzen 9" className="h-4 w-4 rounded-sm object-contain" />
-            Ryzen 9
-          </button>
-          )}
-        </div>
+        <SlidingTabs
+          label="Processor family"
+          tabs={[
+            { id: "xeon", label: "Intel® Xeon®", icon: "/cpu/intel.png" },
+            { id: "epyc", label: "AMD EPYC™", icon: "/cpu/epyc.png" },
+            ...(region === "India" ? [{ id: "ryzen", label: "Ryzen 9", icon: "/cpu/ryzen9.png" }] : []),
+          ]}
+          active={cpuFamily}
+          onChange={(id) => setCpuFamily(id as typeof cpuFamily)}
+          className="card-clean inline-flex flex-wrap justify-center rounded-2xl p-1"
+          tabClass="rounded-xl px-4 py-2"
+          activeText="text-[var(--lime-ink)]"
+          idleClass="text-[var(--muted)] hover:text-[var(--ink)]"
+          markerClass="rounded-xl bg-[var(--lime)]"
+        />
       </div>
 
-      <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      <div key={`${region}-${cpuFamily}`} className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {plans.map((p) => (
-          <div key={p.id} className="rv card-clean flex flex-col justify-between rounded-3xl p-6">
+          <div key={p.id} className="rv card-clean card-lift flex flex-col justify-between rounded-3xl p-6">
             <div>
               <div className="flex items-center justify-between">
                 <h3 className="text-lg font-bold">{p.name}</h3>

@@ -88,7 +88,7 @@ export default function GameDetailClient({ game }: { game: GameEntry }) {
           plans={game.plans}
           gridClassName="grid gap-5 sm:grid-cols-2 lg:grid-cols-3"
           renderCard={(p) => (
-            <div key={p.id} className="card-clean flex flex-col rounded-3xl p-6">
+            <div key={p.id} className="card-clean card-lift flex flex-col rounded-3xl p-6">
               <div className="flex items-center justify-between gap-2">
                 <h3 className="text-lg font-bold">{p.name}</h3>
                 <span className="shrink-0 rounded-full border border-[var(--border)] px-2.5 py-0.5 text-[11px] font-semibold text-[var(--muted)]">

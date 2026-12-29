@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import SlidingTabs from "./SlidingTabs";
 import Link from "next/link";
 import { SOFTWARE, type GameSubGroup, type Software } from "../data/software";
 
@@ -31,11 +32,17 @@ export default function SoftwareLibrary({ heading = true }: { heading?: boolean 
           <h2 className="mt-1 text-3xl font-semibold sm:text-4xl">Pick what you want to <span className="serif-it font-normal">host</span></h2>
         </div>
       )}
-      <div className="mb-4 flex flex-wrap justify-center gap-2">
-        {GROUPS.map((g) => (
-          <button key={g} type="button" aria-pressed={g === group} onClick={() => setGroup(g)} className={`rounded-full px-4 py-2 text-sm font-semibold ${g === group ? "btn-lime" : "card-clean"}`}>{g}</button>
-        ))}
-      </div>
+      <SlidingTabs
+        label="Software type"
+        tabs={GROUPS.map((g) => ({ id: g, label: g }))}
+        active={group}
+        onChange={(g) => setGroup(g as Software["group"])}
+        className="mb-4 flex flex-wrap justify-center gap-2"
+        tabClass="rounded-full border px-4 py-2"
+        activeText="border-transparent text-[var(--lime-ink)]"
+        idleClass="border-[var(--border)] bg-[var(--card)]"
+        markerClass="rounded-full bg-[var(--lime)]"
+      />
       {group === "Games" && (
         <div className="mb-8 flex flex-wrap justify-center gap-1.5">
           {GAME_SUBGROUPS.map((sg) => (
@@ -56,7 +63,7 @@ export default function SoftwareLibrary({ heading = true }: { heading?: boolean 
         </div>
       )}
       {group !== "Games" && <div className="mb-8" />}
-      <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4">
+      <div key={`${group}-${subGroup}`} className="swap-kids grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4">
         {items.map((x) => {
           const photo = x.img.endsWith(".jpg") || x.img.endsWith(".webp");
           return (

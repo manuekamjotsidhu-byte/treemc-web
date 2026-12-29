@@ -2,7 +2,7 @@
 
 import React, { useEffect, useLayoutEffect, useRef, useState } from "react";
 
-type Tab = { id: string; label: string; icon?: string };
+type Tab = { id: string; label: React.ReactNode; icon?: string; flag?: string; iconNode?: React.ReactNode };
 const useIsoLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
 
 /** Row of choices whose highlight slides to the picked one. */
@@ -55,6 +55,8 @@ export default function SlidingTabs({ tabs, active, onChange, label, className =
             className={`relative inline-flex items-center gap-2 text-sm font-semibold transition-colors duration-200 ${tabClass} ${on ? `${activeText} ${mark ? "" : markerClass}` : idleClass}`}
           >
             {t.icon && <img width="16" height="16" decoding="async" src={t.icon} alt="" className="h-4 w-4 rounded-sm object-contain" />}
+            {t.flag && <img width="24" height="16" decoding="async" src={t.flag} alt="" className="h-4 w-6 rounded object-cover" />}
+            {t.iconNode}
             {t.label}
           </button>
         );

@@ -27,7 +27,7 @@ export default function BotHostingPage() {
           plans={catalog.botPlans}
           gridClassName="grid gap-6 sm:grid-cols-3"
           renderCard={(p) => (
-            <div key={p.id} className="rv card-clean flex flex-col justify-between rounded-3xl p-6">
+            <div key={p.id} className="rv card-clean card-lift flex flex-col justify-between rounded-3xl p-6">
               <div>
                 <div className="flex items-center justify-between">
                   <h2 className="text-xl font-semibold">{p.name}</h2>

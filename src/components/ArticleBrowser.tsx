@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import SlidingTabs from "./SlidingTabs";
 import Link from "next/link";
 import { ArrowRight, Search } from "lucide-react";
 import type { Article } from "../data/articles";
@@ -21,15 +22,19 @@ export default function ArticleBrowser({ articles, base, action }: { articles: A
         <Search className="h-4 w-4 shrink-0 text-[var(--muted)]" />
         <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search" aria-label="Search articles" className="w-full bg-transparent text-sm outline-none" />
       </label>
-      <div className="mb-8 flex flex-wrap justify-center gap-2">
-        {topics.map((t) => (
-          <button key={t} type="button" onClick={() => setActive(t)} className={`min-h-[44px] rounded-full px-4 py-2 text-xs font-semibold ${active === t ? "bg-slate-900 text-white dark:bg-white dark:text-slate-950" : "border border-[var(--border)] bg-[var(--surface)] text-[var(--muted)]"}`}>
-            {t}
-          </button>
-        ))}
-      </div>
+      <SlidingTabs
+        label="Topic"
+        tabs={topics.map((t) => ({ id: t, label: t }))}
+        active={active}
+        onChange={setActive}
+        className="mb-8 flex flex-wrap justify-center gap-2"
+        tabClass="min-h-[44px] rounded-full border px-4 py-2 !text-xs"
+        activeText="border-transparent text-white dark:text-slate-950"
+        idleClass="border-[var(--border)] bg-[var(--surface)] text-[var(--muted)] hover:text-[var(--ink)]"
+        markerClass="rounded-full bg-slate-900 dark:bg-white"
+      />
       {shown.length === 0 && <p className="text-center text-sm text-[var(--muted)]">Nothing matches that search.</p>}
-      <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <div key={active} className="swap-kids grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {shown.map((a) => (
           <Link key={a.slug} href={`${base}/${a.slug}`} className="card-clean group flex flex-col justify-between rounded-2xl p-6 transition hover:-translate-y-0.5">
             <div>

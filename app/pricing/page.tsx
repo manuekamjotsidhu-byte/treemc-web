@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import SlidingTabs from "../../src/components/SlidingTabs";
 import Link from "next/link";
 import { Check } from "lucide-react";
 import PlanSpecs from "../../src/components/PlanSpecs";
@@ -64,7 +65,7 @@ function PricingPlanCard({
 
   return (
     <div
-      className={`rv relative card-clean flex flex-col justify-between rounded-3xl p-6 transition hover:-translate-y-0.5 ${
+      className={`rv relative card-clean card-lift flex flex-col justify-between rounded-3xl p-6 ${
         featured ? "border-2 border-[var(--lime)] shadow-lg" : ""
       }`}
     >
@@ -268,17 +269,17 @@ export default function PricingPage() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
       <div className="mb-8 text-center">
-        <span className="inline-block rounded-full border border-[var(--border)] bg-[var(--surface)] px-3.5 py-1 text-xs font-semibold text-[var(--muted)]">
+        <span style={{ "--d": "0ms" } as React.CSSProperties} className="hero-stagger inline-block rounded-full border border-[var(--border)] bg-[var(--surface)] px-3.5 py-1 text-xs font-semibold text-[var(--muted)]">
           Entry plans
         </span>
-        <h1 className="mt-3 text-3xl font-semibold sm:text-5xl">
+        <h1 style={{ "--d": "60ms" } as React.CSSProperties} className="hero-stagger mt-3 text-3xl font-semibold sm:text-5xl">
           Start small, <span className="serif-it font-normal">scale when ready</span>
         </h1>
-        <p className="mx-auto mt-2 max-w-xl text-sm text-[var(--muted)]">
+        <p style={{ "--d": "130ms" } as React.CSSProperties} className="hero-stagger mx-auto mt-2 max-w-xl text-sm text-[var(--muted)]">
           Compare entry plans for Minecraft, bots, web, Cloud VPS, India VDS and Windows RDP, or pick a category below for every tier.
         </p>
 
-        <div className="mt-5 flex flex-wrap items-center justify-center gap-2 text-xs font-medium text-[var(--muted)]">
+        <div style={{ "--d": "200ms" } as React.CSSProperties} className="hero-stagger mt-5 flex flex-wrap items-center justify-center gap-2 text-xs font-medium text-[var(--muted)]">
           {["DDoS protection", "99.99% uptime target", "Full control panel", "24/7 Discord support", "Instant setup"].map((pill) => (
             <span
               key={pill}
@@ -291,22 +292,17 @@ export default function PricingPage() {
         </div>
       </div>
 
-      <div className="mb-10 flex flex-wrap justify-center gap-2">
-        {tabs.map((t) => (
-          <button
-            key={t.id}
-            type="button"
-            onClick={() => setTab(t.id)}
-            className={`rounded-full px-4 py-2 text-sm font-semibold transition ${
-              tab === t.id
-                ? "bg-slate-900 text-white dark:bg-white dark:text-slate-950"
-                : "border border-[var(--border)] bg-[var(--surface)] text-[var(--muted)] hover:text-[var(--ink)]"
-            }`}
-          >
-            {t.label}
-          </button>
-        ))}
-      </div>
+      <SlidingTabs
+        label="Plan category"
+        tabs={tabs}
+        active={tab}
+        onChange={(id) => setTab(id as Tab)}
+        className="mb-10 flex flex-wrap justify-center gap-2"
+        tabClass="rounded-full border px-4 py-2"
+        activeText="border-transparent text-white dark:text-slate-950"
+        idleClass="border-[var(--border)] bg-[var(--surface)] text-[var(--muted)] hover:text-[var(--ink)]"
+        markerClass="rounded-full bg-slate-900 dark:bg-white"
+      />
 
       {tab === "common" && (
         <div>
@@ -339,20 +335,17 @@ export default function PricingPage() {
 
       {tab === "games" && (
         <div>
-          <div className="mb-8 flex flex-wrap justify-center gap-2">
-            {gameSubs.map((g) => (
-              <button
-                key={g.id}
-                type="button"
-                onClick={() => setGameSub(g.id)}
-                className={`rounded-full px-3.5 py-1.5 text-xs font-bold transition ${
-                  gameSub === g.id ? "btn-lime" : "card-clean text-[var(--muted)] hover:text-[var(--ink)]"
-                }`}
-              >
-                {g.label}
-              </button>
-            ))}
-          </div>
+          <SlidingTabs
+            label="Game"
+            tabs={gameSubs}
+            active={gameSub}
+            onChange={(id) => setGameSub(id as GameSub)}
+            className="mb-8 flex flex-wrap justify-center gap-2"
+            tabClass="rounded-full border px-3.5 py-1.5 !text-xs !font-bold"
+            activeText="border-transparent text-[var(--lime-ink)]"
+            idleClass="border-[var(--border)] bg-[var(--card)] text-[var(--muted)] hover:text-[var(--ink)]"
+            markerClass="rounded-full bg-[var(--lime)]"
+          />
 
           {gameSub === "minecraft" && (
             <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -568,28 +561,17 @@ export default function PricingPage() {
       {tab === "vds" && (
         <div className="space-y-8">
           <div className="flex justify-center">
-            <div className="card-clean inline-flex rounded-2xl p-1">
-              <button
-                type="button"
-                onClick={() => setVdsFamily("xeon-vds")}
-                className={`inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition ${
-                  vdsFamily === "xeon-vds" ? "btn-lime" : "text-[var(--muted)]"
-                }`}
-              >
-                <img width="16" height="16" loading="lazy" decoding="async" src="/cpu/intel.png" alt="Intel Xeon" className="h-4 w-4 rounded-sm object-contain" />
-                Intel® Xeon® VDS
-              </button>
-              <button
-                type="button"
-                onClick={() => setVdsFamily("epyc-vds")}
-                className={`inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition ${
-                  vdsFamily === "epyc-vds" ? "btn-lime" : "text-[var(--muted)]"
-                }`}
-              >
-                <img width="16" height="16" loading="lazy" decoding="async" src="/cpu/epyc.png" alt="AMD EPYC" className="h-4 w-4 rounded-sm object-contain" />
-                AMD EPYC™ VDS
-              </button>
-            </div>
+            <SlidingTabs
+              label="Processor family"
+              tabs={[{ id: "xeon-vds", label: "Intel® Xeon® VDS", icon: "/cpu/intel.png" }, { id: "epyc-vds", label: "AMD EPYC™ VDS", icon: "/cpu/epyc.png" }]}
+              active={vdsFamily}
+              onChange={(id) => setVdsFamily(id as typeof vdsFamily)}
+              className="card-clean inline-flex rounded-2xl p-1"
+              tabClass="rounded-xl px-4 py-2"
+              activeText="text-[var(--lime-ink)]"
+              idleClass="text-[var(--muted)] hover:text-[var(--ink)]"
+              markerClass="rounded-xl bg-[var(--lime)]"
+            />
           </div>
 
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -617,7 +599,7 @@ export default function PricingPage() {
       )}
 
       {tab === "calculator" && (
-        <div className="space-y-10">
+        <div className="swap-kids space-y-10">
           <MinecraftPlanFinder />
           <VpsConfigurator />
         </div>

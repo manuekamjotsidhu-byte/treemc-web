@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
+import Presence from "./Presence";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Bot, ChevronDown, Cloud, Cpu, Gamepad2, Globe, LogIn, Menu, Monitor, Moon, Server, Shield, Sun, X } from "lucide-react";
@@ -86,9 +87,13 @@ export default function Navbar() {
     const next = !dark;
     setDark(next);
     const d = document.documentElement;
-    d.classList.toggle("dark", next);
-    d.style.backgroundColor = next ? "#080c14" : "#f6f7f9";
-    d.style.colorScheme = next ? "dark" : "light";
+    const paint = () => {
+      d.classList.toggle("dark", next);
+      d.style.backgroundColor = next ? "#080c14" : "#f6f7f9";
+      d.style.colorScheme = next ? "dark" : "light";
+    };
+    if (document.startViewTransition && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) document.startViewTransition(paint);
+    else paint();
     localStorage.setItem("treemc_theme", next ? "dark" : "light");
   };
 
@@ -132,8 +137,7 @@ export default function Navbar() {
                   <ChevronDown className={`h-3.5 w-3.5 transition-transform ${isOpen ? "rotate-180" : ""}`} />
                 </button>
 
-                {isOpen && (
-                  <div className={`absolute ${cat.id === "legal" ? "right-0" : "left-0"} top-full pt-2.5 ${cat.items.length > 5 ? "w-[540px]" : "w-80"} animate-[fadeDown_0.16s_ease-out]`}>
+                  <Presence open={isOpen} className={`absolute ${cat.id === "legal" ? "right-0" : "left-0"} top-full pt-2.5 ${cat.items.length > 5 ? "w-[540px]" : "w-80"}`}>
                     <div className={`card-clean grid ${cat.items.length > 5 ? "grid-cols-2" : "grid-cols-1"} gap-1.5 rounded-3xl p-3 shadow-2xl`}>
                       {cat.items.map((item) => {
                         const Icon = item.icon;
@@ -171,8 +175,7 @@ export default function Navbar() {
                         );
                       })}
                     </div>
-                  </div>
-                )}
+                  </Presence>
               </div>
             );
           })}
@@ -225,8 +228,7 @@ export default function Navbar() {
         </div>
       </header>
 
-      {open && (
-        <div className="mx-auto mt-2 max-h-[82dvh] max-w-6xl overflow-y-auto rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-2xl xl:hidden animate-[fadeDown_0.16s_ease-out]">
+        <Presence open={open} className="mx-auto mt-2 max-h-[82dvh] max-w-6xl overflow-y-auto rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-4 shadow-2xl xl:hidden">
           <div className="divide-y divide-[var(--border)]">
             {NAV_CATEGORIES.map((cat) => {
               const CatIcon = cat.icon;
@@ -244,8 +246,8 @@ export default function Navbar() {
                     </span>
                     <ChevronDown className={`h-4 w-4 text-[var(--muted)] transition-transform ${isOpen ? "rotate-180" : ""}`} />
                   </button>
-                  {isOpen && (
-                    <div className="mt-1 mb-2 grid grid-cols-1 gap-1 pl-2 sm:grid-cols-2">
+                  <div className={`fold ${isOpen ? "is-open" : ""}`} inert={!isOpen}>
+                    <div><div className="mt-1 mb-2 grid grid-cols-1 gap-1 pl-2 sm:grid-cols-2">
                       {cat.items.map((item) => {
                         const Icon = item.icon;
                         return item.external ? (
@@ -272,8 +274,8 @@ export default function Navbar() {
                           </Link>
                         );
                       })}
-                    </div>
-                  )}
+                    </div></div>
+                  </div>
                 </div>
               );
             })}
@@ -308,8 +310,7 @@ export default function Navbar() {
               Client Login
             </a>
           </div>
-        </div>
-      )}
+        </Presence>
     </div>
   );
 }
