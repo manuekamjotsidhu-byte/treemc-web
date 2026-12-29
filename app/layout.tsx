@@ -34,6 +34,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             __html: `(function(){try{var d=document.documentElement;var t=localStorage.getItem("treemc_theme");var isDark=t==="dark"||(!t&&window.matchMedia("(prefers-color-scheme: dark)").matches);if(isDark){d.classList.add("dark");d.style.backgroundColor="#080c14";d.style.colorScheme="dark";if(!t)localStorage.setItem("treemc_theme","dark");}else{d.style.backgroundColor="#f6f7f9";d.style.colorScheme="light";}}catch(e){}})();`,
           }}
         />
+        <noscript>
+          <style>{`.rv{opacity:1!important;transform:none!important}`}</style>
+        </noscript>
       </head>
       <body className="min-h-screen flex flex-col antialiased">
         <JsonLd data={[organizationLd(), websiteLd()]} />

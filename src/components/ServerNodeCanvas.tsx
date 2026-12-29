@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { Globe, Server, ShieldCheck, ShieldOff } from "lucide-react";
 import * as THREE from "three";
 
 export type AttackKind = "udp" | "syn" | "http" | "mc";
@@ -43,26 +44,31 @@ export default function ServerNodeCanvas({ attack, filterOn, big, label, onStats
   const box = useRef<HTMLDivElement>(null);
   const tags = useRef<(HTMLSpanElement | null)[]>([]);
   const live = useRef({ attack, filterOn, big, onStats });
+  // calm: animations are off, so the scene is drawn as a picture. still: no 3D at all, so a plain diagram.
+  const [calm, setCalm] = useState<boolean | null>(null);
   const [still, setStill] = useState(false);
+  const redraw = useRef<(() => void) | null>(null);
 
   useEffect(() => { live.current = { attack, filterOn, big, onStats }; }, [attack, filterOn, big, onStats]);
 
   useEffect(() => {
     const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const update = () => setStill(mq.matches);
+    const update = () => setCalm(mq.matches);
     update();
     mq.addEventListener("change", update);
     return () => mq.removeEventListener("change", update);
   }, []);
 
-  // No animation: there is nothing to count, so only report the load
+  // No 3D: there is nothing to count, so only report the load
   useEffect(() => {
     if (still) onStats({ blocked: 0, passed: 0, lost: 0, load: filterOn ? 18 : big ? 100 : 94, still: true });
   }, [still, filterOn, big, onStats]);
 
+  useEffect(() => { redraw.current?.(); }, [attack, filterOn, big]);
+
   useEffect(() => {
     const el = box.current;
-    if (!el || still) return;
+    if (!el || still || calm === null) return;
 
     let renderer: THREE.WebGLRenderer;
     try {
@@ -176,7 +182,7 @@ export default function ServerNodeCanvas({ attack, filterOn, big, label, onStats
       renderer.setSize(w, h);
     };
     fit();
-    const ro = new ResizeObserver(fit);
+    const ro = new ResizeObserver(() => { fit(); if (calm) draw(); });
     ro.observe(el);
 
     // Drag to look around
@@ -186,6 +192,7 @@ export default function ServerNodeCanvas({ attack, filterOn, big, label, onStats
       if (!drag) return;
       turn = Math.max(0.1, Math.min(0.95, turn + (e.clientX - px) * 0.006));
       px = e.clientX;
+      if (calm) draw();
     };
     const up = () => { drag = false; };
     dom.addEventListener("pointerdown", down);
@@ -320,7 +327,7 @@ export default function ServerNodeCanvas({ attack, filterOn, big, label, onStats
         if (m.instanceColor) m.instanceColor.needsUpdate = true;
       }
 
-      if (now - sent > 200) {
+      if (!calm && now - sent > 200) {
         sent = now;
         live.current.onStats({ blocked, passed, lost, load: Math.round(load) });
       }
@@ -339,6 +346,25 @@ export default function ServerNodeCanvas({ attack, filterOn, big, label, onStats
       });
     };
 
+    const draw = () => {
+      root.rotation.y = turnNow = turn;
+      renderer.render(scene, camera);
+      place();
+    };
+
+    if (calm) {
+      // Play four seconds unseen, then show where everything ended up
+      let clock = 0;
+      const picture = () => {
+        load = live.current.filterOn ? 18 : live.current.big ? 100 : 94;
+        for (let i = 0; i < 240; i++) step(1 / 60, (clock += 1000 / 60));
+        live.current.onStats({ blocked, passed, lost, load: Math.round(load) });
+        draw();
+      };
+      redraw.current = picture;
+      picture();
+    }
+
     let raf = 0, last = 0;
     const frame = (now: number) => {
       raf = requestAnimationFrame(frame);
@@ -356,9 +382,10 @@ export default function ServerNodeCanvas({ attack, filterOn, big, label, onStats
       last = 0;
       if (e.isIntersecting) raf = requestAnimationFrame(frame);
     });
-    io.observe(el);
+    if (!calm) io.observe(el);
 
     return () => {
+      redraw.current = null;
       cancelAnimationFrame(raf);
       io.disconnect();
       ro.disconnect();
@@ -369,16 +396,21 @@ export default function ServerNodeCanvas({ attack, filterOn, big, label, onStats
       renderer.dispose();
       dom.remove();
     };
-  }, [still]);
+  }, [still, calm]);
 
   if (still) {
     return (
-      <div role="img" aria-label={label} className="flex h-full w-full items-center justify-center gap-2 px-4 text-center text-xs font-semibold text-white">
-        <span className="rounded-lg border border-white/20 px-3 py-2">Internet</span>
-        <span aria-hidden="true">→</span>
-        <span className="rounded-lg border border-[#d4f45a] px-3 py-2">{filterOn ? "Filter stops the attack" : "Filter is off"}</span>
-        <span aria-hidden="true">→</span>
-        <span className={`rounded-lg border px-3 py-2 ${filterOn ? "border-emerald-400" : "border-red-400"}`}>{filterOn ? "Server stays up" : "Server overloads"}</span>
+      <div role="img" aria-label={label} className="grid h-full w-full grid-cols-3 gap-2 p-3 text-center text-xs font-semibold text-white sm:gap-4 sm:p-6 sm:text-sm">
+        {[
+          { Icon: Globe, text: "Internet", line: "border-white/20", tint: "text-white/70" },
+          { Icon: filterOn ? ShieldCheck : ShieldOff, text: filterOn ? "Filter stops the attack" : "Filter is off", line: filterOn ? "border-[#d4f45a]" : "border-white/20", tint: filterOn ? "text-[#d4f45a]" : "text-white/50" },
+          { Icon: Server, text: filterOn ? "Server stays up" : "Server overloads", line: filterOn ? "border-emerald-400" : "border-red-400", tint: filterOn ? "text-emerald-400" : "text-red-400" },
+        ].map(({ Icon, text, line, tint }) => (
+          <span key={line + text} className={`flex flex-col items-center justify-center gap-4 rounded-xl border bg-white/[0.04] px-2 ${line}`}>
+            <Icon className={`h-10 w-10 sm:h-14 sm:w-14 ${tint}`} strokeWidth={1.5} />
+            {text}
+          </span>
+        ))}
       </div>
     );
   }

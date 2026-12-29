@@ -66,7 +66,7 @@ export default function Node3DShowcase() {
           <div className="min-w-0 lg:col-start-2 lg:row-span-2 lg:row-start-1">
             <div className="h-[270px] overflow-hidden rounded-2xl border border-white/10 bg-[#0b1220] sm:h-[350px]">
               {near ? (
-                <ServerNodeCanvas attack={attack.id} filterOn={filterOn} big={big} onStats={setStats} label={`Animation of a ${attack.label} with the filter ${filterOn ? "on" : "off"}`} />
+                <ServerNodeCanvas attack={attack.id} filterOn={filterOn} big={big} onStats={setStats} label={`3D view of a ${attack.label} with the filter ${filterOn ? "on" : "off"}`} />
               ) : (
                 <Loading />
               )}
