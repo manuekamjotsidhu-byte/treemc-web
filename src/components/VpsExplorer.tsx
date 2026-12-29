@@ -4,6 +4,8 @@ import React, { useMemo, useState } from "react";
 import Link from "next/link";
 import { Check, Cpu, HardDrive, Network, ShieldCheck } from "lucide-react";
 import PlanSpecs from "./PlanSpecs";
+import CpuModels from "./CpuModels";
+import SlidingTabs from "./SlidingTabs";
 import { orderUrl } from "../lib/order";
 import catalog from "../data/catalog.json";
 import { useCurrency } from "../context/CurrencyContext";
@@ -137,7 +139,7 @@ export function VpsConfigurator() {
 
         <div className="flex flex-col justify-between rounded-2xl border border-[var(--border)] bg-[var(--bg)] p-6 lg:col-span-5">
           {calcMatch ? (
-            <div>
+            <div key={calcMatch.id} className="swap-in">
               <p className="text-xs font-semibold text-[var(--muted)]">{calcMatch.location} · {calcMatch.processorFamily}</p>
               <h3 className="mt-1 text-2xl font-extrabold">{calcMatch.name}</h3>
               <p className="mt-2 text-sm text-[var(--muted)]">{calcMatch.vCores} vCores · {calcMatch.ram} · {calcMatch.storage}</p>
@@ -168,6 +170,7 @@ export default function VpsExplorer() {
   const plans = catalog.vpsPlans as VpsPlan[];
 
   const [location, setLocation] = useState("India");
+  const [swapped, setSwapped] = useState(false);
   const availableFamilies = useMemo(() => {
     return Array.from(new Set(plans.filter((p) => inLocation(p.location, location)).map((p) => p.processorFamily)));
   }, [plans, location]);
@@ -198,7 +201,7 @@ export default function VpsExplorer() {
           <select
             aria-label="Select VPS location"
             value={location}
-            onChange={(e) => setLocation(e.target.value)}
+            onChange={(e) => { setLocation(e.target.value); setSwapped(true); }}
             className="w-full bg-transparent text-sm font-semibold outline-none cursor-pointer"
           >
             {LOCATIONS.map((l) => (
@@ -209,46 +212,25 @@ export default function VpsExplorer() {
           </select>
         </div>
 
-        <div className="mb-8 flex flex-wrap items-center justify-center gap-2">
-          {availableFamilies.map((fam) => {
-            const active = fam === activeFamily;
-            const cpuImg = fam.includes("Ryzen") ? "/cpu/ryzen9.png" : fam.includes("EPYC") ? "/cpu/epyc.png" : "/cpu/intel.png";
-            return (
-              <button
-                key={fam}
-                type="button"
-                onClick={() => setSelectedFamily(fam)}
-                className={`inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition ${
-                  active
-                    ? "bg-slate-900 text-white shadow-sm dark:bg-white dark:text-slate-950"
-                    : "border border-[var(--border)] bg-[var(--surface)] text-[var(--muted)] hover:text-[var(--ink)]"
-                }`}
-              >
-                <img width="16" height="16" loading="lazy" decoding="async" src={cpuImg} alt="" className="h-4 w-4 rounded-sm object-contain" />
-                {fam}
-              </button>
-            );
-          })}
-        </div>
+        <SlidingTabs
+          label="Processor family"
+          tabs={availableFamilies.map((fam) => ({ id: fam, label: fam, icon: fam.includes("Ryzen") ? "/cpu/ryzen9.png" : fam.includes("EPYC") ? "/cpu/epyc.png" : "/cpu/intel.png" }))}
+          active={activeFamily}
+          onChange={(fam) => { setSelectedFamily(fam); setSwapped(true); }}
+          className="mb-8 flex flex-wrap items-center justify-center gap-2"
+          tabClass="rounded-full border px-4 py-2"
+          activeText="border-transparent text-white dark:text-slate-950"
+          idleClass="border-[var(--border)] text-[var(--muted)] hover:text-[var(--ink)]"
+          markerClass="rounded-full bg-slate-900 dark:bg-white"
+        />
 
         {familyCpuModels.length > 1 && (
-          <div className="rv card-clean mx-auto mb-8 max-w-3xl rounded-2xl p-4 text-center">
-            <div className="text-[11px] font-bold uppercase tracking-wider text-[var(--muted)]">
-              Processors powering {location} · {activeFamily}
-            </div>
-            <div className="mt-2.5 flex flex-wrap justify-center gap-2">
-              {familyCpuModels.map((name) => (
-                <span key={name} className="rounded-full border border-[var(--border)] bg-[var(--bg)] px-3 py-1 text-xs font-semibold">
-                  {name}
-                </span>
-              ))}
-            </div>
-          </div>
+          <CpuModels key={`${location}-${activeFamily}`} title={`Processors in the ${activeFamily} plans in ${location}`} models={familyCpuModels} note={location === "India" ? "Pick your model at checkout. Every model costs the same." : undefined} />
         )}
 
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {visiblePlans.map((plan) => (
-            <div key={plan.id} className="rv card-clean flex flex-col justify-between rounded-3xl p-6 transition hover:-translate-y-0.5">
+          {visiblePlans.map((plan, i) => (
+            <div key={plan.id} style={{ "--d": `${i * 40}ms` } as React.CSSProperties} className={`${swapped ? "swap-in" : "rv"} card-clean card-lift flex flex-col justify-between rounded-3xl p-6`}>
               <div>
                 <h3 className="text-base font-bold">{plan.name}</h3>
                 <p className="mt-1 text-xs text-[var(--muted)]">{plan.location} · {plan.processorFamily}</p>

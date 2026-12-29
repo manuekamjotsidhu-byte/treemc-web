@@ -333,7 +333,7 @@ export const DEEP: Record<string, Partial<Article>> = {
       {
         heading: "The CPU families we offer",
         body:
-          "- Intel Xeon Standard (India, Noida): E5-2673 v4, E5-2682 v4, Platinum 8168 and Platinum 8269CY processors, a steady choice for web backends and small multi-service setups.\n- Intel Xeon Gold (Germany): Xeon Gold 6150.\n- AMD EPYC Premium (India and Canada): in India the EPYC 7F72 (3.20 GHz, Delhi) and EPYC 7K62 (2.60 GHz, Mumbai / Noida), good for Docker, databases and parallel work.\n- AMD EPYC Milan (Germany, Singapore and USA).\n- AMD Ryzen 9 5900X and 9950X: high single-thread speed, useful for game servers and tasks that depend on one fast core.",
+          "- Intel Xeon Standard (India, Noida): E5-2673 v4, E5-2682 v4, E5-2696 v4, Gold 6154, Platinum 8168 and Platinum 8269CY processors, a steady choice for web backends and small multi-service setups.\n- Intel Xeon Gold (Germany): Xeon Gold 6150.\n- AMD EPYC Premium (India and Canada): in India the EPYC 7F72 (3.20 GHz, Delhi) and EPYC 7K62 (2.60 GHz, Mumbai / Noida), good for Docker, databases and parallel work.\n- AMD EPYC Milan (Germany, Singapore and USA).\n- AMD Ryzen 9 5900X and 9950X: high single-thread speed, useful for game servers and tasks that depend on one fast core.",
       },
       {
         heading: "Match the CPU to the workload",

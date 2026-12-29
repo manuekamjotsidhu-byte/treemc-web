@@ -123,6 +123,38 @@ h2 {
   opacity: 1;
   transform: translateY(0);
 }
+/* Entrance finished: drop its slow timing, so hover answers at once. */
+.rv.done {
+  transform: none;
+  transition: translate 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.28s ease;
+}
+
+/* Content that replaces other content (tab, location or plan change). */
+@keyframes swap-in {
+  from { opacity: 0; transform: translate3d(0, 12px, 0); }
+  to { opacity: 1; transform: none; }
+}
+.swap-in {
+  animation: swap-in 0.42s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  animation-delay: var(--d, 0ms);
+}
+
+.card-lift {
+  transition: translate 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.28s ease;
+}
+@media (hover: hover) {
+  .card-lift:hover { translate: 0 -4px; }
+}
+
+/* Opens to its own height. */
+.fold {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows 0.32s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.24s ease;
+}
+.fold.is-open { grid-template-rows: 1fr; opacity: 1; }
+.fold > div { overflow: hidden; }
 
 @keyframes fadeDown {
   from { opacity: 0; transform: translateY(-6px) scale(0.98); }
@@ -174,12 +206,15 @@ h2 {
     display: none;
   }
   .hero-stagger,
+  .swap-in,
   .rv {
     opacity: 1;
     transform: none;
     animation: none;
     transition: none;
   }
+  .fold { transition: none; }
+  .card-lift:hover { translate: none; }
 }
 
 /* Hero staggered entrance */

@@ -210,13 +210,16 @@ export function FaqSection({ items, title = "Frequently asked questions" }: { it
             <div key={it.q} className="rv card-clean overflow-hidden rounded-2xl">
               <button
                 type="button"
+                aria-expanded={isOpen}
                 onClick={() => setOpenIdx(isOpen ? null : idx)}
                 className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-sm font-bold"
               >
                 <span>{it.q}</span>
-                <ChevronDown className={`h-4 w-4 shrink-0 transition ${isOpen ? "rotate-180" : ""}`} />
+                <ChevronDown className={`h-4 w-4 shrink-0 transition duration-300 ${isOpen ? "rotate-180" : ""}`} />
               </button>
-              {isOpen && <div className="border-t border-[var(--border)] px-5 py-4 text-sm leading-relaxed text-[var(--muted)]">{it.a}</div>}
+              <div className={`fold ${isOpen ? "is-open" : ""}`} inert={!isOpen}>
+                <div><div className="border-t border-[var(--border)] px-5 py-4 text-sm leading-relaxed text-[var(--muted)]">{it.a}</div></div>
+              </div>
             </div>
           );
         })}

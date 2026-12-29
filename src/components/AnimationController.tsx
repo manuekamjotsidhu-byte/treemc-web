@@ -13,11 +13,20 @@ export default function AnimationController() {
 
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+    // Once a block is in, its entrance delay has to go too, or every later hover waits for it.
+    const show = (el: HTMLElement) => {
+      el.classList.add("in");
+      window.setTimeout(() => {
+        el.classList.add("done");
+        el.style.transitionDelay = "";
+      }, 560 + (parseFloat(el.style.transitionDelay) || 0));
+    };
+
     const obs = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            entry.target.classList.add("in");
+            show(entry.target as HTMLElement);
             obs.unobserve(entry.target);
           }
         });
@@ -62,7 +71,7 @@ export default function AnimationController() {
         el.style.transitionDelay = `${Math.min((idx % 6) * 45, 225)}ms`;
         const r = el.getBoundingClientRect();
         if (r.top < window.innerHeight + 80) {
-          el.classList.add("in");
+          show(el);
         } else {
           obs.observe(el);
         }
@@ -73,20 +82,25 @@ export default function AnimationController() {
       });
     };
 
-    const onScroll = () => {
-      scan();
+    // At most one scan per frame.
+    let queued = 0;
+    const queue = () => {
+      if (queued) return;
+      queued = requestAnimationFrame(() => {
+        queued = 0;
+        scan();
+      });
     };
 
     scan();
-    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("scroll", queue, { passive: true });
 
-    const mo = new MutationObserver(() => {
-      requestAnimationFrame(scan);
-    });
+    const mo = new MutationObserver(queue);
     mo.observe(document.body, { childList: true, subtree: true });
 
     return () => {
-      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("scroll", queue);
+      cancelAnimationFrame(queued);
       mo.disconnect();
       obs.disconnect();
       countObs.disconnect();
