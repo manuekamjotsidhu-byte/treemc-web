@@ -42,7 +42,7 @@ export default function PopularPlans() {
             <p className="text-xs text-[var(--muted)]">{c.note}</p>
             <p className="mt-3 text-3xl font-extrabold">{formatPrice(c.price)}<span className="text-xs font-normal text-[var(--muted)]">/month</span></p>
             <PlanSpecs specs={c.specs} />
-            <a href={c.url} target="_blank" rel="noopener noreferrer" className="btn-lime mt-5 block rounded-xl py-2.5 text-center text-xs font-bold">Order Now ↗</a>
+            <a href={c.url} target="_blank" rel="noopener noreferrer" className="btn btn-lime w-full mt-5">Order now</a>
           </div>
         ))}
       </div>

@@ -40,8 +40,8 @@ export default function WebHostingPage() {
                   </div>
                   <PlanSpecs specs={[["location", "Location", p.location], ["cpu", "CPU", p.cpu], ["ram", "Memory", p.ram], ["storage", "Storage", p.storage], ["database", "Databases", p.databases], ["backup", "Backups", p.backups], ["runtime", "Panel", p.panel]]} />
                 </div>
-                <a href={orderUrl(p)} target="_blank" rel="noopener noreferrer" className="btn-lime mt-6 block rounded-xl py-2.5 text-center text-xs font-bold">
-                  Order Now ↗
+                <a href={orderUrl(p)} target="_blank" rel="noopener noreferrer" className="btn btn-lime w-full mt-6">
+                  Order now
                 </a>
               </div>
             )}

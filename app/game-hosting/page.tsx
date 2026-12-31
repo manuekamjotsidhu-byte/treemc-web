@@ -189,7 +189,7 @@ export default function GameHostingPage() {
                       </div>
                       <Link
                         href={`/game-hosting/${g.id}`}
-                        className="btn-lime inline-flex items-center gap-1.5 rounded-xl px-4 py-2 text-xs font-bold"
+                        className="btn btn-lime"
                       >
                         Deploy <ArrowRight className="h-3.5 w-3.5" />
                       </Link>

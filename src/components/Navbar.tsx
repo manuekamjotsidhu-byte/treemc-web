@@ -187,7 +187,7 @@ export default function Navbar() {
             aria-label="Select currency"
             value={currency}
             onChange={(e) => setCurrency(e.target.value as CurrencyCode)}
-            className="hidden sm:inline-block rounded-full border border-[var(--border)] bg-[var(--bg)] px-2.5 py-1.5 text-xs font-semibold outline-none cursor-pointer"
+            className="hidden h-9 rounded-full border border-[var(--border)] bg-[var(--bg)] px-2.5 text-[13px] font-semibold sm:inline-block"
           >
             {currencies.map((c) => (
               <option key={c} value={c}>
@@ -210,7 +210,7 @@ export default function Navbar() {
             href="https://billing.treemchost.pro"
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden sm:inline-flex items-center gap-1.5 rounded-full bg-slate-900 px-4 py-1.5 text-xs font-semibold text-white transition hover:bg-slate-800 dark:bg-white dark:text-slate-950"
+            className="hidden h-9 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-slate-900 px-4 text-[13px] font-semibold text-white transition hover:bg-slate-700 active:scale-[.98] sm:inline-flex dark:bg-white dark:text-slate-950 dark:hover:bg-slate-200"
           >
             <LogIn className="h-3.5 w-3.5" />
             Client Login
@@ -304,7 +304,7 @@ export default function Navbar() {
               href="https://billing.treemchost.pro"
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-lime flex min-h-[46px] flex-1 items-center justify-center gap-2 rounded-2xl py-2.5 text-xs font-bold"
+              className="btn btn-lime flex-1"
             >
               <LogIn className="h-4 w-4" />
               Client Login

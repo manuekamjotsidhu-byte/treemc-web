@@ -40,8 +40,8 @@ export default function BotHostingPage() {
                 <PlanSpecs specs={[["location", "Location", p.location], ["cpu", "CPU", p.cpu], ["ram", "Memory", p.ram], ["storage", "Storage", p.storage]]} />
                 <p className="mt-4 text-xs font-medium">{p.runtime}</p>
               </div>
-              <a href={orderUrl(p)} target="_blank" rel="noopener noreferrer" className="btn-lime mt-6 block rounded-xl py-2.5 text-center text-xs font-bold">
-                Order Now ↗
+              <a href={orderUrl(p)} target="_blank" rel="noopener noreferrer" className="btn btn-lime w-full mt-6">
+                Order now
               </a>
             </div>
           )}

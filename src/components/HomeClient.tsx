@@ -178,10 +178,10 @@ export default function HomePage() {
               Minecraft Java &amp; Bedrock from {formatPrice(sprout.price)}/month, Cloud VPS in five countries from {formatPrice(vps.expectedSellingPrice)}/month, and Windows RDP from {formatPrice(rdp.price)}/month. Pick a plan, pay monthly, ask us on Discord if you are unsure.
             </p>
             <div className="hero-stagger mt-8 flex flex-wrap items-center gap-3" style={{ "--d": "210ms" } as React.CSSProperties}>
-              <Link href="/pricing" className="btn-lime inline-flex min-h-[44px] items-center gap-2 rounded-xl px-6 py-3 text-sm font-bold shadow-lg">
+              <Link href="/pricing" className="btn btn-lime shadow-lg">
                 View plans
               </Link>
-              <a href={catalog.discordUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-slate-900/20 bg-white/60 px-6 py-3 text-sm font-bold text-slate-900 transition hover:bg-white dark:border-white/30 dark:bg-transparent dark:text-white dark:hover:bg-white/10">
+              <a href={catalog.discordUrl} target="_blank" rel="noopener noreferrer" className="btn btn-line">
                 <MessageSquare className="h-4 w-4" /> Talk to us on Discord
               </a>
             </div>
@@ -333,7 +333,7 @@ export default function HomePage() {
             <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">Ready to start your <span className="serif-it font-normal">server?</span></h2>
             <p className="mt-2 text-sm text-slate-700 dark:text-white/85">Order in billing, or ask our team on Discord which plan fits.</p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
-              <a href={catalog.billingUrl} target="_blank" rel="noopener noreferrer" className="btn-lime inline-flex items-center gap-2 rounded-2xl px-6 py-3 text-sm font-bold">Order in billing <ArrowUpRight className="h-4 w-4" /></a>
+              <a href={catalog.billingUrl} target="_blank" rel="noopener noreferrer" className="btn btn-lime">Order in billing</a>
               <a href={catalog.discordUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[44px] items-center gap-2 rounded-xl bg-slate-900 px-6 py-3 text-sm font-bold text-white dark:bg-white dark:text-slate-900">Join our Discord</a>
             </div>
           </div>

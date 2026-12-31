@@ -94,8 +94,8 @@ export default function MinecraftPage() {
               </div>
               <PlanSpecs specs={[["location", "Location", cpuFamily === "ryzen" ? "Delhi, India" : region === "India" ? (cpuFamily === "epyc" ? "Delhi, India" : "Noida, India") : "Dubai, UAE"], ["ram", "Memory", p.ram], ["cpu", "CPU", `${p.cpu} · ${cpuShort}`], ["storage", "Storage", p.nvme], ["backup", "Backups", `${p.backups} automated`], ["shield", "Protection", "DDoS Protection"]]} />
             </div>
-            <a href={orderUrl(p, region)} target="_blank" rel="noopener noreferrer" className="btn-lime mt-5 block w-full rounded-xl py-2.5 text-center text-xs font-bold">
-              Order Now ↗
+            <a href={orderUrl(p, region)} target="_blank" rel="noopener noreferrer" className="btn btn-lime mt-5 w-full">
+              Order now
             </a>
           </div>
         ))}

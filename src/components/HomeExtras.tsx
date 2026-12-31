@@ -50,7 +50,7 @@ export function HelpAndCommunity() {
       </div>
       <div className="card-clean mt-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl p-6">
         <div><h3 className="text-lg font-extrabold">Join the TreeMC Discord</h3><p className="text-sm text-[var(--muted)]">Ask questions, get support and hear about new plans.</p></div>
-        <a href={catalog.discordUrl} target="_blank" rel="noopener noreferrer" className="btn-lime inline-flex min-h-[44px] items-center rounded-xl px-5 py-2.5 text-sm font-bold">Join Discord ↗</a>
+        <a href={catalog.discordUrl} target="_blank" rel="noopener noreferrer" className="btn btn-lime">Join Discord</a>
       </div>
     </section>
   );
@@ -85,7 +85,7 @@ export function PaymentStrip() {
         <div className="flex flex-wrap justify-center gap-2 text-sm font-bold">
           {["UPI", "FamPay", "PKR", "Other methods via Discord"].map((m) => <span key={m} className="rounded-xl border border-[var(--border)] bg-[var(--bg)] px-4 py-2">{m}</span>)}
         </div>
-        <a href={catalog.billingUrl} target="_blank" rel="noopener noreferrer" className="btn-lime rounded-xl px-5 py-3 text-sm font-bold">Open client area ↗</a>
+        <a href={catalog.billingUrl} target="_blank" rel="noopener noreferrer" className="btn btn-lime">Open client area</a>
       </div>
     </section>
   );

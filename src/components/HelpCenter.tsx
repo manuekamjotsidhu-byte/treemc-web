@@ -6,7 +6,7 @@ import { BookOpen, Mail, MessageSquare, Search, Ticket } from "lucide-react";
 import catalog from "../data/catalog.json";
 
 const FAQ = [
-  ["Ordering", "How do I order a server?", "Press Order Now on a plan, choose any options, check out and pay the invoice.", "order-your-first-server"],
+  ["Ordering", "How do I order a server?", "Press Order now on a plan, choose any options, check out and pay the invoice.", "order-your-first-server"],
   ["Billing", "How can I pay?", "UPI and FamPay for INR. For PKR and other methods choose the Discord option on the invoice.", "pay-invoices-and-renew"],
   ["Billing", "My payment is still pending. What now?", "Do not pay twice. Open a ticket with the invoice number and payment reference.", "pay-invoices-and-renew"],
   ["Billing", "Can I get a refund?", "Eligibility and conditions are set out in the refund policy.", ""],

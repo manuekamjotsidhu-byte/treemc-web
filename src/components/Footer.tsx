@@ -20,7 +20,7 @@ export default function Footer() {
             href="https://panel.treemchost.pro"
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-lime mt-4 inline-flex items-center gap-2 rounded-xl px-4 py-2 text-xs font-bold"
+            className="btn btn-lime mt-4"
           >
             Open panel <ArrowUpRight className="h-3.5 w-3.5" />
           </a>

@@ -63,7 +63,7 @@ export default function VpsFamilyPage(props: {
                         <td className="p-3">{p.storage}</td>
                         <td className="p-3">{p.bandwidth}</td>
                         <td className="p-3 font-bold"><Price inr={p.expectedSellingPrice} /></td>
-                        <td className="p-3"><a href={orderUrl(p)} target="_blank" rel="noopener noreferrer" className="font-bold hover:underline">Order ↗</a></td>
+                        <td className="p-3"><a href={orderUrl(p)} target="_blank" rel="noopener noreferrer" className="btn btn-line min-h-9 px-4 text-[13px]">Order now</a></td>
                       </tr>
                     ))}
                   </tbody>

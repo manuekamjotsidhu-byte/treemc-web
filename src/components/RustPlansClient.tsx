@@ -29,8 +29,8 @@ export default function RustPlansClient() {
               ["shield", "Protection", p.protection],
             ]}
           />
-          <a href={orderUrl(p)} target="_blank" rel="noopener noreferrer" className="btn-lime mt-5 block rounded-xl py-2.5 text-center text-xs font-bold">
-            Order Now ↗
+          <a href={orderUrl(p)} target="_blank" rel="noopener noreferrer" className="btn btn-lime w-full mt-5">
+            Order now
           </a>
         </div>
       )}

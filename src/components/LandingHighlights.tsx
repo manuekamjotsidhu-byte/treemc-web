@@ -192,7 +192,7 @@ export function LandingHighlights() {
             </div>
 
             <div className="mt-8 flex flex-wrap items-center gap-3">
-              <Link href="/pricing" className="btn-lime inline-flex items-center gap-2 rounded-xl px-5 py-2.5 text-xs font-bold">
+              <Link href="/pricing" className="btn btn-lime">
                 See starting plans <ArrowUpRight className="h-3.5 w-3.5" />
               </Link>
               <a

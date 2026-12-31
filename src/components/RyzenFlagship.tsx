@@ -50,8 +50,8 @@ export default function RyzenFlagship() {
                 <p className="text-right text-xl font-semibold tabular-nums tracking-tight">
                   {formatPrice(plan.price)}<span className="block text-xs font-normal tracking-normal text-white/60">per month</span>
                 </p>
-                <a href={orderUrl(plan)} target="_blank" rel="noopener noreferrer" aria-label={`Order ${plan.name} on Ryzen`} className="btn-lime col-span-2 inline-flex min-h-[44px] items-center justify-center gap-1 rounded-xl px-4 text-sm font-bold sm:col-span-1">
-                  Order <ArrowUpRight className="h-4 w-4" />
+                <a href={orderUrl(plan)} target="_blank" rel="noopener noreferrer" aria-label={`Order ${plan.name} on Ryzen`} className="btn btn-lime col-span-2 sm:col-span-1">
+                  Order now
                 </a>
               </li>
             ))}

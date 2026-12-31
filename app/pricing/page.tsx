@@ -48,7 +48,7 @@ function PricingPlanCard({
   specs,
   featured = false,
   topTag,
-  ctaLabel = "Order Now ↗",
+  ctaLabel = "Order now",
   href,
 }: {
   name: string;
@@ -95,11 +95,7 @@ function PricingPlanCard({
         href={href || catalog.billingUrl}
         target="_blank"
         rel="noopener noreferrer"
-        className={`mt-5 block w-full rounded-xl py-2.5 text-center text-xs font-bold transition ${
-          featured
-            ? "btn-lime"
-            : "border border-[var(--border)] bg-[var(--bg)] text-[var(--ink)] hover:bg-slate-900 hover:text-white dark:hover:bg-white dark:hover:text-slate-950"
-        }`}
+        className={`btn mt-5 w-full ${featured ? "btn-lime" : "btn-line"}`}
       >
         {ctaLabel}
       </a>

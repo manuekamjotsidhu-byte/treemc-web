@@ -46,8 +46,8 @@ export default function RdpPage() {
                 </div>
                 <PlanSpecs specs={[["cpu", "CPU", `${p.vCores} Intel Xeon vCores`], ["ram", "Memory", p.ram], ["storage", "Storage", p.storage], ["network", "Network", p.bandwidth]]} />
               </div>
-              <a href={orderUrl(p)} target="_blank" rel="noopener noreferrer" className="btn-lime mt-6 block rounded-xl py-2.5 text-center text-xs font-bold">
-                Order Now ↗
+              <a href={orderUrl(p)} target="_blank" rel="noopener noreferrer" className="btn btn-lime w-full mt-6">
+                Order now
               </a>
             </div>
           ))}

@@ -30,7 +30,7 @@ export default function ContactPage() {
           <div key={c.title} className="card-clean flex flex-col rounded-3xl p-6">
             <h2 className="text-lg font-semibold">{c.title}</h2>
             <p className="mt-2 flex-1 text-sm text-[var(--muted)]">{c.text}</p>
-            <a href={c.href} target={c.href.startsWith("http") ? "_blank" : undefined} rel="noopener noreferrer" className="btn-lime mt-5 block rounded-xl py-2.5 text-center text-xs font-bold">{c.label}</a>
+            <a href={c.href} target={c.href.startsWith("http") ? "_blank" : undefined} rel="noopener noreferrer" className="btn btn-lime w-full mt-5">{c.label}</a>
           </div>
         ))}
       </div>

@@ -120,7 +120,7 @@ export default function Node3DShowcase() {
               <button
                 type="button"
                 onClick={() => setFilterOn((v) => !v)}
-                className={`inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-xl px-5 text-sm font-bold ${filterOn ? "border border-red-500/50 text-red-700 transition hover:bg-red-500/10 dark:text-red-300" : "btn-lime"}`}
+                className={`btn w-full ${filterOn ? "border border-red-500/50 text-red-700 hover:bg-red-500/10 dark:text-red-300" : "btn-lime"}`}
               >
                 {filterOn ? <ShieldOff className="h-4 w-4" /> : <ShieldCheck className="h-4 w-4" />}
                 {filterOn ? "Turn the filter off" : "Turn the filter back on"}

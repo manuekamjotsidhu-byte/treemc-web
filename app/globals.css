@@ -75,6 +75,44 @@ html.dark a.card-clean:hover {
   border-color: rgba(212, 244, 90, .35);
 }
 
+/* One size for every button. Layered, so utilities such as w-full and mt-5 still win. */
+@layer components {
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 0 20px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 20px;
+    white-space: nowrap;
+    transition: background-color 0.18s ease, border-color 0.18s ease, filter 0.18s ease, transform 0.15s ease;
+  }
+  .btn-line {
+    border: 1px solid rgba(15, 23, 42, .24);
+    background: var(--card);
+    color: var(--ink);
+  }
+  .btn-line:hover {
+    border-color: rgba(15, 23, 42, .5);
+    background: rgba(15, 23, 42, .05);
+  }
+  html.dark .btn-line {
+    border-color: rgba(255, 255, 255, .26);
+    background: rgba(255, 255, 255, .05);
+  }
+  html.dark .btn-line:hover {
+    border-color: rgba(255, 255, 255, .5);
+    background: rgba(255, 255, 255, .1);
+  }
+}
+:where(button:not(:disabled), select, summary) {
+  cursor: pointer;
+}
+
 .btn-lime {
   background: var(--lime);
   color: var(--lime-ink);

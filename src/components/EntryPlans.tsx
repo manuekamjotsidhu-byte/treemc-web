@@ -125,7 +125,7 @@ function PlanRow({ row, first }: { row: Row; first: boolean }) {
         {shown.list.map((t) => (<li key={t} className="inline-flex items-center gap-1.5"><Check className="h-3 w-3" /> {t}</li>))}
       </ul>
       <p className="text-2xl font-semibold tracking-tight">{formatPrice(shown.price)}<span className="text-xs font-normal text-[var(--muted)]"> /month</span></p>
-      <a href={shown.url} target="_blank" rel="noopener noreferrer" className={`rounded-xl px-5 py-2.5 text-center text-sm font-bold ${first ? "btn-lime" : "bg-slate-900/[0.06] transition hover:bg-slate-900/10 dark:bg-white/10"}`}>Order now</a>
+      <a href={shown.url} target="_blank" rel="noopener noreferrer" className={`btn ${first ? "btn-lime" : "btn-line"}`}>Order now</a>
     </div>
   );
 }

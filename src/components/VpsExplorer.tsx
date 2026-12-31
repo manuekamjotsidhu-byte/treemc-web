@@ -156,8 +156,8 @@ export function VpsConfigurator() {
             </div>
           )}
 
-          <a href={orderUrl(calcMatch as any)} target="_blank" rel="noopener noreferrer" className="btn-lime mt-6 block w-full rounded-xl py-3 text-center text-sm font-bold">
-            Order Now ↗
+          <a href={orderUrl(calcMatch as any)} target="_blank" rel="noopener noreferrer" className="btn btn-lime mt-6 w-full">
+            Order now
           </a>
         </div>
       </div>
@@ -247,9 +247,9 @@ export default function VpsExplorer() {
                 href={orderUrl(plan as any)}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-lime mt-5 block w-full rounded-xl py-2.5 text-center text-xs font-bold transition"
+                className="btn btn-lime mt-5 w-full"
               >
-                Order Now ↗
+                Order now
               </a>
             </div>
           ))}
