@@ -196,13 +196,13 @@ export default function VpsExplorer() {
   return (
     <div className="space-y-16">
       <div>
-        <div className="rv card-clean mx-auto mb-6 flex max-w-sm items-center gap-3 rounded-2xl px-4 py-2.5">
+        <div className="rv card-clean mx-auto mb-6 flex max-w-sm items-center gap-3 rounded-2xl px-4 py-2.5 focus-within:outline focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-[#4d7c0f] dark:focus-within:outline-[var(--lime)]">
           <img width="24" height="16" loading="lazy" decoding="async" src={activeFlag} alt={`${location} flag`} className="h-4 w-6 rounded object-cover shrink-0" />
           <select
             aria-label="Select VPS location"
             value={location}
             onChange={(e) => { setLocation(e.target.value); setSwapped(true); }}
-            className="w-full bg-transparent text-sm font-semibold outline-none cursor-pointer"
+            className="w-full bg-transparent text-sm font-semibold cursor-pointer !outline-none"
           >
             {LOCATIONS.map((l) => (
               <option key={l.id} value={l.id} className="bg-[var(--surface)] text-[var(--ink)]">
